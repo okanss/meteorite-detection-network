@@ -1,0 +1,5 @@
+-r patch_swin.txt
+streamlit
+pandas
+streamlit-cookies-manager
+streamlit-autorefresh

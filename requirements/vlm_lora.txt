@@ -1,0 +1,8 @@
+unsloth
+transformers
+datasets
+accelerate
+bitsandbytes
+trl
+peft
+pillow

@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+# artefacts that must not be committed (see README)
+images/
+outputs/
+*.pt
+*.pth
+*.safetensors
+*.zip
+webapp/Data/
+webapp/feedback/
+# LaTeX build files
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg

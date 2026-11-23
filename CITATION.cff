@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code or the metadata, please cite the accompanying paper."
+title: "Meteorite Detection Network: Hierarchical Meteorite Thin-Section Classification"
+authors:
+  - family-names: "Yavuz"
+    given-names: "Oğuzhan Derviş"
+  - family-names: "Bursa"
+    given-names: "Okan"
+  - family-names: "Unsalan"
+    given-names: "Ozan"
+license: MIT
