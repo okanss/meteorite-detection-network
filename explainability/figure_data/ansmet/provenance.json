@@ -1,0 +1,47 @@
+[
+ {
+  "file": "ALH81261_xn.jpg",
+  "sample_id": "ALH81261",
+  "sample_number": "ALH 81261",
+  "classification": "Acapulcoite",
+  "class1": "Achondrites",
+  "class2": "Acapulcoites",
+  "weathering": "A/B",
+  "fracturing": "A",
+  "light": "cross-polarized (XPL)",
+  "source_url": "https://curator.jsc.nasa.gov/antmet/samples/images/ALHA81261xn.jpg",
+  "api": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/sampledetails/ALH81261",
+  "px_per_mm_measured_from_burned_in_scale_bar": 209,
+  "credit": "NASA Johnson Space Center Astromaterials Acquisition and Curation Office / ANSMET; U.S. government work (public domain)"
+ },
+ {
+  "file": "ALH84191_xn.jpg",
+  "sample_id": "ALH84191",
+  "sample_number": "ALH 84191",
+  "classification": "CM2 Chondrite",
+  "class1": "Carbonaceous Chondrites",
+  "class2": "CM (Mighei-like)",
+  "weathering": "A",
+  "fracturing": "B",
+  "light": "cross-polarized (XPL)",
+  "source_url": "https://curator.jsc.nasa.gov/antmet/samples/images/alh84191xn.jpg",
+  "api": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/sampledetails/ALH84191",
+  "px_per_mm_measured_from_burned_in_scale_bar": 156,
+  "credit": "NASA Johnson Space Center Astromaterials Acquisition and Curation Office / ANSMET; U.S. government work (public domain)"
+ },
+ {
+  "file": "ALH84206_xn.jpg",
+  "sample_id": "ALH84206",
+  "sample_number": "ALH 84206",
+  "classification": "EH3 Chondrite",
+  "class1": "Enstatite Chondrites",
+  "class2": "EH type",
+  "weathering": "A/B",
+  "fracturing": "A",
+  "light": "cross-polarized (XPL)",
+  "source_url": "https://curator.jsc.nasa.gov/antmet/samples/images/ALH84206xn.JPG",
+  "api": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/sampledetails/ALH84206",
+  "px_per_mm_measured_from_burned_in_scale_bar": 208,
+  "credit": "NASA Johnson Space Center Astromaterials Acquisition and Curation Office / ANSMET; U.S. government work (public domain)"
+ }
+]

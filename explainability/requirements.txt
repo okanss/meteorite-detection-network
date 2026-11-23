@@ -1,0 +1,8 @@
+torch>=2.0
+timm>=0.9
+shap>=0.42
+scikit-image>=0.20
+scipy>=1.10
+matplotlib>=3.7
+numpy>=1.24
+pillow>=9.0
