@@ -1,0 +1,5 @@
+streamlit
+pillow
+pandas
+streamlit-cookies-manager
+streamlit-autorefresh
