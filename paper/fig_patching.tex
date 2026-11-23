@@ -1,0 +1,62 @@
+%% fig_patching.tex
+%% Patch-based Swin Transformer inference pipeline diagram (Patch-Swin: Swin-Tiny, dual head).
+%% Included in the main document via \input{fig_patching} inside a figure environment.
+%% Requires in preamble: \usepackage{tikz}
+%%   \usetikzlibrary{positioning,arrows.meta,calc,fit,backgrounds,shapes.geometric}
+\centering
+\begin{tikzpicture}[
+  every node/.style={align=center, font=\small},
+  lbl/.style={font=\footnotesize, color=gray!70!black},
+  arr/.style={->, >=latex, line width=1.2pt, color=gray!60!black},
+  box/.style={rectangle, rounded corners=3pt, draw=#1!70!black,
+              fill=#1!15, line width=0.9pt, inner sep=5pt},
+]
+%% ── Input image with overlapping sliding windows (50% overlap) ───────────
+\node[rectangle, draw=gray!50, fill=gray!8, line width=1pt,
+      minimum width=2.4cm, minimum height=1.8cm] (img) at (0,0) {};
+\draw[draw=blue!60!black,   fill=blue!40,   fill opacity=0.35, line width=0.7pt]
+  (-1.2,-0.1) rectangle (-0.2, 0.9);
+\draw[draw=orange!60!black, fill=orange!40, fill opacity=0.35, line width=0.7pt]
+  (-0.7,-0.1) rectangle ( 0.3, 0.9);
+\draw[draw=green!60!black,  fill=green!40,  fill opacity=0.35, line width=0.7pt]
+  (-1.2,-0.6) rectangle (-0.2, 0.4);
+\draw[draw=purple!60!black, fill=purple!40, fill opacity=0.35, line width=0.7pt]
+  (-0.7,-0.6) rectangle ( 0.3, 0.4);
+\node[lbl, below=2pt of img] {Input thin-section image\\(full resolution)};
+%% ── Sliding-window arrow ─────────────────────────────────────────────────
+\draw[arr] (img.east) -- ++(0.8cm,0)
+  node[midway, above=1pt, lbl] {sliding\\window};
+%% ── Stack of overlapping patches ─────────────────────────────────────────
+\node[rectangle, draw=purple!60!black, fill=purple!18, line width=0.8pt,
+      minimum width=0.8cm, minimum height=0.8cm] at (3.0,-0.15) {};
+\node[rectangle, draw=orange!60!black, fill=orange!18, line width=0.8pt,
+      minimum width=0.8cm, minimum height=0.8cm] at (2.85, 0.0) {};
+\node[rectangle, draw=blue!60!black,   fill=blue!18,   line width=0.8pt,
+      minimum width=0.8cm, minimum height=0.8cm] (stack) at (2.7, 0.15) {};
+\node[lbl] at (2.85,-1.3) {$N$ patches\\($224\!\times\!224$ px,\\stride $112$ px)};
+\draw[arr] (3.4,0) -- ++(0.5cm,0);
+%% ── Swin-Tiny Transformer ────────────────────────────────────────────────
+\node[box=teal, minimum width=1.5cm, minimum height=1.6cm, text width=2.05cm]
+  (swin) at (5.3, 0) {Swin-Tiny\\Transformer\\\footnotesize(ImageNet-1k)};
+\node[lbl, below=2pt of swin] {Shared backbone\\(per patch)};
+%% ── Two parallel linear heads (per patch) ────────────────────────────────
+\node[box=blue,   minimum width=1.6cm, minimum height=0.9cm, text width=1.6cm]
+  (coarse) at (8.3, 0.65) {Coarse head\\\footnotesize(5 groups)};
+\node[box=purple, minimum width=1.6cm, minimum height=0.9cm, text width=1.6cm]
+  (fine)   at (8.3,-0.65) {Fine head\\\footnotesize(32 types)};
+\draw[arr] (swin.east) -- (coarse.west);
+\draw[arr] (swin.east) -- (fine.west);
+\node[lbl] at (8.3,-1.5) {Linear heads\\(per-patch logits)};
+%% ── Mean pooling of patch logits ─────────────────────────────────────────
+\node[box=gray, minimum width=1.35cm, minimum height=1.9cm, text width=1.6cm]
+  (pool) at (10.6, 0) {Mean\\pooling\\\footnotesize(patch logits)};
+\draw[arr] (coarse.east) -- (pool.west |- coarse.east);
+\draw[arr] (fine.east)   -- (pool.west |- fine.east);
+%% ── Image-level outputs ──────────────────────────────────────────────────
+\draw[arr] (pool.east |- coarse.east) -- ++(0.45cm,0)
+  node[right, box=blue, minimum width=1.5cm, text width=1.4cm, font=\footnotesize]
+  {Coarse:\\5 groups};
+\draw[arr] (pool.east |- fine.east) -- ++(0.45cm,0)
+  node[right, box=purple, minimum width=1.5cm, text width=1.4cm, font=\footnotesize]
+  {Fine:\\32 types};
+\end{tikzpicture}

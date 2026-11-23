@@ -1,0 +1,74 @@
+%% fig_vlm_flow.tex
+%% VLM instruction fine-tuning pipeline diagram.
+%% Included in the main document via \input{fig_vlm_flow} inside a figure environment.
+%% Requires in preamble: \usepackage{tikz}
+%%   \usetikzlibrary{positioning,arrows.meta,calc,fit,backgrounds,shapes.geometric}
+\centering
+\definecolor{vlmIndigo}{HTML}{4338CA}
+\definecolor{vlmAmber}{HTML}{B45309}
+\begin{tikzpicture}[
+  every node/.style={align=center, font=\small},
+  lbl/.style={font=\scriptsize, color=gray!65!black},
+  arr/.style={->, >=latex, line width=1.2pt, color=gray!55!black},
+  card/.style={rectangle, rounded corners=4pt,
+               draw=#1!70!black, fill=#1!12,
+               line width=0.9pt, inner sep=6pt},
+]
+%% ── (A) Thin-section image ───────────────────────────────────────────────
+\node[card=gray, minimum width=1.5cm, minimum height=1.5cm] (img) at (0,0) {};
+\fill[blue!18]   (img.north west) rectangle (img.center);
+\fill[orange!18] (img.north east) rectangle (img.center);
+\fill[green!14]  (img.south west) rectangle (img.center);
+\fill[purple!14] (img.south east) rectangle (img.center);
+\node[lbl, below=3pt of img] {Thin-section\\image (PPL/XPL)};
+
+%% ── (B) User instruction prompt ──────────────────────────────────────────
+\node[draw=vlmIndigo!70, fill=vlmIndigo!10, rectangle, rounded corners=4pt,
+      line width=0.9pt, inner sep=6pt,
+      text width=2.8cm, minimum height=1.5cm, font=\scriptsize]
+  (prompt) at (3.3, 0)
+  {\textbf{User prompt}\\[4pt]
+   \textit{``Identify the\\meteorite type.\\Reply with only\\the type name.''}};
+\node[lbl, below=3pt of prompt] {Instruction template};
+\draw[arr] (img.east)    -- (prompt.west |- img.center);
+\draw[arr] (prompt.east) -- ++(0.45cm, 0);
+
+%% ── (C) Vision + text tokeniser ─────────────────────────────────────────
+\node[card=teal, minimum width=1.8cm, minimum height=1.5cm, text width=1.7cm]
+  (tok) at (6.1, 0)
+  {Vision\,+\,Text\\Tokeniser\\[2pt]
+   \textcolor{gray}{\scriptsize max 2\,048 tok}};
+\node[lbl, below=3pt of tok] {Unsloth\\chat template};
+\draw[arr] (tok.east) -- ++(0.45cm,0);
+
+%% ── (D) Llama-3.2-11B backbone ───────────────────────────────────────────
+\node[card=green, minimum width=2.4cm, minimum height=2.4cm, text width=2.2cm]
+  (llama) at (9.2, 0)
+  {\textbf{Llama-3.2-11B}\\Vision-Instruct\\[5pt]
+   \textcolor{gray}{\scriptsize 4-bit NF4 quant.}\\[2pt]
+   \textcolor{gray}{\scriptsize LoRA rank~16, $\alpha{=}16$}\\[2pt]
+   \textcolor{gray}{\scriptsize $\approx$1.24\% params updated}};
+\node[lbl, below=3pt of llama] {Frozen base weights\\+ trainable LoRA $A$,\,$B$};
+
+%% ── (E) Label-only outputs ───────────────────────────────────────────────
+\node[card=red, minimum width=2.4cm, text width=2.2cm]
+  (out1) at (12.3, 0.75)
+  {\textbf{Stage~1}\\[3pt]
+   \footnotesize\texttt{``Carbonaceous\\Chondrite''}};
+\node[card=purple, minimum width=2.4cm, text width=2.2cm]
+  (out2) at (12.3,-0.75)
+  {\textbf{Stage~2}\\[3pt]
+   \footnotesize\texttt{``CO3\\Chondrite''}};
+\node[lbl] at (12.3, -1.8) {Label-only output\\(max 32 new tokens)};
+\draw[arr] (llama.east |- out1.west) -- (out1.west);
+\draw[arr] (llama.east |- out2.west) -- (out2.west);
+
+%% ── Training configuration strip ─────────────────────────────────────────
+\node[draw=vlmAmber!70, fill=vlmAmber!10, rectangle, rounded corners=4pt,
+      line width=0.9pt, inner sep=5pt, font=\scriptsize, text width=11.0cm]
+  at (6.15, -3.2)
+  {\textbf{Training config:}\;
+   AdamW-8bit $\cdot$ LR $1{\times}10^{-4}$ $\cdot$ cosine decay $\cdot$
+   batch $2{\times}4{=}8$ $\cdot$ 3--10 epochs $\cdot$
+   seed 3407 $\cdot$ Unsloth SFTTrainer};
+\end{tikzpicture}

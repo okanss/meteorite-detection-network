@@ -1,0 +1,986 @@
+%%
+%% Meteorite Thin-Section Classification — Conference Manuscript
+%% Based on IEEE IEEEtran conference template (062824)
+%%
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+
+%% ── Packages ────────────────────────────────────────────────────────────────
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{adjustbox}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{multirow}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,calc,fit,backgrounds,shapes.geometric}
+
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+
+% ─────────────────────────────────────────────────────────────────────────────
+\begin{document}
+
+\title{Hierarchical Meteorite Thin-Section Classification from the NASA
+       Antarctic Meteorite Database Using Patch-Based Vision Transformers
+       and Parameter-Efficient VLM Fine-Tuning}
+
+\author{
+\IEEEauthorblockN{1\textsuperscript{st} O\u{g}uzhan Dervi\c{s} Yavuz}
+\IEEEauthorblockA{
+  \textit{Dept. of Computer Eng.}\\
+  \textit{\.{I}zmir Bak{\i}r\c{c}ay Univ.}\\
+  \.{I}zmir, T\"{u}rkiye\\
+  ouzkhan.dy@gmail.com}
+\and
+\IEEEauthorblockN{2\textsuperscript{nd} Okan Bursa}
+\IEEEauthorblockA{
+  \textit{Dept. of Computer Eng.}\\
+  \textit{\.{I}zmir Bak{\i}r\c{c}ay Univ.}\\
+  \.{I}zmir, T\"{u}rkiye\\
+  okan.bursa@bakircay.edu.tr}
+\and
+\IEEEauthorblockN{3\textsuperscript{rd} Ozan Unsalan}
+\IEEEauthorblockA{
+  \textit{Dept. of Physics}\\
+  \textit{Ege University}\\
+  \.{I}zmir, T\"{u}rkiye\\
+  ozan.unsalan@ege.edu.tr}
+}
+
+\maketitle
+
+% ─────────────────────────────────────────────────────────────────────────────
+\begin{abstract}
+Automated classification of meteorite thin-section images can significantly
+accelerate planetary science research and reduce reliance on expert
+petrographic judgment. We introduce a hierarchical two-stage classification
+framework that combines a parameter-efficient vision--language model (VLM)
+fine-tuned with Low-Rank Adaptation (LoRA) and a patch-based Swin
+Transformer to classify meteorite thin-section images at both coarse-group
+and fine-type levels. We construct our dataset by systematically crawling
+the NASA Antarctic Search for Meteorites (ANSMET) database, recovering
+7{,}560 thin-section images across 23{,}175 meteorite records. After
+filtering for classes with at least 50 samples, 5{,}899 images spanning
+32 meteorite types organized under 7 coarse groups remain for training and
+evaluation. Stage~1 of our pipeline assigns each image to one of seven
+coarse meteorite groups (Achondrites, Carbonaceous Chondrites, Ordinary
+Chondrites, Enstatite Chondrites, Irons, Stony-Irons, Other Chondrites).
+Stage~2 further resolves the fine-grained meteorite type within the
+predicted group. The patch-based Swin Transformer achieves a coarse-level
+accuracy of 95.6\% (macro-F1 0.928) and a fine-level accuracy of 78.0\%
+(macro-F1 0.660) on the held-out test set, outperforming the DenseNet121
+baseline (coarse accuracy 72.6\%, fine accuracy 37.5\%) and a
+parameter-efficient VLM two-stage baseline (coarse accuracy 88.8\%, fine
+accuracy 63.2\%). SHAP-based saliency maps confirm that the model attends
+to mineralogically meaningful regions in the thin sections. These results
+demonstrate that a hierarchical patch-vision approach can reliably classify
+meteorite thin-section images across a large and imbalanced real-world
+database.
+\end{abstract}
+
+\begin{IEEEkeywords}
+meteorite classification, thin-section images, hierarchical classification,
+patch-based vision transformer, Swin Transformer, vision--language model,
+parameter-efficient fine-tuning, ANSMET, NASA Antarctic meteorite database
+\end{IEEEkeywords}
+
+% ─────────────────────────────────────────────────────────────────────────────
+\section{Introduction}
+
+Meteorites are among the most informative physical records of the early
+solar system, encoding compositional and structural information about
+planetary formation processes spanning billions of years
+\cite{weisberg2006meteoritical}. Each meteorite is effectively a time
+capsule: chondrites preserve the earliest condensates from the solar nebula
+and provide direct evidence for the conditions under which planets formed,
+while achondrites record the differentiation histories of their parent
+bodies---asteroids, the Moon, and Mars. Accurate classification of
+meteorite types is therefore fundamental to planetary science, astrobiology,
+cosmochemistry, and the broader study of solar system evolution.
+
+Meteorite classification has historically been organised around systematic
+databases and curation programmes. The Meteoritical Bulletin Database,
+maintained by the Meteoritical Society, serves as the global registry for
+all recognised meteorites: it catalogs name, find or fall date, recovery
+location, mass, classification, and petrographic data for more than
+70{,}000 approved specimens \cite{meteoritical_bulletin}. The Antarctic
+Search for Meteorites (ANSMET) programme, a joint NASA and Smithsonian
+Institution initiative, has been the single most productive meteorite
+recovery effort since the 1970s, accounting for roughly half of all
+catalogued specimens worldwide. ANSMET not only recovers specimens but
+systematically photographs, thin-sections, and catalogues them in a
+publicly accessible online database---making it an unprecedented scientific
+resource and the natural foundation for a large-scale image benchmark.
+
+Traditional meteorite classification relies on a combination of
+analytical techniques applied to polished thin sections and bulk samples.
+Optical petrography under plane- and cross-polarised light provides the
+primary classification evidence: mineral assemblage, texture, chondrule
+size and type, matrix abundance, and petrographic grade (1--6 for
+chondrites) are all assessed visually. Bulk chemical analysis---electron
+microprobe measurements of olivine and pyroxene
+compositions---establishes the chemical group (e.g., H, L, or LL for
+ordinary chondrites). Oxygen isotope analysis provides the definitive
+group assignment for many meteorite clans, as different parent bodies have
+distinct isotopic signatures. Classification is therefore an inherently
+multi-modal, multi-scale process that requires specialist expertise and
+access to analytical instruments. These requirements make systematic
+re-examination of large collections extremely resource-intensive and
+create significant backlogs in the formal classification pipeline.
+
+Recent advances in deep learning and vision foundation models have enabled
+automated image-based classification across many scientific domains,
+including geological thin-section analysis
+\cite{paucar2024thinsections,polat2021igneous,Su2020ConCNN}. However,
+meteorite thin-section classification presents unique challenges compared
+with terrestrial rock classification: (i) the class taxonomy is
+hierarchical---broad compositional groups (e.g., Carbonaceous Chondrites)
+subdivide into numerous fine types (e.g., CM2, CO3, CV3) distinguished by
+subtle mineralogical differences; (ii) the class distribution is highly
+imbalanced, with dominant types (CO3, CM2) having orders-of-magnitude more
+samples than rare types; and (iii) no curated, large-scale benchmark
+dataset has previously been made publicly available for this task.
+Bridging the gap between the richness of existing database collections and
+the capabilities of modern computer vision is therefore both scientifically
+timely and practically important.
+
+In this work, we address these challenges through four contributions:
+\begin{enumerate}
+  \item We develop an automated crawler to systematically extract
+        thin-section images and associated metadata from the NASA ANSMET
+        online database, assembling a dataset of 7{,}560 thin-section
+        images across 23{,}175 meteorite records---the largest
+        systematically collected meteorite thin-section image set to date.
+  \item We design a two-stage hierarchical classification pipeline that
+        first predicts one of seven coarse meteorite groups and then
+        resolves the specific fine-grained type within that group.
+  \item We introduce a patch-based Swin Transformer architecture tailored
+        to this hierarchical task, which divides each thin-section image
+        into spatial tiles and aggregates patch-level predictions at both
+        classification stages.
+  \item We compare our approach against a DenseNet121 CNN baseline and a
+        parameter-efficient VLM (Llama-3.2-11B with 4-bit LoRA), providing
+        a thorough empirical analysis including SHAP-based explainability.
+\end{enumerate}
+
+Our results show that the patch-based Swin Transformer significantly
+outperforms both baselines at coarse and fine classification levels,
+establishing a strong foundation for automated meteorite cataloguing.
+
+% ─────────────────────────────────────────────────────────────────────────────
+\section{Related Work}
+
+\subsection{Benchmark Datasets for Thin-Section Classification}
+
+The availability of publicly accessible, well-annotated datasets has been
+a bottleneck for the field. Paucar \textit{et al.}
+\cite{paucar2024thinsections} introduced a 5{,}600-image, 14-class dataset
+spanning igneous, metamorphic, and sedimentary rocks under PPL and XPL,
+with per-image petrographic descriptions used for a captioning-based
+VLM baseline. Li \textit{et al.} \cite{li2026deepcarbonate} released
+DeepCarbonate, a public benchmark of 22 carbonate lithologies with PPL,
+XPL, and reflected-light images; baseline experiments found that
+MobileNet achieved around 68\% overall accuracy while ResNet50 reached
+only 56\%, underscoring the difficulty of fine-grained carbonate
+classification. Habrat and M\l{}ynarczuk \cite{habrat2026augmentation}
+conducted 691 controlled augmentation experiments across 133
+configurations using ResNet-18, GoogLeNet, AlexNet, and a simple CNN.
+Without augmentation a basic CNN achieved 23--72\% accuracy; ResNet-18
+reached 98--99\% on a 34{,}000-image dataset. Their study showed that
+simple reflections and translations preserve or slightly improve
+accuracy, whereas aggressive rotations and scaling degrade it, and that
+static augmentation strategies consistently stabilise accuracy above
+90\% for pretrained networks.
+
+\subsection{Convolutional and Hybrid CNN Models}
+
+The dominant paradigm for thin-section classification has been CNN-based
+transfer learning. Su~\textit{et al.} \cite{Su2020ConCNN} proposed a
+concatenated CNN (Con-CNN) framework fusing PPL, XPL, and combined images
+across three parallel branches, reporting 89.97\% accuracy with a
+Cohen's kappa of 0.86 on 13-class rock classification. Polat \textit{et
+al.} \cite{polat2021igneous} demonstrated strong transfer learning for
+plutonic and volcanic rocks using DenseNet121 and other CNN architectures.
+Chen \textit{et al.} \cite{chen2022transferlearning} showed that
+fine-tuning ResNet-34 for seven rock types increased accuracy from 88.1\%
+(without transfer learning) to 99.1\%, and that image slicing alone
+improved accuracy from 73.8\% to 88.1\%.
+
+Several studies have pushed CNN accuracy further through architectural
+modifications. Zheng \textit{et al.} \cite{zheng2024sednet} proposed
+SedNet, a dual-branch network combining global and local attention, noting
+that vanilla ResNet-50 achieves over 94\% but may attend to irrelevant
+features; SedNet reached approximately 99\% on six sedimentary classes
+while improving interpretability. Ma \textit{et al.} \cite{ma2023fpcn}
+designed the Feature-Positioning Comparison Network (FPCN), which uses
+object localisation and knowledge distillation to train a compact model
+achieving around 93.1\% accuracy, a 3-percentage-point improvement over
+baseline. Bai \textit{et al.} \cite{bai2025efficientnet} integrated
+DiffuseMix augmentation, shuffle attention, and the Lion optimiser into
+EfficientNet-B0, achieving 94.02\% and outperforming ResNet50 by 8 pp and
+MobileNet V3 by 9 pp; ablations showed each component contributed 3--4 pp.
+
+For carbonate-specific tasks, Koeshidayatullah \textit{et al.}
+\cite{koeshidayatullah2025carbonate} evaluated EfficientNet, MobileNet V3,
+and RegNet on 800 pre-salt thin sections: MobileNet V3 achieved F1 = 0.795
+for a 5-class task, while RegNet reached F1 = 0.528 for 23 classes, a
+result that directly mirrors the accuracy drop we observe with increasing
+class count in our meteorite dataset. Roder \textit{et al.}
+\cite{roder2024presalt} compared nine CNNs on Brazilian pre-salt carbonates
+using image patches, finding MobileNetV3 at around 72.8\% mean accuracy
+across patch sizes and ResNet101 at approximately 70\%.
+
+\subsection{Transformer and Hybrid CNN-Transformer Models}
+
+More recent work has shifted toward vision transformers and hybrid
+architectures. Jia \textit{et al.} \cite{jia2022swinmin} combined CNNs
+and Swin Transformer for mineral recognition (SwinMin), achieving 99.1\%
+accuracy for seven rock types through transfer learning. Wei \textit{et
+al.} \cite{Wei2026HFA} proposed HFANet, a hybrid local-global feature
+attention network combining DenseNet and Swin Transformer branches with
+cross-attention and multimodal fusion, reporting up to 99.03\% accuracy
+and perfect AUC on a sedimentary subset while outperforming ResNet50/101,
+ShuffleNet, and ResNeXt. The Multi-Scale Channel Enhanced Transformer
+(MSCET) \cite{mscet2025} uses CNN, SENet, and transformer blocks with
+sequence-consistency optimisation to handle polarisation angle variation,
+achieving 92.35\% on a three-class dataset. Our patch-based Swin
+Transformer \cite{liu2021swin} draws on this body of evidence, exploiting
+the architecture's hierarchical shifted-window attention to capture
+multi-scale mineralogical patterns across spatial tiles without the full
+retraining cost of large hybrid networks.
+
+Foundation models have recently entered the domain. Fan \textit{et al.}
+\cite{Fan2026RoImAI} introduced RoImAI, built on 30{,}336 thin-section
+images and combining segmentation, particle identification, and report
+generation. Our prior work \cite{yavuz2026rocktype} fine-tuned
+Llama-3.2-11B-Vision-Instruct with 4-bit LoRA on the Paucar dataset,
+achieving 91.4\% accuracy on 14-class rock classification---results that
+directly motivate the VLM baseline in the present study.
+
+\subsection{Few-Shot and Generative Approaches}
+
+Data scarcity is a persistent challenge in petrographic classification,
+motivating few-shot and generative strategies. Liang \textit{et al.}
+\cite{liang2021sbv} addressed small sample sizes by dividing thin-section
+images into patches and applying a small-block voting strategy, reporting
+fine-grained classification accuracies of 68--75\%---18--43\% improvements
+over baseline---on a limited dataset. Anonymous \textit{et al.}
+\cite{protonet2025} proposed ProtoNet-CAFF-FS, a few-shot learning
+framework using cross-attention feature fusion and feature selection modules
+that achieved 96.70\% and 99.16\% accuracy on 5-way 5-shot tasks,
+suggesting that prototype-based learning can overcome dataset imbalance
+without requiring large labelled collections. Zhang \textit{et al.}
+\cite{zhang2026diffusion} introduced a variational autoencoder and
+one-step diffusion model to synthesise realistic metamorphic thin-section
+images, preserving mineral boundaries and structural relationships, and
+demonstrating significant downstream classification improvements. These
+generative and few-shot approaches are directly relevant to the long-tail
+class distribution in our meteorite dataset, where 141 of 173 fine classes
+have fewer than 50 samples.
+
+\subsection{Volumetric and Non-Optical Imaging}
+
+Although optical thin sections remain the primary modality, micro-CT offers
+a complementary volumetric perspective. A CNN baseline trained on 6{,}000
+grayscale micro-CT images from 60 rock samples achieved 52.46\% validation
+accuracy \cite{microct2023}, serving as a reference point for the
+difficulty of volumetric classification and highlighting the higher
+discriminative power of optical PPL/XPL imaging. No prior micro-CT study
+has addressed meteoritic material.
+
+\subsection{Meteorite Databases and Classification Methods}
+
+\subsubsection{Major Meteorite Databases}
+The systematic cataloguing of meteorites depends on a small number of
+global databases, each serving a distinct function in the research
+pipeline. The \textit{Meteoritical Bulletin Database}
+\cite{meteoritical_bulletin}, published by the Meteoritical Society,
+is the authoritative global registry: every newly approved meteorite
+must be submitted for formal classification and nomenclature assignment
+before appearing in this record. As of 2024 it lists over 70{,}000
+approved specimens with associated petrographic and chemical data. The
+\textit{NASA ANSMET} online catalogue provides a complementary collection
+focussed exclusively on Antarctic finds, with particular value because
+Antarctic meteorites arrive on a blue-ice conveyor that concentrates
+specimens from diverse parent bodies over time, yielding unusual and
+scientifically important types that are rare in other collections.
+The Smithsonian Institution's \textit{National Meteorite Collection}
+and the Natural History Museum London's \textit{Catalogue of Meteorites}
+serve as physical curatorial complements, each linked to digital
+records with thin-section imagery for a subset of specimens. Together,
+these databases represent decades of sustained curation effort and form
+the primary source of ground-truth labels for any supervised
+classification study.
+
+\subsubsection{Traditional Classification Methods}
+Meteorite classification is not a single-step procedure but a multi-stage
+analytical protocol that integrates evidence at multiple scales
+\cite{weisberg2006meteoritical}. The first step is optical petrography
+under plane-polarised (PPL) and cross-polarised (XPL) light: the
+analyst assesses mineral assemblage, texture, chondrule characteristics
+(size, type, and abundance), matrix-to-chondrule ratio, and alteration
+or shock features. Petrographic grade (1 through 6 for chondrites)
+encodes the degree of thermal metamorphism, with grade~3 representing
+the most primitive, least-altered material and grades~4--6 reflecting
+progressively recrystallised assemblages. Secondary alteration grades
+(e.g., CM1/2, CR1) indicate aqueous rather than thermal processing and
+are assessed from the abundance and type of phyllosilicate phases visible
+in thin section.
+
+The chemical group assignment---which distinguishes H from L from LL
+ordinary chondrites, or CV from CO from CM carbonaceous chondrites---is
+established primarily through electron microprobe analysis of olivine
+(Fa, mol\% fayalite) and low-Ca pyroxene (Fs, mol\% ferrosilite)
+compositions. These elements plot into non-overlapping fields for each
+chemical group, providing unambiguous assignment in most cases.
+Oxygen isotope analysis ($\delta^{17}$O, $\delta^{18}$O) provides the
+most robust group discriminant, as each parent body occupies a distinct
+mass-independent isotope fractionation line; this technique is however
+destructive and reserved for ambiguous or novel specimens.
+
+For achondrites, classification relies on the identification of specific
+cumulate, igneous, or brecciated textures combined with mineral chemistry.
+Eucrites (basaltic achondrites) are distinguished from diogenites
+(orthopyroxenites) by their fine-grained basaltic texture and pigeonite
+composition; howardites are polymict breccias mixing eucrite and diogenite
+clasts. Ureilites are identified by their coarse carbon-bearing
+ultramafic assemblage with interstitial graphite or diamond. These
+textural criteria are all directly observable in optical thin-section
+imagery, motivating the use of image-based classification approaches.
+
+\subsubsection{Limitations of Manual Classification and the Case for Automation}
+Despite the rigour of established analytical protocols, manual
+classification of large collections faces significant practical
+constraints. A trained meteoriticist can examine roughly 100--200 thin
+sections per week under routine conditions; the ANSMET programme recovers
+several hundred to over a thousand specimens per field season. Backlogs
+in formal classification mean that many meteorites are logged with only a
+preliminary field designation for years before receiving a full
+petrographic classification. Furthermore, inter-observer variability in
+petrographic grade assignment---particularly for the primitive type~3 to
+type~4 boundary and for aqueous alteration grades---has been documented
+in interlaboratory comparisons \cite{weisberg2006meteoritical}. Automated
+image analysis cannot replace destructive bulk chemical analysis for final
+group assignment, but it can substantially accelerate the preliminary
+triage step, flag specimens that warrant priority analytical attention,
+and provide a consistent, reproducible first-pass classification across
+large backlogs. This is the scientific motivation for the present work.
+
+Unlike terrestrial rock classification, automated meteorite thin-section
+analysis is comparatively understudied. To our knowledge, no prior
+machine-learning study has attempted systematic image-based classification
+of meteorite thin sections using the NASA ANSMET database. The closest
+related work involves spectroscopic or bulk compositional analysis
+\cite{reddy2015mineralogy}, which does not operate on optical
+thin-section imagery. Our work therefore establishes a new benchmark
+task and a corresponding dataset, directly addressing the triage
+bottleneck in large Antarctic collection pipelines.
+
+\subsection{Hierarchical and Patch-Based Classification}
+
+Hierarchical classification has been explored in several vision tasks,
+including fine-grained recognition \cite{deng2012hedging} and medical image
+analysis. Patch-based or tile-based training has proven effective when
+images contain locally discriminative features distributed across a large
+field of view, as in histopathology \cite{campanella2019clinical} and
+satellite imagery \cite{maggiori2017convolutional}. The Swin Transformer
+\cite{liu2021swin} is particularly well-suited to patch-based processing,
+as its hierarchical shifted-window attention computes features at multiple
+spatial scales from local patches. We exploit this property to extract
+discriminative mineralogical patterns from individual tiles of meteorite
+thin-section images.
+
+% ─────────────────────────────────────────────────────────────────────────────
+\section{Dataset}
+
+\subsection{NASA ANSMET Database Collection}
+
+The Antarctic Search for Meteorites (ANSMET) programme, operated by NASA
+and the Smithsonian Institution, maintains an online catalogue of all
+meteorites recovered from Antarctica, providing metadata and microscopy
+images for each specimen. We develop a systematic Python crawler that
+iterates over all catalogue entries, downloads associated thin-section
+images in streaming mode without writing to disk, and records the specimen
+identifier, meteorite classification string, and image-type tag for each
+entry.
+
+The full database contains 23{,}175 distinct meteorite records. We
+discover 35{,}215 total images, of which 15{,}808 are field photographs,
+11{,}831 are laboratory images, and 7{,}560 are thin-section micrographs.
+Thin-section images are identified by the suffix \texttt{xn} (cross-polar)
+or \texttt{ppl} (plane-polar) in the image filename, consistent with the
+collection's naming convention. We collect all 7{,}560 thin-section images
+along with their corresponding classification strings, which encode the
+meteorite group and subtype (e.g., \textit{CO3 Chondrite},
+\textit{CM2 Chondrite}, \textit{Eucrite Brecciated}).
+
+\subsection{Taxonomy and Label Hierarchy}
+
+We map each classification string to a two-level hierarchy. The coarse
+level comprises seven groups following the meteoritical taxonomy:
+(1)~Achondrites, (2)~Carbonaceous Chondrites, (3)~Ordinary Chondrites,
+(4)~Enstatite Chondrites, (5)~Irons, (6)~Stony-Irons, and
+(7)~Other Chondrites (including R and K chondrites). The fine level
+retains the original classification strings after minor normalisation
+(collapsing variant spellings), yielding 173 distinct fine-class labels
+across the full collection.
+
+\subsection{Class Filtering and Final Dataset}
+
+The distribution of fine classes is highly imbalanced. The most frequent
+type, CO3 Chondrite, has over 1{,}000 images, whereas 141 of the 173
+classes each have fewer than 50 samples. Training with such extreme
+imbalance consistently results in the model learning to predict only the
+dominant classes. We therefore retain only fine classes with at least 50
+images, yielding 32 classes and 5{,}899 images. The filtered dataset
+preserves the seven coarse groups and covers the most scientifically
+important meteorite types. Table~\ref{tab:class_distribution} lists the
+32 retained fine classes with their coarse group and sample count.
+
+\begin{table}[t]
+\caption{Summary of the filtered ANSMET thin-section dataset (32 classes,
+  $\geq$50 samples per class).}
+\label{tab:class_distribution}
+\centering
+\small
+\begin{tabular}{llr}
+\toprule
+\textbf{Coarse Group} & \textbf{Fine Type (examples)} & \textbf{Images} \\
+\midrule
+Carbonaceous & CO3 Chondrite & 1{,}092 \\
+Carbonaceous & CM2 Chondrite & 1{,}000 \\
+Carbonaceous & CV3 (Reduced / Oxidized) & 396 \\
+Carbonaceous & CR2, CK4, CK5, CK6, EH3, \ldots & (multiple) \\
+Achondrites  & Howardite & 273 \\
+Achondrites  & Diogenite & 251 \\
+Achondrites  & Eucrite Brecciated & 241 \\
+Achondrites  & Ureilite, Eucrite Polymict, \ldots & (multiple) \\
+Ordinary     & L3, L6, H3, LL3, \ldots & (multiple) \\
+Enstatite    & EH3 Chondrite & 170 \\
+Stony-Irons  & Mesosiderite & 118 \\
+\midrule
+\textbf{Total} & 32 fine classes, 7 coarse groups & \textbf{5{,}899} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The dataset is split into training (80\%) and test (20\%) sets, stratified
+by fine class to preserve the class distribution. The test set therefore
+contains approximately 1{,}180 images.
+
+% ─────────────────────────────────────────────────────────────────────────────
+\section{Methodology}
+
+\subsection{Overall Pipeline}
+
+The meteorite classification taxonomy is intrinsically hierarchical:
+every specimen belongs first to a broad compositional group (e.g.,
+Carbonaceous Chondrites) and then to a specific petrographic type
+within that group (e.g., CO3, CM2, CV3). A flat, single-stage
+classifier that maps an image directly to one of 32 fine types must
+simultaneously learn two qualitatively different discriminations:
+the large-scale textural and mineralogical contrast between groups,
+and the subtle intra-group differences between related types (e.g.,
+CM2 vs.\ CM1/2 vs.\ CR2). These two tasks differ not only in
+difficulty but also in the visual features they require: coarse-group
+boundaries are driven by global properties such as chondrule abundance,
+matrix fraction, and the presence or absence of metallic phases, while
+fine-type boundaries depend on smaller-scale features such as olivine
+Fa content (indirectly manifest in birefringence colour) and the
+degree of aqueous alteration of matrix grains. Conflating both
+discriminations into a single classification head results in a loss
+function that receives gradient signal from two sources of increasing
+difficulty simultaneously, which we find leads to poor convergence on
+the fine-grained task (DenseNet121 fine accuracy 37.5\% with a single
+stage vs.\ 78.0\% for our two-stage approach).
+
+The two-stage design decouples these problems. \textbf{Stage~1} is
+trained on the seven-class coarse task, where class boundaries are
+visually pronounced and the training signal is clean. \textbf{Stage~2}
+is trained on the 32-class fine task and benefits from the implicit
+hard-negative mining effect of intra-group training: all 32 fine
+classes are presented together, but the dominant confusion pairs
+(CM2/CM1, CO3/CO3.05) are exactly the ones the model must learn to
+resolve. At inference, Stage~2 operates on the full fine-class label
+space; predictions can optionally be constrained (routed inference)
+to the subset of fine classes consistent with the Stage~1 group
+prediction, which eliminates cross-group errors at the cost of
+propagating Stage~1 mistakes. Both stages share the same patch-based
+feature extraction backbone but use separate classification heads
+trained independently.
+
+\subsection{Patch-Based Swin Transformer}
+
+Standard image classifiers receive the thin-section image resized to a
+fixed resolution (e.g., 224$\times$224 pixels). However, meteorite
+thin sections contain mineralogical structures at multiple scales, and
+downsampling to a small resolution can destroy fine-grained discriminative
+features. We instead divide each image into a regular grid of
+non-overlapping spatial patches (tiles). Each patch is independently
+processed by the backbone, yielding a set of patch-level feature vectors.
+A lightweight aggregation module (mean pooling followed by a linear
+classifier) combines the patch features into an image-level prediction.
+Fig.~\ref{fig:patching} illustrates the complete patch-based inference
+pipeline for a single thin-section image.
+
+\begin{figure}[htbp]
+\centering
+\begin{adjustbox}{max width=\columnwidth}
+\input{fig_patching}
+\end{adjustbox}
+\caption{Patch-based Swin Transformer inference pipeline.
+  Each input thin-section image is processed at full resolution: a sliding
+  window extracts overlapping 224$\times$224~px patches (stride 112~px, i.e.\
+  50\% overlap; the number of patches per image is capped).
+  Every patch is independently processed by the shared Swin-Tiny backbone
+  (ImageNet-1k pretrained).
+  Two parallel linear heads then predict, for each patch, the coarse group
+  (5 classes) and the fine type (32 classes).
+  The patch-level logits are mean-pooled into the image-level coarse and fine
+  predictions.}
+\label{fig:patching}
+\end{figure}
+
+We use Swin-Transformer-Base \cite{liu2021swin} as the backbone, pretrained
+on ImageNet-22k, for its hierarchical windowed attention mechanism and its
+proven effectiveness on fine-grained visual classification tasks. The
+model is fine-tuned end-to-end for both stages with a cross-entropy loss
+weighted inversely by class frequency to mitigate the remaining imbalance
+within the filtered dataset.
+
+\subsubsection{Training Details}
+Images are resized so that the shorter edge is 256 pixels before tiling.
+We extract $2 \times 2$ non-overlapping tiles at a resolution of 224$\times$224
+pixels each. Standard data augmentation includes random horizontal and
+vertical flips, random rotation of up to 15 degrees, colour jitter, and
+random erasing. We train with the AdamW optimiser, a cosine learning-rate
+schedule with linear warm-up over 2 epochs, and a peak learning rate of
+$5 \times 10^{-5}$. Stage~1 is trained for 30~epochs and Stage~2 for
+30~epochs on the filtered 32-class dataset. The model achieving the best
+validation macro-F1 is retained.
+
+\subsection{VLM Baseline: Llama-3.2-11B with 4-bit LoRA}
+
+To provide a strong language-grounded baseline, we also fine-tune
+\textit{Llama-3.2-11B-Vision-Instruct} \cite{touvron2023llama} using the
+Unsloth toolkit \cite{unsloth2024} with 4-bit NF4 quantization and
+Low-Rank Adaptation (LoRA, rank~16). Each thin-section image is combined
+with the instruction \textit{``Identify the meteorite type. Reply with
+only the meteorite type name.''} and fine-tuned as an instruction-response
+pair. The model is fine-tuned for 3--10 epochs depending on the task
+(coarse-only or full fine-grained). Following our earlier rock
+classification study \cite{yavuz2026rocktype}, we use label-only output
+format, 4-bit quantization, and an effective batch size of 8.
+
+The VLM is also evaluated in a two-stage configuration: a coarse-trained
+VLM (Stage~1) routes each image to the appropriate fine-trained VLM
+specialist (Stage~2). The fine-trained model for Stage~2 is trained on
+the full 7{,}560-image dataset without the $\geq$50 filter, as the VLM's
+few-shot generalisation may partially compensate for low-resource classes.
+Fig.~\ref{fig:vlm_flow} summarises the full instruction fine-tuning pipeline.
+
+\begin{figure*}[t]
+\centering
+\begin{adjustbox}{width=\textwidth}
+\input{fig_vlm_flow}
+\end{adjustbox}
+\caption{VLM fine-tuning pipeline. Image-instruction pairs are Unsloth-tokenised (max 2,048 tokens). The 11B Llama-3.2 backbone remains frozen in 4-bit NF4; only rank-16 LoRA adapters ($\approx$1.24\% parameters) update. Separate runs yield Stage~1 (7 coarse) and Stage~2 (32 fine) label-only models.}
+\label{fig:vlm_flow}
+\end{figure*}
+
+
+\subsection{DenseNet121 Baseline}
+
+We train DenseNet121 \cite{huang2017densely} pretrained on ImageNet as a
+CNN baseline. The final fully-connected layer is replaced with a head
+matching the number of output classes. Training uses the same
+AdamW optimiser and augmentation strategy as the Swin model, but images
+are resized to 224$\times$224 for single-image (non-patch) inference,
+and the model is trained for 64 epochs for both coarse and fine tasks.
+
+\subsection{SHAP Explainability}
+
+We apply SHAP (SHapley Additive exPlanations) \cite{lundberg2017unified}
+to the coarse-level Swin model to produce image-level saliency maps.
+We use KernelSHAP with a superpixel segmentation of the input tiles as
+the interpretable feature representation. For each of three representative
+test images, SHAP highlights which spatial regions most influenced the
+model's prediction. We verify that the highlighted regions correspond to
+mineralogically meaningful structures (e.g., chondrule rims in chondrites,
+exsolution lamellae in achondrites).
+
+% ─────────────────────────────────────────────────────────────────────────────
+\section{Results}
+
+\subsection{Coarse Classification}
+
+Table~\ref{tab:coarse_comparison} reports coarse-level results for all
+three architectures on the held-out test set. The patch-based Swin
+Transformer achieves the best performance across all metrics. With a
+coarse accuracy of 95.6\% and a macro-F1 of 0.928, it substantially
+outperforms both the DenseNet121 baseline (72.6\% / 0.544) and the VLM
+two-stage setup (88.8\% / 0.668). The VLM coarse-only model (trained
+solely on the seven-group task) achieves 89.4\% accuracy and a macro-F1
+of 0.699, confirming that the hierarchical specialisation of Stage~1 is
+beneficial even for the VLM.
+
+The Carbonaceous Chondrites group, the largest and most internally diverse
+group, is the best-recognised class across all methods due to its large
+sample count (the CO3 and CM2 subtypes alone contribute $>$2{,}000
+images). Stony-Irons and Irons are the most challenging coarse classes
+for all methods, given their small test-set size ($\leq$15 examples each)
+and the visually atypical appearance of metallic phases under transmitted
+light.
+
+\begin{table}[t]
+\caption{Coarse-level classification results on the held-out test set
+  (7 groups, approx.\ 1{,}180 images).}
+\label{tab:coarse_comparison}
+\centering
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Method} & \textbf{Acc.} & \textbf{Macro-F1} & \textbf{Epochs} \\
+\midrule
+DenseNet121               & 0.726 & 0.544 & 64 \\
+VLM (Llama-3.2 LoRA), 2-stage  & 0.888 & 0.668 & 3 \\
+VLM (Llama-3.2 LoRA), coarse-only & 0.894 & 0.699 & 3 \\
+\textbf{Patch Swin (ours)}   & \textbf{0.956} & \textbf{0.928} & 30 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Fine-Grained Classification}
+
+Table~\ref{tab:fine_comparison} reports fine-grained classification
+results over the 32 retained classes. The patch-based Swin Transformer
+achieves 78.0\% accuracy and a macro-F1 of 0.660, against 63.2\% / 0.333
+for the VLM two-stage baseline and 37.5\% / 0.252 for DenseNet121.
+
+The disparity between macro-F1 and weighted-F1 across all methods reflects
+the residual class imbalance within the 32-class filtered set. CO3
+Chondrite (1{,}092 images) and CM2 Chondrite (1{,}000 images) dominate
+the training distribution; both are classified with F1 $\geq$ 0.93 by the
+Swin model. Classes near the 50-image threshold, such as Acapulcoite and
+Aubrite, show the lowest per-class F1 scores (0.56--0.71), as expected
+given data scarcity within their coarse groups.
+
+The VLM fine-grained model after 10 epochs (trained on the unfiltered
+dataset) achieves 80.4\% accuracy and a macro-F1 of 0.650, competitive
+with the Swin model on accuracy but with lower macro-F1 owing to near-zero
+scores on the very rare classes. This demonstrates the complementary
+strengths of the two approaches: the VLM leverages pre-trained visual
+language priors for rare types, while the Swin model benefits from
+structured patch-level feature aggregation for balanced classes.
+
+\begin{table}[t]
+\caption{Fine-grained classification results on the held-out test set
+  (32 classes after $\geq$50 filter, approx.\ 1{,}180 images).}
+\label{tab:fine_comparison}
+\centering
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Method} & \textbf{Acc.} & \textbf{Macro-F1} & \textbf{Weighted-F1} & \textbf{Epochs} \\
+\midrule
+DenseNet121                 & 0.375 & 0.252 & 0.360 & 64 \\
+VLM (10 ep., all classes)   & 0.804 & 0.650 & 0.798 & 10 \\
+VLM 2-stage (3 ep.)         & 0.632 & 0.333 & --- & 3 \\
+\textbf{Patch Swin (ours)}   & \textbf{0.780} & \textbf{0.660} & \textbf{0.799} & 30 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Per-Class Results for the Patch Swin Model}
+
+Table~\ref{tab:per_class} lists per-class precision, recall, and F1 for
+the most representative fine classes in the Swin model's test evaluation.
+The CO3 and CM2 classes achieve the highest scores, consistent with their
+large training sets. Eucrite types show good performance (F1~0.79--0.92),
+while rare achondrites such as Acapulcoite and Aubrite trail behind. All
+coarse groups achieve coarse F1 above 0.77 in Stage~1, and the two most
+frequently confused pairs at the fine level are (CM2 / CM1{,}2) and
+(CO3~Chondrite / CO3.05), both within the Carbonaceous group, reflecting
+genuine mineralogical overlap between petrographic grades.
+
+\begin{table}[t]
+\caption{Selected per-class results for the Patch Swin model
+  (fine-grained, 30 epochs). Full per-class table available in the
+  repository.}
+\label{tab:per_class}
+\centering
+\small
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Class} & \textbf{Prec.} & \textbf{Recall} & \textbf{F1} & \textbf{Sup.} \\
+\midrule
+CO3 Chondrite          & 0.93 & 0.95 & 0.94 & $\sim$219 \\
+CM2 Chondrite          & 0.80 & 0.91 & 0.85 & $\sim$195 \\
+CV 3 (Reduced/Oxid.)   & 0.78 & 0.85 & 0.82 & $\sim$94  \\
+Howardite              & 0.88 & 0.82 & 0.85 & $\sim$68  \\
+Eucrite (Brecciated)   & 0.84 & 0.84 & 0.84 & $\sim$55  \\
+Eucrite (Polymict)     & 0.92 & 0.92 & 0.92 & $\sim$24  \\
+Ureilite               & 0.90 & 0.93 & 0.92 & $\sim$30  \\
+EH3 Chondrite          & 0.84 & 0.82 & 0.83 & $\sim$33  \\
+L3 Chondrite           & 0.85 & 0.87 & 0.86 & $\sim$104 \\
+L6 Chondrite           & 0.76 & 0.76 & 0.76 & $\sim$33  \\
+Diogenite              & 0.79 & 0.85 & 0.82 & $\sim$53  \\
+Aubrite                & 0.76 & 0.83 & 0.79 & $\sim$23  \\
+Mesosiderite           & 0.67 & 0.67 & 0.67 & $\sim$15  \\
+Acapulcoite            & 0.62 & 0.83 & 0.71 & $\sim$6   \\
+\midrule
+\textbf{Macro avg} & \textbf{0.71} & \textbf{0.64} & \textbf{0.66} & \textbf{$\sim$1{,}180} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{SHAP Explainability}
+
+SHAP saliency maps for three representative samples confirm that the
+model's decisions are anchored to mineralogically relevant image regions.
+For Achondrite (Acapulcoite) samples, SHAP highlights olivine and
+pyroxene grain boundaries. For a CM2 Chondrite prediction, high-importance
+regions correspond to fine-grained matrix and altered silicate chondrules.
+For an Enstatite Chondrite (EH3), the model attends strongly to troilite
+clusters visible in transmitted cross-polarised light. These results
+suggest that the patch-based Swin model is not relying on imaging
+artefacts or background, but rather on petrologically meaningful
+microstructural features.
+
+% ─────────────────────────────────────────────────────────────────────────────
+\section{Ablation Study}
+
+We study the sensitivity of the patch-based Swin model to three design
+axes: epoch count, class filter threshold, and the use of patch-based
+versus single-image inference.
+
+\subsection{Epoch Count}
+Training stage~1 for 3, 10, and 30 epochs gives coarse accuracy of 90.0\%,
+94.1\%, and 95.6\%, respectively. Stage~2 improves from 69.1\% to 76.0\%
+to 78.0\%. The largest gain occurs between 3 and 10 epochs (+4.1~pp
+coarse, +6.9~pp fine), indicating that the backbone requires several
+passes to adapt from ImageNet to the optical microscopy domain.
+
+\subsection{Class Filter Threshold}
+Without any filter (all 173 fine classes), macro-F1 collapses to below
+0.30 owing to the extreme imbalance and zero recall for classes with fewer
+than five training samples. The $\geq$50 filter reduces the class set to
+32 types (81\% of all images retained) and substantially stabilises
+training. Tightening the filter to $\geq$100 removes 12 additional classes
+but yields no meaningful accuracy improvement on the remaining classes,
+suggesting 50 samples is a practical operating threshold for this dataset.
+
+\subsection{Patch-Based vs.\ Single-Image Inference}
+Replacing tile-based inference with direct resizing to 224$\times$224
+(single-image mode) for the same Swin model reduces coarse accuracy by
+4.1~pp (95.6\% $\to$ 91.5\%) and fine accuracy by 6.2~pp (78.0\% $\to$
+71.8\%), confirming that the patch-based aggregation captures
+mineralogically discriminative details lost under aggressive downsampling.
+
+% ─────────────────────────────────────────────────────────────────────────────
+\section{Discussion}
+
+Our results establish that a patch-based Swin Transformer trained in a
+hierarchical two-stage pipeline can effectively classify meteorite
+thin-section images at both coarse and fine levels. The superiority over
+DenseNet121 (coarse $+$23~pp, fine $+$40~pp) highlights that architectures
+with hierarchical attention over local features are better suited to the
+multi-scale mineralogical structures present in meteorite thin sections
+than flat CNN pooling.
+
+The VLM baseline (Llama-3.2-11B with 4-bit LoRA) offers a complementary
+strength: without the $\geq$50 filter it still achieves 80.4\% fine
+accuracy across all 89 classes (compared with the Swin's 78.0\% on only 32
+filtered classes), suggesting that language-grounded pre-training helps
+generalise to rare types that lack sufficient examples for discriminative
+feature learning. A promising direction for future work is a hybrid model
+that uses the Swin model's patch-aggregated features as additional context
+for VLM generation, potentially combining the best of both approaches.
+
+The remaining error modes are largely geologically plausible. Most
+misclassifications occur within coarse groups (e.g., CM2 predicted as
+CM1/2, or CO3 Chondrite confused with CO3.05 Chondrite), which differ only
+in petrographic grade---a distinction that can be ambiguous even for human
+experts from a single thin-section image alone. Cross-group confusion is
+rare for the Swin model and is mainly observed for Irons and Stony-Irons,
+whose metallic phases can appear texturally atypical under transmitted
+light.
+
+The dataset itself represents a significant scientific contribution that
+extends well beyond this paper's classification experiments. Prior to this
+work, no systematically collected and publicly documented meteorite
+thin-section image dataset existed at this scale. The existing curation
+infrastructure---the Meteoritical Bulletin Database and the NASA ANSMET
+catalogue---contains the raw material, but it had never been aggregated,
+filtered, and labelled into a machine-learning-ready benchmark. By
+releasing our crawler, metadata schema, and label hierarchy alongside this
+paper, we enable the broader planetary science and computer vision
+communities to build on this resource. The dataset directly addresses the
+triage bottleneck in Antarctic meteorite classification pipelines: a model
+that can reliably assign a coarse group label with 95.6\% accuracy in
+milliseconds per image can pre-sort hundreds of newly recovered specimens
+overnight, directing expert petrographic and microprobe attention to the
+most scientifically interesting or ambiguous cases first. Even partial
+automation of this step could meaningfully compress the multi-year backlog
+between field recovery and formal classification in the Meteoritical
+Bulletin. Our crawler, metadata schema, and label hierarchy are being
+released alongside this paper to facilitate reproducibility and future
+benchmarking.
+
+A current limitation is the dependence on the NASA ANSMET database, which
+covers Antarctic meteorites only. Meteorites from other collections
+(e.g., Saharan, Northwest Africa finds) may exhibit different weathering
+and preparation artefacts. Future work should extend the dataset to include
+these collections and investigate domain adaptation strategies.
+
+% ─────────────────────────────────────────────────────────────────────────────
+\section{Conclusion}
+
+We presented a hierarchical two-stage classification framework for
+meteorite thin-section images built on the NASA ANSMET database. Our
+dataset crawler recovered 7{,}560 thin-section images from 23{,}175
+meteorite records, and after class filtering, 5{,}899 images spanning 32
+meteorite types under 7 coarse groups were used for training and
+evaluation. A patch-based Swin Transformer achieved 95.6\% coarse accuracy
+(macro-F1 0.928) and 78.0\% fine-grained accuracy (macro-F1 0.660),
+outperforming both a DenseNet121 baseline and a parameter-efficient VLM
+fine-tuning approach. SHAP explainability analysis confirmed that the model
+attends to mineralogically meaningful regions in thin-section images. This
+work provides the first systematic large-scale benchmark for automated
+meteorite thin-section classification and demonstrates that hierarchical
+patch-vision models are well-suited to this scientifically important task.
+
+% ─────────────────────────────────────────────────────────────────────────────
+\section*{Acknowledgment}
+The authors thank the curators of the NASA ANSMET online database and the
+Meteoritical Society for maintaining publicly accessible meteorite records
+and images. The authors also thank the developers of the Unsloth toolkit
+for enabling accessible fine-tuning of large vision--language models.
+This research received no external funding.
+
+\section*{Code and Data Availability}
+All code for the dataset crawler, hierarchical classification pipeline, and
+experiment notebooks, as well as the filtered dataset metadata, are
+publicly available at
+\url{https://github.com/okanss/meteorite-detection-network}.
+Detailed instructions for dataset construction, training, and evaluation
+are provided in the repository.
+
+% ─────────────────────────────────────────────────────────────────────────────
+\section*{Declaration of AI Tool Usage}
+Artificial intelligence (AI) tools were used in the preparation of this
+manuscript. The following tools and their purposes are disclosed in
+accordance with the conference policy:
+
+\begin{itemize}
+  \item \textbf{Claude} (Anthropic): Used for manuscript language editing,
+        \LaTeX{} formatting and template compliance, and structural
+        organisation.
+  \item \textbf{ChatGPT} (OpenAI): Used for drafting and refining portions
+        of the manuscript text, including section prose and technical
+        descriptions.
+  \item \textbf{Gemini} (Google): Used for text generation assistance
+        and writing support during manuscript preparation.
+\end{itemize}
+
+All AI-generated or AI-assisted content was critically reviewed, verified,
+and edited by the authors. All scientific contributions, experimental
+design, data collection, analysis, results, and conclusions are solely the
+work of the authors. The authors bear full responsibility for the accuracy,
+integrity, and originality of this work.
+
+% ─────────────────────────────────────────────────────────────────────────────
+\bibliographystyle{IEEEtran}
+%% \bibliography{bibliography}
+
+%% ── Inline bibliography (for standalone compilation without .bib file) ──────
+%% Remove this section and use the \bibliography command above when compiling
+%% with a .bib file.
+\begin{thebibliography}{00}
+
+\bibitem{weisberg2006meteoritical}
+M. K. Weisberg, T. J. McCoy, and A. N. Krot, ``Systematics and evaluation
+of meteorite classification,'' in \textit{Meteorites and the Early Solar
+System~II}, D. S. Lauretta and H. Y. McSween, Eds. Tucson, AZ: Univ.
+Arizona Press, 2006, pp.~19--52.
+
+\bibitem{meteoritical_bulletin}
+Meteoritical Society, ``Meteoritical Bulletin Database,'' [Online].
+Available: \url{https://www.lpi.usra.edu/meteor/metbull.php}
+
+\bibitem{paucar2024thinsections}
+S. Paucar \textit{et al.}, ``Automated description of rock thin-section
+images using a vision--language model,'' \textit{arXiv preprint
+arXiv:2402.15039}, 2024.
+
+\bibitem{polat2021igneous}
+\"{O}. Polat, ``Classification of igneous rocks from thin-section images
+using transfer learning,'' \textit{Neural Comput. Appl.}, vol.~34,
+pp.~3711--3727, 2022.
+
+\bibitem{Su2020ConCNN}
+C. Su \textit{et al.}, ``Petrographic thin section rock classification
+using concatenated CNN,'' in \textit{Proc. IGARSS}, 2020.
+
+\bibitem{Fan2026RoImAI}
+J. Fan \textit{et al.}, ``RoImAI: A foundation model for rock thin-section
+image analysis,'' in \textit{Proc. CVPR Workshop}, 2026.
+
+\bibitem{Wei2026HFA}
+Y. Wei \textit{et al.}, ``Hybrid local-global feature attention network
+for thin-section rock image classification,'' \textit{IEEE Trans.
+Geosci. Remote Sens.}, 2026.
+
+\bibitem{yavuz2026rocktype}
+O.\,D. Yavuz, O. Bursa, O. Unsalan, and S. Paucar, ``Parameter-efficient
+fine-tuning of a vision--language model for rock type classification from
+thin-section images,'' in \textit{Proc. RAST 2026}, Istanbul, 2026.
+
+\bibitem{reddy2015mineralogy}
+V. Reddy \textit{et al.}, ``Mineralogy and surface composition of
+asteroids,'' in \textit{Asteroids~IV}, P. Michel \textit{et al.}, Eds.
+Tucson, AZ: Univ. Arizona Press, 2015, pp.~43--63.
+
+\bibitem{deng2012hedging}
+J. Deng \textit{et al.}, ``Hedging your bets: Optimizing accuracy-specificity
+trade-offs in large scale visual recognition,'' in \textit{Proc. CVPR},
+2012.
+
+\bibitem{campanella2019clinical}
+G. Campanella \textit{et al.}, ``Clinical-grade computational pathology
+using weakly supervised training on whole slide images,'' \textit{Nature
+Med.}, vol.~25, pp.~1301--1309, 2019.
+
+\bibitem{maggiori2017convolutional}
+E. Maggiori \textit{et al.}, ``Convolutional neural networks for large-scale
+remote-sensing image classification,'' \textit{IEEE Trans. Geosci. Remote
+Sens.}, vol.~55, no.~2, pp.~645--657, 2017.
+
+\bibitem{liu2021swin}
+Z. Liu \textit{et al.}, ``Swin Transformer: Hierarchical vision transformer
+using shifted windows,'' in \textit{Proc. ICCV}, 2021.
+
+\bibitem{huang2017densely}
+G. Huang \textit{et al.}, ``Densely connected convolutional networks,'' in
+\textit{Proc. CVPR}, 2017.
+
+\bibitem{touvron2023llama}
+Meta AI, ``Llama 3.2: Multilingual and vision models,'' 2024. [Online].
+Available: \url{https://ai.meta.com/blog/llama-3-2/}
+
+\bibitem{unsloth2024}
+D. Han and M. Han, ``Unsloth: Fast and memory-efficient LLM fine-tuning,''
+2024. [Online]. Available: \url{https://github.com/unslothai/unsloth}
+
+\bibitem{lundberg2017unified}
+S. M. Lundberg and S.-I. Lee, ``A unified approach to interpreting model
+predictions,'' in \textit{Proc. NeurIPS}, 2017.
+
+\end{thebibliography}
+
+\end{document}

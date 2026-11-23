@@ -1,0 +1,290 @@
+\definecolor{cDB}{HTML}{E3F2FD}
+\definecolor{cDL}{HTML}{1565C0}
+\definecolor{cFB}{HTML}{E8EAF6}
+\definecolor{cFL}{HTML}{303F9F}
+\definecolor{cMB}{HTML}{E8F5E9}
+\definecolor{cML}{HTML}{2E7D32}
+\definecolor{cLB}{HTML}{FFF3E0}
+\definecolor{cLL}{HTML}{E65100}
+\definecolor{cTB}{HTML}{F3E5F5}
+\definecolor{cTL}{HTML}{6A1B9A}
+\definecolor{cOB}{HTML}{FCE4EC}
+\definecolor{cOL}{HTML}{880E4F}
+\definecolor{cQB}{HTML}{F1F8E9}
+\definecolor{cQL}{HTML}{558B2F}
+\definecolor{cWB}{HTML}{FFF9C4}
+\definecolor{cWL}{HTML}{F9A825}
+\definecolor{cTitle}{HTML}{1A237E}
+\definecolor{ppl}{HTML}{A5D6A7}
+\definecolor{xpl}{HTML}{CE93D8}
+
+\tikzset{
+  sec/.style={rectangle, rounded corners=5pt, line width=1.4pt, inner sep=8pt,
+    blur shadow={shadow blur steps=4,shadow xshift=0.5pt,shadow yshift=-0.9pt,shadow opacity=12}},
+  crd/.style={rectangle, rounded corners=3pt, line width=0.7pt, inner sep=5pt},
+  arr/.style={->, >=latex, line width=1.6pt, color=gray!50!black},
+  darr/.style={<->, >=latex, line width=1.2pt, color=cLL, dashed},
+}
+
+\begin{tikzpicture}[every node/.style={align=center,font=\small}]
+
+%% TITLE
+\node[rectangle, rounded corners=5pt, draw=cDL, fill=cDB!60, line width=1.5pt,
+      minimum width=28.78cm, minimum height=0.95cm,
+      font=\bfseries\large, color=cTitle]
+  (TITLE) at (14.39,0)
+  {Parameter-Efficient Fine-Tuning of a Vision--Language Model for Rock Thin-Section Classification};
+
+%%====[ S1: DATASET ]=========================================================
+\node[sec, draw=cDL, fill=cDB,
+      minimum width=4.1cm, minimum height=11.6cm, anchor=north west]
+  (S1) at (0,-1.2) {};
+\node[font=\bfseries\normalsize, color=cDL, anchor=north]
+  at ([yshift=-7pt]S1.north) {Dataset};
+
+% PPL swatches (label above, swatches below)
+\node[font=\tiny\itshape, color=cML!80!black] at ([yshift=-1.17cm]S1.north)
+  {PPL --- Plane-Polarised Light};
+\fill[ppl!70,      rounded corners=1pt] ([xshift=0.33cm,yshift=-1.75cm]S1.north west) rectangle ++(0.60cm,0.44cm);
+\fill[ppl!85,      rounded corners=1pt] ([xshift=1.26cm,yshift=-1.75cm]S1.north west) rectangle ++(0.60cm,0.44cm);
+\fill[ppl,         rounded corners=1pt] ([xshift=2.19cm,yshift=-1.75cm]S1.north west) rectangle ++(0.60cm,0.44cm);
+\fill[ppl!80!black,rounded corners=1pt] ([xshift=3.12cm,yshift=-1.75cm]S1.north west) rectangle ++(0.60cm,0.44cm);
+
+% XPL swatches
+\node[font=\tiny\itshape, color=cTL!80!black] at ([yshift=-2.10cm]S1.north)
+  {XPL --- Cross-Polarised Light};
+\fill[xpl!70,      rounded corners=1pt] ([xshift=0.33cm,yshift=-2.67cm]S1.north west) rectangle ++(0.60cm,0.44cm);
+\fill[xpl!85,      rounded corners=1pt] ([xshift=1.26cm,yshift=-2.67cm]S1.north west) rectangle ++(0.60cm,0.44cm);
+\fill[xpl,         rounded corners=1pt] ([xshift=2.19cm,yshift=-2.67cm]S1.north west) rectangle ++(0.60cm,0.44cm);
+\fill[xpl!80!black,rounded corners=1pt] ([xshift=3.12cm,yshift=-2.67cm]S1.north west) rectangle ++(0.60cm,0.44cm);
+
+\node[font=\tiny, color=gray!65] at ([yshift=-3.05cm]S1.north)
+  {200 images/class $\times$ 2 views};
+
+\node[crd, draw=cDL!60, fill=cDB!80,
+      minimum width=3.4cm, anchor=north, font=\small] (dsCard)
+  at ([yshift=-3.65cm]S1.north)
+  {\textbf{5\,600 images total}\\[3pt]\textbf{14 rock classes}};
+
+% Train / test split (new)
+\node[crd, draw=cDL!40, fill=white,
+      minimum width=3.4cm, anchor=north, font=\footnotesize] (splitCard)
+  at ([yshift=-0.30cm]dsCard.south)
+  {\textbf{Train:}\ 4\,480\quad\textbf{Test:}\ 1\,120};
+
+\node[font=\scriptsize, color=gray!72!black, text width=3.3cm, anchor=north]
+  at ([yshift=-0.30cm]splitCard.south) {
+  \textit{Igneous:}\ rhyolite, andesite,\\basalt, granite, diorite,\\gabbro, ultramafic\\[4pt]
+  \textit{Metamorphic:}\ phyllite,\\schist, gneiss, marble\\[4pt]
+  \textit{Sedimentary:}\\sandstone, limestone, shale};
+
+%%====[ S2: INSTRUCTION FORMATTING ]==========================================
+\node[sec, draw=cFL, fill=cFB,
+      minimum width=4.3cm, minimum height=11.6cm, anchor=north west]
+  (S2) at (4.42,-1.2) {};
+\node[font=\bfseries\normalsize, color=cFL, anchor=north]
+  at ([yshift=-7pt]S2.north) {Instruction\\Formatting};
+
+\node[crd, draw=cFL, fill=cFB!80,
+      minimum width=3.6cm, anchor=north, font=\small] (userBub)
+  at ([yshift=-1.9cm]S2.north) {
+  \textbf{\textcolor{cFL}{User Turn}}\\[4pt]
+  \textit{[image tokens]}\\[3pt]
+  \footnotesize``Identify the rock type.\\Reply with only the rock\\type name.''};
+
+\node[crd, draw=cFL, fill=white,
+      minimum width=3.6cm, anchor=north, font=\small] (asstBub)
+  at ([yshift=-5.0cm]S2.north) {
+  \textbf{\textcolor{cFL}{Assistant Turn}}\\[4pt]
+  {\large\texttt{\textbf{``Diorite''}}}\\[3pt]
+  \footnotesize\textit{label-only answer}};
+
+\node[crd, draw=cLL!55, fill=white,
+      minimum width=3.6cm, anchor=north, font=\footnotesize] (lblBub)
+  at ([yshift=-7.25cm]S2.north) {
+  \textbf{Label Extractor}\\[3pt]
+  \texttt{text.split('.')[0]}\\strip + punct.\ removal};
+
+% moved up 0.25 cm vs original to stay within section bounds
+\node[crd, draw=cQL!60, fill=cQB,
+      minimum width=3.6cm, anchor=north, font=\footnotesize] (tokBub)
+  at ([yshift=-9.2cm]S2.north) {
+  \textbf{Vision Tokenizer}\\[3pt]
+  Resize \& normalise images\\
+  \texttt{max\_length = 2\,048 tok.}\\[2pt]Unsloth chat template};
+
+% proper connecting arrows (replacing the broken nub)
+\draw[arr, line width=1pt] (userBub.south) -- (asstBub.north);
+\draw[arr, line width=1pt] (asstBub.south) -- (lblBub.north);
+\draw[arr, line width=1pt] (lblBub.south)  -- (tokBub.north);
+
+%%====[ S3: MODEL ARCHITECTURE ]===============================================
+\node[sec, draw=cML, fill=cMB,
+      minimum width=10.0cm, minimum height=11.6cm, anchor=north west]
+  (S3) at (9.04,-1.2) {};
+\node[font=\bfseries\normalsize, color=cML, anchor=north]
+  at ([yshift=-7pt]S3.north)
+  {Llama-3.2-11B-Vision-Instruct\quad(4-bit NF4 Quantisation)};
+
+% Vision Encoder sub-box (left half)
+\node[crd, draw=cQL, fill=cQB,
+      minimum width=4.1cm, minimum height=3.3cm, anchor=north west] (visEnc)
+  at ([xshift=0.27cm, yshift=-1.25cm]S3.north west) {
+  \textbf{\textcolor{cQL}{Vision Encoder}}\\[6pt]
+  \footnotesize
+  Patch embedding\\[3pt]
+  \texttt{finetune\_vision\_layers}\\
+  \texttt{= True}\\[3pt]
+  Cross-attention\\image projection};
+
+% Language Model sub-box (right half)
+\node[crd, draw=cML, fill=cMB!75,
+      minimum width=4.8cm, minimum height=3.3cm, anchor=north east] (langMod)
+  at ([xshift=-0.27cm, yshift=-1.25cm]S3.north east) {
+  \textbf{\textcolor{cML}{Language Model (Llama)}}\\[5pt]
+  \footnotesize
+  \colorbox{cMB!80}{\makebox[3.9cm][c]{Transformer Block 1 (Attn + MLP)}}\\[2pt]
+  \colorbox{cMB!80}{\makebox[3.9cm][c]{Transformer Block 2 (Attn + MLP)}}\\[2pt]
+  \colorbox{cMB!80}{\makebox[3.9cm][c]{$\cdots$\ 32 layers total\ $\cdots$}}\\[2pt]
+  \colorbox{cMB!80}{\makebox[3.9cm][c]{Transformer Block 32}}\\[4pt]
+  \texttt{finetune\_language + attn}\\
+  \texttt{+ mlp\_modules = True}};
+
+% LoRA box — height increased 3.0→3.3 cm so 3 child boxes fit with margin
+\node[sec, draw=cLL, fill=cLB,
+      minimum width=9.3cm, minimum height=3.3cm, anchor=north] (loraBox)
+  at ([yshift=-5.45cm]S3.north) {};
+\node[font=\bfseries\small, color=cLL, anchor=north]
+  at ([yshift=-6pt]loraBox.north)
+  {LoRA Adapters\quad $r = 16$,\ $\alpha = 16$,\ dropout $= 0$};
+
+% text width=2.3cm forces wrapping; xshift=0.28cm gives 0.39 cm gaps each side
+\node[crd, draw=cLL!45, fill=white,
+      minimum width=2.5cm, text width=2.3cm, anchor=north west, font=\footnotesize]
+  at ([xshift=0.28cm, yshift=-0.82cm]loraBox.north west) {
+  \textbf{Target modules}\\[2pt]
+  \texttt{q\_proj},\ \texttt{k\_proj}\\[1pt]
+  \texttt{v\_proj},\ \texttt{o\_proj}\\[1pt]
+  \texttt{gate, up,}\\[1pt]
+  \texttt{down\_proj}};
+
+\node[crd, draw=cLL!45, fill=white,
+      minimum width=2.5cm, text width=2.3cm, anchor=north, font=\footnotesize]
+  at ([yshift=-0.82cm]loraBox.north) {
+  \textbf{Trainable params}\\[2pt]
+  134M\,/\,10.8B\\(1.24\%)\\[2pt]
+  Frozen: base wts\\Train: $A$,\,$B$};
+
+\node[crd, draw=cLL!45, fill=white,
+      minimum width=2.5cm, text width=2.3cm, anchor=north east, font=\footnotesize]
+  at ([xshift=-0.28cm, yshift=-0.82cm]loraBox.north east) {
+  \textbf{Scope}\\[2pt]
+  Vision layers\\
+  Language layers\\
+  Attn + MLP\\\texttt{seed = 3407}};
+
+% Quantisation box — anchored from loraBox.south for robustness
+\node[crd, draw=cML!65, fill=cQB!65,
+      minimum width=9.3cm, anchor=north, inner sep=7pt, font=\footnotesize]
+  at ([yshift=-0.3cm]loraBox.south) {
+  \textbf{\textcolor{cML}{4-bit NF4 Quantisation (BitsAndBytes)}}\\[5pt]
+  \begin{tabular}{l@{\ \ }l@{\ \ \ \ }l@{\ \ }l}
+    Precision: & \texttt{NF4} &
+    Grad.\ checkpointing: & \texttt{"unsloth"} \\[2pt]
+    VRAM: & ${\approx}8\,\mathrm{GB}$ &
+    Mixed precision: & \texttt{bf16/fp16 (auto)}
+  \end{tabular}};
+
+%%====[ S4: TRAINING ]=========================================================
+\node[sec, draw=cTL, fill=cTB,
+      minimum width=4.8cm, minimum height=11.6cm, anchor=north west]
+  (S4) at (19.36,-1.2) {};
+\node[font=\bfseries\normalsize, color=cTL, anchor=north]
+  at ([yshift=-7pt]S4.north) {Training\\Configuration};
+
+% arraystretch reduced 1.45→1.3 so trainCard + hwCard fit in usable 11.32 cm
+\node[crd, draw=cTL!40, fill=white,
+      minimum width=4.1cm, anchor=north, inner sep=6pt, font=\footnotesize] (trainCard)
+  at ([yshift=-1.5cm]S4.north) {
+  \renewcommand{\arraystretch}{1.3}
+  \begin{tabular}{@{}l@{\ }r@{}}
+    \textbf{Trainer}        & SFTTrainer (TRL)       \\
+    \textbf{Steps}          & 2\,240 (4 epochs)      \\
+    \textbf{Warmup}         & 10 steps               \\
+    \textbf{Batch size}     & $2\times4=$ eff.\ 8    \\
+    \textbf{Optimiser}      & AdamW 8-bit            \\
+    \textbf{Learn.\ rate}   & $1\times10^{-4}$       \\
+    \textbf{LR schedule}    & cosine decay           \\
+    \textbf{Weight decay}   & $0.01$                 \\
+    \textbf{Max seq.\ len.} & 2\,048 tokens          \\
+    \textbf{Seed}           & 3407                   \\
+    \textbf{Log every}      & 25 steps               \\
+    \textbf{Save every}     & ${\approx}87$ steps    \\
+  \end{tabular}};
+
+% Hardware card chained from trainCard.south (robust to table height changes)
+\node[crd, draw=cML!45, fill=cQB!55,
+      minimum width=4.1cm, anchor=north, font=\footnotesize] (hwCard)
+  at ([yshift=-0.3cm]trainCard.south) {
+  \textbf{Hardware}\\[3pt]
+  A100-SXM4-80\,GB (Colab)\\[2pt]
+  Unsloth + Xformers\\gradient checkpointing};
+
+%%====[ S5: OUTPUT & EVALUATION ]==============================================
+\node[sec, draw=cOL, fill=cOB,
+      minimum width=4.3cm, minimum height=11.6cm, anchor=north west]
+  (S5) at (24.48,-1.2) {};
+\node[font=\bfseries\normalsize, color=cOL, anchor=north]
+  at ([yshift=-7pt]S5.north) {Output \&\\Evaluation};
+
+% Output box — split last line to prevent overflow (each line fits in 3.6 cm)
+\node[crd, draw=cOL, fill=cOB!70,
+      minimum width=3.4cm, text width=3.3cm, anchor=north, font=\footnotesize] (outBox)
+  at ([yshift=-1.7cm]S5.north) {
+  \textbf{\textcolor{cOL}{Label-Only Output}}\\[4pt]
+  {\large\texttt{\textbf{``Diorite''}}}\\[3pt]
+  \texttt{max\_new\_tokens = 32}\\[2pt]
+  \texttt{temp\,$=\,$0.05}\\[1pt]
+  \texttt{min\_p\,$=\,$0.10}};
+
+% Metrics box — arraystretch reduced 1.5→1.3; shifted −4.15→−4.5 for gap
+\node[crd, draw=cOL!55, fill=white,
+      minimum width=3.6cm, anchor=north, inner sep=5pt, font=\footnotesize] (metricsBox)
+  at ([yshift=-4.5cm]S5.north) {
+  \textbf{\textcolor{cOL}{Test-Set Metrics ($n\!=\!1{,}120$)}}\\[4pt]
+  \renewcommand{\arraystretch}{1.3}
+  \begin{tabular}{@{}lr@{}}
+    Accuracy      & \textbf{\textcolor{cML}{91.43\,\%}} \\
+    Macro-F1      & \textbf{\textcolor{cML}{0.9144}}    \\
+    Weighted-F1   & \textbf{\textcolor{cML}{0.9144}}    \\
+    Macro Prec.   & \textbf{\textcolor{cML}{0.9160}}    \\
+    Macro Recall  & \textbf{\textcolor{cML}{0.9143}}    \\
+    Unknown preds & \textbf{\textcolor{cML}{0}}         \\
+  \end{tabular}};
+
+% Weakest classes box — shifted −8.5→−8.4, tighter spacing to prevent overflow
+\node[crd, draw=cWL, fill=cWB,
+      minimum width=3.6cm, anchor=north, font=\footnotesize] (weakBox)
+  at ([yshift=-8.4cm]S5.north) {
+  \textbf{\textcolor{cLL}{Weakest Classes (F1)}}\\[3pt]
+  Gneiss:\hfill F1\,$=\,0.83$\\
+  Schist:\hfill F1\,$=\,0.85$\\
+  Andesite:\hfill F1\,$=\,0.88$\\[3pt]
+  \textit{\scriptsize Main confusion: gneiss$\leftrightarrow$schist}\\[0pt]
+  \textit{\scriptsize (foliated metamorphic texture)}};
+
+%%====[ ARROWS ]===============================================================
+% Plain pipeline arrows (no inline label — labels placed in the white stripe below)
+\draw[arr] (S1.east) -- (S2.west);
+\draw[arr] (S2.east) -- (S3.west);
+\draw[arr] (S3.east) -- (S4.west);
+\draw[arr] (S4.east) -- (S5.west);
+
+% Pipeline step labels in the 0.72 cm white stripe between title-bar bottom
+% (y=-0.475) and section tops (y=-1.2).  Horizontal text, fully readable.
+\node[font=\normalsize\bfseries, color=gray!55!black] at (4.26, -0.838)  {format};
+\node[font=\normalsize\bfseries, color=gray!55!black] at (8.88, -0.838)  {tokenise};
+\node[font=\normalsize\bfseries, color=gray!55!black] at (19.20,-0.838)  {fine-tune};
+\node[font=\normalsize\bfseries, color=gray!55!black] at (24.32,-0.838)  {predict};
+
+\end{tikzpicture}
