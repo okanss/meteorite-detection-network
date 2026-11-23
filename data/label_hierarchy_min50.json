@@ -1,0 +1,44 @@
+{
+  "Achondrites": [
+    "Achon. Ungrouped",
+    "Aubrite",
+    "Diogenite",
+    "Eucrite (Brecciated)",
+    "Eucrite (Polymict)",
+    "Eucrite (Unbrecciated)",
+    "Howardite",
+    "Ureilite"
+  ],
+  "Carbonaceous Chondrites": [
+    "CK4 Chondrite",
+    "CK5 Chondrite",
+    "CK6 Chondrite",
+    "CM1 Chondrite",
+    "CM1/2 Chondrite",
+    "CM2 Chondrite",
+    "CO3 Chondrite",
+    "CO3.05 Chondrite",
+    "CR2 Chondrite",
+    "CV 3.6 Chondrite Reduced",
+    "CV 3.7 Chondrite Oxidized A"
+  ],
+  "Enstatite Chondrites": [
+    "EH3 Chondrite",
+    "EL6 Chondrite"
+  ],
+  "Ordinary Chondrites": [
+    "H5 Chondrite",
+    "L Chondrite (Impact Melt)",
+    "L3.4 Chondrite",
+    "L3.5 Chondrite",
+    "L3.6 Chondrite",
+    "L3.8 Chondrite",
+    "L4 Chondrite",
+    "L5 Chondrite",
+    "L6 Chondrite",
+    "LL6 Chondrite"
+  ],
+  "Stony Irons": [
+    "Mesosiderite"
+  ]
+}

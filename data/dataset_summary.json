@@ -1,0 +1,16 @@
+{
+  "source": "https://curator.jsc.nasa.gov/rest/antmetapi/samples",
+  "image_base_url": "https://curator.jsc.nasa.gov/antmet/samples/images",
+  "crawl_generated_at": "2026-03-10T22:16:34.534668+00:00",
+  "note": "Thin-section-only subset of the ANSMET metadata. Image binaries are NOT included; see data/README.md.",
+  "total_records_in_database": 23175,
+  "total_images_in_database": 35216,
+  "images_by_category": {
+    "lab": 11831,
+    "ts": 7560,
+    "field_photo": 15809,
+    "XCT_scans": 16
+  },
+  "thin_section_samples": 2111,
+  "thin_section_images": 7560
+}
