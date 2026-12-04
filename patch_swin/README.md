@@ -33,6 +33,7 @@ Outputs go to `patch_swin/outputs/<timestamp>/` (or `HMP_OUTPUT_DIR`):
 
 ## Notebooks (`notebooks/`)
 
+- `patch_swin_pipeline.ipynb` — the 32-class (≥ 50 images per class) training notebook: 70/15/15 split, dual head, warm-up cosine LR, label smoothing 0.1, mean / confidence aggregation. Images must already be on disk (`HMP_IMAGES_DIR` or `HMP_IMAGES_ZIP`)
 - `Patch_Swin_Colab_Upload.ipynb` — Colab runner around the package
 - `low_samples_training.ipynb` — experiments with rare classes (Swin-patch or DenseNet121 mode)
 - `SHAP_Saliency.ipynb` — saliency exploration (run from `patch_swin/notebooks`)
