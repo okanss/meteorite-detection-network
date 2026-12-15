@@ -19,6 +19,7 @@ parameter-efficient (LoRA) vision–language model, compared against a DenseNet1
 | [`webapp/`](webapp/) | Streamlit demo for the trained Patch-Swin model |
 | [`paper/`](paper/) | LaTeX source of the manuscript |
 | [`requirements/`](requirements/) | One requirements file per component |
+| [`reruns/`](reruns/) | Rerun setup for the revision: DenseNet121 on the Swin split, Swin ablations, single-stage VLM with exact-label scoring (Colab notebook and fixed split files) |
 
 ## Quick start (Patch-Swin)
 

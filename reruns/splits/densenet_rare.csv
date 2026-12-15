@@ -1,0 +1,1657 @@
+image_id,image_file,sample_number,coarse_label,fine_label,split
+DOM10621c2_1pt25x_rl.jpg,DOM10621c2_1pt25x_rl.jpg,DOM 10621,Ordinary Chondrites,LL3.6 Chondrite,train
+LEW88516refl.JPG,LEW88516refl.JPG,LEW 88516,Achondrites,Shergottite,train
+MIL090586c2_2pt5x_ppl.jpg,MIL090586c2_2pt5x_ppl.jpg,MIL 090586,Carbonaceous Chondrites,CH Chondrite,train
+LEW88033xn.jpg,LEW88033xn.jpg,LEW 88033,Ordinary Chondrites,L3.3 Chondrite,train
+MIL07558_2pt5_rpl.jpg,MIL07558_2pt5_rpl.jpg,MIL 07558,Carbonaceous Chondrites,CBa Chondrite,train
+WIS91608refl.JPG,WIS91608refl.JPG,WIS 91608,Carbonaceous Chondrites,CM Chondrite (Anomalous),train
+LAP031275_15_REF_30X.jpg,LAP031275_15_REF_30X.jpg,LAP 031275,Other Chondrites,R5 Chondrite,train
+TIL91725_1_25ppl.JPG,TIL91725_1_25ppl.JPG,TIL 91725,Irons,Iron-IAB,train
+RKPA80256xn.jpg,RKPA80256xn.jpg,RKP 80256,Ordinary Chondrites,L3.6-4 Chondrite,train
+LAP10033_5_XN_30X.jpg,LAP10033_5_XN_30X.jpg,LAP 10033,Other Chondrites,R6 Chondrite,train
+ALHA81024ppl.jpg,ALHA81024ppl.jpg,ALH 81024,Ordinary Chondrites,H3.6 Chondrite,train
+MIL07119_2_2.5x_ref.jpg,MIL07119_2_2.5x_ref.jpg,MIL 07119,Irons,Iron-IVA,train
+alh84025ppl.JPG,alh84025ppl.JPG,ALH 84025,Achondrites,Brachinite,train
+PRE95404-ppl.jpg,PRE95404-ppl.jpg,PRE 95404,Other Chondrites,R3 Chondrite,train
+PCA91452_refl.jpg,PCA91452_refl.jpg,PCA 91452,Carbonaceous Chondrites,CH Chondrite,train
+MIL090032_4_2.5x_xpl.jpg,MIL090032_4_2.5x_xpl.jpg,MIL 090032,Achondrites,Nakhlite,train
+GRO95504xn.jpg,GRO95504xn.jpg,GRO 95504,Ordinary Chondrites,L3.2 Chondrite,train
+ALH90411ppl.jpg,ALH90411ppl.jpg,ALH 90411,Ordinary Chondrites,L3.7 Chondrite,train
+EET87521ppl.jpg,EET87521ppl.jpg,EET 87521,Achondrites,Lunar-Basaltic Breccia,train
+gro06050slice.JPG,gro06050slice.JPG,GRO 06050,Irons,Iron-IAB,train
+LAR06295_2.5PPL_c.jpg,LAR06295_2.5PPL_c.jpg,LAR 06295,Ordinary Chondrites,H5-6 Chondrite,train
+MIL15362b-2.5x-refl.jpg,MIL15362b-2.5x-refl.jpg,MIL 15362,Ordinary Chondrites,H4 Chondrite (Anomalous),train
+MIL11237c2_2pt5x_rl.jpg,MIL11237c2_2pt5x_rl.jpg,MIL 11237,Carbonaceous Chondrites,CO3.15 Chondrite,train
+RKP92435_ppl.jpg,RKP92435_ppl.jpg,RKP 92435,Carbonaceous Chondrites,CH Chondrite,train
+MIL07006_3_2.5x_ppl.jpg,MIL07006_3_2.5x_ppl.jpg,MIL 07006,Achondrites,Lunar Polymict Anorthositic Regolith Breccia,train
+MIL07525_2pt5_rpl.jpg,MIL07525_2pt5_rpl.jpg,MIL 07525,Carbonaceous Chondrites,CR3 Chondrite,train
+DOM10085c2_2pt5x_rl.jpg,DOM10085c2_2pt5x_rl.jpg,DOM 10085,Carbonaceous Chondrites,CV3 Chondrite (Reduced),train
+MIL090034_2_1.25x_xpl.jpg,MIL090034_2_1.25x_xpl.jpg,MIL 090034,Achondrites,Lunar Anorthositic Regolith Breccia,train
+MIL11097c2_1pt25x_xpl.jpg,MIL11097c2_1pt25x_xpl.jpg,MIL 11097,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,train
+MAC88180_4_XN_30X.jpg,MAC88180_4_XN_30X.jpg,MAC 88180,Enstatite Chondrites,EL3 Chondrite,train
+MIL090985_1pt25x_rl.jpg,MIL090985_1pt25x_rl.jpg,MIL 090985,Carbonaceous Chondrites,CBa Chondrite,train
+QUE94575ppl.jpg,QUE94575ppl.jpg,QUE 94575,Ordinary Chondrites,H3.6 Chondrite,train
+EET83309ppl.jpg,EET83309ppl.jpg,EET 83309,Achondrites,Ureilite (Polymict),train
+MAC02675_refl.jpg,MAC02675_refl.jpg,MAC 02675,Carbonaceous Chondrites,CBb Chondrite,train
+EET92128_xn.jpg,EET92128_xn.jpg,EET 92128,Carbonaceous Chondrites,CV 3.1 Chondrite Oxidized B,train
+MET00430_refl.jpg,MET00430_refl.jpg,MET 00430,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,train
+MIL15014c2_5x_xpl.jpg,MIL15014c2_5x_xpl.jpg,MIL 15014,Ordinary Chondrites,LL Chondrite (Impt Melt),train
+LEW88503ppl.jpg,LEW88503ppl.jpg,LEW 88503,Ordinary Chondrites,H3.8 Chondrite,train
+WSG95300ppl.jpg,WSG95300ppl.jpg,WSG 95300,Ordinary Chondrites,H3.3 Chondrite,train
+ALHA77005ppl.jpg,ALHA77005ppl.jpg,ALH 77005,Achondrites,Shergottite,train
+LEW85307refl.JPG,LEW85307refl.JPG,LEW 85307,Carbonaceous Chondrites,CM Chondrite (Anomalous),train
+LEW88500ppl.jpg,LEW88500ppl.jpg,LEW 88500,Ordinary Chondrites,H3.7 Chondrite,train
+gro06050refl.JPG,gro06050refl.JPG,GRO 06050,Irons,Iron-IAB,train
+ALH84001-TS3a.jpg,ALH84001-TS3a.jpg,ALH 84001,Achondrites,SNC Orthopyroxenite,train
+LAR04382xn.jpg,LAR04382xn.jpg,LAR 04382,Ordinary Chondrites,H3.4 Chondrite,train
+LEW88462xn.jpg,LEW88462xn.jpg,LEW 88462,Ordinary Chondrites,L3.15 Chondrite,train
+LEW86021ppl.jpg,LEW86021ppl.jpg,LEW 86021,Ordinary Chondrites,L3.5-3.9 Chondrite,train
+PCA91241ppl.JPG,PCA91241ppl.JPG,PCA 91241,Other Chondrites,R3.8-6 Chondrite,train
+LAR06876refl3.jpg,LAR06876refl3.jpg,LAR 06876,Irons,Iron-IAB,train
+LAP03632_21_XN_30X.jpg,LAP03632_21_XN_30X.jpg,LAP 03632,Achondrites,Lunar-Basalt,train
+LAR06626EL4_2.5x_xpl.jpg,LAR06626EL4_2.5x_xpl.jpg,LAR 06626,Enstatite Chondrites,EL4 Chondrite,train
+lar12138c1_2pt5x_rl2.jpg,lar12138c1_2pt5x_rl2.jpg,LAR 12138,Irons,Iron-IVB,train
+DOM10092c2_2pt5x_ppl.jpg,DOM10092c2_2pt5x_ppl.jpg,DOM 10092,Ordinary Chondrites,LL Chondrite (Impt Melt),train
+S83-37970.jpg,S83-37970.jpg,ALH 81005,Achondrites,Lunar-Anorth. Breccia,train
+MIL11261c2_2pt5x_rl.jpg,MIL11261c2_2pt5x_rl.jpg,MIL 11261,Carbonaceous Chondrites,CO3.15 Chondrite,train
+EET87523_1_25refl.JPG,EET87523_1_25refl.JPG,EET 87523,Achondrites,Ureilite (Aug-Bearing),train
+ALH85151xn.JPG,ALH85151xn.JPG,ALH 85151,Other Chondrites,R3.6 Chondrite,train
+MIL15293-5x-refl.jpg,MIL15293-5x-refl.jpg,MIL 15293,Ordinary Chondrites,H5 Chondrite (Anomalous),train
+EET83213xn.jpg,EET83213xn.jpg,EET 83213,Ordinary Chondrites,LL3.7 Chondrite,train
+DOM18570_5_0x_ppl.jpg,DOM18570_5_0x_ppl.jpg,DOM 18570,Achondrites,Winonaite,train
+LEW85437xn.jpg,LEW85437xn.jpg,LEW 85437,Ordinary Chondrites,L3.15 Chondrite,train
+PRE95411-xpl.jpg,PRE95411-xpl.jpg,PRE 95411,Other Chondrites,R3 Chondrite,train
+LAR12002c2_2pt5x_xpl.jpg,LAR12002c2_2pt5x_xpl.jpg,LAR 12002,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,train
+DOM19301_5_0x_xpl.jpg,DOM19301_5_0x_xpl.jpg,DOM 19301,Achondrites,Acapulcoite,train
+LAR04369refl.jpg,LAR04369refl.jpg,LAR 04369,Other Chondrites,H Metal,train
+ALH84136xn.jpg,ALH84136xn.jpg,ALH 84136,Achondrites,Ureilite (Aug-Bearing),train
+LEW86307xn.jpg,LEW86307xn.jpg,LEW 86307,Ordinary Chondrites,L3.3-3.5 Chondrite,train
+ALHA77216ppl.jpg,ALHA77216ppl.jpg,ALH 77216,Ordinary Chondrites,L3.7-3.9 Chondrite,train
+LAR12203c2_5x_RL.jpg,LAR12203c2_5x_RL.jpg,LAR 12203,Ordinary Chondrites,LL3.8 Chondrite,train
+BUC10953c2_1pt25x_rl.jpg,BUC10953c2_1pt25x_rl.jpg,BUC 10953,Ordinary Chondrites,H4 Chondrite,train
+LAP_03979_4_REF_30X.jpg,LAP_03979_4_REF_30X.jpg,LAP 03979,Achondrites,Diogenite (Olivine),train
+dom10660c1_1pt25x_rl.jpg,dom10660c1_1pt25x_rl.jpg,DOM 10660,Irons,Iron-IAB (Anomalous),train
+DOM10405c2_2pt5x_xpl.jpg,DOM10405c2_2pt5x_xpl.jpg,DOM 10405,Ordinary Chondrites,H5-6 Chondrite,train
+MET00747_ppl.jpg,MET00747_ppl.jpg,MET 00747,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,train
+EET87778xn.jpg,EET87778xn.jpg,EET 87778,Ordinary Chondrites,H3.9 Chondrite,train
+GRO17142c2_5x_ppl.JPG,GRO17142c2_5x_ppl.JPG,GRO 17142,Ordinary Chondrites,LL3.6 Chondrite,train
+LAR12180c2_2pt5x_PPL.jpg,LAR12180c2_2pt5x_PPL.jpg,LAR 12180,Ordinary Chondrites,LL3.8 Chondrite,train
+DOM18269c2_5x_rl.JPG,DOM18269c2_5x_rl.JPG,DOM 18269,Irons,Iron-Ungrouped,train
+EETA79001ppl.jpg,EETA79001ppl.jpg,EET 79001,Achondrites,Shergottite,train
+LEW86010xn.jpg,LEW86010xn.jpg,LEW 86010,Achondrites,Angrite,train
+mil11285c2_1pt25x_ppl.jpg,mil11285c2_1pt25x_ppl.jpg,MIL 11285,Carbonaceous Chondrites,CH3 Chondrite,train
+SCO06030Lod_5x_xpl.jpg,SCO06030Lod_5x_xpl.jpg,SCO 06030,Achondrites,Lodranite,train
+LAR06301LL3.8_5x_xpl.jpg,LAR06301LL3.8_5x_xpl.jpg,LAR 06301,Ordinary Chondrites,LL3.8 Chondrite,train
+WIS91600_ppl.jpg,WIS91600_ppl.jpg,WIS 91600,Carbonaceous Chondrites,CM Chondrite (Anomalous),train
+ALH85062ppl.jpg,ALH85062ppl.jpg,ALH 85062,Ordinary Chondrites,H3.5-4 Chondrite,train
+LAR12049c2_2pt5x_xpl.jpg,LAR12049c2_2pt5x_xpl.jpg,LAR 12049,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,train
+DOM14429_2.5_refl2.jpg,DOM14429_2.5_refl2.jpg,DOM 14429,Ordinary Chondrites,H3.5 Chondrite,train
+ALH84001-TS2b.jpg,ALH84001-TS2b.jpg,ALH 84001,Achondrites,SNC Orthopyroxenite,train
+EET87720xn.jpg,EET87720xn.jpg,EET 87720,Achondrites,Ureilite (Polymict ?),train
+GRA98028_1_25xn.jpg,GRA98028_1_25xn.jpg,GRA 98028,Achondrites,Acapulcoite,train
+MIL15285b-5x-refl.jpg,MIL15285b-5x-refl.jpg,MIL 15285,Ordinary Chondrites,LL4 Chondrite,train
+S93-33268.jpg,S93-33268.jpg,EET 79001,Achondrites,Shergottite,train
+mil11187c2_2pt5x_xpl.jpg,mil11187c2_2pt5x_xpl.jpg,MIL 11187,Carbonaceous Chondrites,CO3.15 Chondrite,train
+MIL090799c2_1pt25x_ppl.jpg,MIL090799c2_1pt25x_ppl.jpg,MIL 090799,Ordinary Chondrites,LL Chondrite (Impt Melt),train
+MIL11290c2_2pt5x_ppl.jpg,MIL11290c2_2pt5x_ppl.jpg,MIL 11290,Achondrites,Eucrite,train
+GRO17142c2_5x_refl.JPG,GRO17142c2_5x_refl.JPG,GRO 17142,Ordinary Chondrites,LL3.6 Chondrite,train
+LAP02436_PPL2.jpg,LAP02436_PPL2.jpg,LAP 02436,Achondrites,Lunar-Basalt,train
+rkpa80241xn.jpg,rkpa80241xn.jpg,RKP 80241,Carbonaceous Chondrites,CV 3.05 Chondrite Reduced,train
+MET96515_2_5xn.JPG,MET96515_2_5xn.JPG,MET 96515,Ordinary Chondrites,L3.10 Chondrite,train
+LAR12060c2_1pt25x_rl.jpg,LAR12060c2_1pt25x_rl.jpg,LAR 12060,Achondrites,Eucrite,train
+LAP10001c2_1pt25x_rl.jpg,LAP10001c2_1pt25x_rl.jpg,LAP 10001,Ordinary Chondrites,H4 Chondrite,train
+LAR06317ppl3.jpg,LAR06317ppl3.jpg,LAR 06317,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,train
+DOM08006CO3_5x_ppl.jpg,DOM08006CO3_5x_ppl.jpg,DOM 08006,Carbonaceous Chondrites,CO3.00 Chondrite,train
+GRO95502ppl.jpg,GRO95502ppl.jpg,GRO 95502,Ordinary Chondrites,L3.2 Chondrite,train
+rkp92435ppl.jpg,rkp92435ppl.jpg,RKP 92435,Carbonaceous Chondrites,CH Chondrite,train
+LEW88783ppl.jpg,LEW88783ppl.jpg,LEW 88783,Ordinary Chondrites,LL3.6 Chondrite,train
+LEW85309ppl.JPG,LEW85309ppl.JPG,LEW 85309,Carbonaceous Chondrites,CM Chondrite (Anomalous),train
+MIL11154c2_2pt5x_xpl.jpg,MIL11154c2_2pt5x_xpl.jpg,MIL 11154,Carbonaceous Chondrites,CO3.15 Chondrite,train
+MIL11014c2_1pt25x_xpl.jpg,MIL11014c2_1pt25x_xpl.jpg,MIL 11014,Enstatite Chondrites,EL5 Chondrite,train
+mil11200c1_2pt5x_rl.jpg,mil11200c1_2pt5x_rl.jpg,MIL 11200,Irons,Iron-IIIAB,train
+MET00761_ppl.jpg,MET00761_ppl.jpg,MET 00761,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,train
+ALHA81251xn.jpg,ALHA81251xn.jpg,ALH 81251,Ordinary Chondrites,LL3.3 Chondrite,train
+LAR12180c2_5x_XPL.jpg,LAR12180c2_5x_XPL.jpg,LAR 12180,Ordinary Chondrites,LL3.8 Chondrite,train
+MIL13317c2_5x_XPL.jpg,MIL13317c2_5x_XPL.jpg,MIL 13317,Achondrites,Lunar Polymict Regolith Breccia,train
+EET83274xn.jpg,EET83274xn.jpg,EET 83274,Ordinary Chondrites,L3.2 Chondrite,train
+BUC10953c2_1pt25x_xpl.jpg,BUC10953c2_1pt25x_xpl.jpg,BUC 10953,Ordinary Chondrites,H4 Chondrite,train
+MIL05035ref.jpg,MIL05035ref.jpg,MIL 05035,Achondrites,Lunar-Basalt,train
+LAR12002c2_1pt25x_xpl.jpg,LAR12002c2_1pt25x_xpl.jpg,LAR 12002,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,train
+pca91004refl3.jpg,pca91004refl3.jpg,PCA 91004,Stony Irons,Pallasite,train
+LAR12075c2_2pt5x_RL.jpg,LAR12075c2_2pt5x_RL.jpg,LAR 12075,Ordinary Chondrites,LL3.8 Chondrite,train
+MIL15362b-5x-ppl.jpg,MIL15362b-5x-ppl.jpg,MIL 15362,Ordinary Chondrites,H4 Chondrite (Anomalous),train
+ALH82132xn.JPG,ALH82132xn.JPG,ALH 82132,Enstatite Chondrites,EH4 Chondrite,train
+MIL15285b-2.5x-ppl.jpg,MIL15285b-2.5x-ppl.jpg,MIL 15285,Ordinary Chondrites,LL4 Chondrite,train
+MIL07525_1pt25_rpl.jpg,MIL07525_1pt25_rpl.jpg,MIL 07525,Carbonaceous Chondrites,CR3 Chondrite,train
+DOM10092c2_1pt25x_rl.jpg,DOM10092c2_1pt25x_rl.jpg,DOM 10092,Ordinary Chondrites,LL Chondrite (Impt Melt),train
+EET96135_2_5xn.JPG,EET96135_2_5xn.JPG,EET 96135,Enstatite Chondrites,EH4/5 Chondrite,train
+LAP02224_PPL.jpg,LAP02224_PPL.jpg,LAP 02224,Achondrites,Lunar-Basalt,train
+DOM18567c2_5x_xpl.JPG,DOM18567c2_5x_xpl.JPG,DOM 18567,Ordinary Chondrites,H3.5 Chondrite,train
+PRE95411_2_5xn.JPG,PRE95411_2_5xn.JPG,PRE 95411,Other Chondrites,R3 Chondrite,train
+MIL11154c2_1pt25x_xpl.jpg,MIL11154c2_1pt25x_xpl.jpg,MIL 11154,Carbonaceous Chondrites,CO3.15 Chondrite,train
+DOM19034_2_5x_ppl.JPG,DOM19034_2_5x_ppl.JPG,DOM 19034,Carbonaceous Chondrites,CO3.2 Chondrite,train
+RKP92435refl.jpg,RKP92435refl.jpg,RKP 92435,Carbonaceous Chondrites,CH Chondrite,train
+DOM10490c2_2pt5x_rl.jpg,DOM10490c2_2pt5x_rl.jpg,DOM 10490,Ordinary Chondrites,LL3.2 Chondrite,train
+PRE17275c2_5x_xn.JPG,PRE17275c2_5x_xn.JPG,PRE 17275,Ordinary Chondrites,H6 Chondrite (Anomalous),train
+EET16168-5X-xn.jpg,EET16168-5X-xn.jpg,EET 16168,Achondrites,Acapulcoite,train
+LAP02205_XN.jpg,LAP02205_XN.jpg,LAP 02205,Achondrites,Lunar-Basalt,train
+MIL15362b-5x-refl.jpg,MIL15362b-5x-refl.jpg,MIL 15362,Ordinary Chondrites,H4 Chondrite (Anomalous),train
+MIL13315_2.5x_xpl.jpg,MIL13315_2.5x_xpl.jpg,MIL 13315,Achondrites,Eucrite,train
+MAC88104refl.jpg,MAC88104refl.jpg,MAC 88104,Achondrites,Lunar-Anorth. Breccia,train
+MIL11097c2_2pt5x_xpl.jpg,MIL11097c2_2pt5x_xpl.jpg,MIL 11097,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,train
+LAR06628_3_5x_ppl.jpg,LAR06628_3_5x_ppl.jpg,LAR 06628,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,train
+MIL090300_1pt25x_ppl.jpg,MIL090300_1pt25x_ppl.jpg,MIL 090300,Enstatite Chondrites,EH4 Chondrite,train
+PCA91241xn.JPG,PCA91241xn.JPG,PCA 91241,Other Chondrites,R3.8-6 Chondrite,train
+ALH82106xn.jpg,ALH82106xn.jpg,ALH 82106,Achondrites,Ureilite (Aug-Bearing),train
+ALH84205ppl.jpg,ALH84205ppl.jpg,ALH 84205,Ordinary Chondrites,L3.9 Chondrite,train
+LAR12002c2_2pt5x_ppl.jpg,LAR12002c2_2pt5x_ppl.jpg,LAR 12002,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,train
+MIL090136_4_1.25x_xpl.jpg,MIL090136_4_1.25x_xpl.jpg,MIL 090136,Achondrites,Nakhlite,train
+LAR12034c2_5x_XPL.jpg,LAR12034c2_5x_XPL.jpg,LAR 12034,Ordinary Chondrites,LL3.8 Chondrite,train
+MIL15467c2_2pt5x_ppl.jpg,MIL15467c2_2pt5x_ppl.jpg,MIL 15467,Ordinary Chondrites,H3.7 Chondrite,train
+LAP10082c2_2pt5x_ppl.jpg,LAP10082c2_2pt5x_ppl.jpg,LAP 10082,Ordinary Chondrites,H6 Chondrite,train
+EET16212c2_2pt5x_xpl.jpg,EET16212c2_2pt5x_xpl.jpg,EET 16212,Achondrites,Acapulcoite,train
+MIL05147refl2.jpg,MIL05147refl2.jpg,MIL 05147,Irons,Iron-IIIAB,train
+PAT91501ppl.JPG,PAT91501ppl.JPG,PAT 91501,Ordinary Chondrites,L7 Chondrite,train
+LEW88536xn.jpg,LEW88536xn.jpg,LEW 88536,Ordinary Chondrites,LL3.5 Chondrite,train
+MET00737_xn.jpg,MET00737_xn.jpg,MET 00737,Carbonaceous Chondrites,CO3.6 Chondrite,train
+BUC10953c2_2pt5x_ppl.jpg,BUC10953c2_2pt5x_ppl.jpg,BUC 10953,Ordinary Chondrites,H4 Chondrite,train
+LEW88758xn.jpg,LEW88758xn.jpg,LEW 88758,Ordinary Chondrites,LL3.4 Chondrite,train
+que99158-9-xn.jpg,que99158-9-xn.jpg,QUE 99158,Enstatite Chondrites,Enstatite Meteorite Ungr,train
+LAR12078c2_5x_RL.jpg,LAR12078c2_5x_RL.jpg,LAR 12078,Ordinary Chondrites,LL3.8 Chondrite,train
+MIL07588_1pt25x_ppl.jpg,MIL07588_1pt25x_ppl.jpg,MIL 07588,Carbonaceous Chondrites,CBa Chondrite,train
+MIL11278c2_2pt5x_ppl.jpg,MIL11278c2_2pt5x_ppl.jpg,MIL 11278,Ordinary Chondrites,LL5 Chondrite,train
+LEW88519xn.jpg,LEW88519xn.jpg,LEW 88519,Ordinary Chondrites,H3.5 Chondrite,train
+MET00634_xn.jpg,MET00634_xn.jpg,MET 00634,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,train
+EET83399xn.jpg,EET83399xn.jpg,EET 83399,Ordinary Chondrites,L3.3-3.6 Chondrite,train
+que99122-5-xn.jpg,que99122-5-xn.jpg,QUE 99122,Enstatite Chondrites,Enstatite Meteorite Ungr,train
+LAR06319ppl.jpg,LAR06319ppl.jpg,LAR 06319,Achondrites,Shergottite,train
+EET96299_2_5xn.JPG,EET96299_2_5xn.JPG,EET 96299,Enstatite Chondrites,EH4/5 Chondrite,train
+MIL15293-2.5x-refl.jpg,MIL15293-2.5x-refl.jpg,MIL 15293,Ordinary Chondrites,H5 Chondrite (Anomalous),train
+LAP02436_XN2.jpg,LAP02436_XN2.jpg,LAP 02436,Achondrites,Lunar-Basalt,train
+DOM18497_5_0x_ppl.jpg,DOM18497_5_0x_ppl.jpg,DOM 18497,Ordinary Chondrites,H3 Chondrite,train
+LAP02226_PPL.jpg,LAP02226_PPL.jpg,LAP 02226,Achondrites,Lunar-Basalt,train
+LEW88393xn.jpg,LEW88393xn.jpg,LEW 88393,Ordinary Chondrites,H3.7 Chondrite,train
+MET01244_9_REF_30X.jpg,MET01244_9_REF_30X.jpg,MET 01244,Achondrites,Acapulcoite,train
+MIL11033c2_2pt5x_rl.jpg,MIL11033c2_2pt5x_rl.jpg,MIL 11033,Ordinary Chondrites,LL3.2 Chondrite,train
+MIL07411_1_2.5x_xpl.jpg,MIL07411_1_2.5x_xpl.jpg,MIL 07411,Carbonaceous Chondrites,CBa Chondrite,train
+MIL13136_5x_ppl.jpg,MIL13136_5x_ppl.jpg,MIL 13136,Carbonaceous Chondrites,CK3-6 Chondrite,train
+ALH84136ppl.jpg,ALH84136ppl.jpg,ALH 84136,Achondrites,Ureilite (Aug-Bearing),train
+LAR06283_2.5XN.jpg,LAR06283_2.5XN.jpg,LAR 06283,Ordinary Chondrites,LL3.8 Chondrite,train
+DOM18173c1_1pt25x_rl.jpg,DOM18173c1_1pt25x_rl.jpg,DOM 18173,Irons,Iron-Ungrouped,train
+S83-37967.jpg,S83-37967.jpg,ALH 81005,Achondrites,Lunar-Anorth. Breccia,train
+RKPA80205xn.jpg,RKPA80205xn.jpg,RKP 80205,Ordinary Chondrites,H3.8 Chondrite,train
+PCA91452refl.jpg,PCA91452refl.jpg,PCA 91452,Carbonaceous Chondrites,CH Chondrite,train
+MIL090697c7_2pt5x_ppl.jpg,MIL090697c7_2pt5x_ppl.jpg,MIL 090697,Ordinary Chondrites,L Chondrite,train
+PAT91546_ppl.jpg,PAT91546_ppl.jpg,PAT 91546,Carbonaceous Chondrites,CH Chondrite,train
+GRA95208ppl.jpg,GRA95208ppl.jpg,GRA 95208,Ordinary Chondrites,H3.7 Chondrite,train
+MIL07409_2_1.25x_xpl.jpg,MIL07409_2_1.25x_xpl.jpg,MIL 07409,Achondrites,Acapulcoite/Lodranite,train
+MIL15274-5x-xn.jpg,MIL15274-5x-xn.jpg,MIL 15274,Ordinary Chondrites,H Chondrite (Impact Melt),train
+SZA12444c2_2pt5x_RL.jpg,SZA12444c2_2pt5x_RL.jpg,SZA 12444,Enstatite Chondrites,EH4 Chondrite,train
+MIL15274-2.5x-ppl.jpg,MIL15274-2.5x-ppl.jpg,MIL 15274,Ordinary Chondrites,H Chondrite (Impact Melt),train
+BUC10933c2_1pt25x_xpl.jpg,BUC10933c2_1pt25x_xpl.jpg,BUC 10933,Carbonaceous Chondrites,CV3 Chondrite (Reduced),train
+MIL090697c7_2pt5x_rl.jpg,MIL090697c7_2pt5x_rl.jpg,MIL 090697,Ordinary Chondrites,L Chondrite,train
+S83-26750.jpg,S83-26750.jpg,ALH 81005,Achondrites,Lunar-Anorth. Breccia,train
+MIL15293-5x-xn.jpg,MIL15293-5x-xn.jpg,MIL 15293,Ordinary Chondrites,H5 Chondrite (Anomalous),train
+GRO17138c2_5x_rl.JPG,GRO17138c2_5x_rl.JPG,GRO 17138,Ordinary Chondrites,H4 Chondrite (Anomalous),train
+mil11200c1_1pt25x_rl.jpg,mil11200c1_1pt25x_rl.jpg,MIL 11200,Irons,Iron-IIIAB,train
+DOM10848c2_2pt5x_rl.jpg,DOM10848c2_2pt5x_rl.jpg,DOM 10848,Ordinary Chondrites,H Chondrite (Impact Melt),train
+EET87805xn.jpg,EET87805xn.jpg,EET 87805,Ordinary Chondrites,H3.7 Chondrite,train
+MIL07451_1pt25_ppl.jpg,MIL07451_1pt25_ppl.jpg,MIL 07451,Other Chondrites,R3 Chondrite,train
+MIL090985_2pt5x_ppl.jpg,MIL090985_2pt5x_ppl.jpg,MIL 090985,Carbonaceous Chondrites,CBa Chondrite,train
+LEW88033ppl.jpg,LEW88033ppl.jpg,LEW 88033,Ordinary Chondrites,L3.3 Chondrite,train
+MIL15046-2.5x-refl.jpg,MIL15046-2.5x-refl.jpg,MIL 15046,Ordinary Chondrites,LL5 Chondrite,train
+EET90261xn.jpg,EET90261xn.jpg,EET 90261,Ordinary Chondrites,L3.00 Chondrite,train
+MIL090323_2pt5x_ppl.jpg,MIL090323_2pt5x_ppl.jpg,MIL 090323,Ordinary Chondrites,H6 Chondrite,train
+LEW87064xn.jpg,LEW87064xn.jpg,LEW 87064,Ordinary Chondrites,H3.5 Chondrite,train
+dom10660c1_2pt5x_rl.jpg,dom10660c1_2pt5x_rl.jpg,DOM 10660,Irons,Iron-IAB (Anomalous),train
+EET87726xn.jpg,EET87726xn.jpg,EET 87726,Ordinary Chondrites,H3.9 Chondrite,train
+LAR12060c2_1pt25x_xpl.jpg,LAR12060c2_1pt25x_xpl.jpg,LAR 12060,Achondrites,Eucrite,train
+EET83395ppl.jpg,EET83395ppl.jpg,EET 83395,Ordinary Chondrites,L3.2-3.6 Chondrite,train
+QUE94411xn.jpg,QUE94411xn.jpg,QUE 94411,Carbonaceous Chondrites,CBb Chondrite,train
+PRE17272c2_5x_refl.JPG,PRE17272c2_5x_refl.JPG,PRE 17272,Other Chondrites,R3 Chondrite,train
+LEW85306xn.JPG,LEW85306xn.JPG,LEW 85306,Carbonaceous Chondrites,CM Chondrite (Anomalous),train
+S83-37969.jpg,S83-37969.jpg,ALH 81005,Achondrites,Lunar-Anorth. Breccia,train
+DOM10621c2_2pt5x_rl.jpg,DOM10621c2_2pt5x_rl.jpg,DOM 10621,Ordinary Chondrites,LL3.6 Chondrite,train
+MIL13248c2_2.5x_xpl.jpg,MIL13248c2_2.5x_xpl.jpg,MIL 13248,Ordinary Chondrites,LL3.5 Chondrite,train
+LEW85434ppl.jpg,LEW85434ppl.jpg,LEW 85434,Ordinary Chondrites,L3.15 Chondrite,train
+LEW93891xn.jpg,LEW93891xn.jpg,LEW 93891,Ordinary Chondrites,L3.7 Chondrite,train
+MIL15293-2.5x-ppl.jpg,MIL15293-2.5x-ppl.jpg,MIL 15293,Ordinary Chondrites,H5 Chondrite (Anomalous),train
+EET90299ppl.JPG,EET90299ppl.JPG,EET 90299,Enstatite Chondrites,EL3 Chondrite,train
+EET90043xn.JPG,EET90043xn.JPG,EET 90043,Carbonaceous Chondrites,CO3 Chondrite (Anomalous),train
+GRO95577ppl.JPG,GRO95577ppl.JPG,GRO 95577,Carbonaceous Chondrites,CR1 Chondrite,train
+MIL07440_2pt5_xpl.jpg,MIL07440_2pt5_xpl.jpg,MIL 07440,Other Chondrites,R4 Chondrite,train
+LAR06605ACALOD_5x_ppl.jpg,LAR06605ACALOD_5x_ppl.jpg,LAR 06605,Achondrites,Lodranite,train
+QUE94321ppl.JPG,QUE94321ppl.JPG,QUE 94321,Enstatite Chondrites,EL3 Chondrite,train
+PCA91002xn.JPG,PCA91002xn.JPG,PCA 91002,Other Chondrites,R3.8-6 Chondrite,train
+lew88012xn.jpg,lew88012xn.jpg,LEW 88012,Achondrites,Ureilite (Aug-Bearing),train
+gro06050ppl.JPG,gro06050ppl.JPG,GRO 06050,Irons,Iron-IAB,train
+EET82601xn.jpg,EET82601xn.jpg,EET 82601,Ordinary Chondrites,L3.5-3.7 Chondrite,train
+PCA02007_XN4.jpg,PCA02007_XN4.jpg,PCA 02007,Achondrites,Lunar-Anorth. Breccia,train
+DOM10849c2_2pt5x_xpl.jpg,DOM10849c2_2pt5x_xpl.jpg,DOM 10849,Ordinary Chondrites,H6 Chondrite,train
+LAR06628_3_2.5x_ppl.jpg,LAR06628_3_2.5x_ppl.jpg,LAR 06628,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,train
+RKP92413xn.jpg,RKP92413xn.jpg,RKP 92413,Ordinary Chondrites,LL3.7 Chondrite,train
+EET83260xn.jpg,EET83260xn.jpg,EET 83260,Ordinary Chondrites,L3.3-3.7 Chondrite,train
+DOM10085c2_1pt25x_ppl.jpg,DOM10085c2_1pt25x_ppl.jpg,DOM 10085,Carbonaceous Chondrites,CV3 Chondrite (Reduced),train
+RKPA80207ppl.jpg,RKPA80207ppl.jpg,RKP 80207,Ordinary Chondrites,H3.2-3.7 Chondrite,train
+MET00711_xn.jpg,MET00711_xn.jpg,MET 00711,Carbonaceous Chondrites,CO3.6 Chondrite,train
+mil11178c2_1pt25x_ppl.jpg,mil11178c2_1pt25x_ppl.jpg,MIL 11178,Carbonaceous Chondrites,CO3.15 Chondrite,train
+DOM19340_2_5x_xpl.JPG,DOM19340_2_5x_xpl.JPG,DOM 19340,Ordinary Chondrites,L Melt Breccia,train
+RKP92413ppl.jpg,RKP92413ppl.jpg,RKP 92413,Ordinary Chondrites,LL3.7 Chondrite,train
+MIL13315_5x_rl.jpg,MIL13315_5x_rl.jpg,MIL 13315,Achondrites,Eucrite,train
+MET00742_refl.jpg,MET00742_refl.jpg,MET 00742,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,train
+EET99407_9_REF_30X.jpg,EET99407_9_REF_30X.jpg,EET 99407,Achondrites,Brachinite,train
+MIL07598_2pt5_rpl.jpg,MIL07598_2pt5_rpl.jpg,MIL 07598,Carbonaceous Chondrites,CBa Chondrite,train
+EET83395xn.jpg,EET83395xn.jpg,EET 83395,Ordinary Chondrites,L3.2-3.6 Chondrite,train
+PCA91328_refl.jpg,PCA91328_refl.jpg,PCA 91328,Carbonaceous Chondrites,CH Chondrite,train
+MIL15362a-5x-refl.jpg,MIL15362a-5x-refl.jpg,MIL 15362,Ordinary Chondrites,H4 Chondrite (Anomalous),train
+EET99407_9_XN_30X.jpg,EET99407_9_XN_30X.jpg,EET 99407,Achondrites,Brachinite,train
+MIL090957_1pt25x_xpl.jpg,MIL090957_1pt25x_xpl.jpg,MIL 090957,Ordinary Chondrites,H6 Chondrite,train
+LAP10106c2_2pt5x_ppl.jpg,LAP10106c2_2pt5x_ppl.jpg,LAP 10106,Ordinary Chondrites,H4 Chondrite,train
+lar12204c1_2pt5x_rl.jpg,lar12204c1_2pt5x_rl.jpg,LAR 12204,Irons,Iron-IIAB,train
+LAR06298_5_5x_ppl.jpg,LAR06298_5_5x_ppl.jpg,LAR 06298,Ordinary Chondrites,LL Chondrite (Impt Melt),train
+MIL13136_2.5x_xpl.jpg,MIL13136_2.5x_xpl.jpg,MIL 13136,Carbonaceous Chondrites,CK3-6 Chondrite,train
+MIL15285b-5x-ppl.jpg,MIL15285b-5x-ppl.jpg,MIL 15285,Ordinary Chondrites,LL4 Chondrite,train
+GRA12510c2_5x_PPL.jpg,GRA12510c2_5x_PPL.jpg,GRA 12510,Achondrites,Winonaite,train
+MIL13248c2_2.5x_rl.jpg,MIL13248c2_2.5x_rl.jpg,MIL 13248,Ordinary Chondrites,LL3.5 Chondrite,train
+LEW88393ppl.jpg,LEW88393ppl.jpg,LEW 88393,Ordinary Chondrites,H3.7 Chondrite,train
+MET01195_41_PPL_30X.jpg,MET01195_41_PPL_30X.jpg,MET 01195,Achondrites,Acapulcoite,train
+TYR05181refl.jpg,TYR05181refl.jpg,TYR 05181,Irons,Iron-IIE,train
+LAR12011c2_2pt5x_rl.jpg,LAR12011c2_2pt5x_rl.jpg,LAR 12011,Achondrites,Shergottite,train
+MIL07667_2_2.5x_ref.jpg,MIL07667_2_2.5x_ref.jpg,MIL 07667,Irons,Iron-Ungrouped,train
+PCA91355xn.jpg,PCA91355xn.jpg,PCA 91355,Ordinary Chondrites,LL3.5 Chondrite,train
+MIL15351c4_2pt5x_rl.jpg,MIL15351c4_2pt5x_rl.jpg,MIL 15351,Ordinary Chondrites,L3.2 Chondrite,train
+TIL82408xn.jpg,TIL82408xn.jpg,TIL 82408,Ordinary Chondrites,LL3.1-3.5 Chondrite,train
+RKP92416ppl.jpg,RKP92416ppl.jpg,RKP 92416,Ordinary Chondrites,LL3.7 Chondrite,train
+mil11178c2_1pt25x_rl.jpg,mil11178c2_1pt25x_rl.jpg,MIL 11178,Carbonaceous Chondrites,CO3.15 Chondrite,train
+pca91005ppl.jpg,pca91005ppl.jpg,PCA 91005,Stony Irons,Pallasite,train
+LAR06299_2_5x_xpl.jpg,LAR06299_2_5x_xpl.jpg,LAR 06299,Ordinary Chondrites,LL Chondrite (Impt Melt),train
+LAP02224_XN.jpg,LAP02224_XN.jpg,LAP 02224,Achondrites,Lunar-Basalt,train
+MIL07259_1pt25_rpl.jpg,MIL07259_1pt25_rpl.jpg,MIL 07259,Achondrites,Acapulcoite/Lodranite,train
+MET00429_refl.jpg,MET00429_refl.jpg,MET 00429,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,train
+MIL05082_xn.jpg,MIL05082_xn.jpg,MIL 05082,Carbonaceous Chondrites,CBa Chondrite,train
+MAC02839_5_XN_30X.jpg,MAC02839_5_XN_30X.jpg,MAC 02839,Enstatite Chondrites,EL3 Chondrite,train
+MIL11290c2_2pt5x_rl.jpg,MIL11290c2_2pt5x_rl.jpg,MIL 11290,Achondrites,Eucrite,train
+QUE94627_5ppl2.jpg,QUE94627_5ppl2.jpg,QUE 94627,Carbonaceous Chondrites,CBb Chondrite,train
+LEW85383ppl.jpg,LEW85383ppl.jpg,LEW 85383,Ordinary Chondrites,H3.7 Chondrite,train
+MET01017_35_XN_30X.jpg,MET01017_35_XN_30X.jpg,MET 01017,Carbonaceous Chondrites,CV 3.7 Chondrite Reduced,train
+MIL090957_2pt5x_xpl.jpg,MIL090957_2pt5x_xpl.jpg,MIL 090957,Ordinary Chondrites,H6 Chondrite,train
+MIL11207c2_2pt5x_rl.jpg,MIL11207c2_2pt5x_rl.jpg,MIL 11207,Other Chondrites,R6 Chondrite,train
+PCA91020_15_XN_30X.jpg,PCA91020_15_XN_30X.jpg,PCA 91020,Enstatite Chondrites,EL3 Chondrite,train
+BUC10953c2_2pt5x_rl.jpg,BUC10953c2_2pt5x_rl.jpg,BUC 10953,Ordinary Chondrites,H4 Chondrite,train
+MIL15046-5x-ppl.jpg,MIL15046-5x-ppl.jpg,MIL 15046,Ordinary Chondrites,LL5 Chondrite,train
+DOM10847c2_1pt25x_xpl.jpg,DOM10847c2_1pt25x_xpl.jpg,DOM 10847,Carbonaceous Chondrites,CO3.00 Chondrite,train
+gro06050refl4.JPG,gro06050refl4.JPG,GRO 06050,Irons,Iron-IAB,train
+LEW85306refl.JPG,LEW85306refl.JPG,LEW 85306,Carbonaceous Chondrites,CM Chondrite (Anomalous),train
+ALHA79022xn.jpg,ALHA79022xn.jpg,ALH 79022,Ordinary Chondrites,L3.7-4 Chondrite,train
+RBT04251ppl.jpg,RBT04251ppl.jpg,RBT 04251,Ordinary Chondrites,H3.4 Chondrite,train
+LAR04325ppl.jpg,LAR04325ppl.jpg,LAR 04325,Ordinary Chondrites,LL5 Chondrite,train
+MIL090335_2pt5x_xpl.jpg,MIL090335_2pt5x_xpl.jpg,MIL 090335,Ordinary Chondrites,LL5 Chondrite,train
+LEW86018xn.jpg,LEW86018xn.jpg,LEW 86018,Ordinary Chondrites,L3.2 Chondrite,train
+ALH84025refl.jpg,ALH84025refl.jpg,ALH 84025,Achondrites,Brachinite,train
+pca91004xn.jpg,pca91004xn.jpg,PCA 91004,Stony Irons,Pallasite,train
+LAR06605ACALOD_5x_xpl.jpg,LAR06605ACALOD_5x_xpl.jpg,LAR 06605,Achondrites,Lodranite,train
+DOM10085c2_20x_rl_4_.jpg,DOM10085c2_20x_rl_4_.jpg,DOM 10085,Carbonaceous Chondrites,CV3 Chondrite (Reduced),train
+MIL090687c2_2pt5x_ppl.jpg,MIL090687c2_2pt5x_ppl.jpg,MIL 090687,Achondrites,Eucrite,train
+EET99407_9_PPL_30X.jpg,EET99407_9_PPL_30X.jpg,EET 99407,Achondrites,Brachinite,train
+MET00694_ppl.jpg,MET00694_ppl.jpg,MET 00694,Carbonaceous Chondrites,CO3.6 Chondrite,train
+LEW87232ppl.JPG,LEW87232ppl.JPG,LEW 87232,Other Chondrites,Chon. (Kakangari-Like),train
+BUC10933c2_1pt25x_ppl.jpg,BUC10933c2_1pt25x_ppl.jpg,BUC 10933,Carbonaceous Chondrites,CV3 Chondrite (Reduced),train
+DOM10344c2_2pt5x_xpl.jpg,DOM10344c2_2pt5x_xpl.jpg,DOM 10344,Ordinary Chondrites,LL3.4 Chondrite,train
+LAR06295_2.5PPL_b.jpg,LAR06295_2.5PPL_b.jpg,LAR 06295,Ordinary Chondrites,H5-6 Chondrite,train
+eeta79001xn.jpg,eeta79001xn.jpg,EET 79001,Achondrites,Shergottite,train
+DOM10132c2_1pt25x_xpl.jpg,DOM10132c2_1pt25x_xpl.jpg,DOM 10132,Ordinary Chondrites,H4 Chondrite,train
+LAR06659EL4_2.5x_ppl.jpg,LAR06659EL4_2.5x_ppl.jpg,LAR 06659,Enstatite Chondrites,EL4 Chondrite,train
+LEW86010c25xxn.JPG,LEW86010c25xxn.JPG,LEW 86010,Achondrites,Angrite,train
+ALHA77252xn.jpg,ALHA77252xn.jpg,ALH 77252,Ordinary Chondrites,L3-6 Chondrite,train
+ALH84037xn.jpg,ALH84037xn.jpg,ALH 84037,Carbonaceous Chondrites,CV 3.5 Chondrite Reduced,train
+LAP_031381_4_PPL_30X.jpg,LAP_031381_4_PPL_30X.jpg,LAP 031381,Achondrites,Diogenite (Olivine),train
+DOM18097_5_0x_xpl.jpg,DOM18097_5_0x_xpl.jpg,DOM 18097,Ordinary Chondrites,H3 Chondrite,train
+LEW_87_223_43_REF_30X.jpg,LEW_87_223_43_REF_30X.jpg,LEW 87223,Enstatite Chondrites,E3 Chondrite (Anomalous),train
+QUE97168_2_5xn.JPG,QUE97168_2_5xn.JPG,QUE 97168,Ordinary Chondrites,H3.6 Chondrite,train
+mil11188c2_1pt25x_rl.jpg,mil11188c2_1pt25x_rl.jpg,MIL 11188,Ordinary Chondrites,H4 Chondrite,train
+MIL090930c2_2pt5x_rl_2.jpg,MIL090930c2_2pt5x_rl_2.jpg,MIL 090930,Irons,Iron-IVA,train
+MIL07451_2pt5_xpl.jpg,MIL07451_2pt5_xpl.jpg,MIL 07451,Other Chondrites,R3 Chondrite,train
+MIL090981_2pt5x_ppl.jpg,MIL090981_2pt5x_ppl.jpg,MIL 090981,Carbonaceous Chondrites,CV 3.1-3.6 Chondrite Reduced,train
+LAP10106c2_2pt5x_rl.jpg,LAP10106c2_2pt5x_rl.jpg,LAP 10106,Ordinary Chondrites,H4 Chondrite,train
+EET96008-xpl.jpg,EET96008-xpl.jpg,EET 96008,Achondrites,Lunar-Basaltic Breccia,train
+MIL15046-5x-xn.jpg,MIL15046-5x-xn.jpg,MIL 15046,Ordinary Chondrites,LL5 Chondrite,train
+QUE94627_5refl.jpg,QUE94627_5refl.jpg,QUE 94627,Carbonaceous Chondrites,CBb Chondrite,train
+alha77005ppl1.jpg,alha77005ppl1.jpg,ALH 77005,Achondrites,Shergottite,train
+LAR12154c2_2pt5x_PPL.jpg,LAR12154c2_2pt5x_PPL.jpg,LAR 12154,Carbonaceous Chondrites,CV 3.7 Chondrite Reduced,train
+PCA91452_xn.jpg,PCA91452_xn.jpg,PCA 91452,Carbonaceous Chondrites,CH Chondrite,train
+LEW88336xn.jpg,LEW88336xn.jpg,LEW 88336,Ordinary Chondrites,LL3.5 Chondrite,train
+DOM14118c2_1pt25x_rl.jpg,DOM14118c2_1pt25x_rl.jpg,DOM 14118,Irons,Iron-IAB,train
+LEW87232xn.JPG,LEW87232xn.JPG,LEW 87232,Other Chondrites,Chon. (Kakangari-Like),train
+LEW86127ppl.jpg,LEW86127ppl.jpg,LEW 86127,Ordinary Chondrites,L3.3 Chondrite,train
+ALH83008ppl.jpg,ALH83008ppl.jpg,ALH 83008,Ordinary Chondrites,L3.4-3.7 Chondrite,train
+gro06068xn.JPG,gro06068xn.JPG,GRO 06068,Ordinary Chondrites,H3.6 Chondrite,train
+EET87823xn.jpg,EET87823xn.jpg,EET 87823,Ordinary Chondrites,H3.9 Chondrite,train
+PCA82520xn.jpg,PCA82520xn.jpg,PCA 82520,Ordinary Chondrites,H3.6 Chondrite,train
+DOM18173c1_5x_rl.jpg,DOM18173c1_5x_rl.jpg,DOM 18173,Irons,Iron-Ungrouped,train
+DOM18764c2_5x_ppl.JPG,DOM18764c2_5x_ppl.JPG,DOM 18764,Ordinary Chondrites,H4 Chondrite,train
+MIL07588_2pt5x_rpl.jpg,MIL07588_2pt5x_rpl.jpg,MIL 07588,Carbonaceous Chondrites,CBa Chondrite,train
+MIL090323_1pt25x_rpl.jpg,MIL090323_1pt25x_rpl.jpg,MIL 090323,Ordinary Chondrites,H6 Chondrite,train
+MIL07525_2pt5_ppl.jpg,MIL07525_2pt5_ppl.jpg,MIL 07525,Carbonaceous Chondrites,CR3 Chondrite,train
+QUE97348_10_0xn2.JPG,QUE97348_10_0xn2.JPG,QUE 97348,Enstatite Chondrites,Enstatite Meteorite Ungr,train
+LEW88561ppl.jpg,LEW88561ppl.jpg,LEW 88561,Ordinary Chondrites,LL3.3 Chondrite,train
+MET01210_PPL.jpg,MET01210_PPL.jpg,MET 01210,Achondrites,Lunar-Basaltic Breccia,train
+MIL090300_1pt25x_xpl.jpg,MIL090300_1pt25x_xpl.jpg,MIL 090300,Enstatite Chondrites,EH4 Chondrite,train
+DOM10085c2_20x_rl_9_.jpg,DOM10085c2_20x_rl_9_.jpg,DOM 10085,Carbonaceous Chondrites,CV3 Chondrite (Reduced),train
+PRE95404-xpl.jpg,PRE95404-xpl.jpg,PRE 95404,Other Chondrites,R3 Chondrite,train
+MET01212_13_REF_30X.jpg,MET01212_13_REF_30X.jpg,MET 01212,Achondrites,Acapulcoite,train
+MAC02837_16_XN_30X.jpg,MAC02837_16_XN_30X.jpg,MAC 02837,Enstatite Chondrites,EL3 Chondrite,train
+LEW85312ppl.JPG,LEW85312ppl.JPG,LEW 85312,Carbonaceous Chondrites,CM Chondrite (Anomalous),train
+TIL91725_1_25xn.JPG,TIL91725_1_25xn.JPG,TIL 91725,Irons,Iron-IAB,train
+S83-30488.jpg,S83-30488.jpg,ALH 81005,Achondrites,Lunar-Anorth. Breccia,train
+EET83274ppl.jpg,EET83274ppl.jpg,EET 83274,Ordinary Chondrites,L3.2 Chondrite,train
+DOM10621c2_2pt5x_ppl.jpg,DOM10621c2_2pt5x_ppl.jpg,DOM 10621,Ordinary Chondrites,LL3.6 Chondrite,train
+QUE94627_6_refl.jpg,QUE94627_6_refl.jpg,QUE 94627,Carbonaceous Chondrites,CBb Chondrite,train
+PCA91241refl.JPG,PCA91241refl.JPG,PCA 91241,Other Chondrites,R3.8-6 Chondrite,train
+QUE94594_32ppl.jpg,QUE94594_32ppl.jpg,QUE 94594,Enstatite Chondrites,EL3 Chondrite,train
+DOM23137_5_0x_xpl.jpg,DOM23137_5_0x_xpl.jpg,DOM 23137,Carbonaceous Chondrites,CV3 Chondrite,train
+MIL15285a-2.5x-ppl.jpg,MIL15285a-2.5x-ppl.jpg,MIL 15285,Ordinary Chondrites,LL4 Chondrite,train
+LEW87254ppl.jpg,LEW87254ppl.jpg,LEW 87254,Ordinary Chondrites,LL3.5 Chondrite,train
+mil11187c2_1pt25x_ppl.jpg,mil11187c2_1pt25x_ppl.jpg,MIL 11187,Carbonaceous Chondrites,CO3.15 Chondrite,train
+LAP04614refl.jpg,LAP04614refl.jpg,LAP 04614,Ordinary Chondrites,H Chondrite (Impact Melt),train
+LAR12040c2_2pt5x_XPL.jpg,LAR12040c2_2pt5x_XPL.jpg,LAR 12040,Ordinary Chondrites,H6 Chondrite,train
+MIL090985_2pt5x_rl.jpg,MIL090985_2pt5x_rl.jpg,MIL 090985,Carbonaceous Chondrites,CBa Chondrite,train
+ALHA77005xn1.jpg,ALHA77005xn1.jpg,ALH 77005,Achondrites,Shergottite,train
+MIL090981_2pt5x_xpl.jpg,MIL090981_2pt5x_xpl.jpg,MIL 090981,Carbonaceous Chondrites,CV 3.1-3.6 Chondrite Reduced,train
+MIL090697c7_2pt5x_rl_m.jpg,MIL090697c7_2pt5x_rl_m.jpg,MIL 090697,Ordinary Chondrites,L Chondrite,train
+alh85151ppl.jpg,alh85151ppl.jpg,ALH 85151,Other Chondrites,R3.6 Chondrite,train
+GRO95555xn.jpg,GRO95555xn.jpg,GRO 95555,Achondrites,Diogenite (Unique),train
+EET99402c25xxn.JPG,EET99402c25xxn.JPG,EET 99402,Achondrites,Brachinite,train
+LAP10033_1pt25x_xpl.jpg,LAP10033_1pt25x_xpl.jpg,LAP 10033,Other Chondrites,R6 Chondrite,train
+MIL03346_XN.jpg,MIL03346_XN.jpg,MIL 03346,Achondrites,Nakhlite,train
+EET16199c2_2pt5x_rl.jpg,EET16199c2_2pt5x_rl.jpg,EET 16199,Achondrites,Winonaite,train
+DOM19340_2_5x_rl.JPG,DOM19340_2_5x_rl.JPG,DOM 19340,Ordinary Chondrites,L Melt Breccia,train
+LAR12325c2_2pt5x_ppl.jpg,LAR12325c2_2pt5x_ppl.jpg,LAR 12325,Ordinary Chondrites,LL Chondrite (Impt Melt),train
+MIL05035ppl.jpg,MIL05035ppl.jpg,MIL 05035,Achondrites,Lunar-Basalt,train
+ALHA77252ppl.jpg,ALHA77252ppl.jpg,ALH 77252,Ordinary Chondrites,L3-6 Chondrite,train
+ALH83010ppl.jpg,ALH83010ppl.jpg,ALH 83010,Ordinary Chondrites,LL3.3 Chondrite,train
+QUE94627_5_xn.jpg,QUE94627_5_xn.jpg,QUE 94627,Carbonaceous Chondrites,CBb Chondrite,train
+MIL11014c2_1pt25x_ppl.jpg,MIL11014c2_1pt25x_ppl.jpg,MIL 11014,Enstatite Chondrites,EL5 Chondrite,train
+lar06867xn.JPG,lar06867xn.JPG,LAR 06867,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,train
+ALH85121xn.jpg,ALH85121xn.jpg,ALH 85121,Ordinary Chondrites,H3.7 Chondrite,train
+QUE99038_ppl.jpg,QUE99038_ppl.jpg,QUE 99038,Carbonaceous Chondrites,CM Chondrite (Anomalous),train
+MET01198_8_REF_30X.jpg,MET01198_8_REF_30X.jpg,MET 01198,Achondrites,Acapulcoite,train
+rbt04262ppl.jpg,rbt04262ppl.jpg,RBT 04262,Achondrites,Shergottite,train
+MIL11033c2_1pt25x_xpl.jpg,MIL11033c2_1pt25x_xpl.jpg,MIL 11033,Ordinary Chondrites,LL3.2 Chondrite,train
+LAR12078c2_2pt5x_XPL.jpg,LAR12078c2_2pt5x_XPL.jpg,LAR 12078,Ordinary Chondrites,LL3.8 Chondrite,train
+LAP04581refl1.jpg,LAP04581refl1.jpg,LAP 04581,Ordinary Chondrites,LL5 Chondrite,train
+MIL090070_2_1.25x_ppl.jpg,MIL090070_2_1.25x_ppl.jpg,MIL 090070,Achondrites,Lunar Anorthositic Regolith Breccia,train
+MIL11069c2_2pt5x_ppl.jpg,MIL11069c2_2pt5x_ppl.jpg,MIL 11069,Carbonaceous Chondrites,CO3.15 Chondrite,train
+DOM10085c2_1pt25x_xpl.jpg,DOM10085c2_1pt25x_xpl.jpg,DOM 10085,Carbonaceous Chondrites,CV3 Chondrite (Reduced),train
+DOM18567c2_5x_rl.JPG,DOM18567c2_5x_rl.JPG,DOM 18567,Ordinary Chondrites,H3.5 Chondrite,train
+LAR06876refl.jpg,LAR06876refl.jpg,LAR 06876,Irons,Iron-IAB,train
+ALHA81315ppl.jpg,ALHA81315ppl.jpg,ALH 81315,Achondrites,Acapulcoite,train
+LAR12156c2_2.5x_xpl.jpg,LAR12156c2_2.5x_xpl.jpg,LAR 12156,Enstatite Chondrites,EL3 Chondrite,train
+MIL15362b-2.5x-ppl.jpg,MIL15362b-2.5x-ppl.jpg,MIL 15362,Ordinary Chondrites,H4 Chondrite (Anomalous),train
+LEW87248xn.jpg,LEW87248xn.jpg,LEW 87248,Ordinary Chondrites,L3.15 Chondrite,train
+ALH85062xn.jpg,ALH85062xn.jpg,ALH 85062,Ordinary Chondrites,H3.5-4 Chondrite,train
+EET87860xn.JPG,EET87860xn.JPG,EET 87860,Carbonaceous Chondrites,CK5/6 Chondrite,train
+MIL090846_2pt5x_ppl.jpg,MIL090846_2pt5x_ppl.jpg,MIL 090846,Enstatite Chondrites,EH6 Chondrite,train
+MIL07582ACA_2.5x_ref.jpg,MIL07582ACA_2.5x_ref.jpg,MIL 07582,Achondrites,Acapulcoite,train
+MIL090564c2_5x_rl_1.jpg,MIL090564c2_5x_rl_1.jpg,MIL 090564,Irons,Iron-IVA,train
+MAC88105ppl.jpg,MAC88105ppl.jpg,MAC 88105,Achondrites,Lunar-Anorth. Breccia,train
+MET00761_refl.jpg,MET00761_refl.jpg,MET 00761,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,train
+MIL090030_4_1.25x_ppl.jpg,MIL090030_4_1.25x_ppl.jpg,MIL 090030,Achondrites,Nakhlite,train
+MIL090807_1pt25x_ppl.jpg,MIL090807_1pt25x_ppl.jpg,MIL 090807,Enstatite Chondrites,E Chondrite (Impact Melt),train
+EET87805ppl.jpg,EET87805ppl.jpg,EET 87805,Ordinary Chondrites,H3.7 Chondrite,train
+alh85001ppl.jpg,alh85001ppl.jpg,ALH 85001,Achondrites,Eucrite (Cumulate),train
+que99059-6-xn.jpg,que99059-6-xn.jpg,QUE 99059,Enstatite Chondrites,Enstatite Meteorite Ungr,train
+EET87523_1_25xn.JPG,EET87523_1_25xn.JPG,EET 87523,Achondrites,Ureilite (Aug-Bearing),train
+MIL15046-5x-refl.jpg,MIL15046-5x-refl.jpg,MIL 15046,Ordinary Chondrites,LL5 Chondrite,train
+GRO95551_2_5refl.JPG,GRO95551_2_5refl.JPG,GRO 95551,Other Chondrites,Chondrite Ungrouped,train
+MIL11157c2_2pt5x_rl.jpg,MIL11157c2_2pt5x_rl.jpg,MIL 11157,Carbonaceous Chondrites,CO3.15 Chondrite,train
+MIL11261c2_1pt25x_ppl.jpg,MIL11261c2_1pt25x_ppl.jpg,MIL 11261,Carbonaceous Chondrites,CO3.15 Chondrite,train
+LAP10082c2_1pt25x_ppl.jpg,LAP10082c2_1pt25x_ppl.jpg,LAP 10082,Ordinary Chondrites,H6 Chondrite,train
+LEW88462ppl.jpg,LEW88462ppl.jpg,LEW 88462,Ordinary Chondrites,L3.15 Chondrite,train
+mil11187c2_2pt5x_ppl.jpg,mil11187c2_2pt5x_ppl.jpg,MIL 11187,Carbonaceous Chondrites,CO3.15 Chondrite,train
+MIL15274-5x-refl.jpg,MIL15274-5x-refl.jpg,MIL 15274,Ordinary Chondrites,H Chondrite (Impact Melt),train
+MIL15285b-2.5x-xn.jpg,MIL15285b-2.5x-xn.jpg,MIL 15285,Ordinary Chondrites,LL4 Chondrite,train
+MAC02528_ppl.jpg,MAC02528_ppl.jpg,MAC 02528,Carbonaceous Chondrites,CV 3.1 Chondrite Oxidized B,train
+MIL090103_2_2.5x_xpl.jpg,MIL090103_2_2.5x_xpl.jpg,MIL 090103,Carbonaceous Chondrites,CK5-6 Chondrite,train
+LAP_03979_4_XN_30X.jpg,LAP_03979_4_XN_30X.jpg,LAP 03979,Achondrites,Diogenite (Olivine),train
+WSG95300xn.jpg,WSG95300xn.jpg,WSG 95300,Ordinary Chondrites,H3.3 Chondrite,train
+MIL15014c2_2pt5x_rl.jpg,MIL15014c2_2pt5x_rl.jpg,MIL 15014,Ordinary Chondrites,LL Chondrite (Impt Melt),train
+PRE17275c2_5x_refl.JPG,PRE17275c2_5x_refl.JPG,PRE 17275,Ordinary Chondrites,H6 Chondrite (Anomalous),train
+MIL11069c2_2pt5x_xpl.jpg,MIL11069c2_2pt5x_xpl.jpg,MIL 11069,Carbonaceous Chondrites,CO3.15 Chondrite,train
+gro06054ppl.JPG,gro06054ppl.JPG,GRO 06054,Ordinary Chondrites,L3.05 Chondrite,train
+DOM10405c2_1pt25x_rl.jpg,DOM10405c2_1pt25x_rl.jpg,DOM 10405,Ordinary Chondrites,H5-6 Chondrite,train
+MIL090564c2_5x_rl_2.jpg,MIL090564c2_5x_rl_2.jpg,MIL 090564,Irons,Iron-IVA,train
+MIL11069c2_2pt5x_rl.jpg,MIL11069c2_2pt5x_rl.jpg,MIL 11069,Carbonaceous Chondrites,CO3.15 Chondrite,train
+S83-26749.jpg,S83-26749.jpg,ALH 81005,Achondrites,Lunar-Anorth. Breccia,train
+mil11188c2_1pt25x_ppl.jpg,mil11188c2_1pt25x_ppl.jpg,MIL 11188,Ordinary Chondrites,H4 Chondrite,train
+LAP04757_xn.jpg,LAP04757_xn.jpg,LAP 04757,Ordinary Chondrites,H4 Chondrite (Anomalous),train
+EET16199c2_5x_xpl.jpg,EET16199c2_5x_xpl.jpg,EET 16199,Achondrites,Winonaite,train
+alh82101xn.jpg,alh82101xn.jpg,ALH 82101,Carbonaceous Chondrites,CO3.4 Chondrite,train
+EET96009_1_25refl.jpg,EET96009_1_25refl.jpg,EET 96009,Irons,Iron-IAB,train
+ALH85085_refl.jpg,ALH85085_refl.jpg,ALH 85085,Carbonaceous Chondrites,CH3 Chondrite,train
+LAP10082c2_1pt25x_rl.jpg,LAP10082c2_1pt25x_rl.jpg,LAP 10082,Ordinary Chondrites,H6 Chondrite,train
+GRO95544ppl.jpg,GRO95544ppl.jpg,GRO 95544,Ordinary Chondrites,L3.2 Chondrite,train
+DOM10085c2_20x_rl.jpg,DOM10085c2_20x_rl.jpg,DOM 10085,Carbonaceous Chondrites,CV3 Chondrite (Reduced),train
+ALHA77278ppl2.jpg,ALHA77278ppl2.jpg,ALH 77278,Ordinary Chondrites,LL3.7 Chondrite,train
+mil11188c2_2pt5x_ppl.jpg,mil11188c2_2pt5x_ppl.jpg,MIL 11188,Ordinary Chondrites,H4 Chondrite,train
+PCA02007_XN2.jpg,PCA02007_XN2.jpg,PCA 02007,Achondrites,Lunar-Anorth. Breccia,train
+MET_01_085_10_XN_30X.jpg,MET_01_085_10_XN_30X.jpg,MET 01085,Achondrites,Ureilite (Anomalous),train
+LAP10082c2_2pt5x_xpl.jpg,LAP10082c2_2pt5x_xpl.jpg,LAP 10082,Ordinary Chondrites,H6 Chondrite,train
+lar12138c1_1pt25x_rl.jpg,lar12138c1_1pt25x_rl.jpg,LAR 12138,Irons,Iron-IVB,train
+ALHA81229xn.jpg,ALHA81229xn.jpg,ALH 81229,Ordinary Chondrites,L3.3 Chondrite,train
+lew88281xn.jpg,lew88281xn.jpg,LEW 88281,Achondrites,Ureilite (Aug-Bearing),train
+MET96535_2_5refl.JPG,MET96535_2_5refl.JPG,MET 96535,Ordinary Chondrites,H6 Chondrite,train
+LEW88536ppl.jpg,LEW88536ppl.jpg,LEW 88536,Ordinary Chondrites,LL3.5 Chondrite,train
+LAR06626EL4_5x_ppl.jpg,LAR06626EL4_5x_ppl.jpg,LAR 06626,Enstatite Chondrites,EL4 Chondrite,train
+DOM10847c2_2pt5x_ppl.jpg,DOM10847c2_2pt5x_ppl.jpg,DOM 10847,Carbonaceous Chondrites,CO3.00 Chondrite,train
+MIL090075_2_1.25x_xpl.jpg,MIL090075_2_1.25x_xpl.jpg,MIL 090075,Achondrites,Lunar Anorthositic Regolith Breccia,train
+LEW86010c25xppl.JPG,LEW86010c25xppl.JPG,LEW 86010,Achondrites,Angrite,train
+LAR12095c2_2pt5x_rl.jpg,LAR12095c2_2pt5x_rl.jpg,LAR 12095,Achondrites,Shergottite,train
+ALHA77278xn2.jpg,ALHA77278xn2.jpg,ALH 77278,Ordinary Chondrites,LL3.7 Chondrite,train
+ALH82106ppl.jpg,ALH82106ppl.jpg,ALH 82106,Achondrites,Ureilite (Aug-Bearing),train
+MET00694_xn.jpg,MET00694_xn.jpg,MET 00694,Carbonaceous Chondrites,CO3.6 Chondrite,train
+MIL11237c2_1pt25x_xpl.jpg,MIL11237c2_1pt25x_xpl.jpg,MIL 11237,Carbonaceous Chondrites,CO3.15 Chondrite,train
+MIL15470c2_2pt5x_rl.jpg,MIL15470c2_2pt5x_rl.jpg,MIL 15470,Ordinary Chondrites,H Chondrite (Impact Melt),train
+LAR12203c2_2pt5x_PPL.jpg,LAR12203c2_2pt5x_PPL.jpg,LAR 12203,Ordinary Chondrites,LL3.8 Chondrite,train
+PCA82500refl.JPG,PCA82500refl.JPG,PCA 82500,Carbonaceous Chondrites,CK3 Chondrite,train
+BUC10933c2_2pt5x_xpl.jpg,BUC10933c2_2pt5x_xpl.jpg,BUC 10933,Carbonaceous Chondrites,CV3 Chondrite (Reduced),train
+MIL090030_4_2.5x_ppl.jpg,MIL090030_4_2.5x_ppl.jpg,MIL 090030,Achondrites,Nakhlite,train
+MIL07666_2_2.5x_ref.jpg,MIL07666_2_2.5x_ref.jpg,MIL 07666,Irons,Iron-IIAB,train
+LEW_87_234_12_REF_30X.jpg,LEW_87_234_12_REF_30X.jpg,LEW 87234,Enstatite Chondrites,E3 Chondrite (Anomalous),train
+LAP_031323_4_REF_30X.jpg,LAP_031323_4_REF_30X.jpg,LAP 031323,Achondrites,Acapulcoite,train
+LEW86022xn.jpg,LEW86022xn.jpg,LEW 86022,Ordinary Chondrites,L3.2-3.5 Chondrite,train
+mac88105xn.jpg,mac88105xn.jpg,MAC 88105,Achondrites,Lunar-Anorth. Breccia,train
+EET87717_1_25refl.JPG,EET87717_1_25refl.JPG,EET 87717,Achondrites,Ureilite (Aug-Bearing),train
+DOM10085c2_20x_rl_2_.jpg,DOM10085c2_20x_rl_2_.jpg,DOM 10085,Carbonaceous Chondrites,CV3 Chondrite (Reduced),train
+LAR12325c2_1pt25x_ppl.jpg,LAR12325c2_1pt25x_ppl.jpg,LAR 12325,Ordinary Chondrites,LL Chondrite (Impt Melt),train
+EET90161ppl.jpg,EET90161ppl.jpg,EET 90161,Ordinary Chondrites,L3.00 Chondrite,train
+LAR12156c2_2.5x_rl.jpg,LAR12156c2_2.5x_rl.jpg,LAR 12156,Enstatite Chondrites,EL3 Chondrite,train
+MAC02837_16_PPL_30X.jpg,MAC02837_16_PPL_30X.jpg,MAC 02837,Enstatite Chondrites,EL3 Chondrite,train
+DOM_18837c2_5x_ppl.jpeg,DOM_18837c2_5x_ppl.jpeg,DOM 18837,Ordinary Chondrites,L3 Chondrite,train
+DOM10283c2_2pt5x_ppl.jpg,DOM10283c2_2pt5x_ppl.jpg,DOM 10283,Ordinary Chondrites,LL5 Chondrite,train
+MIL15362b-5x-xn.jpg,MIL15362b-5x-xn.jpg,MIL 15362,Ordinary Chondrites,H4 Chondrite (Anomalous),train
+EET83248xn.jpg,EET83248xn.jpg,EET 83248,Ordinary Chondrites,H3.5 Chondrite,train
+QUE94627_6_ppl.jpg,QUE94627_6_ppl.jpg,QUE 94627,Carbonaceous Chondrites,CBb Chondrite,train
+LEW88520ppl.jpg,LEW88520ppl.jpg,LEW 88520,Ordinary Chondrites,L3.2 Chondrite,train
+EET96238_2_5xn.JPG,EET96238_2_5xn.JPG,EET 96238,Carbonaceous Chondrites,CH3 Chondrite,train
+DOM10344c2_1pt25x_xpl.jpg,DOM10344c2_1pt25x_xpl.jpg,DOM 10344,Ordinary Chondrites,LL3.4 Chondrite,train
+RBT04228xpl.JPG,RBT04228xpl.JPG,RBT 04228,Achondrites,Acapulcoite,train
+TYR05181refl2.jpg,TYR05181refl2.jpg,TYR 05181,Irons,Iron-IIE,train
+DOM10085c2_2pt5x_ppl.jpg,DOM10085c2_2pt5x_ppl.jpg,DOM 10085,Carbonaceous Chondrites,CV3 Chondrite (Reduced),train
+EET90909ppl.jpg,EET90909ppl.jpg,EET 90909,Ordinary Chondrites,L3.00 Chondrite,train
+LAR12060c2_2pt5x_rl.jpg,LAR12060c2_2pt5x_rl.jpg,LAR 12060,Achondrites,Eucrite,train
+MIL15043c2_2pt5x_rl.jpg,MIL15043c2_2pt5x_rl.jpg,MIL 15043,Ordinary Chondrites,H5 Chondrite (Anomalous),train
+mil11178c2_2pt5x_xpl.jpg,mil11178c2_2pt5x_xpl.jpg,MIL 11178,Carbonaceous Chondrites,CO3.15 Chondrite,train
+ALHA77216xn.jpg,ALHA77216xn.jpg,ALH 77216,Ordinary Chondrites,L3.7-3.9 Chondrite,train
+TIL82408ppl.jpg,TIL82408ppl.jpg,TIL 82408,Ordinary Chondrites,LL3.1-3.5 Chondrite,train
+MIL090648c2_1pt25x_ppl.jpg,MIL090648c2_1pt25x_ppl.jpg,MIL 090648,Ordinary Chondrites,H Chondrite (Impact Melt),train
+DOM14429_2.5_xn2.jpg,DOM14429_2.5_xn2.jpg,DOM 14429,Ordinary Chondrites,H3.5 Chondrite,train
+SCO06030Lod_5x_xpl2.jpg,SCO06030Lod_5x_xpl2.jpg,SCO 06030,Achondrites,Lodranite,train
+alh84037ppl.jpg,alh84037ppl.jpg,ALH 84037,Carbonaceous Chondrites,CV 3.5 Chondrite Reduced,train
+LEW86021xn.jpg,LEW86021xn.jpg,LEW 86021,Ordinary Chondrites,L3.5-3.9 Chondrite,train
+MIL090985_2pt5x_xpl.jpg,MIL090985_2pt5x_xpl.jpg,MIL 090985,Carbonaceous Chondrites,CBa Chondrite,train
+MET01195_41_XN_30X.jpg,MET01195_41_XN_30X.jpg,MET 01195,Achondrites,Acapulcoite,train
+GRA12510c2_5x_RL.jpg,GRA12510c2_5x_RL.jpg,GRA 12510,Achondrites,Winonaite,train
+que99387-7-xn.jpg,que99387-7-xn.jpg,QUE 99387,Enstatite Chondrites,Enstatite Meteorite Ungr,train
+LAP02205_PPL.jpg,LAP02205_PPL.jpg,LAP 02205,Achondrites,Lunar-Basalt,train
+LAP10033_1pt25x_rl.jpg,LAP10033_1pt25x_rl.jpg,LAP 10033,Other Chondrites,R6 Chondrite,train
+GRA98050_1_25xn.jpg,GRA98050_1_25xn.jpg,GRA 98050,Ordinary Chondrites,H3.8 Chondrite,train
+MET96503_2_5xn.JPG,MET96503_2_5xn.JPG,MET 96503,Ordinary Chondrites,L3.10 Chondrite,train
+DOM08397_2pt5x_rpl.jpg,DOM08397_2pt5x_rpl.jpg,DOM 08397,Ordinary Chondrites,LL Chondrite (Impt Melt),train
+ALHA81024xn.jpg,ALHA81024xn.jpg,ALH 81024,Ordinary Chondrites,H3.6 Chondrite,train
+MIL11097_2ppl.jpg,MIL11097_2ppl.jpg,MIL 11097,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,train
+DOM10405c2_1pt25x_ppl.jpg,DOM10405c2_1pt25x_ppl.jpg,DOM 10405,Ordinary Chondrites,H5-6 Chondrite,train
+LAR06279_2.5PPL.jpg,LAR06279_2.5PPL.jpg,LAR 06279,Ordinary Chondrites,LL3.8 Chondrite,train
+LEW86207xn.jpg,LEW86207xn.jpg,LEW 86207,Ordinary Chondrites,L3.2 Chondrite,train
+ALH83007xn.jpg,ALH83007xn.jpg,ALH 83007,Ordinary Chondrites,LL3.2/3.5 Chondrite,train
+EET87778ppl.jpg,EET87778ppl.jpg,EET 87778,Ordinary Chondrites,H3.9 Chondrite,train
+MIL090957_1pt25x_rl.jpg,MIL090957_1pt25x_rl.jpg,MIL 090957,Ordinary Chondrites,H6 Chondrite,train
+ALH84001-TS4a.jpg,ALH84001-TS4a.jpg,ALH 84001,Achondrites,SNC Orthopyroxenite,train
+que93544xn.jpg,que93544xn.jpg,QUE 93544,Stony Irons,Pallasite,train
+LAR12325c2_1pt25x_rl.jpg,LAR12325c2_1pt25x_rl.jpg,LAR 12325,Ordinary Chondrites,LL Chondrite (Impt Melt),train
+MIL090300_2pt5x_ppl.jpg,MIL090300_2pt5x_ppl.jpg,MIL 090300,Enstatite Chondrites,EH4 Chondrite,train
+LAP04581refl2.jpg,LAP04581refl2.jpg,LAP 04581,Ordinary Chondrites,LL5 Chondrite,train
+que99122-5-ppl.jpg,que99122-5-ppl.jpg,QUE 99122,Enstatite Chondrites,Enstatite Meteorite Ungr,train
+MIL090323_2pt5x_xpl.jpg,MIL090323_2pt5x_xpl.jpg,MIL 090323,Ordinary Chondrites,H6 Chondrite,train
+EET96135ppl.JPG,EET96135ppl.JPG,EET 96135,Enstatite Chondrites,EH4/5 Chondrite,train
+MIL07001_7_2.5x_xpl.jpg,MIL07001_7_2.5x_xpl.jpg,MIL 07001,Achondrites,Diogenite (Olivine),train
+MIL15467c2_5x_ppl.jpg,MIL15467c2_5x_ppl.jpg,MIL 15467,Ordinary Chondrites,H3.7 Chondrite,train
+PCA91467_refl.jpg,PCA91467_refl.jpg,PCA 91467,Carbonaceous Chondrites,CH Chondrite,train
+RKP92416xn.jpg,RKP92416xn.jpg,RKP 92416,Ordinary Chondrites,LL3.7 Chondrite,train
+LAR12095c2_2pt5x_ppl.jpg,LAR12095c2_2pt5x_ppl.jpg,LAR 12095,Achondrites,Shergottite,train
+EET87521c25xxn2.JPG,EET87521c25xxn2.JPG,EET 87521,Achondrites,Lunar-Basaltic Breccia,train
+LAR12002c2_1pt25x_rl.jpg,LAR12002c2_1pt25x_rl.jpg,LAR 12002,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,train
+MIL11157c2_2pt5x_xpl.jpg,MIL11157c2_2pt5x_xpl.jpg,MIL 11157,Carbonaceous Chondrites,CO3.15 Chondrite,train
+MIL11014c2_1pt25x_rl.jpg,MIL11014c2_1pt25x_rl.jpg,MIL 11014,Enstatite Chondrites,EL5 Chondrite,train
+ALH85155xn.jpg,ALH85155xn.jpg,ALH 85155,Ordinary Chondrites,L3.7 Chondrite,train
+DOM10848c2_2pt5x_xpl.jpg,DOM10848c2_2pt5x_xpl.jpg,DOM 10848,Ordinary Chondrites,H Chondrite (Impact Melt),train
+S83-37971.jpg,S83-37971.jpg,ALH 81005,Achondrites,Lunar-Anorth. Breccia,train
+DOM10132c2_2pt5x_ppl.jpg,DOM10132c2_2pt5x_ppl.jpg,DOM 10132,Ordinary Chondrites,H4 Chondrite,train
+EET16045c3_4x_rl_c.jpg,EET16045c3_4x_rl_c.jpg,EET 16045,Irons,Iron-IIIAB,train
+DOM18678c2_1pt25x_xpl.jpg,DOM18678c2_1pt25x_xpl.jpg,DOM 18678,Achondrites,Lunar-Basaltic Breccia,train
+MIL090648c2_1pt25x_rl.jpg,MIL090648c2_1pt25x_rl.jpg,MIL 090648,Ordinary Chondrites,H Chondrite (Impact Melt),train
+PCA02007_PPL3.jpg,PCA02007_PPL3.jpg,PCA 02007,Achondrites,Lunar-Anorth. Breccia,train
+LAP10106c2_1pt25x_ppl.jpg,LAP10106c2_1pt25x_ppl.jpg,LAP 10106,Ordinary Chondrites,H4 Chondrite,train
+EET90916xn.jpg,EET90916xn.jpg,EET 90916,Ordinary Chondrites,L3.05 Chondrite,train
+PRE95410xn.jpg,PRE95410xn.jpg,PRE 95410,Other Chondrites,R3 Chondrite,train
+EET96015-xpl.jpg,EET96015-xpl.jpg,EET 96015,Ordinary Chondrites,L3.15 Chondrite,train
+MIL090687c2_2pt5x_rl.jpg,MIL090687c2_2pt5x_rl.jpg,MIL 090687,Achondrites,Eucrite,train
+MIL07582ACA_2.5x_ppl.jpg,MIL07582ACA_2.5x_ppl.jpg,MIL 07582,Achondrites,Acapulcoite,train
+QUE93069_40_PPL_30X.jpg,QUE93069_40_PPL_30X.jpg,QUE 93069,Achondrites,Lunar-Anorth. Breccia,train
+DOM10344c2_2pt5x_ppl.jpg,DOM10344c2_2pt5x_ppl.jpg,DOM 10344,Ordinary Chondrites,LL3.4 Chondrite,train
+MIL15014c2_2pt5x_xpl.jpg,MIL15014c2_2pt5x_xpl.jpg,MIL 15014,Ordinary Chondrites,LL Chondrite (Impt Melt),train
+MET00694_refl.jpg,MET00694_refl.jpg,MET 00694,Carbonaceous Chondrites,CO3.6 Chondrite,train
+PCA91328refl.jpg,PCA91328refl.jpg,PCA 91328,Carbonaceous Chondrites,CH Chondrite,train
+DOM14429_2.5_xn.jpg,DOM14429_2.5_xn.jpg,DOM 14429,Ordinary Chondrites,H3.5 Chondrite,train
+MIL07259b_2pt5_ppl.jpg,MIL07259b_2pt5_ppl.jpg,MIL 07259,Achondrites,Acapulcoite/Lodranite,train
+alha77005xn.jpg,alha77005xn.jpg,ALH 77005,Achondrites,Shergottite,train
+MIL090807_1pt25x_rl.jpg,MIL090807_1pt25x_rl.jpg,MIL 090807,Enstatite Chondrites,E Chondrite (Impact Melt),train
+PCA91020_15_PPL_30X.jpg,PCA91020_15_PPL_30X.jpg,PCA 91020,Enstatite Chondrites,EL3 Chondrite,train
+MIL090807_2pt5x_rl.jpg,MIL090807_2pt5x_rl.jpg,MIL 090807,Enstatite Chondrites,E Chondrite (Impact Melt),train
+DOM18545c2_5x_rl.JPG,DOM18545c2_5x_rl.JPG,DOM 18545,Achondrites,Lunar-Basaltic Breccia,train
+EET87717_1_25xn.JPG,EET87717_1_25xn.JPG,EET 87717,Achondrites,Ureilite (Aug-Bearing),train
+LEW93891ppl.jpg,LEW93891ppl.jpg,LEW 93891,Ordinary Chondrites,L3.7 Chondrite,train
+LAR06299_2_5x_ppl.jpg,LAR06299_2_5x_ppl.jpg,LAR 06299,Ordinary Chondrites,LL Chondrite (Impt Melt),train
+DOM10849c2_1pt25x_rl.jpg,DOM10849c2_1pt25x_rl.jpg,DOM 10849,Ordinary Chondrites,H6 Chondrite,train
+LAR12180c2_2pt5x_RL.jpg,LAR12180c2_2pt5x_RL.jpg,LAR 12180,Ordinary Chondrites,LL3.8 Chondrite,train
+LAR06876refl2.jpg,LAR06876refl2.jpg,LAR 06876,Irons,Iron-IAB,train
+lew88774xn.jpg,lew88774xn.jpg,LEW 88774,Achondrites,Ureilite (Anomalous),train
+LEW86549ppl.jpg,LEW86549ppl.jpg,LEW 86549,Ordinary Chondrites,L3.0-3.7 Chondrite,train
+PAT91546xn.jpg,PAT91546xn.jpg,PAT 91546,Carbonaceous Chondrites,CH Chondrite,train
+pca91005xn.jpg,pca91005xn.jpg,PCA 91005,Stony Irons,Pallasite,train
+MET01195_41_REF_30X.jpg,MET01195_41_REF_30X.jpg,MET 01195,Achondrites,Acapulcoite,train
+MIL090103_2_1.25x_ppl.jpg,MIL090103_2_1.25x_ppl.jpg,MIL 090103,Carbonaceous Chondrites,CK5-6 Chondrite,train
+mil11188c2_1pt25x_xpl.jpg,mil11188c2_1pt25x_xpl.jpg,MIL 11188,Ordinary Chondrites,H4 Chondrite,train
+MIL090687c2_2pt5x_xpl.jpg,MIL090687c2_2pt5x_xpl.jpg,MIL 090687,Achondrites,Eucrite,train
+GRO95545xn.jpg,GRO95545xn.jpg,GRO 95545,Ordinary Chondrites,L3.2 Chondrite,train
+LEW87285_2_PPL_30X.jpg,LEW87285_2_PPL_30X.jpg,LEW 87285,Enstatite Chondrites,E3 Chondrite (Anomalous),train
+QUE94204ppl.JPG,QUE94204ppl.JPG,QUE 94204,Enstatite Chondrites,Enstatite Meteorite Ungr,train
+EET96008_2_5xn.JPG,EET96008_2_5xn.JPG,EET 96008,Achondrites,Lunar-Basaltic Breccia,train
+LAR12180c2_2pt5x_XPL.jpg,LAR12180c2_2pt5x_XPL.jpg,LAR 12180,Ordinary Chondrites,LL3.8 Chondrite,train
+EET83260ppl.jpg,EET83260ppl.jpg,EET 83260,Ordinary Chondrites,L3.3-3.7 Chondrite,train
+MIL15046-2.5x-xn.jpg,MIL15046-2.5x-xn.jpg,MIL 15046,Ordinary Chondrites,LL5 Chondrite,train
+que94204-10-xn.jpg,que94204-10-xn.jpg,QUE 94204,Enstatite Chondrites,Enstatite Meteorite Ungr,train
+GRO95658_2_5xn.JPG,GRO95658_2_5xn.JPG,GRO 95658,Ordinary Chondrites,LL3.3 Chondrite,train
+PCA91452_ppl.jpg,PCA91452_ppl.jpg,PCA 91452,Carbonaceous Chondrites,CH Chondrite,train
+DOM10849c2_2pt5x_ppl.jpg,DOM10849c2_2pt5x_ppl.jpg,DOM 10849,Ordinary Chondrites,H6 Chondrite,train
+EET92100xn.jpg,EET92100xn.jpg,EET 92100,Ordinary Chondrites,L3.00 Chondrite,train
+MIL11033c2_2pt5x_xpl.jpg,MIL11033c2_2pt5x_xpl.jpg,MIL 11033,Ordinary Chondrites,LL3.2 Chondrite,train
+MET01017_35_PPL_30X.jpg,MET01017_35_PPL_30X.jpg,MET 01017,Carbonaceous Chondrites,CV 3.7 Chondrite Reduced,train
+TIL91714ppl.JPG,TIL91714ppl.JPG,TIL 91714,Enstatite Chondrites,EL5 Chondrite,train
+mac88177ppl.jpg,mac88177ppl.jpg,MAC 88177,Achondrites,Lodranite,train
+LAR06605ACALOD_2.5x_xpl.jpg,LAR06605ACALOD_2.5x_xpl.jpg,LAR 06605,Achondrites,Lodranite,train
+LAR12011c2_1pt25x_ppl.jpg,LAR12011c2_1pt25x_ppl.jpg,LAR 12011,Achondrites,Shergottite,train
+MIL090335_1pt25x_rl.jpg,MIL090335_1pt25x_rl.jpg,MIL 090335,Ordinary Chondrites,LL5 Chondrite,train
+PRE95411-ppl.jpg,PRE95411-ppl.jpg,PRE 95411,Other Chondrites,R3 Chondrite,train
+LAP_031323_4_XN_30X.jpg,LAP_031323_4_XN_30X.jpg,LAP 031323,Achondrites,Acapulcoite,train
+LEW_87_234_12_XN_30X.jpg,LEW_87_234_12_XN_30X.jpg,LEW 87234,Enstatite Chondrites,E3 Chondrite (Anomalous),train
+MIL090978_2pt5x_ppl.jpg,MIL090978_2pt5x_ppl.jpg,MIL 090978,Enstatite Chondrites,E Chondrite (Impact Melt),train
+MIL15274-5x-ppl.jpg,MIL15274-5x-ppl.jpg,MIL 15274,Ordinary Chondrites,H Chondrite (Impact Melt),train
+PCA91328_ppl.jpg,PCA91328_ppl.jpg,PCA 91328,Carbonaceous Chondrites,CH Chondrite,train
+GRO95566ppl.JPG,GRO95566ppl.JPG,GRO 95566,Carbonaceous Chondrites,CM Chondrite (Anomalous),train
+MIL13136_5x_xpl.jpg,MIL13136_5x_xpl.jpg,MIL 13136,Carbonaceous Chondrites,CK3-6 Chondrite,train
+pca91467ppl.jpg,pca91467ppl.jpg,PCA 91467,Carbonaceous Chondrites,CH Chondrite,train
+LAP02436_XN.jpg,LAP02436_XN.jpg,LAP 02436,Achondrites,Lunar-Basalt,train
+MIL11261c2_1pt25x_rl.jpg,MIL11261c2_1pt25x_rl.jpg,MIL 11261,Carbonaceous Chondrites,CO3.15 Chondrite,train
+RKP92435_xn.jpg,RKP92435_xn.jpg,RKP 92435,Carbonaceous Chondrites,CH Chondrite,train
+mil11285c2_1pt25x_rl.jpg,mil11285c2_1pt25x_rl.jpg,MIL 11285,Carbonaceous Chondrites,CH3 Chondrite,train
+LAR12325c2_1pt25x_xpl.jpg,LAR12325c2_1pt25x_xpl.jpg,LAR 12325,Ordinary Chondrites,LL Chondrite (Impt Melt),train
+EET96026_2_5xn.JPG,EET96026_2_5xn.JPG,EET 96026,Carbonaceous Chondrites,CV 3.5 Chondrite Oxidized A,train
+DOM19301_5_0x_ppl.jpg,DOM19301_5_0x_ppl.jpg,DOM 19301,Achondrites,Acapulcoite,train
+GRO95545ppl.jpg,GRO95545ppl.jpg,GRO 95545,Ordinary Chondrites,L3.2 Chondrite,train
+MIL15014c2_5x_ppl.jpg,MIL15014c2_5x_ppl.jpg,MIL 15014,Ordinary Chondrites,LL Chondrite (Impt Melt),train
+QUE94281refl.jpg,QUE94281refl.jpg,QUE 94281,Achondrites,Lunar-Basaltic Breccia,train
+LAR06674L3.8_2.5x_ppl.jpg,LAR06674L3.8_2.5x_ppl.jpg,LAR 06674,Ordinary Chondrites,LL3.8 Chondrite,train
+LAP10038c2_2pt5x_xpl.jpg,LAP10038c2_2pt5x_xpl.jpg,LAP 10038,Ordinary Chondrites,H6 Chondrite,train
+GRA06179LL4_2.5x_xpl.jpg,GRA06179LL4_2.5x_xpl.jpg,GRA 06179,Ordinary Chondrites,LL4 Chondrite,train
+RKPA80256ppl.jpg,RKPA80256ppl.jpg,RKP 80256,Ordinary Chondrites,L3.6-4 Chondrite,train
+MIL11207c2_1pt25x_ppl.jpg,MIL11207c2_1pt25x_ppl.jpg,MIL 11207,Other Chondrites,R6 Chondrite,train
+LAR12180c2_5x_PPL.jpg,LAR12180c2_5x_PPL.jpg,LAR 12180,Ordinary Chondrites,LL3.8 Chondrite,train
+MIL15043c2_5x_ppl.jpg,MIL15043c2_5x_ppl.jpg,MIL 15043,Ordinary Chondrites,H5 Chondrite (Anomalous),train
+PCA91452xn.jpg,PCA91452xn.jpg,PCA 91452,Carbonaceous Chondrites,CH Chondrite,train
+MIL07525_1pt25_ppl.jpg,MIL07525_1pt25_ppl.jpg,MIL 07525,Carbonaceous Chondrites,CR3 Chondrite,train
+que99157-4-ppl.jpg,que99157-4-ppl.jpg,QUE 99157,Enstatite Chondrites,Enstatite Meteorite Ungr,train
+DOM10848c2_1pt25x_rl.jpg,DOM10848c2_1pt25x_rl.jpg,DOM 10848,Ordinary Chondrites,H Chondrite (Impact Melt),train
+pca91005refl.jpg,pca91005refl.jpg,PCA 91005,Stony Irons,Pallasite,train
+DOM10490c2_2pt5x_ppl.jpg,DOM10490c2_2pt5x_ppl.jpg,DOM 10490,Ordinary Chondrites,LL3.2 Chondrite,train
+LAR12034c2_2pt5x_RL.jpg,LAR12034c2_2pt5x_RL.jpg,LAR 12034,Ordinary Chondrites,LL3.8 Chondrite,train
+LAP04773_ppl.jpg,LAP04773_ppl.jpg,LAP 04773,Ordinary Chondrites,H4 Chondrite (Anomalous),train
+MIL11157c2_1pt25x_rl.jpg,MIL11157c2_1pt25x_rl.jpg,MIL 11157,Carbonaceous Chondrites,CO3.15 Chondrite,train
+TIL91725_1_25refl.JPG,TIL91725_1_25refl.JPG,TIL 91725,Irons,Iron-IAB,train
+GRA98087_1_25xn.jpg,GRA98087_1_25xn.jpg,GRA 98087,Ordinary Chondrites,H3.8 Chondrite,train
+LAR12075c2_5x_XPL.jpg,LAR12075c2_5x_XPL.jpg,LAR 12075,Ordinary Chondrites,LL3.8 Chondrite,train
+EET96341_2_5xn.JPG,EET96341_2_5xn.JPG,EET 96341,Enstatite Chondrites,EH4/5 Chondrite,train
+LEW_87_223_43_XN_30X.jpg,LEW_87_223_43_XN_30X.jpg,LEW 87223,Enstatite Chondrites,E3 Chondrite (Anomalous),train
+GRA95209c25xxn.JPG,GRA95209c25xxn.JPG,GRA 95209,Achondrites,Lodranite,train
+MIL05082_ppl.jpg,MIL05082_ppl.jpg,MIL 05082,Carbonaceous Chondrites,CBa Chondrite,train
+MIL090985_1pt25x_xpl.jpg,MIL090985_1pt25x_xpl.jpg,MIL 090985,Carbonaceous Chondrites,CBa Chondrite,train
+LAR06638xn.jpg,LAR06638xn.jpg,LAR 06638,Achondrites,Lunar-Anorth. Breccia,train
+DOM_18837c2_5x_xpl.jpeg,DOM_18837c2_5x_xpl.jpeg,DOM 18837,Ordinary Chondrites,L3 Chondrite,train
+LAR12034c2_5x_PPL.jpg,LAR12034c2_5x_PPL.jpg,LAR 12034,Ordinary Chondrites,LL3.8 Chondrite,train
+QUE97289_2_5xn.JPG,QUE97289_2_5xn.JPG,QUE 97289,Enstatite Chondrites,Enstatite Meteorite Ungr,train
+mil11285c2_2pt5x_ppl.jpg,mil11285c2_2pt5x_ppl.jpg,MIL 11285,Carbonaceous Chondrites,CH3 Chondrite,train
+LEW88503xn.jpg,LEW88503xn.jpg,LEW 88503,Ordinary Chondrites,H3.8 Chondrite,train
+EET96109_2_5xn.JPG,EET96109_2_5xn.JPG,EET 96109,Ordinary Chondrites,LL3.4 Chondrite,train
+LAR06628_3_2.5x_xpl.jpg,LAR06628_3_2.5x_xpl.jpg,LAR 06628,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,train
+GRA06157xn.jpg,GRA06157xn.jpg,GRA 06157,Achondrites,Lunar-Anorth. Breccia,train
+LEW86307ppl.jpg,LEW86307ppl.jpg,LEW 86307,Ordinary Chondrites,L3.3-3.5 Chondrite,train
+MET00711_ppl.jpg,MET00711_ppl.jpg,MET 00711,Carbonaceous Chondrites,CO3.6 Chondrite,train
+DOM18509c2_1pt25x_xpl.jpg,DOM18509c2_1pt25x_xpl.jpg,DOM 18509,Achondrites,Lunar-Basaltic Breccia,train
+MIL090032_4_1.25x_xpl.jpg,MIL090032_4_1.25x_xpl.jpg,MIL 090032,Achondrites,Nakhlite,train
+MIL07273_2.5XN.jpg,MIL07273_2.5XN.jpg,MIL 07273,Ordinary Chondrites,H5 Chondrite (Anomalous),train
+que97289-6-refl.jpg,que97289-6-refl.jpg,QUE 97289,Enstatite Chondrites,Enstatite Meteorite Ungr,train
+MIL15362a-2.5x-xn.jpg,MIL15362a-2.5x-xn.jpg,MIL 15362,Ordinary Chondrites,H4 Chondrite (Anomalous),train
+EET87521c25xppl.JPG,EET87521c25xppl.JPG,EET 87521,Achondrites,Lunar-Basaltic Breccia,train
+MIL090335_2pt5x_ppl.jpg,MIL090335_2pt5x_ppl.jpg,MIL 090335,Ordinary Chondrites,LL5 Chondrite,train
+ALH77029_8_ppl.jpg,ALH77029_8_ppl.jpg,ALH 77029,Carbonaceous Chondrites,CO3.4 Chondrite,train
+LAR06295_2.5XN.jpg,LAR06295_2.5XN.jpg,LAR 06295,Ordinary Chondrites,H5-6 Chondrite,train
+MIL11207c2_1pt25x_rl.jpg,MIL11207c2_1pt25x_rl.jpg,MIL 11207,Other Chondrites,R6 Chondrite,train
+DOM10849c2_1pt25x_ppl.jpg,DOM10849c2_1pt25x_ppl.jpg,DOM 10849,Ordinary Chondrites,H6 Chondrite,train
+mil11242c2_1pt25x_xpl.jpg,mil11242c2_1pt25x_xpl.jpg,MIL 11242,Ordinary Chondrites,H4 Chondrite,train
+MIL090978_1pt25x_xpl.jpg,MIL090978_1pt25x_xpl.jpg,MIL 090978,Enstatite Chondrites,E Chondrite (Impact Melt),train
+EET84300_1_25refl.JPG,EET84300_1_25refl.JPG,EET 84300,Irons,Iron-IAB,train
+ALHA76004xn.jpg,ALHA76004xn.jpg,ALH 76004,Ordinary Chondrites,LL3.2/3.4 Chondrite,train
+MIL07411_1_2.5x_ppl.jpg,MIL07411_1_2.5x_ppl.jpg,MIL 07411,Carbonaceous Chondrites,CBa Chondrite,train
+LAR12078c2_5x_XPL.jpg,LAR12078c2_5x_XPL.jpg,LAR 12078,Ordinary Chondrites,LL3.8 Chondrite,train
+EET90519xn.jpg,EET90519xn.jpg,EET 90519,Ordinary Chondrites,L3.05 Chondrite,train
+MET00711_refl.jpg,MET00711_refl.jpg,MET 00711,Carbonaceous Chondrites,CO3.6 Chondrite,train
+RKPA80205ppl.jpg,RKPA80205ppl.jpg,RKP 80205,Ordinary Chondrites,H3.8 Chondrite,train
+MET_01_085_10_PPL_30X.jpg,MET_01_085_10_PPL_30X.jpg,MET 01085,Achondrites,Ureilite (Anomalous),train
+LEW88634xn.jpg,LEW88634xn.jpg,LEW 88634,Ordinary Chondrites,L3.2 Chondrite,train
+MIL11154c2_1pt25x_rl.jpg,MIL11154c2_1pt25x_rl.jpg,MIL 11154,Carbonaceous Chondrites,CO3.15 Chondrite,train
+MIL11237c2_2pt5x_ppl2.jpg,MIL11237c2_2pt5x_ppl2.jpg,MIL 11237,Carbonaceous Chondrites,CO3.15 Chondrite,train
+PCA02007_XN3.jpg,PCA02007_XN3.jpg,PCA 02007,Achondrites,Lunar-Anorth. Breccia,train
+LEW88634ppl.jpg,LEW88634ppl.jpg,LEW 88634,Ordinary Chondrites,L3.2 Chondrite,train
+MIL11097c2_2pt5x_ppl.jpg,MIL11097c2_2pt5x_ppl.jpg,MIL 11097,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,train
+DOM18764c2_5x_rl.JPG,DOM18764c2_5x_rl.JPG,DOM 18764,Ordinary Chondrites,H4 Chondrite,train
+que99157-4-refl.jpg,que99157-4-refl.jpg,QUE 99157,Enstatite Chondrites,Enstatite Meteorite Ungr,train
+DOM14429_2.5_ppl2.jpg,DOM14429_2.5_ppl2.jpg,DOM 14429,Ordinary Chondrites,H3.5 Chondrite,train
+LEW86549xn.jpg,LEW86549xn.jpg,LEW 86549,Ordinary Chondrites,L3.0-3.7 Chondrite,train
+EET87735ppl.jpg,EET87735ppl.jpg,EET 87735,Ordinary Chondrites,L3.05 Chondrite,train
+GRO95555refl.jpg,GRO95555refl.jpg,GRO 95555,Achondrites,Diogenite (Unique),train
+MET01212_13_PPL_30X.jpg,MET01212_13_PPL_30X.jpg,MET 01212,Achondrites,Acapulcoite,train
+EET16046c1_2pt5x_rl.jpg,EET16046c1_2pt5x_rl.jpg,EET 16046,Irons,Iron-IAB,train
+LAR12078c2_2pt5x_PPL.jpg,LAR12078c2_2pt5x_PPL.jpg,LAR 12078,Ordinary Chondrites,LL3.8 Chondrite,train
+que97348-5-ppl.jpg,que97348-5-ppl.jpg,QUE 97348,Enstatite Chondrites,Enstatite Meteorite Ungr,train
+LAP04757_refl.jpg,LAP04757_refl.jpg,LAP 04757,Ordinary Chondrites,H4 Chondrite (Anomalous),train
+LEW88520xn.jpg,LEW88520xn.jpg,LEW 88520,Ordinary Chondrites,L3.2 Chondrite,train
+LAR04315_19_PPL_30X.jpg,LAR04315_19_PPL_30X.jpg,LAR 04315,Achondrites,Ureilite (Anomalous),train
+QUE94627_5refl2.jpg,QUE94627_5refl2.jpg,QUE 94627,Carbonaceous Chondrites,CBb Chondrite,train
+LAP031275_15_XN_30X.jpg,LAP031275_15_XN_30X.jpg,LAP 031275,Other Chondrites,R5 Chondrite,train
+rbt04262xpl.jpg,rbt04262xpl.jpg,RBT 04262,Achondrites,Shergottite,train
+DOM08006CO3_2.5x_xpl.jpg,DOM08006CO3_2.5x_xpl.jpg,DOM 08006,Carbonaceous Chondrites,CO3.00 Chondrite,train
+Thin_Section_DOM_23_137_5_XN_30X_medium_resolution.jpg,Thin_Section_DOM_23_137_5_XN_30X_medium_resolution.jpg,DOM 23137,Carbonaceous Chondrites,CV3 Chondrite,train
+GRA95209c25xrefl.JPG,GRA95209c25xrefl.JPG,GRA 95209,Achondrites,Lodranite,train
+DOM18244-5X-ppl.jpg,DOM18244-5X-ppl.jpg,DOM 18244,Achondrites,Lunar-Basaltic Breccia,train
+S83-26678.jpg,S83-26678.jpg,ALH 81005,Achondrites,Lunar-Anorth. Breccia,train
+ALHA77278xn.jpg,ALHA77278xn.jpg,ALH 77278,Ordinary Chondrites,LL3.7 Chondrite,train
+S83-26751.jpg,S83-26751.jpg,ALH 81005,Achondrites,Lunar-Anorth. Breccia,train
+LAP10033_5_PPL_30X.jpg,LAP10033_5_PPL_30X.jpg,LAP 10033,Other Chondrites,R6 Chondrite,train
+DOM10848c2_1pt25x_xpl.jpg,DOM10848c2_1pt25x_xpl.jpg,DOM 10848,Ordinary Chondrites,H Chondrite (Impact Melt),train
+PRE17271c2_5x_ppl.JPG,PRE17271c2_5x_ppl.JPG,PRE 17271,Other Chondrites,R3 Chondrite,train
+MET01210_PPL2.jpg,MET01210_PPL2.jpg,MET 01210,Achondrites,Lunar-Basaltic Breccia,train
+DOM18573c2_5x_xpl_Medium_Resolution.JPG,DOM18573c2_5x_xpl_Medium_Resolution.JPG,DOM 18573,Ordinary Chondrites,H6 Chondrite,train
+DOM14429_5x_refl.jpg,DOM14429_5x_refl.jpg,DOM 14429,Ordinary Chondrites,H3.5 Chondrite,train
+QUE94627_5ppl.jpg,QUE94627_5ppl.jpg,QUE 94627,Carbonaceous Chondrites,CBb Chondrite,train
+LAP10031_4_PPL_30X.jpg,LAP10031_4_PPL_30X.jpg,LAP 10031,Other Chondrites,R6 Chondrite,train
+MIL07259_1pt25_ppl.jpg,MIL07259_1pt25_ppl.jpg,MIL 07259,Achondrites,Acapulcoite/Lodranite,train
+lew88280xn.jpg,lew88280xn.jpg,LEW 88280,Achondrites,Lodranite,train
+LAR06298_5_5x_xpl.jpg,LAR06298_5_5x_xpl.jpg,LAR 06298,Ordinary Chondrites,LL Chondrite (Impt Melt),train
+DOM14429_2.5_ppl.jpg,DOM14429_2.5_ppl.jpg,DOM 14429,Ordinary Chondrites,H3.5 Chondrite,train
+que99059-6-ppl.jpg,que99059-6-ppl.jpg,QUE 99059,Enstatite Chondrites,Enstatite Meteorite Ungr,train
+alh85006ppl.jpg,alh85006ppl.jpg,ALH 85006,Carbonaceous Chondrites,CV 3.5 Chondrite Oxidized B,train
+LAP03731_4_XN_30X.jpg,LAP03731_4_XN_30X.jpg,LAP 03731,Other Chondrites,R4 Chondrite,train
+BUC10933c2_2pt5x_rl.jpg,BUC10933c2_2pt5x_rl.jpg,BUC 10933,Carbonaceous Chondrites,CV3 Chondrite (Reduced),train
+LEW85437ppl.jpg,LEW85437ppl.jpg,LEW 85437,Ordinary Chondrites,L3.15 Chondrite,train
+DOM_23136c2_5x_ppl.jpeg,DOM_23136c2_5x_ppl.jpeg,DOM 23136,Carbonaceous Chondrites,CV3 Chondrite,train
+MIL090807_2pt5x_xpl.jpg,MIL090807_2pt5x_xpl.jpg,MIL 090807,Enstatite Chondrites,E Chondrite (Impact Melt),train
+GRO95577refl.JPG,GRO95577refl.JPG,GRO 95577,Carbonaceous Chondrites,CR1 Chondrite,train
+LEW88176xn.jpg,LEW88176xn.jpg,LEW 88176,Ordinary Chondrites,LL3.6 Chondrite,train
+QUE93030xn.jpg,QUE93030xn.jpg,QUE 93030,Ordinary Chondrites,H3.6 Chondrite,train
+ALHA81261xn.jpg,ALHA81261xn.jpg,ALH 81261,Achondrites,Acapulcoite,train
+MIL11278c2_2pt5x_xpl.jpg,MIL11278c2_2pt5x_xpl.jpg,MIL 11278,Ordinary Chondrites,LL5 Chondrite,train
+LAP10033_2pt5x_ppl.jpg,LAP10033_2pt5x_ppl.jpg,LAP 10033,Other Chondrites,R6 Chondrite,train
+MET_01_085_10_REF_30X.jpg,MET_01_085_10_REF_30X.jpg,MET 01085,Achondrites,Ureilite (Anomalous),train
+LAP10031_4_REF_30X.jpg,LAP10031_4_REF_30X.jpg,LAP 10031,Other Chondrites,R6 Chondrite,train
+mil11187c2_1pt25x_rl.jpg,mil11187c2_1pt25x_rl.jpg,MIL 11187,Carbonaceous Chondrites,CO3.15 Chondrite,train
+DOM10283c2_2pt5x_xpl.jpg,DOM10283c2_2pt5x_xpl.jpg,DOM 10283,Ordinary Chondrites,LL5 Chondrite,train
+lar06867ppl.JPG,lar06867ppl.JPG,LAR 06867,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,train
+ALHA77299xn.jpg,ALHA77299xn.jpg,ALH 77299,Ordinary Chondrites,H3.7 Chondrite,train
+DOM19034_2_5x_xpl.JPG,DOM19034_2_5x_xpl.JPG,DOM 19034,Carbonaceous Chondrites,CO3.2 Chondrite,train
+DOM10085c2_20x_rl_7_.jpg,DOM10085c2_20x_rl_7_.jpg,DOM 10085,Carbonaceous Chondrites,CV3 Chondrite (Reduced),train
+ALH83007ppl.jpg,ALH83007ppl.jpg,ALH 83007,Ordinary Chondrites,LL3.2/3.5 Chondrite,train
+MIL090981_1pt25x_rl.jpg,MIL090981_1pt25x_rl.jpg,MIL 090981,Carbonaceous Chondrites,CV 3.1-3.6 Chondrite Reduced,train
+LAP02226_XN.jpg,LAP02226_XN.jpg,LAP 02226,Achondrites,Lunar-Basalt,train
+DOM18573c2_5x_ppl_Medium_Resolution.JPG,DOM18573c2_5x_ppl_Medium_Resolution.JPG,DOM 18573,Ordinary Chondrites,H6 Chondrite,train
+MIL090687c2_1pt25x_ppl.jpg,MIL090687c2_1pt25x_ppl.jpg,MIL 090687,Achondrites,Eucrite,train
+MIL15552c2_2pt5x_xpl.jpg,MIL15552c2_2pt5x_xpl.jpg,MIL 15552,Other Chondrites,R4 Chondrite,train
+GRO17142c2_5x_xn.JPG,GRO17142c2_5x_xn.JPG,GRO 17142,Ordinary Chondrites,LL3.6 Chondrite,train
+MIL090957_2pt5x_ppl.jpg,MIL090957_2pt5x_ppl.jpg,MIL 090957,Ordinary Chondrites,H6 Chondrite,train
+GRA12510c2_2pt5x_XPL.jpg,GRA12510c2_2pt5x_XPL.jpg,GRA 12510,Achondrites,Winonaite,train
+MIL090075_2_1.25x_ppl.jpg,MIL090075_2_1.25x_ppl.jpg,MIL 090075,Achondrites,Lunar Anorthositic Regolith Breccia,train
+gro06068ppl.JPG,gro06068ppl.JPG,GRO 06068,Ordinary Chondrites,H3.6 Chondrite,train
+EET87746ppl.JPG,EET87746ppl.JPG,EET 87746,Enstatite Chondrites,EH4 Chondrite,train
+EET90519ppl.jpg,EET90519ppl.jpg,EET 90519,Ordinary Chondrites,L3.05 Chondrite,train
+pre95410ppl.jpg,pre95410ppl.jpg,PRE 95410,Other Chondrites,R3 Chondrite,train
+MAC88174xn.jpg,MAC88174xn.jpg,MAC 88174,Ordinary Chondrites,H3.5 Chondrite,train
+DOM08002_2_5XNLIM.jpg,DOM08002_2_5XNLIM.jpg,DOM 08002,Ordinary Chondrites,LL Chondrite (Impt Melt),train
+LAP02226_PPL2.jpg,LAP02226_PPL2.jpg,LAP 02226,Achondrites,Lunar-Basalt,train
+MAC02839_5_REF_30X.jpg,MAC02839_5_REF_30X.jpg,MAC 02839,Enstatite Chondrites,EL3 Chondrite,train
+MET01212_13_XN_30X.jpg,MET01212_13_XN_30X.jpg,MET 01212,Achondrites,Acapulcoite,train
+MET00634_ppl.jpg,MET00634_ppl.jpg,MET 00634,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,train
+mil11285c2_2pt5x_rl.jpg,mil11285c2_2pt5x_rl.jpg,MIL 11285,Carbonaceous Chondrites,CH3 Chondrite,train
+DOM08002_2_5pplLIM.jpg,DOM08002_2_5pplLIM.jpg,DOM 08002,Ordinary Chondrites,LL Chondrite (Impt Melt),train
+LAP03719_1_25ppl.JPG,LAP03719_1_25ppl.JPG,LAP 03719,Achondrites,Aubrite (Anomalous),train
+BUC10953c2_2pt5x_xpl.jpg,BUC10953c2_2pt5x_xpl.jpg,BUC 10953,Ordinary Chondrites,H4 Chondrite,train
+ALHA76004ppl.jpg,ALHA76004ppl.jpg,ALH 76004,Ordinary Chondrites,LL3.2/3.4 Chondrite,train
+GRO95551_2_5ppl.JPG,GRO95551_2_5ppl.JPG,GRO 95551,Other Chondrites,Chondrite Ungrouped,train
+MIL090002_1pt25x_rl.jpg,MIL090002_1pt25x_rl.jpg,MIL 090002,Stony Irons,Pallasite,train
+LAR12040c2_2pt5x_PPL.jpg,LAR12040c2_2pt5x_PPL.jpg,LAR 12040,Ordinary Chondrites,H6 Chondrite,train
+LEW86022ppl.jpg,LEW86022ppl.jpg,LEW 86022,Ordinary Chondrites,L3.2-3.5 Chondrite,train
+LAR12002c2_2pt5x_rl.jpg,LAR12002c2_2pt5x_rl.jpg,LAR 12002,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,train
+MIL15014c2_2pt5x_ppl.jpg,MIL15014c2_2pt5x_ppl.jpg,MIL 15014,Ordinary Chondrites,LL Chondrite (Impt Melt),train
+lew85440xn.jpg,lew85440xn.jpg,LEW 85440,Achondrites,Ureilite (Aug-Bearing),train
+MIL15043c2_2pt5x_xpl.jpg,MIL15043c2_2pt5x_xpl.jpg,MIL 15043,Ordinary Chondrites,H5 Chondrite (Anomalous),train
+MIL090335_1pt25x_xpl.jpg,MIL090335_1pt25x_xpl.jpg,MIL 090335,Ordinary Chondrites,LL5 Chondrite,train
+RKPA80207xn.jpg,RKPA80207xn.jpg,RKP 80207,Ordinary Chondrites,H3.2-3.7 Chondrite,train
+ALH82130ppl.jpg,ALH82130ppl.jpg,ALH 82130,Achondrites,Ureilite (Aug-Bearing),train
+EET90080xn.jpg,EET90080xn.jpg,EET 90080,Ordinary Chondrites,L3.05 Chondrite,train
+que99387-7-refl.jpg,que99387-7-refl.jpg,QUE 99387,Enstatite Chondrites,Enstatite Meteorite Ungr,train
+MIL13317c2_2pt5x_PPL.jpg,MIL13317c2_2pt5x_PPL.jpg,MIL 13317,Achondrites,Lunar Polymict Regolith Breccia,train
+LAP04773_refl.jpg,LAP04773_refl.jpg,LAP 04773,Ordinary Chondrites,H4 Chondrite (Anomalous),train
+EET16212c2_5x_rl.jpg,EET16212c2_5x_rl.jpg,EET 16212,Achondrites,Acapulcoite,train
+EET16199c2_2pt5x_ppl.jpg,EET16199c2_2pt5x_ppl.jpg,EET 16199,Achondrites,Winonaite,train
+LAR06279_2.5XN.jpg,LAR06279_2.5XN.jpg,LAR 06279,Ordinary Chondrites,LL3.8 Chondrite,train
+LEW88621ppl.jpg,LEW88621ppl.jpg,LEW 88621,Ordinary Chondrites,L3.7 Chondrite,train
+wis91608ppl.jpg,wis91608ppl.jpg,WIS 91608,Carbonaceous Chondrites,CM Chondrite (Anomalous),train
+EET87717_1_25ppl.JPG,EET87717_1_25ppl.JPG,EET 87717,Achondrites,Ureilite (Aug-Bearing),train
+lew88201xn.jpg,lew88201xn.jpg,LEW 88201,Achondrites,Ureilite (Aug-Bearing),train
+MIL090648c2_2pt5x_xpl.jpg,MIL090648c2_2pt5x_xpl.jpg,MIL 090648,Ordinary Chondrites,H Chondrite (Impact Melt),train
+LEW87208ppl.jpg,LEW87208ppl.jpg,LEW 87208,Ordinary Chondrites,L3.00 Chondrite,train
+MIL11237c2_1pt25x_ppl.jpg,MIL11237c2_1pt25x_ppl.jpg,MIL 11237,Carbonaceous Chondrites,CO3.15 Chondrite,train
+MAC02635_6_REF_30X.jpg,MAC02635_6_REF_30X.jpg,MAC 02635,Enstatite Chondrites,EL3 Chondrite,train
+LAP03639_21_PPL_30X.jpg,LAP03639_21_PPL_30X.jpg,LAP 03639,Other Chondrites,R4 Chondrite,train
+MIL07440_2pt5_rl.jpg,MIL07440_2pt5_rl.jpg,MIL 07440,Other Chondrites,R4 Chondrite,train
+MAC88180_4_REF_30X.jpg,MAC88180_4_REF_30X.jpg,MAC 88180,Enstatite Chondrites,EL3 Chondrite,train
+MIL15043c2_5x_xpl.jpg,MIL15043c2_5x_xpl.jpg,MIL 15043,Ordinary Chondrites,H5 Chondrite (Anomalous),train
+QUE94368ppl.JPG,QUE94368ppl.JPG,QUE 94368,Enstatite Chondrites,EL4 Chondrite,train
+EET96216_2_5xn.JPG,EET96216_2_5xn.JPG,EET 96216,Ordinary Chondrites,L3.15 Chondrite,train
+EET87521c25xxn.JPG,EET87521c25xxn.JPG,EET 87521,Achondrites,Lunar-Basaltic Breccia,train
+GRO95596_2_5xn.JPG,GRO95596_2_5xn.JPG,GRO 95596,Ordinary Chondrites,LL3.8 Chondrite,train
+MAC02839_5_PPL_30X.jpg,MAC02839_5_PPL_30X.jpg,MAC 02839,Enstatite Chondrites,EL3 Chondrite,train
+PCA91467refl.jpg,PCA91467refl.jpg,PCA 91467,Carbonaceous Chondrites,CH Chondrite,train
+LAP10031_1pt25x_xpl.jpg,LAP10031_1pt25x_xpl.jpg,LAP 10031,Other Chondrites,R6 Chondrite,train
+EET96202_2_5xn.JPG,EET96202_2_5xn.JPG,EET 96202,Enstatite Chondrites,EH4/5 Chondrite,train
+lew88281ppl.jpg,lew88281ppl.jpg,LEW 88281,Achondrites,Ureilite (Aug-Bearing),train
+DOM10621c2_1pt25x_ppl.jpg,DOM10621c2_1pt25x_ppl.jpg,DOM 10621,Ordinary Chondrites,LL3.6 Chondrite,train
+LAR12154c2_5x_PPL.jpg,LAR12154c2_5x_PPL.jpg,LAR 12154,Carbonaceous Chondrites,CV 3.7 Chondrite Reduced,train
+BUC10933c2_2pt5x_ppl.jpg,BUC10933c2_2pt5x_ppl.jpg,BUC 10933,Carbonaceous Chondrites,CV3 Chondrite (Reduced),train
+LEW88594xn.jpg,LEW88594xn.jpg,LEW 88594,Ordinary Chondrites,L3.7 Chondrite,train
+LAR06299_2_2.5x_ppl.jpg,LAR06299_2_2.5x_ppl.jpg,LAR 06299,Ordinary Chondrites,LL Chondrite (Impt Melt),train
+DOM10490c2_1pt25x_ppl.jpg,DOM10490c2_1pt25x_ppl.jpg,DOM 10490,Ordinary Chondrites,LL3.2 Chondrite,train
+LAR12040c2_5x_PPL.jpg,LAR12040c2_5x_PPL.jpg,LAR 12040,Ordinary Chondrites,H6 Chondrite,train
+MIL13248c2_2.5x_ppl.jpg,MIL13248c2_2.5x_ppl.jpg,MIL 13248,Ordinary Chondrites,LL3.5 Chondrite,train
+GRO95544xn.jpg,GRO95544xn.jpg,GRO 95544,Ordinary Chondrites,L3.2 Chondrite,train
+mil11285c2_2pt5x_xpl.jpg,mil11285c2_2pt5x_xpl.jpg,MIL 11285,Carbonaceous Chondrites,CH3 Chondrite,train
+S83-30487.jpg,S83-30487.jpg,ALH 81005,Achondrites,Lunar-Anorth. Breccia,train
+SCO06030Lod_2_5x_ppl.jpg,SCO06030Lod_2_5x_ppl.jpg,SCO 06030,Achondrites,Lodranite,train
+EET96026-xpl.jpg,EET96026-xpl.jpg,EET 96026,Carbonaceous Chondrites,CV 3.5 Chondrite Oxidized A,train
+MIL07001_7_2.5x_ppl.jpg,MIL07001_7_2.5x_ppl.jpg,MIL 07001,Achondrites,Diogenite (Olivine),train
+LEW88366xn.jpg,LEW88366xn.jpg,LEW 88366,Ordinary Chondrites,LL3.4 Chondrite,train
+ALH85085_ppl.jpg,ALH85085_ppl.jpg,ALH 85085,Carbonaceous Chondrites,CH3 Chondrite,train
+LAR12240c2_2pt5_xpl.jpg,LAR12240c2_2pt5_xpl.jpg,LAR 12240,Achondrites,Shergottite,train
+DOM10490c2_1pt25x_rl.jpg,DOM10490c2_1pt25x_rl.jpg,DOM 10490,Ordinary Chondrites,LL3.2 Chondrite,train
+LAP02436_PPL.jpg,LAP02436_PPL.jpg,LAP 02436,Achondrites,Lunar-Basalt,train
+LEW_87_237_3_REF_30X.jpg,LEW_87_237_3_REF_30X.jpg,LEW 87237,Enstatite Chondrites,E3 Chondrite (Anomalous),train
+MIL07259_2pt5_xpl.jpg,MIL07259_2pt5_xpl.jpg,MIL 07259,Achondrites,Acapulcoite/Lodranite,train
+DOM19183_5_0x_xpl.jpg,DOM19183_5_0x_xpl.jpg,DOM 19183,Ordinary Chondrites,H3.5 Chondrite,train
+EET84300_1_25xn.JPG,EET84300_1_25xn.JPG,EET 84300,Irons,Iron-IAB,train
+MIL11252c2_1pt25x_ppl.jpg,MIL11252c2_1pt25x_ppl.jpg,MIL 11252,Carbonaceous Chondrites,CO3.15 Chondrite,train
+LAR06638ppl.jpg,LAR06638ppl.jpg,LAR 06638,Achondrites,Lunar-Anorth. Breccia,train
+DOM18570_5_0x_xpl.jpg,DOM18570_5_0x_xpl.jpg,DOM 18570,Achondrites,Winonaite,train
+MIL07259_2pt5_rpl.jpg,MIL07259_2pt5_rpl.jpg,MIL 07259,Achondrites,Acapulcoite/Lodranite,train
+MIL13136_2.5x_rl.jpg,MIL13136_2.5x_rl.jpg,MIL 13136,Carbonaceous Chondrites,CK3-6 Chondrite,train
+LAR12075c2_5x_PPL.jpg,LAR12075c2_5x_PPL.jpg,LAR 12075,Ordinary Chondrites,LL3.8 Chondrite,train
+LAR12060c2_1pt25x_ppl.jpg,LAR12060c2_1pt25x_ppl.jpg,LAR 12060,Achondrites,Eucrite,train
+LAR12011c2_1pt25x_rl.jpg,LAR12011c2_1pt25x_rl.jpg,LAR 12011,Achondrites,Shergottite,train
+QUE94281ppl.jpg,QUE94281ppl.jpg,QUE 94281,Achondrites,Lunar-Basaltic Breccia,train
+eet84302ppl.jpg,eet84302ppl.jpg,EET 84302,Achondrites,Acapulcoite/Lodranite,train
+QUE94575xn.jpg,QUE94575xn.jpg,QUE 94575,Ordinary Chondrites,H3.6 Chondrite,train
+DOM14183c2_1pt25x_RL.jpg,DOM14183c2_1pt25x_RL.jpg,DOM 14183,Ordinary Chondrites,LL3.7 Chondrite,train
+PRE95412xn.jpg,PRE95412xn.jpg,PRE 95412,Other Chondrites,R3 Chondrite,train
+EET96309_2_5xn.JPG,EET96309_2_5xn.JPG,EET 96309,Enstatite Chondrites,EH4/5 Chondrite,train
+RKPA79008ppl.jpg,RKPA79008ppl.jpg,RKP 79008,Ordinary Chondrites,L3.5-3.8 Chondrite,train
+DOM18286c2_1pt25x_xpl.jpg,DOM18286c2_1pt25x_xpl.jpg,DOM 18286,Carbonaceous Chondrites,CO3.2 Chondrite,train
+MIL090697c7_1pt25x_ppl.jpg,MIL090697c7_1pt25x_ppl.jpg,MIL 090697,Ordinary Chondrites,L Chondrite,train
+MIL15362b-2.5x-xn.jpg,MIL15362b-2.5x-xn.jpg,MIL 15362,Ordinary Chondrites,H4 Chondrite (Anomalous),train
+MIL090564c2_2pt5x_rl_2.jpg,MIL090564c2_2pt5x_rl_2.jpg,MIL 090564,Irons,Iron-IVA,train
+SZA12444c2_5x_PPL.jpg,SZA12444c2_5x_PPL.jpg,SZA 12444,Enstatite Chondrites,EH4 Chondrite,train
+lar12059c1_1pt25x_rl.jpg,lar12059c1_1pt25x_rl.jpg,LAR 12059,Irons,Iron-IAB,train
+LAR12154c2_2pt5x_XPL.jpg,LAR12154c2_2pt5x_XPL.jpg,LAR 12154,Carbonaceous Chondrites,CV 3.7 Chondrite Reduced,train
+EET16199c2_2pt5x_xpl.jpg,EET16199c2_2pt5x_xpl.jpg,EET 16199,Achondrites,Winonaite,train
+LAR12156c2_5x_xpl.jpg,LAR12156c2_5x_xpl.jpg,LAR 12156,Enstatite Chondrites,EL3 Chondrite,train
+LAP10038c2_1pt25x_ppl.jpg,LAP10038c2_1pt25x_ppl.jpg,LAP 10038,Ordinary Chondrites,H6 Chondrite,train
+ALH82132ppl.JPG,ALH82132ppl.JPG,ALH 82132,Enstatite Chondrites,EH4 Chondrite,train
+DOM18509c2_1pt25x_ppl.jpg,DOM18509c2_1pt25x_ppl.jpg,DOM 18509,Achondrites,Lunar-Basaltic Breccia,train
+PCA82500ppl.JPG,PCA82500ppl.JPG,PCA 82500,Carbonaceous Chondrites,CK3 Chondrite,train
+ALH84001-TS1b.jpg,ALH84001-TS1b.jpg,ALH 84001,Achondrites,SNC Orthopyroxenite,train
+LAR06605ACALOD_2.5x_ppl.jpg,LAR06605ACALOD_2.5x_ppl.jpg,LAR 06605,Achondrites,Lodranite,train
+DOM08006CO3_2.5x_ppl.jpg,DOM08006CO3_2.5x_ppl.jpg,DOM 08006,Carbonaceous Chondrites,CO3.00 Chondrite,train
+LAR06673L5_5x_xpl.jpg,LAR06673L5_5x_xpl.jpg,LAR 06673,Ordinary Chondrites,LL5 Chondrite,train
+que93544ppl.jpg,que93544ppl.jpg,QUE 93544,Stony Irons,Pallasite,train
+PCA91008ppl.JPG,PCA91008ppl.JPG,PCA 91008,Carbonaceous Chondrites,CM Chondrite (Anomalous),train
+LAR12034c2_2pt5x_PPL.jpg,LAR12034c2_2pt5x_PPL.jpg,LAR 12034,Ordinary Chondrites,LL3.8 Chondrite,train
+LEW85434xn.jpg,LEW85434xn.jpg,LEW 85434,Ordinary Chondrites,L3.15 Chondrite,train
+DOM10848c2_2pt5x_ppl.jpg,DOM10848c2_2pt5x_ppl.jpg,DOM 10848,Ordinary Chondrites,H Chondrite (Impact Melt),train
+S83-26680.jpg,S83-26680.jpg,ALH 81005,Achondrites,Lunar-Anorth. Breccia,train
+DOM10849c2_1pt25x_xpl.jpg,DOM10849c2_1pt25x_xpl.jpg,DOM 10849,Ordinary Chondrites,H6 Chondrite,train
+LAR12078c2_2pt5x_RL.jpg,LAR12078c2_2pt5x_RL.jpg,LAR 12078,Ordinary Chondrites,LL3.8 Chondrite,train
+LAP_031323_4_PPL_30X.jpg,LAP_031323_4_PPL_30X.jpg,LAP 031323,Achondrites,Acapulcoite,train
+MIL090586c2_1pt25x_xpl.jpg,MIL090586c2_1pt25x_xpl.jpg,MIL 090586,Carbonaceous Chondrites,CH Chondrite,train
+LAR12240c2_2pt5_ppl.jpg,LAR12240c2_2pt5_ppl.jpg,LAR 12240,Achondrites,Shergottite,train
+LAR06673L5_5x_ppl.jpg,LAR06673L5_5x_ppl.jpg,LAR 06673,Ordinary Chondrites,LL5 Chondrite,train
+DOM18666c2_2pt5x_ppl.jpg,DOM18666c2_2pt5x_ppl.jpg,DOM 18666,Achondrites,Lunar-Basaltic Breccia,train
+DOM18244-5X-xn.jpg,DOM18244-5X-xn.jpg,DOM 18244,Achondrites,Lunar-Basaltic Breccia,train
+MIL07588_2.5PPL_BEN.jpg,MIL07588_2.5PPL_BEN.jpg,MIL 07588,Carbonaceous Chondrites,CBa Chondrite,train
+MIL090799c2_1pt25x_rl.jpg,MIL090799c2_1pt25x_rl.jpg,MIL 090799,Ordinary Chondrites,LL Chondrite (Impt Melt),train
+mil11242c2_1pt25x_rl.jpg,mil11242c2_1pt25x_rl.jpg,MIL 11242,Ordinary Chondrites,H4 Chondrite,train
+DOM10092c2_2pt5x_rl.jpg,DOM10092c2_2pt5x_rl.jpg,DOM 10092,Ordinary Chondrites,LL Chondrite (Impt Melt),train
+LAR12049c2_1pt25x_rl.jpg,LAR12049c2_1pt25x_rl.jpg,LAR 12049,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,train
+DOM10132c2_2pt5x_rl.jpg,DOM10132c2_2pt5x_rl.jpg,DOM 10132,Ordinary Chondrites,H4 Chondrite,train
+ALH90411xn.jpg,ALH90411xn.jpg,ALH 90411,Ordinary Chondrites,L3.7 Chondrite,train
+EET92128_ppl.jpg,EET92128_ppl.jpg,EET 92128,Carbonaceous Chondrites,CV 3.1 Chondrite Oxidized B,train
+PCA91355ppl.jpg,PCA91355ppl.jpg,PCA 91355,Ordinary Chondrites,LL3.5 Chondrite,train
+LAR06674L3.8_2.5x_xpl.jpg,LAR06674L3.8_2.5x_xpl.jpg,LAR 06674,Ordinary Chondrites,LL3.8 Chondrite,train
+pca91328ppl.jpg,pca91328ppl.jpg,PCA 91328,Carbonaceous Chondrites,CH Chondrite,train
+que93544refl.jpg,que93544refl.jpg,QUE 93544,Stony Irons,Pallasite,train
+LAR06659EL4_5x_xpl.jpg,LAR06659EL4_5x_xpl.jpg,LAR 06659,Enstatite Chondrites,EL4 Chondrite,train
+MIL13317-fullTS.jpg,MIL13317-fullTS.jpg,MIL 13317,Achondrites,Lunar Polymict Regolith Breccia,train
+LAR12049c2_2pt5x_ppl.jpg,LAR12049c2_2pt5x_ppl.jpg,LAR 12049,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,train
+MIL090978_2pt5x_xpl.jpg,MIL090978_2pt5x_xpl.jpg,MIL 090978,Enstatite Chondrites,E Chondrite (Impact Melt),train
+LAP10038c2_1pt25x_xpl.jpg,LAP10038c2_1pt25x_xpl.jpg,LAP 10038,Ordinary Chondrites,H6 Chondrite,train
+GRO95596-xpl.jpg,GRO95596-xpl.jpg,GRO 95596,Ordinary Chondrites,LL3.8 Chondrite,train
+RKP86700ppl.jpg,RKP86700ppl.jpg,RKP 86700,Ordinary Chondrites,L3.0-3.9 Chondrite,train
+MIL090957_2pt5x_rl.jpg,MIL090957_2pt5x_rl.jpg,MIL 090957,Ordinary Chondrites,H6 Chondrite,train
+DOM18545c2_5x_xpl.JPG,DOM18545c2_5x_xpl.JPG,DOM 18545,Achondrites,Lunar-Basaltic Breccia,train
+DOM08397_2pt5x_ppl.jpg,DOM08397_2pt5x_ppl.jpg,DOM 08397,Ordinary Chondrites,LL Chondrite (Impt Melt),train
+LAR06295_2.5PPL.jpg,LAR06295_2.5PPL.jpg,LAR 06295,Ordinary Chondrites,H5-6 Chondrite,train
+MET01210_XN2.jpg,MET01210_XN2.jpg,MET 01210,Achondrites,Lunar-Basaltic Breccia,train
+alha77307xn.jpg,alha77307xn.jpg,ALH 77307,Carbonaceous Chondrites,CO3.0 Chondrite,train
+ALH85006xn.jpg,ALH85006xn.jpg,ALH 85006,Carbonaceous Chondrites,CV 3.5 Chondrite Oxidized B,train
+DOM14458c2_1pt25x_XPL.jpg,DOM14458c2_1pt25x_XPL.jpg,DOM 14458,Ordinary Chondrites,LL3.7 Chondrite,train
+MIL07558_2pt5_xpl.jpg,MIL07558_2pt5_xpl.jpg,MIL 07558,Carbonaceous Chondrites,CBa Chondrite,train
+LAP03639_21_XN_30X.jpg,LAP03639_21_XN_30X.jpg,LAP 03639,Other Chondrites,R4 Chondrite,train
+MIL15285a-5x-refl.jpg,MIL15285a-5x-refl.jpg,MIL 15285,Ordinary Chondrites,LL4 Chondrite,train
+GRA98108_1_25xn.jpg,GRA98108_1_25xn.jpg,GRA 98108,Achondrites,Diogenite (Olivine),train
+LEW_87_237_3_XN_30X.jpg,LEW_87_237_3_XN_30X.jpg,LEW 87237,Enstatite Chondrites,E3 Chondrite (Anomalous),train
+LAR04325xn.jpg,LAR04325xn.jpg,LAR 04325,Ordinary Chondrites,LL5 Chondrite,train
+LAP03731_4_PPL_30X.jpg,LAP03731_4_PPL_30X.jpg,LAP 03731,Other Chondrites,R4 Chondrite,train
+MIL090030_4_1.25x_xpl.jpg,MIL090030_4_1.25x_xpl.jpg,MIL 090030,Achondrites,Nakhlite,train
+que99157-4-xn.jpg,que99157-4-xn.jpg,QUE 99157,Enstatite Chondrites,Enstatite Meteorite Ungr,train
+MIL07451_1pt25_xpl.jpg,MIL07451_1pt25_xpl.jpg,MIL 07451,Other Chondrites,R3 Chondrite,train
+S83-26747.jpg,S83-26747.jpg,ALH 81005,Achondrites,Lunar-Anorth. Breccia,train
+LAP03639_21_REF_30X.jpg,LAP03639_21_REF_30X.jpg,LAP 03639,Other Chondrites,R4 Chondrite,train
+WIS91600_refl.jpg,WIS91600_refl.jpg,WIS 91600,Carbonaceous Chondrites,CM Chondrite (Anomalous),train
+MAC02635_6_XN_30X.jpg,MAC02635_6_XN_30X.jpg,MAC 02635,Enstatite Chondrites,EL3 Chondrite,train
+MIL15285b-5x-xn.jpg,MIL15285b-5x-xn.jpg,MIL 15285,Ordinary Chondrites,LL4 Chondrite,train
+pca91004refl1.jpg,pca91004refl1.jpg,PCA 91004,Stony Irons,Pallasite,train
+MIL13315_5x_ppl.jpg,MIL13315_5x_ppl.jpg,MIL 13315,Achondrites,Eucrite,train
+MIL090104_2pt5x_ppl.jpg,MIL090104_2pt5x_ppl.jpg,MIL 090104,Ordinary Chondrites,H6 Chondrite,train
+LEW86158ppl.jpg,LEW86158ppl.jpg,LEW 86158,Ordinary Chondrites,L3.2 Chondrite,train
+LAR04369refl2.jpg,LAR04369refl2.jpg,LAR 04369,Other Chondrites,H Metal,train
+EET90066ppl.jpg,EET90066ppl.jpg,EET 90066,Ordinary Chondrites,L3.00 Chondrite,train
+GRO95551-xpl.jpg,GRO95551-xpl.jpg,GRO 95551,Other Chondrites,Chondrite Ungrouped,train
+LEW85307ppl.JPG,LEW85307ppl.JPG,LEW 85307,Carbonaceous Chondrites,CM Chondrite (Anomalous),train
+EET87746xn.JPG,EET87746xn.JPG,EET 87746,Enstatite Chondrites,EH4 Chondrite,train
+LEW86134ppl.jpg,LEW86134ppl.jpg,LEW 86134,Ordinary Chondrites,L3.05 Chondrite,train
+que94204-10-refl.jpg,que94204-10-refl.jpg,QUE 94204,Enstatite Chondrites,Enstatite Meteorite Ungr,train
+GRO95566refl.JPG,GRO95566refl.JPG,GRO 95566,Carbonaceous Chondrites,CM Chondrite (Anomalous),train
+DOM10848c2_1pt25x_ppl.jpg,DOM10848c2_1pt25x_ppl.jpg,DOM 10848,Ordinary Chondrites,H Chondrite (Impact Melt),train
+EET16212c2_5x_ppl.jpg,EET16212c2_5x_ppl.jpg,EET 16212,Achondrites,Acapulcoite,train
+LEW87284ppl.jpg,LEW87284ppl.jpg,LEW 87284,Ordinary Chondrites,L3.15 Chondrite,train
+MIL090323_1pt25x_xpl.jpg,MIL090323_1pt25x_xpl.jpg,MIL 090323,Ordinary Chondrites,H6 Chondrite,train
+que97289-6-xn.jpg,que97289-6-xn.jpg,QUE 97289,Enstatite Chondrites,Enstatite Meteorite Ungr,train
+QUE93372xn.JPG,QUE93372xn.JPG,QUE 93372,Enstatite Chondrites,EH5 Chondrite,train
+QUE94594_32xn.jpg,QUE94594_32xn.jpg,QUE 94594,Enstatite Chondrites,EL3 Chondrite,train
+MET01017_35_REF_30X.jpg,MET01017_35_REF_30X.jpg,MET 01017,Carbonaceous Chondrites,CV 3.7 Chondrite Reduced,train
+que99387-7-ppl.jpg,que99387-7-ppl.jpg,QUE 99387,Enstatite Chondrites,Enstatite Meteorite Ungr,train
+MET00747_xn.jpg,MET00747_xn.jpg,MET 00747,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,train
+GRA06157ppl.jpg,GRA06157ppl.jpg,GRA 06157,Achondrites,Lunar-Anorth. Breccia,train
+LAR04382ppl.jpg,LAR04382ppl.jpg,LAR 04382,Ordinary Chondrites,H3.4 Chondrite,train
+Thin_Section_DOM_23_136_5_PPL_30X_medium_resolution.jpg,Thin_Section_DOM_23_136_5_PPL_30X_medium_resolution.jpg,DOM 23136,Carbonaceous Chondrites,CV3 Chondrite,train
+MIL15351c4_2pt5x_ppl.jpg,MIL15351c4_2pt5x_ppl.jpg,MIL 15351,Ordinary Chondrites,L3.2 Chondrite,train
+LEW88328xn.jpg,LEW88328xn.jpg,LEW 88328,Ordinary Chondrites,L3.7 Chondrite,train
+LAR12049c2_1pt25x_xpl.jpg,LAR12049c2_1pt25x_xpl.jpg,LAR 12049,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,train
+LEW87285_2_XN_30X.jpg,LEW87285_2_XN_30X.jpg,LEW 87285,Enstatite Chondrites,E3 Chondrite (Anomalous),train
+LAP02205_PPL2.jpg,LAP02205_PPL2.jpg,LAP 02205,Achondrites,Lunar-Basalt,train
+MIL15552c2_2pt5x_ppl.jpg,MIL15552c2_2pt5x_ppl.jpg,MIL 15552,Other Chondrites,R4 Chondrite,train
+eet83309_22ppl.jpg,eet83309_22ppl.jpg,EET 83309,Achondrites,Ureilite (Polymict),train
+pca91004refl2.jpg,pca91004refl2.jpg,PCA 91004,Stony Irons,Pallasite,train
+MIL15285a-5x-ppl.jpg,MIL15285a-5x-ppl.jpg,MIL 15285,Ordinary Chondrites,LL4 Chondrite,train
+LAR12095c2_1pt25x_ppl.jpg,LAR12095c2_1pt25x_ppl.jpg,LAR 12095,Achondrites,Shergottite,train
+EET16047c1_2pt5x_rl.jpg,EET16047c1_2pt5x_rl.jpg,EET 16047,Irons,Iron-IAB,train
+MIL15470c2_2pt5x_ppl.jpg,MIL15470c2_2pt5x_ppl.jpg,MIL 15470,Ordinary Chondrites,H Chondrite (Impact Melt),train
+Thin_Section_DOM_23_136_5_XN_30X_medium_resolution.jpg,Thin_Section_DOM_23_136_5_XN_30X_medium_resolution.jpg,DOM 23136,Carbonaceous Chondrites,CV3 Chondrite,train
+LEW85306ppl.JPG,LEW85306ppl.JPG,LEW 85306,Carbonaceous Chondrites,CM Chondrite (Anomalous),train
+MIL090799c2_2pt5x_rl.jpg,MIL090799c2_2pt5x_rl.jpg,MIL 090799,Ordinary Chondrites,LL Chondrite (Impt Melt),train
+EET16199c2_5x_rl.jpg,EET16199c2_5x_rl.jpg,EET 16199,Achondrites,Winonaite,train
+MCY05219_xn.jpg,MCY05219_xn.jpg,MCY 05219,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,train
+eet87548ppl.jpg,eet87548ppl.jpg,EET 87548,Achondrites,Eucrite (Cumulate),train
+MIL15362a-5x-ppl.jpg,MIL15362a-5x-ppl.jpg,MIL 15362,Ordinary Chondrites,H4 Chondrite (Anomalous),train
+MIL11154c2_2pt5x_rl.jpg,MIL11154c2_2pt5x_rl.jpg,MIL 11154,Carbonaceous Chondrites,CO3.15 Chondrite,train
+RKPA79008xn.jpg,RKPA79008xn.jpg,RKP 79008,Ordinary Chondrites,L3.5-3.8 Chondrite,train
+MIL090978_1pt25x_rl.jpg,MIL090978_1pt25x_rl.jpg,MIL 090978,Enstatite Chondrites,E Chondrite (Impact Melt),train
+LEW87064ppl.jpg,LEW87064ppl.jpg,LEW 87064,Ordinary Chondrites,H3.5 Chondrite,train
+MIL15285a-5x-xn.jpg,MIL15285a-5x-xn.jpg,MIL 15285,Ordinary Chondrites,LL4 Chondrite,train
+LAP03834_6_PPL_30X.jpg,LAP03834_6_PPL_30X.jpg,LAP 03834,Other Chondrites,R3 Chondrite,train
+MIL090648c2_2pt5x_ppl.jpg,MIL090648c2_2pt5x_ppl.jpg,MIL 090648,Ordinary Chondrites,H Chondrite (Impact Melt),train
+GRA98023_1_25xn.jpg,GRA98023_1_25xn.jpg,GRA 98023,Ordinary Chondrites,H3.8 Chondrite,train
+DOM18666c2_2pt5x_xpl.jpg,DOM18666c2_2pt5x_xpl.jpg,DOM 18666,Achondrites,Lunar-Basaltic Breccia,train
+MIL11154c2_2pt5x_ppl.jpg,MIL11154c2_2pt5x_ppl.jpg,MIL 11154,Carbonaceous Chondrites,CO3.15 Chondrite,train
+ALHA81229ppl.jpg,ALHA81229ppl.jpg,ALH 81229,Ordinary Chondrites,L3.3 Chondrite,train
+MIL090687c2_1pt25x_rl.jpg,MIL090687c2_1pt25x_rl.jpg,MIL 090687,Achondrites,Eucrite,train
+GRA95209c25xxn2.JPG,GRA95209c25xxn2.JPG,GRA 95209,Achondrites,Lodranite,train
+MAC02635_6_PPL_30X.jpg,MAC02635_6_PPL_30X.jpg,MAC 02635,Enstatite Chondrites,EL3 Chondrite,train
+DOM10132c2_2pt5x_xpl.jpg,DOM10132c2_2pt5x_xpl.jpg,DOM 10132,Ordinary Chondrites,H4 Chondrite,train
+OTTA80301ppl.jpg,OTTA80301ppl.jpg,OTT 80301,Ordinary Chondrites,H3.8 Chondrite,train
+MIL15285a-2.5x-refl.jpg,MIL15285a-2.5x-refl.jpg,MIL 15285,Ordinary Chondrites,LL4 Chondrite,train
+DOM10132c2_1pt25x_rl.jpg,DOM10132c2_1pt25x_rl.jpg,DOM 10132,Ordinary Chondrites,H4 Chondrite,train
+LEW86220ppl.jpg,LEW86220ppl.jpg,LEW 86220,Achondrites,Acapulcoite/Lodranite,train
+LAR06659EL4_2.5x_xpl.jpg,LAR06659EL4_2.5x_xpl.jpg,LAR 06659,Enstatite Chondrites,EL4 Chondrite,train
+MIL11252c2_2pt5x_rl.jpg,MIL11252c2_2pt5x_rl.jpg,MIL 11252,Carbonaceous Chondrites,CO3.15 Chondrite,train
+GRA95209c25xrefl2.JPG,GRA95209c25xrefl2.JPG,GRA 95209,Achondrites,Lodranite,train
+MIL11069c2_1pt25x_xpl.jpg,MIL11069c2_1pt25x_xpl.jpg,MIL 11069,Carbonaceous Chondrites,CO3.15 Chondrite,train
+LAR12240c2_2pt5_rl.jpg,LAR12240c2_2pt5_rl.jpg,LAR 12240,Achondrites,Shergottite,train
+LAP03834_6_XN_30X.jpg,LAP03834_6_XN_30X.jpg,LAP 03834,Other Chondrites,R3 Chondrite,train
+MIL15552c2_2pt5x_rl.jpg,MIL15552c2_2pt5x_rl.jpg,MIL 15552,Other Chondrites,R4 Chondrite,train
+ALHA79003ppl.jpg,ALHA79003ppl.jpg,ALH 79003,Ordinary Chondrites,LL3.4 Chondrite,train
+MIL11157c2_1pt25x_ppl.jpg,MIL11157c2_1pt25x_ppl.jpg,MIL 11157,Carbonaceous Chondrites,CO3.15 Chondrite,train
+gro06050ppl2.JPG,gro06050ppl2.JPG,GRO 06050,Irons,Iron-IAB,train
+alha77307ppl.jpg,alha77307ppl.jpg,ALH 77307,Carbonaceous Chondrites,CO3.0 Chondrite,train
+DOM08006CO3_5x_xpl.jpg,DOM08006CO3_5x_xpl.jpg,DOM 08006,Carbonaceous Chondrites,CO3.00 Chondrite,train
+rbt04261ppl.jpg,rbt04261ppl.jpg,RBT 04261,Achondrites,Shergottite,train
+Thin_Section_DOM_23_136_5_REF_30X_medium_resolution.jpg,Thin_Section_DOM_23_136_5_REF_30X_medium_resolution.jpg,DOM 23136,Carbonaceous Chondrites,CV3 Chondrite,train
+LAR06876refl4.jpg,LAR06876refl4.jpg,LAR 06876,Irons,Iron-IAB,train
+MIL15467c2_2pt5x_xpl.jpg,MIL15467c2_2pt5x_xpl.jpg,MIL 15467,Ordinary Chondrites,H3.7 Chondrite,train
+GRA12510c2_2pt5x_PPL.jpg,GRA12510c2_2pt5x_PPL.jpg,GRA 12510,Achondrites,Winonaite,train
+MIL13315_2.5x_ppl.jpg,MIL13315_2.5x_ppl.jpg,MIL 13315,Achondrites,Eucrite,train
+GRA95209c25xppl2.JPG,GRA95209c25xppl2.JPG,GRA 95209,Achondrites,Lodranite,train
+MIL11014c2_2pt5x_rl.jpg,MIL11014c2_2pt5x_rl.jpg,MIL 11014,Enstatite Chondrites,EL5 Chondrite,train
+MIL090981_2pt5x_rl.jpg,MIL090981_2pt5x_rl.jpg,MIL 090981,Carbonaceous Chondrites,CV 3.1-3.6 Chondrite Reduced,train
+MIL090104_2pt5x_rpl.jpg,MIL090104_2pt5x_rpl.jpg,MIL 090104,Ordinary Chondrites,H6 Chondrite,train
+ALHA77299ppl.jpg,ALHA77299ppl.jpg,ALH 77299,Ordinary Chondrites,H3.7 Chondrite,train
+MIL090032_4_1.25x_ppl.jpg,MIL090032_4_1.25x_ppl.jpg,MIL 090032,Achondrites,Nakhlite,train
+LEW87254xn.jpg,LEW87254xn.jpg,LEW 87254,Ordinary Chondrites,LL3.5 Chondrite,train
+OTTA80301xn.jpg,OTTA80301xn.jpg,OTT 80301,Ordinary Chondrites,H3.8 Chondrite,train
+DOM10621c2_1pt25x_xpl.jpg,DOM10621c2_1pt25x_xpl.jpg,DOM 10621,Ordinary Chondrites,LL3.6 Chondrite,train
+EET96015_2_5xn.JPG,EET96015_2_5xn.JPG,EET 96015,Ordinary Chondrites,L3.15 Chondrite,train
+LAR12078c2_5x_PPL.jpg,LAR12078c2_5x_PPL.jpg,LAR 12078,Ordinary Chondrites,LL3.8 Chondrite,train
+LEW85311xn.JPG,LEW85311xn.JPG,LEW 85311,Carbonaceous Chondrites,CM Chondrite (Anomalous),train
+DOM18764c2_5x_xpl.JPG,DOM18764c2_5x_xpl.JPG,DOM 18764,Ordinary Chondrites,H4 Chondrite,train
+MIL05147refl3.jpg,MIL05147refl3.jpg,MIL 05147,Irons,Iron-IIIAB,train
+EET96217_2_5xn.JPG,EET96217_2_5xn.JPG,EET 96217,Enstatite Chondrites,EH4/5 Chondrite,train
+MIL090799c2_2pt5x_xpl.jpg,MIL090799c2_2pt5x_xpl.jpg,MIL 090799,Ordinary Chondrites,LL Chondrite (Impt Melt),train
+que99158-9-refl.jpg,que99158-9-refl.jpg,QUE 99158,Enstatite Chondrites,Enstatite Meteorite Ungr,train
+MET00634_refl.jpg,MET00634_refl.jpg,MET 00634,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,train
+QUE99309_refl.jpg,QUE99309_refl.jpg,QUE 99309,Carbonaceous Chondrites,CBb Chondrite,train
+LAP10031_2pt5x_ppl.jpg,LAP10031_2pt5x_ppl.jpg,LAP 10031,Other Chondrites,R6 Chondrite,train
+LAP031156_4_REF_30X.jpg,LAP031156_4_REF_30X.jpg,LAP 031156,Other Chondrites,R4 Chondrite,train
+MIL11278c2_1pt25x_ppl.jpg,MIL11278c2_1pt25x_ppl.jpg,MIL 11278,Ordinary Chondrites,LL5 Chondrite,train
+MIL13315_5x_xpl.jpg,MIL13315_5x_xpl.jpg,MIL 13315,Achondrites,Eucrite,train
+LEW86270ppl.jpg,LEW86270ppl.jpg,LEW 86270,Ordinary Chondrites,L3.2 Chondrite,train
+EET16212c2_2pt5x_rl.jpg,EET16212c2_2pt5x_rl.jpg,EET 16212,Achondrites,Acapulcoite,train
+MIL090799c2_1pt25x_xpl.jpg,MIL090799c2_1pt25x_xpl.jpg,MIL 090799,Ordinary Chondrites,LL Chondrite (Impt Melt),train
+DOM10085c2_20x_rl_8_.jpg,DOM10085c2_20x_rl_8_.jpg,DOM 10085,Carbonaceous Chondrites,CV3 Chondrite (Reduced),train
+LAP03719_1_25xn.JPG,LAP03719_1_25xn.JPG,LAP 03719,Achondrites,Aubrite (Anomalous),train
+LAP04757_ppl.jpg,LAP04757_ppl.jpg,LAP 04757,Ordinary Chondrites,H4 Chondrite (Anomalous),train
+LAR12203c2_2pt5x_RL.jpg,LAR12203c2_2pt5x_RL.jpg,LAR 12203,Ordinary Chondrites,LL3.8 Chondrite,train
+MIL15467c2_2pt5x_rl.jpg,MIL15467c2_2pt5x_rl.jpg,MIL 15467,Ordinary Chondrites,H3.7 Chondrite,train
+LAP10033_2pt5x_xpl.jpg,LAP10033_2pt5x_xpl.jpg,LAP 10033,Other Chondrites,R6 Chondrite,train
+MIL090323_2pt5x_rpl.jpg,MIL090323_2pt5x_rpl.jpg,MIL 090323,Ordinary Chondrites,H6 Chondrite,train
+DOM18093_5_0x_xpl.jpg,DOM18093_5_0x_xpl.jpg,DOM 18093,Ordinary Chondrites,L3 Chondrite,train
+EETA79001xn1.jpg,EETA79001xn1.jpg,EET 79001,Achondrites,Shergottite,train
+PAT91546refl.jpg,PAT91546refl.jpg,PAT 91546,Carbonaceous Chondrites,CH Chondrite,train
+ALH82110Appl.jpg,ALH82110Appl.jpg,ALH 82110,Ordinary Chondrites,H3.6 Chondrite,train
+MIL15362a-2.5x-ppl.jpg,MIL15362a-2.5x-ppl.jpg,MIL 15362,Ordinary Chondrites,H4 Chondrite (Anomalous),train
+alh85003ppl.jpg,alh85003ppl.jpg,ALH 85003,Carbonaceous Chondrites,CO3.5 Chondrite,train
+GRO95512xn.jpg,GRO95512xn.jpg,GRO 95512,Ordinary Chondrites,L3.2 Chondrite,train
+MIL05035xpl.jpg,MIL05035xpl.jpg,MIL 05035,Achondrites,Lunar-Basalt,train
+MIL11014c2_2pt5x_ppl.jpg,MIL11014c2_2pt5x_ppl.jpg,MIL 11014,Enstatite Chondrites,EL5 Chondrite,train
+GRA95208xn.jpg,GRA95208xn.jpg,GRA 95208,Ordinary Chondrites,H3.7 Chondrite,train
+LEW85401ppl.jpg,LEW85401ppl.jpg,LEW 85401,Ordinary Chondrites,L3.3 Chondrite,train
+DOM18348c2_5x_rl.jpg,DOM18348c2_5x_rl.jpg,DOM 18348,Carbonaceous Chondrites,CBb Chondrite,train
+RKP86700xn.jpg,RKP86700xn.jpg,RKP 86700,Ordinary Chondrites,L3.0-3.9 Chondrite,train
+LAP03632_21_PPL_30X.jpg,LAP03632_21_PPL_30X.jpg,LAP 03632,Achondrites,Lunar-Basalt,train
+DOM08397_2pt5x_xpl.jpg,DOM08397_2pt5x_xpl.jpg,DOM 08397,Ordinary Chondrites,LL Chondrite (Impt Melt),train
+QUE93372ppl.JPG,QUE93372ppl.JPG,QUE 93372,Enstatite Chondrites,EH5 Chondrite,train
+rkpa80241ppl.jpg,rkpa80241ppl.jpg,RKP 80241,Carbonaceous Chondrites,CV 3.05 Chondrite Reduced,train
+ALHA81315xn.jpg,ALHA81315xn.jpg,ALH 81315,Achondrites,Acapulcoite,train
+meta78008xn.jpg,meta78008xn.jpg,MET 78008,Achondrites,Ureilite (Aug-Bearing),train
+alh81005ppl.jpg,alh81005ppl.jpg,ALH 81005,Achondrites,Lunar-Anorth. Breccia,train
+LEW88596xn.jpg,LEW88596xn.jpg,LEW 88596,Ordinary Chondrites,LL3.4 Chondrite,train
+DOM23137_5_0x_ppl.jpg,DOM23137_5_0x_ppl.jpg,DOM 23137,Carbonaceous Chondrites,CV3 Chondrite,train
+mil11242c2_2pt5x_xpl.jpg,mil11242c2_2pt5x_xpl.jpg,MIL 11242,Ordinary Chondrites,H4 Chondrite,train
+LAR12075c2_5x_RL.jpg,LAR12075c2_5x_RL.jpg,LAR 12075,Ordinary Chondrites,LL3.8 Chondrite,train
+RKP92435_refl.jpg,RKP92435_refl.jpg,RKP 92435,Carbonaceous Chondrites,CH Chondrite,train
+mil11187c2_2pt5x_rl.jpg,mil11187c2_2pt5x_rl.jpg,MIL 11187,Carbonaceous Chondrites,CO3.15 Chondrite,train
+PCA91452ppl.jpg,PCA91452ppl.jpg,PCA 91452,Carbonaceous Chondrites,CH Chondrite,train
+LEW85307xn.JPG,LEW85307xn.JPG,LEW 85307,Carbonaceous Chondrites,CM Chondrite (Anomalous),train
+MIL07582ACA_2.5x_xpl.jpg,MIL07582ACA_2.5x_xpl.jpg,MIL 07582,Achondrites,Acapulcoite,train
+ALH84001-TS3b.jpg,ALH84001-TS3b.jpg,ALH 84001,Achondrites,SNC Orthopyroxenite,train
+MIL090036_4_1.25x_ppl.jpg,MIL090036_4_1.25x_ppl.jpg,MIL 090036,Achondrites,Lunar Anorthositic Regolith Breccia,train
+MIL07404_2pt5_xpl.jpg,MIL07404_2pt5_xpl.jpg,MIL 07404,Carbonaceous Chondrites,CBa Chondrite,train
+ALH84001-TS2a.jpg,ALH84001-TS2a.jpg,ALH 84001,Achondrites,SNC Orthopyroxenite,train
+LAP_03979_4_PPL_30X.jpg,LAP_03979_4_PPL_30X.jpg,LAP 03979,Achondrites,Diogenite (Olivine),train
+LEW86102ppl.jpg,LEW86102ppl.jpg,LEW 86102,Ordinary Chondrites,L3.2 Chondrite,train
+MIL07588_1pt25x_rpl.jpg,MIL07588_1pt25x_rpl.jpg,MIL 07588,Carbonaceous Chondrites,CBa Chondrite,train
+DOM10847c2_2pt5x_xpl.jpg,DOM10847c2_2pt5x_xpl.jpg,DOM 10847,Carbonaceous Chondrites,CO3.00 Chondrite,train
+ALH83108ppl.jpg,ALH83108ppl.jpg,ALH 83108,Carbonaceous Chondrites,CO3.5 Chondrite,train
+LEW85383xn.jpg,LEW85383xn.jpg,LEW 85383,Ordinary Chondrites,H3.7 Chondrite,train
+QUE94368xn.JPG,QUE94368xn.JPG,QUE 94368,Enstatite Chondrites,EL4 Chondrite,train
+QUE93069_40_XN_30X.jpg,QUE93069_40_XN_30X.jpg,QUE 93069,Achondrites,Lunar-Anorth. Breccia,train
+LEW88621xn.jpg,LEW88621xn.jpg,LEW 88621,Ordinary Chondrites,L3.7 Chondrite,train
+MIL07598_2pt5_xpl.jpg,MIL07598_2pt5_xpl.jpg,MIL 07598,Carbonaceous Chondrites,CBa Chondrite,train
+MIL11290c2_1pt25x_rl.jpg,MIL11290c2_1pt25x_rl.jpg,MIL 11290,Achondrites,Eucrite,train
+ALHA79022ppl.jpg,ALHA79022ppl.jpg,ALH 79022,Ordinary Chondrites,L3.7-4 Chondrite,train
+EET90161xn.jpg,EET90161xn.jpg,EET 90161,Ordinary Chondrites,L3.00 Chondrite,train
+EET87506_1_25ppl.JPG,EET87506_1_25ppl.JPG,EET 87506,Irons,Iron-IAB (Anomalous),train
+MIL07404_2pt5_rpl.jpg,MIL07404_2pt5_rpl.jpg,MIL 07404,Carbonaceous Chondrites,CBa Chondrite,train
+PAT91546ppl.jpg,PAT91546ppl.jpg,PAT 91546,Carbonaceous Chondrites,CH Chondrite,train
+LEW88594ppl.jpg,LEW88594ppl.jpg,LEW 88594,Ordinary Chondrites,L3.7 Chondrite,train
+LEW88561xn.jpg,LEW88561xn.jpg,LEW 88561,Ordinary Chondrites,LL3.3 Chondrite,train
+mil11178c2_2pt5x_rl.jpg,mil11178c2_2pt5x_rl.jpg,MIL 11178,Carbonaceous Chondrites,CO3.15 Chondrite,train
+LEW86134xn.jpg,LEW86134xn.jpg,LEW 86134,Ordinary Chondrites,L3.05 Chondrite,train
+EET16168-5X-refl.jpg,EET16168-5X-refl.jpg,EET 16168,Achondrites,Acapulcoite,train
+PCA91008xn.JPG,PCA91008xn.JPG,PCA 91008,Carbonaceous Chondrites,CM Chondrite (Anomalous),train
+LAR12095c2_2pt5x_xpl.jpg,LAR12095c2_2pt5x_xpl.jpg,LAR 12095,Achondrites,Shergottite,train
+MIL11033c2_1pt25x_ppl.jpg,MIL11033c2_1pt25x_ppl.jpg,MIL 11033,Ordinary Chondrites,LL3.2 Chondrite,train
+GRO95502xn.jpg,GRO95502xn.jpg,GRO 95502,Ordinary Chondrites,L3.2 Chondrite,train
+DOM10344c2_1pt25x_rl.jpg,DOM10344c2_1pt25x_rl.jpg,DOM 10344,Ordinary Chondrites,LL3.4 Chondrite,train
+MIL090032_4_2.5x_ppl.jpg,MIL090032_4_2.5x_ppl.jpg,MIL 090032,Achondrites,Nakhlite,train
+LEW85311ppl.JPG,LEW85311ppl.JPG,LEW 85311,Carbonaceous Chondrites,CM Chondrite (Anomalous),train
+MIL090564c2_2pt5x_rl_1.jpg,MIL090564c2_2pt5x_rl_1.jpg,MIL 090564,Irons,Iron-IVA,train
+LEW86270xn.jpg,LEW86270xn.jpg,LEW 86270,Ordinary Chondrites,L3.2 Chondrite,train
+LAP04841xpl.JPG,LAP04841xpl.JPG,LAP 04841,Achondrites,Lunar-Basalt,train
+SCO06030Lod_5x_ppl.jpg,SCO06030Lod_5x_ppl.jpg,SCO 06030,Achondrites,Lodranite,train
+MIL090335_1pt25x_ppl.jpg,MIL090335_1pt25x_ppl.jpg,MIL 090335,Ordinary Chondrites,LL5 Chondrite,train
+DOM19183_5_0x_ppl.jpg,DOM19183_5_0x_ppl.jpg,DOM 19183,Ordinary Chondrites,H3.5 Chondrite,train
+DOM10344c2_1pt25x_ppl.jpg,DOM10344c2_1pt25x_ppl.jpg,DOM 10344,Ordinary Chondrites,LL3.4 Chondrite,train
+LAR12154c2_2pt5x_RL.jpg,LAR12154c2_2pt5x_RL.jpg,LAR 12154,Carbonaceous Chondrites,CV 3.7 Chondrite Reduced,train
+EETA79001refl1.jpg,EETA79001refl1.jpg,EET 79001,Achondrites,Shergottite,train
+mil11187c2_1pt25x_xpl.jpg,mil11187c2_1pt25x_xpl.jpg,MIL 11187,Carbonaceous Chondrites,CO3.15 Chondrite,train
+EET83399ppl.jpg,EET83399ppl.jpg,EET 83399,Ordinary Chondrites,L3.3-3.6 Chondrite,train
+MIL090697c7_1pt25x_xpl.jpg,MIL090697c7_1pt25x_xpl.jpg,MIL 090697,Ordinary Chondrites,L Chondrite,train
+EET16212c2_2pt5x_ppl.jpg,EET16212c2_2pt5x_ppl.jpg,EET 16212,Achondrites,Acapulcoite,train
+MIL090846_2pt5x_rl.jpg,MIL090846_2pt5x_rl.jpg,MIL 090846,Enstatite Chondrites,EH6 Chondrite,train
+LAP10038c2_2pt5x_ppl.jpg,LAP10038c2_2pt5x_ppl.jpg,LAP 10038,Ordinary Chondrites,H6 Chondrite,train
+DOM18242-5X-xn.jpg,DOM18242-5X-xn.jpg,DOM 18242,Achondrites,Lunar-Basaltic Breccia,train
+pre95412ppl.jpg,pre95412ppl.jpg,PRE 95412,Other Chondrites,R3 Chondrite,train
+DOM18461_5_0x_ppl.jpg,DOM18461_5_0x_ppl.jpg,DOM 18461,Achondrites,Acapulcoite/Lodranite,train
+eeta79001ppl1.jpg,eeta79001ppl1.jpg,EET 79001,Achondrites,Shergottite,train
+MIL07259_1pt25_xpl.jpg,MIL07259_1pt25_xpl.jpg,MIL 07259,Achondrites,Acapulcoite/Lodranite,train
+MIL07259b_2pt5_rpl.jpg,MIL07259b_2pt5_rpl.jpg,MIL 07259,Achondrites,Acapulcoite/Lodranite,train
+LAR12095c2_1pt25x_xpl.jpg,LAR12095c2_1pt25x_xpl.jpg,LAR 12095,Achondrites,Shergottite,train
+LEW88484ppl.jpg,LEW88484ppl.jpg,LEW 88484,Ordinary Chondrites,LL3.6 Chondrite,train
+QUE94627_5_refl.jpg,QUE94627_5_refl.jpg,QUE 94627,Carbonaceous Chondrites,CBb Chondrite,train
+LAR06319xn.jpg,LAR06319xn.jpg,LAR 06319,Achondrites,Shergottite,train
+gro06050xn.JPG,gro06050xn.JPG,GRO 06050,Irons,Iron-IAB,train
+ALH84190xn.jpg,ALH84190xn.jpg,ALH 84190,Achondrites,Acapulcoite,train
+LEW88121ppl.jpg,LEW88121ppl.jpg,LEW 88121,Ordinary Chondrites,H3.4 Chondrite,train
+EET90066xn.jpg,EET90066xn.jpg,EET 90066,Ordinary Chondrites,L3.00 Chondrite,train
+MET01198_8_XN_30X.jpg,MET01198_8_XN_30X.jpg,MET 01198,Achondrites,Acapulcoite,train
+DEW96601_2_5xn.JPG,DEW96601_2_5xn.JPG,DEW 96601,Ordinary Chondrites,H3.8 Chondrite,train
+MIL11097c2_1pt25x_ppl.jpg,MIL11097c2_1pt25x_ppl.jpg,MIL 11097,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,train
+MIL07273_2.5PPL.jpg,MIL07273_2.5PPL.jpg,MIL 07273,Ordinary Chondrites,H5 Chondrite (Anomalous),train
+LAP10001c2_2pt5x_xpl.jpg,LAP10001c2_2pt5x_xpl.jpg,LAP 10001,Ordinary Chondrites,H4 Chondrite,train
+LAP10001c2_2pt5x_ppl.jpg,LAP10001c2_2pt5x_ppl.jpg,LAP 10001,Ordinary Chondrites,H4 Chondrite,train
+MAC88199xn.jpg,MAC88199xn.jpg,MAC 88199,Ordinary Chondrites,L3.3 Chondrite,train
+EET82601ppl.jpg,EET82601ppl.jpg,EET 82601,Ordinary Chondrites,L3.5-3.7 Chondrite,train
+EET87860refl.JPG,EET87860refl.JPG,EET 87860,Carbonaceous Chondrites,CK5/6 Chondrite,train
+MIL07588_2pt5x_ppl.jpg,MIL07588_2pt5x_ppl.jpg,MIL 07588,Carbonaceous Chondrites,CBa Chondrite,train
+MIL05147refl1.jpg,MIL05147refl1.jpg,MIL 05147,Irons,Iron-IIIAB,train
+GRO95505xn.jpg,GRO95505xn.jpg,GRO 95505,Ordinary Chondrites,L3.2 Chondrite,train
+MIL090104_2pt5x_xpl.jpg,MIL090104_2pt5x_xpl.jpg,MIL 090104,Ordinary Chondrites,H6 Chondrite,train
+EET83213ppl.jpg,EET83213ppl.jpg,EET 83213,Ordinary Chondrites,LL3.7 Chondrite,train
+MIL090070_2_1.25x_xpl.jpg,MIL090070_2_1.25x_xpl.jpg,MIL 090070,Achondrites,Lunar Anorthositic Regolith Breccia,train
+LAP10031_1pt25x_rl.jpg,LAP10031_1pt25x_rl.jpg,LAP 10031,Other Chondrites,R6 Chondrite,train
+MIL090335_2pt5x_rl.jpg,MIL090335_2pt5x_rl.jpg,MIL 090335,Ordinary Chondrites,LL5 Chondrite,train
+lew88280ppl.jpg,lew88280ppl.jpg,LEW 88280,Achondrites,Lodranite,train
+ALHA81251ppl.jpg,ALHA81251ppl.jpg,ALH 81251,Ordinary Chondrites,LL3.3 Chondrite,train
+MET00761_xn.jpg,MET00761_xn.jpg,MET 00761,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,train
+MIL07658xn.jpg,MIL07658xn.jpg,MIL 07658,Achondrites,Eucrite,train
+ALH82110Bppl.jpg,ALH82110Bppl.jpg,ALH 82110,Ordinary Chondrites,H3.6 Chondrite,train
+LEW86018ppl.jpg,LEW86018ppl.jpg,LEW 86018,Ordinary Chondrites,L3.2 Chondrite,train
+MIL090136_4_2.5x_xpl.jpg,MIL090136_4_2.5x_xpl.jpg,MIL 090136,Achondrites,Nakhlite,train
+LEW88328ppl.jpg,LEW88328ppl.jpg,LEW 88328,Ordinary Chondrites,L3.7 Chondrite,train
+GRO95546xn.jpg,GRO95546xn.jpg,GRO 95546,Ordinary Chondrites,L3.2 Chondrite,train
+LEW88477ppl.jpg,LEW88477ppl.jpg,LEW 88477,Ordinary Chondrites,LL3.4 Chondrite,train
+LAP10001c2_1pt25x_ppl.jpg,LAP10001c2_1pt25x_ppl.jpg,LAP 10001,Ordinary Chondrites,H4 Chondrite,train
+QUE94411ppl.jpg,QUE94411ppl.jpg,QUE 94411,Carbonaceous Chondrites,CBb Chondrite,train
+MIL15351c4_5x_ppl.jpg,MIL15351c4_5x_ppl.jpg,MIL 15351,Ordinary Chondrites,L3.2 Chondrite,train
+MIL15046-2.5x-ppl.jpg,MIL15046-2.5x-ppl.jpg,MIL 15046,Ordinary Chondrites,LL5 Chondrite,train
+LEW85309xn.JPG,LEW85309xn.JPG,LEW 85309,Carbonaceous Chondrites,CM Chondrite (Anomalous),train
+LAR12240c2_1pt25_ppl.jpg,LAR12240c2_1pt25_ppl.jpg,LAR 12240,Achondrites,Shergottite,train
+EET90043ppl.JPG,EET90043ppl.JPG,EET 90043,Carbonaceous Chondrites,CO3 Chondrite (Anomalous),train
+DOM10092c2_2pt5x_xpl.jpg,DOM10092c2_2pt5x_xpl.jpg,DOM 10092,Ordinary Chondrites,LL Chondrite (Impt Melt),train
+MIL090300_1pt25x_rpl.jpg,MIL090300_1pt25x_rpl.jpg,MIL 090300,Enstatite Chondrites,EH4 Chondrite,train
+MET01244_9_PPL_30X.jpg,MET01244_9_PPL_30X.jpg,MET 01244,Achondrites,Acapulcoite,train
+MIL07006_3_5x_xpl.jpg,MIL07006_3_5x_xpl.jpg,MIL 07006,Achondrites,Lunar Polymict Anorthositic Regolith Breccia,train
+ALH84126ppl.jpg,ALH84126ppl.jpg,ALH 84126,Ordinary Chondrites,LL3.4 Chondrite,train
+ALH83008xn.jpg,ALH83008xn.jpg,ALH 83008,Ordinary Chondrites,L3.4-3.7 Chondrite,train
+LAR06673L5_2.5x_ppl.jpg,LAR06673L5_2.5x_ppl.jpg,LAR 06673,Ordinary Chondrites,LL5 Chondrite,train
+ALH82110Axn.jpg,ALH82110Axn.jpg,ALH 82110,Ordinary Chondrites,H3.6 Chondrite,train
+MIL11261c2_2pt5x_xpl.jpg,MIL11261c2_2pt5x_xpl.jpg,MIL 11261,Carbonaceous Chondrites,CO3.15 Chondrite,train
+MIL11252c2_2pt5x_xpl.jpg,MIL11252c2_2pt5x_xpl.jpg,MIL 11252,Carbonaceous Chondrites,CO3.15 Chondrite,train
+LEW88315ppl.jpg,LEW88315ppl.jpg,LEW 88315,Ordinary Chondrites,H3.5 Chondrite,train
+LEW86526xn.jpg,LEW86526xn.jpg,LEW 86526,Ordinary Chondrites,H3.8 Chondrite,train
+DOM10344c2_2pt5x_rl.jpg,DOM10344c2_2pt5x_rl.jpg,DOM 10344,Ordinary Chondrites,LL3.4 Chondrite,train
+EET87720ppl.jpg,EET87720ppl.jpg,EET 87720,Achondrites,Ureilite (Polymict ?),train
+lew88516ppl.jpg,lew88516ppl.jpg,LEW 88516,Achondrites,Shergottite,train
+LAR12240c2_1pt25_xpl.jpg,LAR12240c2_1pt25_xpl.jpg,LAR 12240,Achondrites,Shergottite,train
+PAT91546_refl.jpg,PAT91546_refl.jpg,PAT 91546,Carbonaceous Chondrites,CH Chondrite,train
+DOM18262c2_2pt5x_xpl.jpg,DOM18262c2_2pt5x_xpl.jpg,DOM 18262,Achondrites,Lunar-Basaltic Breccia,train
+LAP10033_5_REF_30X.jpg,LAP10033_5_REF_30X.jpg,LAP 10033,Other Chondrites,R6 Chondrite,train
+MIL090104_1pt25x_ppl.jpg,MIL090104_1pt25x_ppl.jpg,MIL 090104,Ordinary Chondrites,H6 Chondrite,train
+PAT91501xn.JPG,PAT91501xn.JPG,PAT 91501,Ordinary Chondrites,L7 Chondrite,train
+LAP10033_2pt5x_rl.jpg,LAP10033_2pt5x_rl.jpg,LAP 10033,Other Chondrites,R6 Chondrite,train
+SZA12444c2_5x_XPL.jpg,SZA12444c2_5x_XPL.jpg,SZA 12444,Enstatite Chondrites,EH4 Chondrite,train
+RBT04251xn.jpg,RBT04251xn.jpg,RBT 04251,Ordinary Chondrites,H3.4 Chondrite,train
+ALH84205xn.jpg,ALH84205xn.jpg,ALH 84205,Ordinary Chondrites,L3.9 Chondrite,train
+EET96188_2_5xn.JPG,EET96188_2_5xn.JPG,EET 96188,Ordinary Chondrites,L/LL3.2 Chondrite,train
+MIL07448_2_2.5x_ref.jpg,MIL07448_2_2.5x_ref.jpg,MIL 07448,Irons,Iron IAB-IIICD,train
+QUE97008_2_5xn.JPG,QUE97008_2_5xn.JPG,QUE 97008,Ordinary Chondrites,L3.0 Chondrite,train
+LAR12049c2_1pt25x_ppl.jpg,LAR12049c2_1pt25x_ppl.jpg,LAR 12049,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,val
+SCO06030Lod_2_5x_xpl.jpg,SCO06030Lod_2_5x_xpl.jpg,SCO 06030,Achondrites,Lodranite,val
+PRE17271c2_5x_xn.JPG,PRE17271c2_5x_xn.JPG,PRE 17271,Other Chondrites,R3 Chondrite,val
+MIL07440_2pt5_ppl.jpg,MIL07440_2pt5_ppl.jpg,MIL 07440,Other Chondrites,R4 Chondrite,val
+MIL090846_2pt5x_xpl.jpg,MIL090846_2pt5x_xpl.jpg,MIL 090846,Enstatite Chondrites,EH6 Chondrite,val
+QUE94627_6_xn.jpg,QUE94627_6_xn.jpg,QUE 94627,Carbonaceous Chondrites,CBb Chondrite,val
+DOM10283c2_1pt25x_ppl.jpg,DOM10283c2_1pt25x_ppl.jpg,DOM 10283,Ordinary Chondrites,LL5 Chondrite,val
+MIL090957_1pt25x_ppl.jpg,MIL090957_1pt25x_ppl.jpg,MIL 090957,Ordinary Chondrites,H6 Chondrite,val
+mac88104xn.jpg,mac88104xn.jpg,MAC 88104,Achondrites,Lunar-Anorth. Breccia,val
+GRO95658-xpl.jpg,GRO95658-xpl.jpg,GRO 95658,Ordinary Chondrites,LL3.3 Chondrite,val
+ALHA77081xn.jpg,ALHA77081xn.jpg,ALH 77081,Achondrites,Acapulcoite,val
+MIL11097c2_1pt25x_rl.jpg,MIL11097c2_1pt25x_rl.jpg,MIL 11097,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,val
+LAR06320_2.5PPL.jpg,LAR06320_2.5PPL.jpg,LAR 06320,Ordinary Chondrites,LL3.8 Chondrite,val
+LAR12240c2_1pt25_rl.jpg,LAR12240c2_1pt25_rl.jpg,LAR 12240,Achondrites,Shergottite,val
+MIL15293-5x-ppl.jpg,MIL15293-5x-ppl.jpg,MIL 15293,Ordinary Chondrites,H5 Chondrite (Anomalous),val
+LEW85312refl.JPG,LEW85312refl.JPG,LEW 85312,Carbonaceous Chondrites,CM Chondrite (Anomalous),val
+eet84302xn.jpg,eet84302xn.jpg,EET 84302,Achondrites,Acapulcoite/Lodranite,val
+GRO17138c2_5x_ppl.JPG,GRO17138c2_5x_ppl.JPG,GRO 17138,Ordinary Chondrites,H4 Chondrite (Anomalous),val
+LAR12203c2_5x_PPL.jpg,LAR12203c2_5x_PPL.jpg,LAR 12203,Ordinary Chondrites,LL3.8 Chondrite,val
+MIL090029_1pt25x_rl.jpg,MIL090029_1pt25x_rl.jpg,MIL 090029,Stony Irons,Pallasite,val
+ALH84126xn.jpg,ALH84126xn.jpg,ALH 84126,Ordinary Chondrites,LL3.4 Chondrite,val
+EET90916ppl.jpg,EET90916ppl.jpg,EET 90916,Ordinary Chondrites,L3.05 Chondrite,val
+DOM14429_2.5_refl.jpg,DOM14429_2.5_refl.jpg,DOM 14429,Ordinary Chondrites,H3.5 Chondrite,val
+GRA12510c2_5x_XPL.jpg,GRA12510c2_5x_XPL.jpg,GRA 12510,Achondrites,Winonaite,val
+DOM10490c2_1pt25x_xpl.jpg,DOM10490c2_1pt25x_xpl.jpg,DOM 10490,Ordinary Chondrites,LL3.2 Chondrite,val
+MIL13248c2_5x_xpl.jpg,MIL13248c2_5x_xpl.jpg,MIL 13248,Ordinary Chondrites,LL3.5 Chondrite,val
+LAR06299_2_2.5x_xpl.jpg,LAR06299_2_2.5x_xpl.jpg,LAR 06299,Ordinary Chondrites,LL Chondrite (Impt Melt),val
+EET87523_1_25ppl.JPG,EET87523_1_25ppl.JPG,EET 87523,Achondrites,Ureilite (Aug-Bearing),val
+MIL11252c2_2pt5x_ppl.jpg,MIL11252c2_2pt5x_ppl.jpg,MIL 11252,Carbonaceous Chondrites,CO3.15 Chondrite,val
+MET00430_xn.jpg,MET00430_xn.jpg,MET 00430,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,val
+LAP02224_PPL2.jpg,LAP02224_PPL2.jpg,LAP 02224,Achondrites,Lunar-Basalt,val
+GRO95512ppl.jpg,GRO95512ppl.jpg,GRO 95512,Ordinary Chondrites,L3.2 Chondrite,val
+RBT04228ppl.JPG,RBT04228ppl.JPG,RBT 04228,Achondrites,Acapulcoite,val
+gro06050refl5.JPG,gro06050refl5.JPG,GRO 06050,Irons,Iron-IAB,val
+ALH82110Bxn.jpg,ALH82110Bxn.jpg,ALH 82110,Ordinary Chondrites,H3.6 Chondrite,val
+LEW87285_2_REF_30X.jpg,LEW87285_2_REF_30X.jpg,LEW 87285,Enstatite Chondrites,E3 Chondrite (Anomalous),val
+LEW_87_234_12_PPL_30X.jpg,LEW_87_234_12_PPL_30X.jpg,LEW 87234,Enstatite Chondrites,E3 Chondrite (Anomalous),val
+MIL11290c2_1pt25x_xpl.jpg,MIL11290c2_1pt25x_xpl.jpg,MIL 11290,Achondrites,Eucrite,val
+EET90098ppl.jpg,EET90098ppl.jpg,EET 90098,Ordinary Chondrites,L3.7 Chondrite,val
+MIL090030_4_2.5x_xpl.jpg,MIL090030_4_2.5x_xpl.jpg,MIL 090030,Achondrites,Nakhlite,val
+Thin_Section_DOM_23_137_5_PPL_30X_medium_resolution.jpg,Thin_Section_DOM_23_137_5_PPL_30X_medium_resolution.jpg,DOM 23137,Carbonaceous Chondrites,CV3 Chondrite,val
+MIL090034_2_1.25x_ppl.jpg,MIL090034_2_1.25x_ppl.jpg,MIL 090034,Achondrites,Lunar Anorthositic Regolith Breccia,val
+QUE94627_5xn2.jpg,QUE94627_5xn2.jpg,QUE 94627,Carbonaceous Chondrites,CBb Chondrite,val
+ALHA81187xn.jpg,ALHA81187xn.jpg,ALH 81187,Achondrites,Acapulcoite,val
+QUE99038_refl.jpg,QUE99038_refl.jpg,QUE 99038,Carbonaceous Chondrites,CM Chondrite (Anomalous),val
+EET90043refl.JPG,EET90043refl.JPG,EET 90043,Carbonaceous Chondrites,CO3 Chondrite (Anomalous),val
+LEW86158xn.jpg,LEW86158xn.jpg,LEW 86158,Ordinary Chondrites,L3.2 Chondrite,val
+MET96535_2_5xn.JPG,MET96535_2_5xn.JPG,MET 96535,Ordinary Chondrites,H6 Chondrite,val
+DOM14118c2_5x_rl.jpg,DOM14118c2_5x_rl.jpg,DOM 14118,Irons,Iron-IAB,val
+QUE94204xn.JPG,QUE94204xn.JPG,QUE 94204,Enstatite Chondrites,Enstatite Meteorite Ungr,val
+PCA91467_xn.jpg,PCA91467_xn.jpg,PCA 91467,Carbonaceous Chondrites,CH Chondrite,val
+LEW88176ppl.jpg,LEW88176ppl.jpg,LEW 88176,Ordinary Chondrites,LL3.6 Chondrite,val
+LAR12034c2_2pt5x_XPL.jpg,LAR12034c2_2pt5x_XPL.jpg,LAR 12034,Ordinary Chondrites,LL3.8 Chondrite,val
+LAP031156_4_PPL_30X.jpg,LAP031156_4_PPL_30X.jpg,LAP 031156,Other Chondrites,R4 Chondrite,val
+MIL090103_2_1.25x_xpl.jpg,MIL090103_2_1.25x_xpl.jpg,MIL 090103,Carbonaceous Chondrites,CK5-6 Chondrite,val
+LAP10031_1pt25x_ppl.jpg,LAP10031_1pt25x_ppl.jpg,LAP 10031,Other Chondrites,R6 Chondrite,val
+mil11285c2_1pt25x_xpl.jpg,mil11285c2_1pt25x_xpl.jpg,MIL 11285,Carbonaceous Chondrites,CH3 Chondrite,val
+GRA06179LL4_5x_xpl.jpg,GRA06179LL4_5x_xpl.jpg,GRA 06179,Ordinary Chondrites,LL4 Chondrite,val
+EET87506_1_25xn.JPG,EET87506_1_25xn.JPG,EET 87506,Irons,Iron-IAB (Anomalous),val
+MIL090300_2pt5x_rpl.jpg,MIL090300_2pt5x_rpl.jpg,MIL 090300,Enstatite Chondrites,EH4 Chondrite,val
+MAC88105refl.jpg,MAC88105refl.jpg,MAC 88105,Achondrites,Lunar-Anorth. Breccia,val
+MIL15467c2_5x_xpl.jpg,MIL15467c2_5x_xpl.jpg,MIL 15467,Ordinary Chondrites,H3.7 Chondrite,val
+EET96135xn.JPG,EET96135xn.JPG,EET 96135,Enstatite Chondrites,EH4/5 Chondrite,val
+DOM10283c2_1pt25x_rl.jpg,DOM10283c2_1pt25x_rl.jpg,DOM 10283,Ordinary Chondrites,LL5 Chondrite,val
+MIL13248c2_5x_rl.jpg,MIL13248c2_5x_rl.jpg,MIL 13248,Ordinary Chondrites,LL3.5 Chondrite,val
+DOM10405c2_1pt25x_xpl.jpg,DOM10405c2_1pt25x_xpl.jpg,DOM 10405,Ordinary Chondrites,H5-6 Chondrite,val
+GRO95546ppl.jpg,GRO95546ppl.jpg,GRO 95546,Ordinary Chondrites,L3.2 Chondrite,val
+rkp92435xn.jpg,rkp92435xn.jpg,RKP 92435,Carbonaceous Chondrites,CH Chondrite,val
+MIL07451_2pt5_ppl.jpg,MIL07451_2pt5_ppl.jpg,MIL 07451,Other Chondrites,R3 Chondrite,val
+LEW88477xn.jpg,LEW88477xn.jpg,LEW 88477,Ordinary Chondrites,LL3.4 Chondrite,val
+MIL090697c7_2pt5x_xpl.jpg,MIL090697c7_2pt5x_xpl.jpg,MIL 090697,Ordinary Chondrites,L Chondrite,val
+SZA12444c2_5x_RL.jpg,SZA12444c2_5x_RL.jpg,SZA 12444,Enstatite Chondrites,EH4 Chondrite,val
+ALH85121ppl.jpg,ALH85121ppl.jpg,ALH 85121,Ordinary Chondrites,H3.7 Chondrite,val
+EET16199c2_5x_ppl.jpg,EET16199c2_5x_ppl.jpg,EET 16199,Achondrites,Winonaite,val
+LAP04462ppl.jpg,LAP04462ppl.jpg,LAP 04462,Ordinary Chondrites,H Chondrite (Impact Melt),val
+ALH85003xn.jpg,ALH85003xn.jpg,ALH 85003,Carbonaceous Chondrites,CO3.5 Chondrite,val
+EET83309xn.jpg,EET83309xn.jpg,EET 83309,Achondrites,Ureilite (Polymict),val
+MIL11261c2_2pt5x_ppl.jpg,MIL11261c2_2pt5x_ppl.jpg,MIL 11261,Carbonaceous Chondrites,CO3.15 Chondrite,val
+que97348-5-xn.jpg,que97348-5-xn.jpg,QUE 97348,Enstatite Chondrites,Enstatite Meteorite Ungr,val
+PRE17275c2_5x_ppl.JPG,PRE17275c2_5x_ppl.JPG,PRE 17275,Ordinary Chondrites,H6 Chondrite (Anomalous),val
+DOM18286c2_1pt25x_ppl.jpg,DOM18286c2_1pt25x_ppl.jpg,DOM 18286,Carbonaceous Chondrites,CO3.2 Chondrite,val
+MIL090930c2_5x_rl_1.jpg,MIL090930c2_5x_rl_1.jpg,MIL 090930,Irons,Iron-IVA,val
+EET83248ppl.jpg,EET83248ppl.jpg,EET 83248,Ordinary Chondrites,H3.5 Chondrite,val
+MIL11157c2_1pt25x_xpl.jpg,MIL11157c2_1pt25x_xpl.jpg,MIL 11157,Carbonaceous Chondrites,CO3.15 Chondrite,val
+que97348-5-refl.jpg,que97348-5-refl.jpg,QUE 97348,Enstatite Chondrites,Enstatite Meteorite Ungr,val
+MIL13136_5x_rl.jpg,MIL13136_5x_rl.jpg,MIL 13136,Carbonaceous Chondrites,CK3-6 Chondrite,val
+pca91467xn.jpg,pca91467xn.jpg,PCA 91467,Carbonaceous Chondrites,CH Chondrite,val
+MIL15362a-2.5x-refl.jpg,MIL15362a-2.5x-refl.jpg,MIL 15362,Ordinary Chondrites,H4 Chondrite (Anomalous),val
+LAR12002c2_1pt25x_ppl.jpg,LAR12002c2_1pt25x_ppl.jpg,LAR 12002,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,val
+LAR12040c2_5x_RL.jpg,LAR12040c2_5x_RL.jpg,LAR 12040,Ordinary Chondrites,H6 Chondrite,val
+LAR12040c2_2pt5x_RL.jpg,LAR12040c2_2pt5x_RL.jpg,LAR 12040,Ordinary Chondrites,H6 Chondrite,val
+MET00430_ppl.jpg,MET00430_ppl.jpg,MET 00430,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,val
+MAC02675_ppl.jpg,MAC02675_ppl.jpg,MAC 02675,Carbonaceous Chondrites,CBb Chondrite,val
+lew88774ppl.jpg,lew88774ppl.jpg,LEW 88774,Achondrites,Ureilite (Anomalous),val
+EET90628ppl.jpg,EET90628ppl.jpg,EET 90628,Ordinary Chondrites,L3.10 Chondrite,val
+MIL05082_refl.jpg,MIL05082_refl.jpg,MIL 05082,Carbonaceous Chondrites,CBa Chondrite,val
+ALHA77278ppl.jpg,ALHA77278ppl.jpg,ALH 77278,Ordinary Chondrites,LL3.7 Chondrite,val
+LEW87051xn.jpg,LEW87051xn.jpg,LEW 87051,Achondrites,Angrite,val
+LEW88121xn.jpg,LEW88121xn.jpg,LEW 88121,Ordinary Chondrites,H3.4 Chondrite,val
+PRE95411_2_5ppl.JPG,PRE95411_2_5ppl.JPG,PRE 95411,Other Chondrites,R3 Chondrite,val
+WIS91627ppl.jpg,WIS91627ppl.jpg,WIS 91627,Ordinary Chondrites,H3.8 Chondrite,val
+MIL07404_2pt5_ppl.jpg,MIL07404_2pt5_ppl.jpg,MIL 07404,Carbonaceous Chondrites,CBa Chondrite,val
+MIL15274-2.5x-xn.jpg,MIL15274-2.5x-xn.jpg,MIL 15274,Ordinary Chondrites,H Chondrite (Impact Melt),val
+PCA91008refl.JPG,PCA91008refl.JPG,PCA 91008,Carbonaceous Chondrites,CM Chondrite (Anomalous),val
+MCY05219_refl.jpg,MCY05219_refl.jpg,MCY 05219,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,val
+QUE93069_40_REF_30X.jpg,QUE93069_40_REF_30X.jpg,QUE 93069,Achondrites,Lunar-Anorth. Breccia,val
+MET01232_8_XN_30X.jpg,MET01232_8_XN_30X.jpg,MET 01232,Achondrites,Acapulcoite,val
+LEW87284xn.jpg,LEW87284xn.jpg,LEW 87284,Ordinary Chondrites,L3.15 Chondrite,val
+MIL07658ppl.jpg,MIL07658ppl.jpg,MIL 07658,Achondrites,Eucrite,val
+EET99402c25xppl.JPG,EET99402c25xppl.JPG,EET 99402,Achondrites,Brachinite,val
+MIL15043c2_5x_rl.jpg,MIL15043c2_5x_rl.jpg,MIL 15043,Ordinary Chondrites,H5 Chondrite (Anomalous),val
+EET90080ppl.jpg,EET90080ppl.jpg,EET 90080,Ordinary Chondrites,L3.05 Chondrite,val
+S83-37972.jpg,S83-37972.jpg,ALH 81005,Achondrites,Lunar-Anorth. Breccia,val
+LAP10106c2_2pt5x_xpl.jpg,LAP10106c2_2pt5x_xpl.jpg,LAP 10106,Ordinary Chondrites,H4 Chondrite,val
+rbt04261xpl.jpg,rbt04261xpl.jpg,RBT 04261,Achondrites,Shergottite,val
+MIL11290c2_2pt5x_xpl.jpg,MIL11290c2_2pt5x_xpl.jpg,MIL 11290,Achondrites,Eucrite,val
+MIL11069c2_1pt25x_ppl.jpg,MIL11069c2_1pt25x_ppl.jpg,MIL 11069,Carbonaceous Chondrites,CO3.15 Chondrite,val
+LAP031275_15_PPL_30X.jpg,LAP031275_15_PPL_30X.jpg,LAP 031275,Other Chondrites,R5 Chondrite,val
+LAR12156c2_5x_rl.jpg,LAR12156c2_5x_rl.jpg,LAR 12156,Enstatite Chondrites,EL3 Chondrite,val
+MIL090807_1pt25x_xpl.jpg,MIL090807_1pt25x_xpl.jpg,MIL 090807,Enstatite Chondrites,E Chondrite (Impact Melt),val
+WIS91600_xn.jpg,WIS91600_xn.jpg,WIS 91600,Carbonaceous Chondrites,CM Chondrite (Anomalous),val
+MIL07525_2pt5_xpl.jpg,MIL07525_2pt5_xpl.jpg,MIL 07525,Carbonaceous Chondrites,CR3 Chondrite,val
+GRO95555ppl.jpg,GRO95555ppl.jpg,GRO 95555,Achondrites,Diogenite (Unique),val
+MAC02528_xn.jpg,MAC02528_xn.jpg,MAC 02528,Carbonaceous Chondrites,CV 3.1 Chondrite Oxidized B,val
+LAR04380xn.jpg,LAR04380xn.jpg,LAR 04380,Ordinary Chondrites,L3.9 Chondrite,val
+LAP_031381_4_XN_30X.jpg,LAP_031381_4_XN_30X.jpg,LAP 031381,Achondrites,Diogenite (Olivine),val
+MIL090300_2pt5x_xpl.jpg,MIL090300_2pt5x_xpl.jpg,MIL 090300,Enstatite Chondrites,EH4 Chondrite,val
+PCA91328_xn.jpg,PCA91328_xn.jpg,PCA 91328,Carbonaceous Chondrites,CH Chondrite,val
+QUE93030ppl.jpg,QUE93030ppl.jpg,QUE 93030,Ordinary Chondrites,H3.6 Chondrite,val
+LAR06659EL4_5x_ppl.jpg,LAR06659EL4_5x_ppl.jpg,LAR 06659,Enstatite Chondrites,EL4 Chondrite,val
+GRA95209c25xppl.JPG,GRA95209c25xppl.JPG,GRA 95209,Achondrites,Lodranite,val
+EET87823ppl.jpg,EET87823ppl.jpg,EET 87823,Ordinary Chondrites,H3.9 Chondrite,val
+DOM10847c2_2pt5x_rl.jpg,DOM10847c2_2pt5x_rl.jpg,DOM 10847,Carbonaceous Chondrites,CO3.00 Chondrite,val
+DOM10085c2_20x_rl_6_.jpg,DOM10085c2_20x_rl_6_.jpg,DOM 10085,Carbonaceous Chondrites,CV3 Chondrite (Reduced),val
+GRO95505ppl.jpg,GRO95505ppl.jpg,GRO 95505,Ordinary Chondrites,L3.2 Chondrite,val
+LAP04462refl.jpg,LAP04462refl.jpg,LAP 04462,Ordinary Chondrites,H Chondrite (Impact Melt),val
+MIL090648c2_1pt25x_xpl.jpg,MIL090648c2_1pt25x_xpl.jpg,MIL 090648,Ordinary Chondrites,H Chondrite (Impact Melt),val
+DOM_18837c2_5x_rl.jpeg,DOM_18837c2_5x_rl.jpeg,DOM 18837,Ordinary Chondrites,L3 Chondrite,val
+MET01198_8_PPL_30X.jpg,MET01198_8_PPL_30X.jpg,MET 01198,Achondrites,Acapulcoite,val
+MIL090981_1pt25x_ppl.jpg,MIL090981_1pt25x_ppl.jpg,MIL 090981,Carbonaceous Chondrites,CV 3.1-3.6 Chondrite Reduced,val
+MIL090136_4_2.5x_ppl.jpg,MIL090136_4_2.5x_ppl.jpg,MIL 090136,Achondrites,Nakhlite,val
+gro06050refl3.JPG,gro06050refl3.JPG,GRO 06050,Irons,Iron-IAB,val
+SCO06030Lod_5x_ppl2.jpg,SCO06030Lod_5x_ppl2.jpg,SCO 06030,Achondrites,Lodranite,val
+LEW88367xn.jpg,LEW88367xn.jpg,LEW 88367,Ordinary Chondrites,H3.8 Chondrite,val
+LAR12203c2_2pt5x_XPL.jpg,LAR12203c2_2pt5x_XPL.jpg,LAR 12203,Ordinary Chondrites,LL3.8 Chondrite,val
+LAR12325c2_2pt5x_rl.jpg,LAR12325c2_2pt5x_rl.jpg,LAR 12325,Ordinary Chondrites,LL Chondrite (Impt Melt),val
+S83-26679.jpg,S83-26679.jpg,ALH 81005,Achondrites,Lunar-Anorth. Breccia,val
+LEW88783xn.jpg,LEW88783xn.jpg,LEW 88783,Ordinary Chondrites,LL3.6 Chondrite,val
+GRA98024_1_25xn.jpg,GRA98024_1_25xn.jpg,GRA 98024,Ordinary Chondrites,H3.8 Chondrite,val
+MIL07006_3_2.5x_xpl.jpg,MIL07006_3_2.5x_xpl.jpg,MIL 07006,Achondrites,Lunar Polymict Anorthositic Regolith Breccia,val
+MIL11157c2_2pt5x_ppl.jpg,MIL11157c2_2pt5x_ppl.jpg,MIL 11157,Carbonaceous Chondrites,CO3.15 Chondrite,val
+LEW86102xn.jpg,LEW86102xn.jpg,LEW 86102,Ordinary Chondrites,L3.2 Chondrite,val
+LAR12156c2_5x_ppl.jpg,LAR12156c2_5x_ppl.jpg,LAR 12156,Enstatite Chondrites,EL3 Chondrite,val
+DOM08397_1pt25x_xpl.jpg,DOM08397_1pt25x_xpl.jpg,DOM 08397,Ordinary Chondrites,LL Chondrite (Impt Melt),val
+ALHA77005refl.jpg,ALHA77005refl.jpg,ALH 77005,Achondrites,Shergottite,val
+LEW88696xn.jpg,LEW88696xn.jpg,LEW 88696,Ordinary Chondrites,L3.7 Chondrite,val
+MIL090978_2pt5x_rl.jpg,MIL090978_2pt5x_rl.jpg,MIL 090978,Enstatite Chondrites,E Chondrite (Impact Melt),val
+LAR12060c2_2pt5x_xpl.jpg,LAR12060c2_2pt5x_xpl.jpg,LAR 12060,Achondrites,Eucrite,val
+QUE97289_5_0refl.JPG,QUE97289_5_0refl.JPG,QUE 97289,Enstatite Chondrites,Enstatite Meteorite Ungr,val
+EET90261ppl.jpg,EET90261ppl.jpg,EET 90261,Ordinary Chondrites,L3.00 Chondrite,val
+LAP02224_XN2.jpg,LAP02224_XN2.jpg,LAP 02224,Achondrites,Lunar-Basalt,val
+MIL07409_2_1.25x_ppl.jpg,MIL07409_2_1.25x_ppl.jpg,MIL 07409,Achondrites,Acapulcoite/Lodranite,val
+GRA06179LL4_2.5x_ppl.jpg,GRA06179LL4_2.5x_ppl.jpg,GRA 06179,Ordinary Chondrites,LL4 Chondrite,val
+EET96238_refl.jpg,EET96238_refl.jpg,EET 96238,Carbonaceous Chondrites,CH3 Chondrite,val
+LAR12075c2_2pt5x_XPL.jpg,LAR12075c2_2pt5x_XPL.jpg,LAR 12075,Ordinary Chondrites,LL3.8 Chondrite,val
+MIL05035xpl2.jpg,MIL05035xpl2.jpg,MIL 05035,Achondrites,Lunar-Basalt,val
+MIL07259_2pt5_ppl.jpg,MIL07259_2pt5_ppl.jpg,MIL 07259,Achondrites,Acapulcoite/Lodranite,val
+EET87511ppl.jpg,EET87511ppl.jpg,EET 87511,Achondrites,Ureilite (Aug-Bearing),val
+PCA82500xn.JPG,PCA82500xn.JPG,PCA 82500,Carbonaceous Chondrites,CK3 Chondrite,val
+MET00737_ppl.jpg,MET00737_ppl.jpg,MET 00737,Carbonaceous Chondrites,CO3.6 Chondrite,val
+LAR12154c2_5x_RL.jpg,LAR12154c2_5x_RL.jpg,LAR 12154,Carbonaceous Chondrites,CV 3.7 Chondrite Reduced,val
+DOM18262c2_2pt5x_ppl.jpg,DOM18262c2_2pt5x_ppl.jpg,DOM 18262,Achondrites,Lunar-Basaltic Breccia,val
+MIL090104_1pt25x_rpl.jpg,MIL090104_1pt25x_rpl.jpg,MIL 090104,Ordinary Chondrites,H6 Chondrite,val
+DOM10490c2_2pt5x_xpl.jpg,DOM10490c2_2pt5x_xpl.jpg,DOM 10490,Ordinary Chondrites,LL3.2 Chondrite,val
+EET16045c3_4x_rl_b.jpg,EET16045c3_4x_rl_b.jpg,EET 16045,Irons,Iron-IIIAB,val
+S83-37973.jpg,S83-37973.jpg,ALH 81005,Achondrites,Lunar-Anorth. Breccia,val
+LAR12095c2_1pt25x_rl.jpg,LAR12095c2_1pt25x_rl.jpg,LAR 12095,Achondrites,Shergottite,val
+LEW88415ppl.jpg,LEW88415ppl.jpg,LEW 88415,Ordinary Chondrites,H3.7 Chondrite,val
+mil11242c2_2pt5x_rl.jpg,mil11242c2_2pt5x_rl.jpg,MIL 11242,Ordinary Chondrites,H4 Chondrite,val
+HOW88403-reflected.jpg,HOW88403-reflected.jpg,HOW 88403,Irons,Iron-Ungrouped,val
+MIL11278c2_1pt25x_xpl.jpg,MIL11278c2_1pt25x_xpl.jpg,MIL 11278,Ordinary Chondrites,LL5 Chondrite,val
+MIL090586c2_2pt5x_xpl.jpg,MIL090586c2_2pt5x_xpl.jpg,MIL 090586,Carbonaceous Chondrites,CH Chondrite,val
+MIL11261c2_1pt25x_xpl.jpg,MIL11261c2_1pt25x_xpl.jpg,MIL 11261,Carbonaceous Chondrites,CO3.15 Chondrite,val
+MIL11207c2_2pt5x_xpl.jpg,MIL11207c2_2pt5x_xpl.jpg,MIL 11207,Other Chondrites,R6 Chondrite,val
+MAC88199ppl.jpg,MAC88199ppl.jpg,MAC 88199,Ordinary Chondrites,L3.3 Chondrite,val
+DOM14458c2_1pt25x_RL.jpg,DOM14458c2_1pt25x_RL.jpg,DOM 14458,Ordinary Chondrites,LL3.7 Chondrite,val
+MIL13317c2_5x_PPL.jpg,MIL13317c2_5x_PPL.jpg,MIL 13317,Achondrites,Lunar Polymict Regolith Breccia,val
+BUC10953c2_1pt25x_ppl.jpg,BUC10953c2_1pt25x_ppl.jpg,BUC 10953,Ordinary Chondrites,H4 Chondrite,val
+DOM10283c2_1pt25x_xpl.jpg,DOM10283c2_1pt25x_xpl.jpg,DOM 10283,Ordinary Chondrites,LL5 Chondrite,val
+LEW85311refl.JPG,LEW85311refl.JPG,LEW 85311,Carbonaceous Chondrites,CM Chondrite (Anomalous),val
+MIL090586c2_1pt25x_rl.jpg,MIL090586c2_1pt25x_rl.jpg,MIL 090586,Carbonaceous Chondrites,CH Chondrite,val
+LAP10106c2_1pt25x_xpl.jpg,LAP10106c2_1pt25x_xpl.jpg,LAP 10106,Ordinary Chondrites,H4 Chondrite,val
+DOM18678c2_1pt25x_ppl.jpg,DOM18678c2_1pt25x_ppl.jpg,DOM 18678,Achondrites,Lunar-Basaltic Breccia,val
+ALH84001-TS4b.jpg,ALH84001-TS4b.jpg,ALH 84001,Achondrites,SNC Orthopyroxenite,val
+LAP02226_XN2.jpg,LAP02226_XN2.jpg,LAP 02226,Achondrites,Lunar-Basalt,val
+PCA91002ppl.JPG,PCA91002ppl.JPG,PCA 91002,Other Chondrites,R3.8-6 Chondrite,val
+MIL090930c2_2pt5x_rl_1.jpg,MIL090930c2_2pt5x_rl_1.jpg,MIL 090930,Irons,Iron-IVA,val
+MIL15285b-2.5x-refl.jpg,MIL15285b-2.5x-refl.jpg,MIL 15285,Ordinary Chondrites,LL4 Chondrite,val
+LAP10031_4_XN_30X.jpg,LAP10031_4_XN_30X.jpg,LAP 10031,Other Chondrites,R6 Chondrite,val
+ALH85155ppl.jpg,ALH85155ppl.jpg,ALH 85155,Ordinary Chondrites,L3.7 Chondrite,val
+LEW88366ppl.jpg,LEW88366ppl.jpg,LEW 88366,Ordinary Chondrites,LL3.4 Chondrite,val
+TIL91714xn.JPG,TIL91714xn.JPG,TIL 91714,Enstatite Chondrites,EL5 Chondrite,val
+LAR12034c2_5x_RL.jpg,LAR12034c2_5x_RL.jpg,LAR 12034,Ordinary Chondrites,LL3.8 Chondrite,val
+MIL07558_2pt5_ppl.jpg,MIL07558_2pt5_ppl.jpg,MIL 07558,Carbonaceous Chondrites,CBa Chondrite,val
+GRO95551-ppl.jpg,GRO95551-ppl.jpg,GRO 95551,Other Chondrites,Chondrite Ungrouped,val
+EET87521refl.jpg,EET87521refl.jpg,EET 87521,Achondrites,Lunar-Basaltic Breccia,val
+DOM08397_1pt25x_rpl.jpg,DOM08397_1pt25x_rpl.jpg,DOM 08397,Ordinary Chondrites,LL Chondrite (Impt Melt),val
+MIL15362a-5x-xn.jpg,MIL15362a-5x-xn.jpg,MIL 15362,Ordinary Chondrites,H4 Chondrite (Anomalous),val
+MET00429_ppl.jpg,MET00429_ppl.jpg,MET 00429,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,val
+EET16045c3_2pt5x_RL.jpg,EET16045c3_2pt5x_RL.jpg,EET 16045,Irons,Iron-IIIAB,val
+MET01210_XN.jpg,MET01210_XN.jpg,MET 01210,Achondrites,Lunar-Basaltic Breccia,val
+PCA91020_15_REF_30X.jpg,PCA91020_15_REF_30X.jpg,PCA 91020,Enstatite Chondrites,EL3 Chondrite,val
+LEW88254xn.jpg,LEW88254xn.jpg,LEW 88254,Ordinary Chondrites,L3.15 Chondrite,val
+PRE17271c2_5x_refl.JPG,PRE17271c2_5x_refl.JPG,PRE 17271,Other Chondrites,R3 Chondrite,val
+DOM18573c2_5x_rl_Medium_Resolution.JPG,DOM18573c2_5x_rl_Medium_Resolution.JPG,DOM 18573,Ordinary Chondrites,H6 Chondrite,val
+LAR06301LL3.8_2.5x_xpl.jpg,LAR06301LL3.8_2.5x_xpl.jpg,LAR 06301,Ordinary Chondrites,LL3.8 Chondrite,val
+EET84300_1_25ppl.JPG,EET84300_1_25ppl.JPG,EET 84300,Irons,Iron-IAB,val
+que97289-6-ppl.jpg,que97289-6-ppl.jpg,QUE 97289,Enstatite Chondrites,Enstatite Meteorite Ungr,val
+gra95209axn.jpg,gra95209axn.jpg,GRA 95209,Achondrites,Lodranite,val
+MIL07588_2.5XN_BEN.jpg,MIL07588_2.5XN_BEN.jpg,MIL 07588,Carbonaceous Chondrites,CBa Chondrite,val
+DOM18543c2_1pt25x_ppl.jpg,DOM18543c2_1pt25x_ppl.jpg,DOM 18543,Achondrites,Lunar-Basaltic Breccia,val
+alh85001xn.jpg,alh85001xn.jpg,ALH 85001,Achondrites,Eucrite (Cumulate),val
+LEW86144xn.jpg,LEW86144xn.jpg,LEW 86144,Ordinary Chondrites,L3.2 Chondrite,val
+que94535xn.jpg,que94535xn.jpg,QUE 94535,Achondrites,Winonaite,val
+DOM10085c2_2pt5x_xpl.jpg,DOM10085c2_2pt5x_xpl.jpg,DOM 10085,Carbonaceous Chondrites,CV3 Chondrite (Reduced),val
+QUE97026_2_5refl.JPG,QUE97026_2_5refl.JPG,QUE 97026,Ordinary Chondrites,LL5 Chondrite,val
+mil11188c2_2pt5x_xpl.jpg,mil11188c2_2pt5x_xpl.jpg,MIL 11188,Ordinary Chondrites,H4 Chondrite,val
+DOM10085c2_20x_rl_5_.jpg,DOM10085c2_20x_rl_5_.jpg,DOM 10085,Carbonaceous Chondrites,CV3 Chondrite (Reduced),val
+DAV92302ppl.jpg,DAV92302ppl.jpg,DAV 92302,Ordinary Chondrites,LL3.6 Chondrite,val
+MIL090799c2_2pt5x_ppl.jpg,MIL090799c2_2pt5x_ppl.jpg,MIL 090799,Ordinary Chondrites,LL Chondrite (Impt Melt),val
+LAR12011c2_1pt25x_xpl.jpg,LAR12011c2_1pt25x_xpl.jpg,LAR 12011,Achondrites,Shergottite,val
+DOM08397_1pt25x_ppl.jpg,DOM08397_1pt25x_ppl.jpg,DOM 08397,Ordinary Chondrites,LL Chondrite (Impt Melt),val
+EETA79001refl.jpg,EETA79001refl.jpg,EET 79001,Achondrites,Shergottite,val
+MIL090002_2pt5x_rl.jpg,MIL090002_2pt5x_rl.jpg,MIL 090002,Stony Irons,Pallasite,val
+EET96026ppl.jpg,EET96026ppl.jpg,EET 96026,Carbonaceous Chondrites,CV 3.5 Chondrite Oxidized A,val
+DOM10849c2_2pt5x_rl.jpg,DOM10849c2_2pt5x_rl.jpg,DOM 10849,Ordinary Chondrites,H6 Chondrite,val
+lew85440ppl.jpg,lew85440ppl.jpg,LEW 85440,Achondrites,Ureilite (Aug-Bearing),val
+DOM18567c2_5x_ppl.JPG,DOM18567c2_5x_ppl.JPG,DOM 18567,Ordinary Chondrites,H3.5 Chondrite,val
+MIL07588_2pt5x_xpl.jpg,MIL07588_2pt5x_xpl.jpg,MIL 07588,Carbonaceous Chondrites,CBa Chondrite,val
+mil11178c2_2pt5x_ppl.jpg,mil11178c2_2pt5x_ppl.jpg,MIL 11178,Carbonaceous Chondrites,CO3.15 Chondrite,val
+PCA82520ppl.jpg,PCA82520ppl.jpg,PCA 82520,Ordinary Chondrites,H3.6 Chondrite,val
+META78008ppl.jpg,META78008ppl.jpg,MET 78008,Achondrites,Ureilite (Aug-Bearing),val
+ALH84190ppl.jpg,ALH84190ppl.jpg,ALH 84190,Achondrites,Acapulcoite,val
+DOM18097_5_0x_ppl.jpg,DOM18097_5_0x_ppl.jpg,DOM 18097,Ordinary Chondrites,H3 Chondrite,val
+EET92100ppl.jpg,EET92100ppl.jpg,EET 92100,Ordinary Chondrites,L3.00 Chondrite,val
+MAC88180_4_PPL_30X.jpg,MAC88180_4_PPL_30X.jpg,MAC 88180,Enstatite Chondrites,EL3 Chondrite,val
+ALHA81261ppl.jpg,ALHA81261ppl.jpg,ALH 81261,Achondrites,Acapulcoite,val
+mil11242c2_2pt5x_ppl.jpg,mil11242c2_2pt5x_ppl.jpg,MIL 11242,Ordinary Chondrites,H4 Chondrite,val
+lew88012ppl.jpg,lew88012ppl.jpg,LEW 88012,Achondrites,Ureilite (Aug-Bearing),test
+MIL07451_2pt5_rl.jpg,MIL07451_2pt5_rl.jpg,MIL 07451,Other Chondrites,R3 Chondrite,test
+alha77003ppl.jpg,alha77003ppl.jpg,ALH 77003,Carbonaceous Chondrites,CO3.6 Chondrite,test
+DOM10283c2_2pt5x_rl.jpg,DOM10283c2_2pt5x_rl.jpg,DOM 10283,Ordinary Chondrites,LL5 Chondrite,test
+LAP10001c2_1pt25x_xpl.jpg,LAP10001c2_1pt25x_xpl.jpg,LAP 10001,Ordinary Chondrites,H4 Chondrite,test
+MIL15351c4_5x_xpl.jpg,MIL15351c4_5x_xpl.jpg,MIL 15351,Ordinary Chondrites,L3.2 Chondrite,test
+DOM18461_5_0x_xpl.jpg,DOM18461_5_0x_xpl.jpg,DOM 18461,Achondrites,Acapulcoite/Lodranite,test
+MIL090930c2_5x_rl_2.jpg,MIL090930c2_5x_rl_2.jpg,MIL 090930,Irons,Iron-IVA,test
+MIL090648c2_2pt5x_rl.jpg,MIL090648c2_2pt5x_rl.jpg,MIL 090648,Ordinary Chondrites,H Chondrite (Impact Melt),test
+MIL090103_2_2.5x_ppl.jpg,MIL090103_2_2.5x_ppl.jpg,MIL 090103,Carbonaceous Chondrites,CK5-6 Chondrite,test
+QUE94627_5xn.jpg,QUE94627_5xn.jpg,QUE 94627,Carbonaceous Chondrites,CBb Chondrite,test
+DAV92302xn.jpg,DAV92302xn.jpg,DAV 92302,Ordinary Chondrites,LL3.6 Chondrite,test
+EET16212c2_5x_xpl.jpg,EET16212c2_5x_xpl.jpg,EET 16212,Achondrites,Acapulcoite,test
+DOM10085c2_1pt25x_rl.jpg,DOM10085c2_1pt25x_rl.jpg,DOM 10085,Carbonaceous Chondrites,CV3 Chondrite (Reduced),test
+MIL090586c2_1pt25x_ppl.jpg,MIL090586c2_1pt25x_ppl.jpg,MIL 090586,Carbonaceous Chondrites,CH Chondrite,test
+MIL090978_1pt25x_ppl.jpg,MIL090978_1pt25x_ppl.jpg,MIL 090978,Enstatite Chondrites,E Chondrite (Impact Melt),test
+LAR06628_3_5x_xpl.jpg,LAR06628_3_5x_xpl.jpg,LAR 06628,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,test
+DOM18242-5X-ppl.jpg,DOM18242-5X-ppl.jpg,DOM 18242,Achondrites,Lunar-Basaltic Breccia,test
+MIL11290c2_1pt25x_ppl.jpg,MIL11290c2_1pt25x_ppl.jpg,MIL 11290,Achondrites,Eucrite,test
+LAR12040c2_5x_XPL.jpg,LAR12040c2_5x_XPL.jpg,LAR 12040,Ordinary Chondrites,H6 Chondrite,test
+EETA79001_S93-33268_.jpg,EETA79001_S93-33268_.jpg,EET 79001,Achondrites,Shergottite,test
+DOM10847c2_1pt25x_ppl.jpg,DOM10847c2_1pt25x_ppl.jpg,DOM 10847,Carbonaceous Chondrites,CO3.00 Chondrite,test
+GRA95209Appl.jpg,GRA95209Appl.jpg,GRA 95209,Achondrites,Lodranite,test
+WIS91627xn.jpg,WIS91627xn.jpg,WIS 91627,Ordinary Chondrites,H3.8 Chondrite,test
+ALH83010xn.jpg,ALH83010xn.jpg,ALH 83010,Ordinary Chondrites,LL3.3 Chondrite,test
+ALHA81187ppl.jpg,ALHA81187ppl.jpg,ALH 81187,Achondrites,Acapulcoite,test
+DOM14458c2_1pt25x_PPL.jpg,DOM14458c2_1pt25x_PPL.jpg,DOM 14458,Ordinary Chondrites,LL3.7 Chondrite,test
+MAC02528_refl.jpg,MAC02528_refl.jpg,MAC 02528,Carbonaceous Chondrites,CV 3.1 Chondrite Oxidized B,test
+GRO95566xn.JPG,GRO95566xn.JPG,GRO 95566,Carbonaceous Chondrites,CM Chondrite (Anomalous),test
+LEW86144ppl.jpg,LEW86144ppl.jpg,LEW 86144,Ordinary Chondrites,L3.2 Chondrite,test
+gro06054xn.JPG,gro06054xn.JPG,GRO 06054,Ordinary Chondrites,L3.05 Chondrite,test
+LAR06626EL4_2.5x_ppl.jpg,LAR06626EL4_2.5x_ppl.jpg,LAR 06626,Enstatite Chondrites,EL4 Chondrite,test
+MIL13317c2_2pt5x_XPL.jpg,MIL13317c2_2pt5x_XPL.jpg,MIL 13317,Achondrites,Lunar Polymict Regolith Breccia,test
+MIL11252c2_1pt25x_xpl.jpg,MIL11252c2_1pt25x_xpl.jpg,MIL 11252,Carbonaceous Chondrites,CO3.15 Chondrite,test
+QUE94535ppl.jpg,QUE94535ppl.jpg,QUE 94535,Achondrites,Winonaite,test
+GRO95577xn.JPG,GRO95577xn.JPG,GRO 95577,Carbonaceous Chondrites,CR1 Chondrite,test
+LAP_031381_4_REF_30X.jpg,LAP_031381_4_REF_30X.jpg,LAP 031381,Achondrites,Diogenite (Olivine),test
+mil11188c2_2pt5x_rl.jpg,mil11188c2_2pt5x_rl.jpg,MIL 11188,Ordinary Chondrites,H4 Chondrite,test
+EET90098xn.jpg,EET90098xn.jpg,EET 90098,Ordinary Chondrites,L3.7 Chondrite,test
+EET96031_2_5xn.JPG,EET96031_2_5xn.JPG,EET 96031,Ordinary Chondrites,H4 Chondrite (Anomalous),test
+LAR12203c2_5x_XPL.jpg,LAR12203c2_5x_XPL.jpg,LAR 12203,Ordinary Chondrites,LL3.8 Chondrite,test
+MIL15274-2.5x-refl.jpg,MIL15274-2.5x-refl.jpg,MIL 15274,Ordinary Chondrites,H Chondrite (Impact Melt),test
+DOM10847c2_1pt25x_rl.jpg,DOM10847c2_1pt25x_rl.jpg,DOM 10847,Carbonaceous Chondrites,CO3.00 Chondrite,test
+BUC10933c2_1pt25x_rl.jpg,BUC10933c2_1pt25x_rl.jpg,BUC 10933,Carbonaceous Chondrites,CV3 Chondrite (Reduced),test
+MET00742_ppl.jpg,MET00742_ppl.jpg,MET 00742,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,test
+EET96026xn.jpg,EET96026xn.jpg,EET 96026,Carbonaceous Chondrites,CV 3.5 Chondrite Oxidized A,test
+que99158-9-ppl.jpg,que99158-9-ppl.jpg,QUE 99158,Enstatite Chondrites,Enstatite Meteorite Ungr,test
+LEW86526ppl.jpg,LEW86526ppl.jpg,LEW 86526,Ordinary Chondrites,H3.8 Chondrite,test
+LAR06673L5_2.5x_xpl.jpg,LAR06673L5_2.5x_xpl.jpg,LAR 06673,Ordinary Chondrites,LL5 Chondrite,test
+DOM19034_2_5x_rl.JPG,DOM19034_2_5x_rl.JPG,DOM 19034,Carbonaceous Chondrites,CO3.2 Chondrite,test
+MAC88174ppl.jpg,MAC88174ppl.jpg,MAC 88174,Ordinary Chondrites,H3.5 Chondrite,test
+EET16045c3_4x_rl_a.jpg,EET16045c3_4x_rl_a.jpg,EET 16045,Irons,Iron-IIIAB,test
+QUE97429_1_25xn.jpg,QUE97429_1_25xn.jpg,QUE 97429,Ordinary Chondrites,LL5 Chondrite,test
+EET90299xn.JPG,EET90299xn.JPG,EET 90299,Enstatite Chondrites,EL3 Chondrite,test
+gra95209xn.jpg,gra95209xn.jpg,GRA 95209,Achondrites,Lodranite,test
+LAR06320_2.5XN.jpg,LAR06320_2.5XN.jpg,LAR 06320,Ordinary Chondrites,LL3.8 Chondrite,test
+MIL11033c2_1pt25x_rl.jpg,MIL11033c2_1pt25x_rl.jpg,MIL 11033,Ordinary Chondrites,LL3.2 Chondrite,test
+PCA02007_PPL4.jpg,PCA02007_PPL4.jpg,PCA 02007,Achondrites,Lunar-Anorth. Breccia,test
+EET83267xn.jpg,EET83267xn.jpg,EET 83267,Ordinary Chondrites,H3.6 Chondrite,test
+MIL03346_PPL.jpg,MIL03346_PPL.jpg,MIL 03346,Achondrites,Nakhlite,test
+LEW88516xn.JPG,LEW88516xn.JPG,LEW 88516,Achondrites,Shergottite,test
+MIL090029_2pt5x_rl.jpg,MIL090029_2pt5x_rl.jpg,MIL 090029,Stony Irons,Pallasite,test
+MAC02837_16_REF_30X.jpg,MAC02837_16_REF_30X.jpg,MAC 02837,Enstatite Chondrites,EL3 Chondrite,test
+QUE94201ppl.jpg,QUE94201ppl.jpg,QUE 94201,Achondrites,Shergottite,test
+ALH84001-TS1a.jpg,ALH84001-TS1a.jpg,ALH 84001,Achondrites,SNC Orthopyroxenite,test
+LAP03632_21_REF_30X.jpg,LAP03632_21_REF_30X.jpg,LAP 03632,Achondrites,Lunar-Basalt,test
+PCA02007_XN.jpg,PCA02007_XN.jpg,PCA 02007,Achondrites,Lunar-Anorth. Breccia,test
+LAP04462xn.jpg,LAP04462xn.jpg,LAP 04462,Ordinary Chondrites,H Chondrite (Impact Melt),test
+lar12059c1_2pt5x_rl.jpg,lar12059c1_2pt5x_rl.jpg,LAR 12059,Irons,Iron-IAB,test
+LEW88758ppl.jpg,LEW88758ppl.jpg,LEW 88758,Ordinary Chondrites,LL3.4 Chondrite,test
+MIL090697c7_1pt25x_rl.jpg,MIL090697c7_1pt25x_rl.jpg,MIL 090697,Ordinary Chondrites,L Chondrite,test
+LAR12154c2_5x_XPL.jpg,LAR12154c2_5x_XPL.jpg,LAR 12154,Carbonaceous Chondrites,CV 3.7 Chondrite Reduced,test
+LEW88336ppl.jpg,LEW88336ppl.jpg,LEW 88336,Ordinary Chondrites,LL3.5 Chondrite,test
+que99059-6-refl.jpg,que99059-6-refl.jpg,QUE 99059,Enstatite Chondrites,Enstatite Meteorite Ungr,test
+MIL13315_2.5x_rl.jpg,MIL13315_2.5x_rl.jpg,MIL 13315,Achondrites,Eucrite,test
+QUE97030_2_5xn.JPG,QUE97030_2_5xn.JPG,QUE 97030,Ordinary Chondrites,H3.4 Chondrite,test
+LAR06301LL3.8_2.5x_ppl.jpg,LAR06301LL3.8_2.5x_ppl.jpg,LAR 06301,Ordinary Chondrites,LL3.8 Chondrite,test
+eet87521xn.jpg,eet87521xn.jpg,EET 87521,Achondrites,Lunar-Basaltic Breccia,test
+PRE17272c2_5x_ppl.JPG,PRE17272c2_5x_ppl.JPG,PRE 17272,Other Chondrites,R3 Chondrite,test
+lew88201ppl.jpg,lew88201ppl.jpg,LEW 88201,Achondrites,Ureilite (Aug-Bearing),test
+EET96223_2_5xn.JPG,EET96223_2_5xn.JPG,EET 96223,Enstatite Chondrites,EH4/5 Chondrite,test
+DOM19340_2_5x_ppl.JPG,DOM19340_2_5x_ppl.JPG,DOM 19340,Ordinary Chondrites,L Melt Breccia,test
+ALH83042ppl.jpg,ALH83042ppl.jpg,ALH 83042,Ordinary Chondrites,H3.6 Chondrite,test
+que94281xn.jpg,que94281xn.jpg,QUE 94281,Achondrites,Lunar-Basaltic Breccia,test
+gro06050refl2.JPG,gro06050refl2.JPG,GRO 06050,Irons,Iron-IAB,test
+LAR04315_19_REF_30X.jpg,LAR04315_19_REF_30X.jpg,LAR 04315,Achondrites,Ureilite (Anomalous),test
+LAR06298_5_2.5x_ppl.jpg,LAR06298_5_2.5x_ppl.jpg,LAR 06298,Ordinary Chondrites,LL Chondrite (Impt Melt),test
+MIL090981_1pt25x_xpl.jpg,MIL090981_1pt25x_xpl.jpg,MIL 090981,Carbonaceous Chondrites,CV 3.1-3.6 Chondrite Reduced,test
+DOM10405c2_2pt5x_rl.jpg,DOM10405c2_2pt5x_rl.jpg,DOM 10405,Ordinary Chondrites,H5-6 Chondrite,test
+GRA95209ppl.jpg,GRA95209ppl.jpg,GRA 95209,Achondrites,Lodranite,test
+LEW88596ppl.jpg,LEW88596ppl.jpg,LEW 88596,Ordinary Chondrites,LL3.4 Chondrite,test
+LAP10106c2_1pt25x_rl.jpg,LAP10106c2_1pt25x_rl.jpg,LAP 10106,Ordinary Chondrites,H4 Chondrite,test
+mil11178c2_1pt25x_xpl.jpg,mil11178c2_1pt25x_xpl.jpg,MIL 11178,Carbonaceous Chondrites,CO3.15 Chondrite,test
+DOM18543c2_1pt25x_xpl.jpg,DOM18543c2_1pt25x_xpl.jpg,DOM 18543,Achondrites,Lunar-Basaltic Breccia,test
+EET87735xn.jpg,EET87735xn.jpg,EET 87735,Ordinary Chondrites,L3.05 Chondrite,test
+LAR06298_5_2.5x_xpl.jpg,LAR06298_5_2.5x_xpl.jpg,LAR 06298,Ordinary Chondrites,LL Chondrite (Impt Melt),test
+GRO95504ppl.jpg,GRO95504ppl.jpg,GRO 95504,Ordinary Chondrites,L3.2 Chondrite,test
+GRO95551_2_5xn.JPG,GRO95551_2_5xn.JPG,GRO 95551,Other Chondrites,Chondrite Ungrouped,test
+LAR12325c2_2pt5x_xpl.jpg,LAR12325c2_2pt5x_xpl.jpg,LAR 12325,Ordinary Chondrites,LL Chondrite (Impt Melt),test
+que99122-5-refl.jpg,que99122-5-refl.jpg,QUE 99122,Enstatite Chondrites,Enstatite Meteorite Ungr,test
+S83-37968.jpg,S83-37968.jpg,ALH 81005,Achondrites,Lunar-Anorth. Breccia,test
+ALHA77081ppl.jpg,ALHA77081ppl.jpg,ALH 77081,Achondrites,Acapulcoite,test
+QUE94411refl.jpg,QUE94411refl.jpg,QUE 94411,Carbonaceous Chondrites,CBb Chondrite,test
+LEW_87_223_43_PPL_30X.jpg,LEW_87_223_43_PPL_30X.jpg,LEW 87223,Enstatite Chondrites,E3 Chondrite (Anomalous),test
+MIL090807_2pt5x_ppl.jpg,MIL090807_2pt5x_ppl.jpg,MIL 090807,Enstatite Chondrites,E Chondrite (Impact Melt),test
+MIL11237c2_1pt25x_rl.jpg,MIL11237c2_1pt25x_rl.jpg,MIL 11237,Carbonaceous Chondrites,CO3.15 Chondrite,test
+MIL090036_4_1.25x_xpl.jpg,MIL090036_4_1.25x_xpl.jpg,MIL 090036,Achondrites,Lunar Anorthositic Regolith Breccia,test
+LAR12011c2_2pt5x_xpl.jpg,LAR12011c2_2pt5x_xpl.jpg,LAR 12011,Achondrites,Shergottite,test
+LAR06283_2.5PPL.jpg,LAR06283_2.5PPL.jpg,LAR 06283,Ordinary Chondrites,LL3.8 Chondrite,test
+DOM18497_5_0x_xpl.jpg,DOM18497_5_0x_xpl.jpg,DOM 18497,Ordinary Chondrites,H3 Chondrite,test
+MIL11207c2_1pt25x_xpl.jpg,MIL11207c2_1pt25x_xpl.jpg,MIL 11207,Other Chondrites,R6 Chondrite,test
+DOM18093_5_0x_ppl.jpg,DOM18093_5_0x_ppl.jpg,DOM 18093,Ordinary Chondrites,L3 Chondrite,test
+CMS04071_Ref.jpg,CMS04071_Ref.jpg,CMS 04071,Stony Irons,Pallasite,test
+MIL11014c2_2pt5x_xpl.jpg,MIL11014c2_2pt5x_xpl.jpg,MIL 11014,Enstatite Chondrites,EL5 Chondrite,test
+LEW85312xn.JPG,LEW85312xn.JPG,LEW 85312,Carbonaceous Chondrites,CM Chondrite (Anomalous),test
+QUE99038_xn.jpg,QUE99038_xn.jpg,QUE 99038,Carbonaceous Chondrites,CM Chondrite (Anomalous),test
+MIL090687c2_1pt25x_xpl.jpg,MIL090687c2_1pt25x_xpl.jpg,MIL 090687,Achondrites,Eucrite,test
+MIL07411_1_1.25x_xpl.jpg,MIL07411_1_1.25x_xpl.jpg,MIL 07411,Carbonaceous Chondrites,CBa Chondrite,test
+eet87548xn.jpg,eet87548xn.jpg,EET 87548,Achondrites,Eucrite (Cumulate),test
+eet83309_22xn.jpg,eet83309_22xn.jpg,EET 83309,Achondrites,Ureilite (Polymict),test
+gro06050xn2.JPG,gro06050xn2.JPG,GRO 06050,Irons,Iron-IAB,test
+LAP03731_4_REF_30X.jpg,LAP03731_4_REF_30X.jpg,LAP 03731,Other Chondrites,R4 Chondrite,test
+MIL07598_2pt5_ppl.jpg,MIL07598_2pt5_ppl.jpg,MIL 07598,Carbonaceous Chondrites,CBa Chondrite,test
+PAT91546_xn.jpg,PAT91546_xn.jpg,PAT 91546,Carbonaceous Chondrites,CH Chondrite,test
+MET00737_refl.jpg,MET00737_refl.jpg,MET 00737,Carbonaceous Chondrites,CO3.6 Chondrite,test
+MIL090136_4_1.25x_ppl.jpg,MIL090136_4_1.25x_ppl.jpg,MIL 090136,Achondrites,Nakhlite,test
+MIL11097c2_2pt5x_rl.jpg,MIL11097c2_2pt5x_rl.jpg,MIL 11097,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,test
+SZA12444c2_2pt5x_XPL.jpg,SZA12444c2_2pt5x_XPL.jpg,SZA 12444,Enstatite Chondrites,EH4 Chondrite,test
+que94201xn.jpg,que94201xn.jpg,QUE 94201,Achondrites,Shergottite,test
+LAR06626EL4_5x_xpl.jpg,LAR06626EL4_5x_xpl.jpg,LAR 06626,Enstatite Chondrites,EL4 Chondrite,test
+EET87511xn.jpg,EET87511xn.jpg,EET 87511,Achondrites,Ureilite (Aug-Bearing),test
+MAC88104ppl.jpg,MAC88104ppl.jpg,MAC 88104,Achondrites,Lunar-Anorth. Breccia,test
+LEW85309refl.JPG,LEW85309refl.JPG,LEW 85309,Carbonaceous Chondrites,CM Chondrite (Anomalous),test
+LEW88696ppl.jpg,LEW88696ppl.jpg,LEW 88696,Ordinary Chondrites,L3.7 Chondrite,test
+EET87860ppl.JPG,EET87860ppl.JPG,EET 87860,Carbonaceous Chondrites,CK5/6 Chondrite,test
+SZA12444c2_2pt5x_PPL.jpg,SZA12444c2_2pt5x_PPL.jpg,SZA 12444,Enstatite Chondrites,EH4 Chondrite,test
+EET90628xn.jpg,EET90628xn.jpg,EET 90628,Ordinary Chondrites,L3.10 Chondrite,test
+lar12204c1_1pt25x_rl.jpg,lar12204c1_1pt25x_rl.jpg,LAR 12204,Irons,Iron-IIAB,test
+MIL15467c2_5x_rl.jpg,MIL15467c2_5x_rl.jpg,MIL 15467,Ordinary Chondrites,H3.7 Chondrite,test
+DOM10092c2_1pt25x_xpl.jpg,DOM10092c2_1pt25x_xpl.jpg,DOM 10092,Ordinary Chondrites,LL Chondrite (Impt Melt),test
+LAP04773_xn.jpg,LAP04773_xn.jpg,LAP 04773,Ordinary Chondrites,H4 Chondrite (Anomalous),test
+DOM18545c2_5x_ppl.JPG,DOM18545c2_5x_ppl.JPG,DOM 18545,Achondrites,Lunar-Basaltic Breccia,test
+MIL090104_1pt25x_xpl.jpg,MIL090104_1pt25x_xpl.jpg,MIL 090104,Ordinary Chondrites,H6 Chondrite,test
+ALH82130xn.jpg,ALH82130xn.jpg,ALH 82130,Achondrites,Ureilite (Aug-Bearing),test
+MIL07259b_2pt5_xpl.jpg,MIL07259b_2pt5_xpl.jpg,MIL 07259,Achondrites,Acapulcoite/Lodranite,test
+LAP10082c2_1pt25x_xpl.jpg,LAP10082c2_1pt25x_xpl.jpg,LAP 10082,Ordinary Chondrites,H6 Chondrite,test
+DOM10405c2_2pt5x_ppl.jpg,DOM10405c2_2pt5x_ppl.jpg,DOM 10405,Ordinary Chondrites,H5-6 Chondrite,test
+EET90909xn.jpg,EET90909xn.jpg,EET 90909,Ordinary Chondrites,L3.00 Chondrite,test
+PCA02007_PPL2.jpg,PCA02007_PPL2.jpg,PCA 02007,Achondrites,Lunar-Anorth. Breccia,test
+LAP03834_6_REF_30X.jpg,LAP03834_6_REF_30X.jpg,LAP 03834,Other Chondrites,R3 Chondrite,test
+GRA06179LL4_5x_ppl.jpg,GRA06179LL4_5x_ppl.jpg,GRA 06179,Ordinary Chondrites,LL4 Chondrite,test
+pca91328xn.jpg,pca91328xn.jpg,PCA 91328,Carbonaceous Chondrites,CH Chondrite,test
+MIL07001_7_5x_xpl.jpg,MIL07001_7_5x_xpl.jpg,MIL 07001,Achondrites,Diogenite (Olivine),test
+LAR06301LL3.8_5x_ppl.jpg,LAR06301LL3.8_5x_ppl.jpg,LAR 06301,Ordinary Chondrites,LL3.8 Chondrite,test
+LAP10038c2_2pt5x_rl.jpg,LAP10038c2_2pt5x_rl.jpg,LAP 10038,Ordinary Chondrites,H6 Chondrite,test
+MET00742_xn.jpg,MET00742_xn.jpg,MET 00742,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,test
+LEW88519ppl.jpg,LEW88519ppl.jpg,LEW 88519,Ordinary Chondrites,H3.5 Chondrite,test
+MIL15351c4_5x_rl.jpg,MIL15351c4_5x_rl.jpg,MIL 15351,Ordinary Chondrites,L3.2 Chondrite,test
+DOM10621c2_2pt5x_xpl.jpg,DOM10621c2_2pt5x_xpl.jpg,DOM 10621,Ordinary Chondrites,LL3.6 Chondrite,test
+MIL07411_1_1.25x_ppl.jpg,MIL07411_1_1.25x_ppl.jpg,MIL 07411,Carbonaceous Chondrites,CBa Chondrite,test
+LEW86207ppl.jpg,LEW86207ppl.jpg,LEW 86207,Ordinary Chondrites,L3.2 Chondrite,test
+PCA91467_ppl.jpg,PCA91467_ppl.jpg,PCA 91467,Carbonaceous Chondrites,CH Chondrite,test
+LAR12011c2_2pt5x_ppl.jpg,LAR12011c2_2pt5x_ppl.jpg,LAR 12011,Achondrites,Shergottite,test
+GRA12510c2_2pt5x_RL.jpg,GRA12510c2_2pt5x_RL.jpg,GRA 12510,Achondrites,Winonaite,test
+Thin_Section_DOM_23_137_5_REF_30X_medium_resolution.jpg,Thin_Section_DOM_23_137_5_REF_30X_medium_resolution.jpg,DOM 23137,Carbonaceous Chondrites,CV3 Chondrite,test
+LAR12075c2_2pt5x_PPL.jpg,LAR12075c2_2pt5x_PPL.jpg,LAR 12075,Ordinary Chondrites,LL3.8 Chondrite,test
+MIL07588_1pt25x_xpl.jpg,MIL07588_1pt25x_xpl.jpg,MIL 07588,Carbonaceous Chondrites,CBa Chondrite,test
+mil11242c2_1pt25x_ppl.jpg,mil11242c2_1pt25x_ppl.jpg,MIL 11242,Ordinary Chondrites,H4 Chondrite,test
+ALH82101ppl.jpg,ALH82101ppl.jpg,ALH 82101,Carbonaceous Chondrites,CO3.4 Chondrite,test
+EET87506_1_25refl.JPG,EET87506_1_25refl.JPG,EET 87506,Irons,Iron-IAB (Anomalous),test
+MIL11278c2_1pt25x_rl.jpg,MIL11278c2_1pt25x_rl.jpg,MIL 11278,Ordinary Chondrites,LL5 Chondrite,test
+MIL07006_3_5x_ppl.jpg,MIL07006_3_5x_ppl.jpg,MIL 07006,Achondrites,Lunar Polymict Anorthositic Regolith Breccia,test
+wis91608xn.jpg,wis91608xn.jpg,WIS 91608,Carbonaceous Chondrites,CM Chondrite (Anomalous),test
+QUE94627_5_ppl.jpg,QUE94627_5_ppl.jpg,QUE 94627,Carbonaceous Chondrites,CBb Chondrite,test
+LEW88367ppl.jpg,LEW88367ppl.jpg,LEW 88367,Ordinary Chondrites,H3.8 Chondrite,test
+MET01232_8_REF_30X.jpg,MET01232_8_REF_30X.jpg,MET 01232,Achondrites,Acapulcoite,test
+DOM14183c2_1pt25x_XPL.jpg,DOM14183c2_1pt25x_XPL.jpg,DOM 14183,Ordinary Chondrites,LL3.7 Chondrite,test
+LAR12180c2_5x_RL.jpg,LAR12180c2_5x_RL.jpg,LAR 12180,Ordinary Chondrites,LL3.8 Chondrite,test
+PCA91002refl.JPG,PCA91002refl.JPG,PCA 91002,Other Chondrites,R3.8-6 Chondrite,test
+MIL15293-2.5x-xn.jpg,MIL15293-2.5x-xn.jpg,MIL 15293,Ordinary Chondrites,H5 Chondrite (Anomalous),test
+LEW86127xn.jpg,LEW86127xn.jpg,LEW 86127,Ordinary Chondrites,L3.3 Chondrite,test
+LEW88315xn.jpg,LEW88315xn.jpg,LEW 88315,Ordinary Chondrites,H3.5 Chondrite,test
+PCA02007_PPL.jpg,PCA02007_PPL.jpg,PCA 02007,Achondrites,Lunar-Anorth. Breccia,test
+LAP10082c2_2pt5x_rl.jpg,LAP10082c2_2pt5x_rl.jpg,LAP 10082,Ordinary Chondrites,H6 Chondrite,test
+LEW85401xn.jpg,LEW85401xn.jpg,LEW 85401,Ordinary Chondrites,L3.3 Chondrite,test
+MIL11252c2_1pt25x_rl.jpg,MIL11252c2_1pt25x_rl.jpg,MIL 11252,Carbonaceous Chondrites,CO3.15 Chondrite,test
+LEW88500xn.jpg,LEW88500xn.jpg,LEW 88500,Ordinary Chondrites,H3.7 Chondrite,test
+LAP10001c2_2pt5x_rl.jpg,LAP10001c2_2pt5x_rl.jpg,LAP 10001,Ordinary Chondrites,H4 Chondrite,test
+EET96238_ppl.jpg,EET96238_ppl.jpg,EET 96238,Carbonaceous Chondrites,CH3 Chondrite,test
+MET01244_9_XN_30X.jpg,MET01244_9_XN_30X.jpg,MET 01244,Achondrites,Acapulcoite,test
+LEW88415xn.jpg,LEW88415xn.jpg,LEW 88415,Ordinary Chondrites,H3.7 Chondrite,test
+LAP031156_4_XN_30X.jpg,LAP031156_4_XN_30X.jpg,LAP 031156,Other Chondrites,R4 Chondrite,test
+QUE94321xn.JPG,QUE94321xn.JPG,QUE 94321,Enstatite Chondrites,EL3 Chondrite,test
+MET01232_8_PPL_30X.jpg,MET01232_8_PPL_30X.jpg,MET 01232,Achondrites,Acapulcoite,test
+MIL090323_1pt25x_ppl.jpg,MIL090323_1pt25x_ppl.jpg,MIL 090323,Ordinary Chondrites,H6 Chondrite,test
+LAP04841ppl.JPG,LAP04841ppl.JPG,LAP 04841,Achondrites,Lunar-Basalt,test
+MCY05219_ppl.jpg,MCY05219_ppl.jpg,MCY 05219,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,test
+PRE17272c2_5x_xn.JPG,PRE17272c2_5x_xn.JPG,PRE 17272,Other Chondrites,R3 Chondrite,test
+ALH83042xn.jpg,ALH83042xn.jpg,ALH 83042,Ordinary Chondrites,H3.6 Chondrite,test
+ALHA79003xn.jpg,ALHA79003xn.jpg,ALH 79003,Ordinary Chondrites,LL3.4 Chondrite,test
+GRO17195-5x_rl.jpg,GRO17195-5x_rl.jpg,GRO 17195,Irons,Iron-Ungrouped,test
+alh83108xn.jpg,alh83108xn.jpg,ALH 83108,Carbonaceous Chondrites,CO3.5 Chondrite,test
+GRO17051-5x_rl.jpg,GRO17051-5x_rl.jpg,GRO 17051,Irons,Iron-IAB,test
+LAR12049c2_2pt5x_rl.jpg,LAR12049c2_2pt5x_rl.jpg,LAR 12049,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,test
+LEW_87_237_3_PPL_30X.jpg,LEW_87_237_3_PPL_30X.jpg,LEW 87237,Enstatite Chondrites,E3 Chondrite (Anomalous),test
+QUE97348_2_5xn.JPG,QUE97348_2_5xn.JPG,QUE 97348,Enstatite Chondrites,Enstatite Meteorite Ungr,test
+LAR04380ppl.jpg,LAR04380ppl.jpg,LAR 04380,Ordinary Chondrites,L3.9 Chondrite,test
+MIL11154c2_1pt25x_ppl.jpg,MIL11154c2_1pt25x_ppl.jpg,MIL 11154,Carbonaceous Chondrites,CO3.15 Chondrite,test
+LEW88254ppl.jpg,LEW88254ppl.jpg,LEW 88254,Ordinary Chondrites,L3.15 Chondrite,test
+LEW86220xn.jpg,LEW86220xn.jpg,LEW 86220,Achondrites,Acapulcoite/Lodranite,test
+EET96103_2_5xn.JPG,EET96103_2_5xn.JPG,EET 96103,Enstatite Chondrites,EH4 Chondrite,test
+alh84025xn.JPG,alh84025xn.JPG,ALH 84025,Achondrites,Brachinite,test
+LEW87051ppl.jpg,LEW87051ppl.jpg,LEW 87051,Achondrites,Angrite,test
+MIL07525_1pt25_xpl.jpg,MIL07525_1pt25_xpl.jpg,MIL 07525,Carbonaceous Chondrites,CR3 Chondrite,test
+MIL11278c2_2pt5x_rl.jpg,MIL11278c2_2pt5x_rl.jpg,MIL 11278,Ordinary Chondrites,LL5 Chondrite,test
+LEW87208xn.jpg,LEW87208xn.jpg,LEW 87208,Ordinary Chondrites,L3.00 Chondrite,test
+MIL11033c2_2pt5x_ppl.jpg,MIL11033c2_2pt5x_ppl.jpg,MIL 11033,Ordinary Chondrites,LL3.2 Chondrite,test
+MIL13248c2_5x_ppl.jpg,MIL13248c2_5x_ppl.jpg,MIL 13248,Ordinary Chondrites,LL3.5 Chondrite,test
+EET96031-xpl.jpg,EET96031-xpl.jpg,EET 96031,Ordinary Chondrites,H4 Chondrite (Anomalous),test
+que94204-10-ppl.jpg,que94204-10-ppl.jpg,QUE 94204,Enstatite Chondrites,Enstatite Meteorite Ungr,test
+MIL090586c2_2pt5x_rl.jpg,MIL090586c2_2pt5x_rl.jpg,MIL 090586,Carbonaceous Chondrites,CH Chondrite,test
+LEW88484xn.jpg,LEW88484xn.jpg,LEW 88484,Ordinary Chondrites,LL3.6 Chondrite,test
+DOM10092c2_1pt25x_ppl.jpg,DOM10092c2_1pt25x_ppl.jpg,DOM 10092,Ordinary Chondrites,LL Chondrite (Impt Melt),test
+EET16168-5X-ppl.jpg,EET16168-5X-ppl.jpg,EET 16168,Achondrites,Acapulcoite,test
+MIL11237c2_2pt5x_xpl.jpg,MIL11237c2_2pt5x_xpl.jpg,MIL 11237,Carbonaceous Chondrites,CO3.15 Chondrite,test
+MIL15470c2_2pt5x_xpl.jpg,MIL15470c2_2pt5x_xpl.jpg,MIL 15470,Ordinary Chondrites,H Chondrite (Impact Melt),test
+MIL11069c2_1pt25x_rl.jpg,MIL11069c2_1pt25x_rl.jpg,MIL 11069,Carbonaceous Chondrites,CO3.15 Chondrite,test
+mac88177xn.jpg,mac88177xn.jpg,MAC 88177,Achondrites,Lodranite,test
+LAP10038c2_1pt25x_rl.jpg,LAP10038c2_1pt25x_rl.jpg,LAP 10038,Ordinary Chondrites,H6 Chondrite,test
+LEW87248ppl.jpg,LEW87248ppl.jpg,LEW 87248,Ordinary Chondrites,L3.15 Chondrite,test
+DOM10085c2_20x_rl_3_.jpg,DOM10085c2_20x_rl_3_.jpg,DOM 10085,Carbonaceous Chondrites,CV3 Chondrite (Reduced),test
+MIL15285a-2.5x-xn.jpg,MIL15285a-2.5x-xn.jpg,MIL 15285,Ordinary Chondrites,LL4 Chondrite,test
+EET87726ppl.jpg,EET87726ppl.jpg,EET 87726,Ordinary Chondrites,H3.9 Chondrite,test
+ALH85085_xn.jpg,ALH85085_xn.jpg,ALH 85085,Carbonaceous Chondrites,CH3 Chondrite,test
+MIL13136_2.5x_ppl.jpg,MIL13136_2.5x_ppl.jpg,MIL 13136,Carbonaceous Chondrites,CK3-6 Chondrite,test
+MET00429_xn.jpg,MET00429_xn.jpg,MET 00429,Carbonaceous Chondrites,CV 3.6 Chondrite Oxidized B,test
+MIL15014c2_5x_rl.jpg,MIL15014c2_5x_rl.jpg,MIL 15014,Ordinary Chondrites,LL Chondrite (Impt Melt),test
+MIL11207c2_2pt5x_ppl.jpg,MIL11207c2_2pt5x_ppl.jpg,MIL 11207,Other Chondrites,R6 Chondrite,test
+MIL15043c2_2pt5x_ppl.jpg,MIL15043c2_2pt5x_ppl.jpg,MIL 15043,Ordinary Chondrites,H5 Chondrite (Anomalous),test
+MIL15351c4_2pt5x_xpl.jpg,MIL15351c4_2pt5x_xpl.jpg,MIL 15351,Ordinary Chondrites,L3.2 Chondrite,test
+MIL090985_1pt25x_ppl.jpg,MIL090985_1pt25x_ppl.jpg,MIL 090985,Carbonaceous Chondrites,CBa Chondrite,test
+LAR12060c2_2pt5x_ppl.jpg,LAR12060c2_2pt5x_ppl.jpg,LAR 12060,Achondrites,Eucrite,test
+DOM10132c2_1pt25x_ppl.jpg,DOM10132c2_1pt25x_ppl.jpg,DOM 10132,Ordinary Chondrites,H4 Chondrite,test
+LAP02205_XN2.jpg,LAP02205_XN2.jpg,LAP 02205,Achondrites,Lunar-Basalt,test
+LAR12156c2_2.5x_ppl.jpg,LAR12156c2_2.5x_ppl.jpg,LAR 12156,Enstatite Chondrites,EL3 Chondrite,test
+MIL05035xpl3.jpg,MIL05035xpl3.jpg,MIL 05035,Achondrites,Lunar-Basalt,test
+LAP10033_1pt25x_ppl.jpg,LAP10033_1pt25x_ppl.jpg,LAP 10033,Other Chondrites,R6 Chondrite,test
+GRO17138c2_5x_xpl.JPG,GRO17138c2_5x_xpl.JPG,GRO 17138,Ordinary Chondrites,H4 Chondrite (Anomalous),test
