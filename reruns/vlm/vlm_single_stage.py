@@ -92,7 +92,8 @@ def label_col(level: str) -> str:
     return "coarse_label" if level == "coarse" else "fine_label"
 
 
-def score(answers: pd.DataFrame, level: str, vocab_labels, out: Path, split_df: pd.DataFrame | None = None) -> dict:
+def score(answers: pd.DataFrame, level: str, vocab_labels, out: Path, split_df: pd.DataFrame | None = None,
+          split_name: str = "test") -> dict:
     vocab = {l.lower(): l for l in vocab_labels}
     answers = answers.copy()
     answers["pred_exact"] = [exact_label(a, vocab) for a in answers["answer"]]
@@ -115,11 +116,11 @@ def score(answers: pd.DataFrame, level: str, vocab_labels, out: Path, split_df: 
         out / "test_predictions.csv", index=False)
 
     if split_df is not None and "subset" in split_df.columns:
-        sub_ids = set(split_df.loc[(split_df["split"] == "test") & (split_df["subset"] == "min50"), "image_id"])
+        sub_ids = set(split_df.loc[(split_df["split"] == split_name) & (split_df["subset"] == "min50"), "image_id"])
         sub = answers[answers["image_id"].isin(sub_ids)]
         if len(sub):
             result["swin_test_subset"] = {
-                "note": "the 885 test images of the reported Swin model (32 types, 5 groups)",
+                "note": f"the {split_name} images of the reported Swin split (32 types, 5 groups)",
                 **common.classification_metrics(sub["true_label"], sub["pred_exact"], prefix="exact_")}
     common.write_json(result, out / "metrics.json")
     return result
@@ -204,7 +205,8 @@ def cmd_eval(args) -> None:
     timer = common.Timer()
     df, split_df = load_rows(args)
     col = label_col(args.level)
-    test = df[df["split"] == "test"].reset_index(drop=True)
+    test = df[df["split"] == args.eval_split].reset_index(drop=True)
+    print(f"scoring split: {args.eval_split}")
     vocab_labels = sorted(set(split_df[col]))
 
     answers_path = out / "answers.csv"
@@ -243,7 +245,7 @@ def cmd_eval(args) -> None:
             print(f"  {k}/{len(todo)} answered ({(time.time() - t_start) / k:.1f} s per image)")
     timer.mark("inference")
     answers = pd.read_csv(answers_path, dtype=str, keep_default_na=False)
-    result = score(answers, args.level, vocab_labels, out, split_df)
+    result = score(answers, args.level, vocab_labels, out, split_df, args.eval_split)
     common.write_json({
         "script": "vlm/vlm_single_stage.py eval", "args": vars(args), "adapter": args.adapter,
         "split_file": Path(args.split_csv).name, "split_sha256": common.file_sha256(args.split_csv),
@@ -285,6 +287,8 @@ def main() -> None:
     e.add_argument("--decoding", choices=["sample", "greedy"], default="sample",
                    help="sample = temperature 0.05, min-p 0.1 (original single-stage); greedy = two-stage setting")
     e.add_argument("--no-cache", action="store_true", help="use_cache=False as in the original notebook (much slower)")
+    e.add_argument("--eval-split", choices=["test", "val"], default="test",
+                   help="split to answer (val: for choosing a model combination without touching the test images)")
     args = ap.parse_args()
     if args.cmd == "train" and args.epochs is None:
         args.epochs = 10 if args.level == "fine" else 3

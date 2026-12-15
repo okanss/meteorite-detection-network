@@ -266,6 +266,8 @@ def main() -> None:
     ap.add_argument("--input", choices=["patch", "resize"], default="patch")
     ap.add_argument("--eval-only", action="store_true")
     ap.add_argument("--checkpoint", default=None, help="checkpoint to evaluate (with --eval-only)")
+    ap.add_argument("--eval-split", choices=["test", "val"], default="test",
+                    help="split to score (val: for choosing a model combination without touching the test images)")
     ap.add_argument("--time-images", type=int, default=0, help="time inference on this many test images (0 = skip)")
     ap.add_argument("--num-workers", type=int, default=common.default_num_workers())
     ap.add_argument("--cache-images", action="store_true", help="decode all images into RAM once (needs ~2 MB per image)")
@@ -366,7 +368,8 @@ def main() -> None:
         best_val = ckpt.get("val_fine_acc", best_val)
     print(f"evaluating checkpoint from epoch {best_epoch} (val fine acc {best_val})")
 
-    test_loader = DataLoader(make_ds("test", eval_tf, False), batch_size=args.batch_size, shuffle=False,
+    print(f"scoring split: {args.eval_split} ({len(parts[args.eval_split])} images)")
+    test_loader = DataLoader(make_ds(args.eval_split, eval_tf, False), batch_size=args.batch_size, shuffle=False,
                              num_workers=args.num_workers)
     c_log, f_log, true_c, true_f, patch_rows = collect_logits(test_loader, model, device)
     ids = list(true_f.keys())
