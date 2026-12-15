@@ -64,9 +64,26 @@ The Swin splits are rebuilt from the metadata with the notebook's own logic; no 
 
 **Note for the paper.** The reported Swin model (epoch 9) was trained across Colab sessions with restarts. The ablation runs are fresh single-schedule runs, so their 9-epoch run (C2) will not reproduce 95.6 % / 78.0 % exactly. The ablation section should compare the ablation runs with C2, not with the headline numbers.
 
+## Before you start on Colab
+
+Make one working folder in your Google Drive (the notebook's default is `MyDrive/meteorite_reruns`) and put these in it:
+
+| File | Needed for | Source |
+|---|---|---|
+| `antarctic_meteorite_images.zip`, the thin-section JPEGs | every job | the authors' Drive (`Antarctic_Meteorites/Data/`). The images are not on GitHub. |
+| `best_model.pth`, the reported Swin checkpoint (epoch 9) | A1, A2 | the authors' computer |
+| `vlm_coarse_adapter/`, the original coarse-only adapter folder (`ant_lora_<date>_<time>`, renamed) | E3 | the authors' Drive (`Antarctic_Meteorites/Models/`) |
+| `image_level_predictions.csv` from 15 April (optional) | split check | the authors' computer |
+
+**Other ways in:**
+- **Images already unzipped:** if the images sit in a Drive folder, set `IMAGES_FOLDER` in cell 1 instead of uploading a zip.
+- **A folder shared with you:** add a shortcut to it in My Drive, then point the cell 1 paths at it.
+
+**What the notebook gets elsewhere:** the code, metadata and split files come from GitHub. Cell 4 lists which inputs are present, and jobs without their inputs are skipped.
+
 ## Run order (the Colab notebook follows it)
 
-Set `IMAGES=/content/images` (flat folder of the thin-section JPEGs), `RUNS=<Drive>/reruns_out` and `CKPT=<Drive>/.../best_model.pth`.
+The commands below use `IMAGES=/content/images` (cell 3 copies the JPEGs there), `RUNS=<working folder>/reruns_out` and `CKPT=<working folder>/best_model.pth`.
 
 | Job | Command (from this folder) | GPU time (rough) | Feeds |
 |---|---|---|---|
@@ -79,7 +96,7 @@ Set `IMAGES=/content/images` (flat folder of the thin-section JPEGs), `RUNS=<Dri
 | D2 No filter | `python3 swin/run_swin.py --split-csv splits/swin_all.csv --epochs 9 --images-dir $IMAGES --out-dir $RUNS/D2_swin_all` | ≈ 12 Swin epochs | "Class filter threshold" |
 | E1 VLM fine train | `python3 vlm/vlm_single_stage.py train --level fine --epochs 10 --images-dir $IMAGES --out-dir $RUNS/E1_vlm_fine` | ≈ 4.5 h (from the coarse run's 94 min for 3 epochs on 6,048 images) | Table 3, D3 |
 | E2 VLM fine eval | `python3 vlm/vlm_single_stage.py eval --level fine --adapter $RUNS/E1_vlm_fine/adapter --images-dir $IMAGES --out-dir $RUNS/E1_vlm_fine` | ≈ 30–60 min | Table 3, D3 |
-| E3 Original coarse adapter | `python3 vlm/vlm_single_stage.py eval --level coarse --split-csv splits/vlm_8020.csv --adapter <Drive>/Models/ant_lora_<coarse run> --images-dir $IMAGES --out-dir $RUNS/E3_vlm_coarse_original` | ≈ 1 h | D4 (89.4 % on 100 or 1,512 images?) |
+| E3 Original coarse adapter | `python3 vlm/vlm_single_stage.py eval --level coarse --split-csv splits/vlm_8020.csv --adapter <working folder>/vlm_coarse_adapter --images-dir $IMAGES --out-dir $RUNS/E3_vlm_coarse_original` | ≈ 1 h | D4 (89.4 % on 100 or 1,512 images?) |
 
 **Swin epoch time.**
 - **What sets it:** data loading. Each patch opens its full image, as in the notebook.
