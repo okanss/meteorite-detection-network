@@ -1,0 +1,92 @@
+
+===== 2026-12-17T15:27:53Z /content/venv_mar/bin/python -u vlm/vlm_single_stage.py eval --level fine --adapter /content/v2_adapter --split-csv /content/v7/splits/swin_all.csv --eval-split test --images-dir /content/variants/mask_id --out-dir /content/drive/MyDrive/meteorite_v7/runs/VA_testid_test
+/content/v7/code/vlm/vlm_single_stage.py:202: UserWarning: WARNING: Unsloth should be imported before [transformers, peft] to ensure all optimizations are applied. Your code may run slower or encounter memory issues without these optimizations.
+
+Please restructure your imports with 'import unsloth' at the top of your file.
+  from unsloth import FastVisionModel
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+scoring split: test
+test images: 1133; already answered: 0; to do: 1133
+base model: unsloth/llama-3.2-11b-vision-instruct-bnb-4bit | adapter: /content/v2_adapter
+==((====))==  Unsloth 2026.3.15: Fast Mllama patching. Transformers: 4.56.2.
+   \\   /|    NVIDIA A100-SXM4-80GB. Num GPUs = 1. Max memory: 79.251 GB. Platform: Linux.
+O^O/ \_/ \    Torch: 2.10.0+cu128. CUDA: 8.0. CUDA Toolkit: 12.8. Triton: 3.6.0
+\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.35. FA2 = False]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.33s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.42s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.56s/it]
+  50/1133 answered (1.7 s per image)
+  100/1133 answered (1.6 s per image)
+  150/1133 answered (1.5 s per image)
+  200/1133 answered (1.5 s per image)
+  250/1133 answered (1.5 s per image)
+  300/1133 answered (1.5 s per image)
+Traceback (most recent call last):
+  File "/content/v7/code/vlm/vlm_single_stage.py", line 299, in <module>
+    main()
+  File "/content/v7/code/vlm/vlm_single_stage.py", line 295, in main
+    {"train": cmd_train, "eval": cmd_eval, "rescore": cmd_rescore}[args.cmd](args)
+  File "/content/v7/code/vlm/vlm_single_stage.py", line 244, in cmd_eval
+    pd.concat([done, pd.DataFrame(new_rows)]).to_csv(answers_path, index=False)
+  File "/content/venv_mar/lib/python3.12/site-packages/pandas/core/generic.py", line 3988, in to_csv
+    return DataFrameRenderer(formatter).to_csv(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/venv_mar/lib/python3.12/site-packages/pandas/io/formats/format.py", line 1025, in to_csv
+    csv_formatter.save()
+  File "/content/venv_mar/lib/python3.12/site-packages/pandas/io/formats/csvs.py", line 251, in save
+    with get_handle(
+         ^^^^^^^^^^^
+  File "/content/venv_mar/lib/python3.12/site-packages/pandas/io/common.py", line 793, in get_handle
+    check_parent_directory(str(handle))
+  File "/content/venv_mar/lib/python3.12/site-packages/pandas/io/common.py", line 652, in check_parent_directory
+    raise OSError(rf"Cannot save file into a non-existent directory: '{parent}'")
+OSError: Cannot save file into a non-existent directory: '/content/drive/MyDrive/meteorite_v7/runs/VA_testid_test'
+
+===== 2026-12-17T15:55:08Z /content/venv_mar/bin/python -u vlm/vlm_single_stage.py eval --level fine --adapter /content/v2_adapter --split-csv /content/v7/splits/swin_all.csv --eval-split test --images-dir /content/variants/mask_id --out-dir /content/drive/MyDrive/meteorite_v7/runs/VA_testid_test
+/content/v7/code/vlm/vlm_single_stage.py:202: UserWarning: WARNING: Unsloth should be imported before [transformers, peft] to ensure all optimizations are applied. Your code may run slower or encounter memory issues without these optimizations.
+
+Please restructure your imports with 'import unsloth' at the top of your file.
+  from unsloth import FastVisionModel
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+scoring split: test
+test images: 1133; already answered: 300; to do: 833
+base model: unsloth/llama-3.2-11b-vision-instruct-bnb-4bit | adapter: /content/v2_adapter
+==((====))==  Unsloth 2026.3.15: Fast Mllama patching. Transformers: 4.56.2.
+   \\   /|    NVIDIA A100-SXM4-80GB. Num GPUs = 1. Max memory: 79.251 GB. Platform: Linux.
+O^O/ \_/ \    Torch: 2.10.0+cu128. CUDA: 8.0. CUDA Toolkit: 12.8. Triton: 3.6.0
+\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.35. FA2 = False]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+Fetching 2 files:  50%|█████     | 1/2 [00:15<00:15, 15.61s/it]
+Fetching 2 files: 100%|██████████| 2/2 [00:15<00:00,  7.80s/it]
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.29s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.38s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.52s/it]
+  50/833 answered (2.0 s per image)
+  100/833 answered (1.8 s per image)
+  150/833 answered (1.6 s per image)
+  200/833 answered (1.6 s per image)
+  250/833 answered (1.6 s per image)
+  300/833 answered (1.5 s per image)
+  350/833 answered (1.5 s per image)
+  400/833 answered (1.5 s per image)
+  450/833 answered (1.5 s per image)
+  500/833 answered (1.5 s per image)
+  550/833 answered (1.5 s per image)
+  600/833 answered (1.5 s per image)
+  650/833 answered (1.5 s per image)
+  700/833 answered (1.5 s per image)
+  750/833 answered (1.5 s per image)
+  800/833 answered (1.5 s per image)
+  833/833 answered (1.5 s per image)
+{'exact_accuracy': 0.3513, 'exact_macro_f1_true_labels': 0.1352, 'exact_weighted_f1': 0.3243, 'legacy_truncated_accuracy': 0.3981, 'legacy_truncated_macro_f1_true_labels': 0.1838, 'legacy_truncated_weighted_f1': 0.388}

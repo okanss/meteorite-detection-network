@@ -1,0 +1,298 @@
+unreadable images: 0
+kind       same_meteorite
+candidate  False             860
+           True              604
+exact      True                8
+near       False             288
+           True              264
+
+cross-meteorite exact/near duplicates: 288 pairs
+                image_id_i meteorite_id_i                fine_label_i                 image_id_j meteorite_id_j                fine_label_j  phash_dist  dhash_dist  thumb_corr kind
+    DOM08009_2pt5x_xpl.jpg       DOM08009               CM2 Chondrite    MIL090308_2pt5x_xpl.jpg      MIL090308            CO3.05 Chondrite           2           9    0.942718 near
+     EET16079c2_5x_xpl.jpg       EET16079               CM2 Chondrite      EET16097c2_5x_xpl.jpg       EET16097               CM2 Chondrite           2          11    0.966801 near
+     EET16079c2_5x_xpl.jpg       EET16079               CM2 Chondrite      EET16128c2_5x_xpl.jpg       EET16128               CM2 Chondrite          10           9    0.930930 near
+     EET16097c2_5x_xpl.jpg       EET16097               CM2 Chondrite      EET16128c2_5x_xpl.jpg       EET16128               CM2 Chondrite          10          10    0.918713 near
+  EET16100c2_2pt5x_xpl.jpg       EET16100               CM1 Chondrite   EET16129c2_2pt5x_xpl.jpg       EET16129             CM1/2 Chondrite          12          13    0.909722 near
+  EET16100c2_2pt5x_xpl.jpg       EET16100               CM1 Chondrite   MIL13005c2_2pt5x_XPL.jpg       MIL13005             CM1/2 Chondrite           8          13    0.909399 near
+         LAP02206_refl.jpg       LAP02206 CV 3.7 Chondrite Oxidized A          LAP02277_refl.jpg       LAP02277               CM1 Chondrite           6          12    0.905182 near
+         LAP02206_refl.jpg       LAP02206 CV 3.7 Chondrite Oxidized A          LAP02333_refl.jpg       LAP02333               CM2 Chondrite           2          14    0.968781 near
+           LAP02277_xn.jpg       LAP02277               CM1 Chondrite            LAP02302_xn.jpg       LAP02302               CM2 Chondrite           4          13    0.954792 near
+           LAP02277_xn.jpg       LAP02277               CM1 Chondrite            LAP02422_xn.jpg       LAP02422               CM1 Chondrite           4           8    0.955671 near
+           LAP02277_xn.jpg       LAP02277               CM1 Chondrite           LAP031079_xn.jpg      LAP031079               CM1 Chondrite           6           6    0.923538 near
+           LAP02277_xn.jpg       LAP02277               CM1 Chondrite           LAP031117_xn.jpg      LAP031117               CO3 Chondrite           6          13    0.904223 near
+           LAP02277_xn.jpg       LAP02277               CM1 Chondrite           LAP031165_xn.jpg      LAP031165               CM2 Chondrite           8          13    0.906176 near
+           LAP02277_xn.jpg       LAP02277               CM1 Chondrite           LAP031214_xn.jpg      LAP031214               CM2 Chondrite           8          11    0.902608 near
+           LAP02277_xn.jpg       LAP02277               CM1 Chondrite           LAP031371_xn.jpg      LAP031371               CM2 Chondrite           4           9    0.937189 near
+           LAP02277_xn.jpg       LAP02277               CM1 Chondrite            LAP03718_xn.jpg       LAP03718               CM2 Chondrite           0          13    0.946882 near
+           LAP02277_xn.jpg       LAP02277               CM1 Chondrite            LAP03785_xn.jpg       LAP03785               CM2 Chondrite           6          13    0.905305 near
+           LAP02277_xn.jpg       LAP02277               CM1 Chondrite            LAP03786_xn.jpg       LAP03786               CM2 Chondrite           4          11    0.903231 near
+           LAP02277_xn.jpg       LAP02277               CM1 Chondrite            LAP04773_xn.jpg       LAP04773    H4 Chondrite (Anomalous)           8          14    0.924853 near
+           LAP02277_xn.jpg       LAP02277               CM1 Chondrite            LAP04796_xn.jpg       LAP04796               CM2 Chondrite           4          12    0.912549 near
+           LAP02277_xn.jpg       LAP02277               CM1 Chondrite            MIL05112_xn.jpg       MIL05112               CM2 Chondrite           2          10    0.937453 near
+           LAP02277_xn.jpg       LAP02277               CM1 Chondrite            MIL05124_xn.jpg       MIL05124               CM2 Chondrite           4           9    0.917001 near
+           LAP02277_xn.jpg       LAP02277               CM1 Chondrite            MIL07680_xn.jpg       MIL07680               CM2 Chondrite           4          14    0.914017 near
+           LAP02277_xn.jpg       LAP02277               CM1 Chondrite            MIL07701_xn.jpg       MIL07701               CM2 Chondrite           4          12    0.932542 near
+           LAP02277_xn.jpg       LAP02277               CM1 Chondrite            MIL07703_xn.jpg       MIL07703               CM2 Chondrite           4          11    0.939936 near
+           LAP02277_xn.jpg       LAP02277               CM1 Chondrite            RBT03523_xn.jpg       RBT03523               CM2 Chondrite           4          14    0.923692 near
+         LAP02277_refl.jpg       LAP02277               CM1 Chondrite          LAP02333_refl.jpg       LAP02333               CM2 Chondrite           6          14    0.923242 near
+           LAP02302_xn.jpg       LAP02302               CM2 Chondrite            LAP03785_xn.jpg       LAP03785               CM2 Chondrite           6          13    0.910738 near
+           LAP02302_xn.jpg       LAP02302               CM2 Chondrite            MIL05112_xn.jpg       MIL05112               CM2 Chondrite           2          14    0.944694 near
+           LAP02302_xn.jpg       LAP02302               CM2 Chondrite            MIL07703_xn.jpg       MIL07703               CM2 Chondrite           4          12    0.949520 near
+           LAP02422_xn.jpg       LAP02422               CM1 Chondrite           LAP031079_xn.jpg      LAP031079               CM1 Chondrite           4           8    0.912810 near
+           LAP02422_xn.jpg       LAP02422               CM1 Chondrite           LAP031117_xn.jpg      LAP031117               CO3 Chondrite           6          13    0.905815 near
+           LAP02422_xn.jpg       LAP02422               CM1 Chondrite           LAP031165_xn.jpg      LAP031165               CM2 Chondrite           6          13    0.907467 near
+           LAP02422_xn.jpg       LAP02422               CM1 Chondrite           LAP031214_xn.jpg      LAP031214               CM2 Chondrite           6          11    0.909039 near
+           LAP02422_xn.jpg       LAP02422               CM1 Chondrite           LAP031371_xn.jpg      LAP031371               CM2 Chondrite           4           9    0.923670 near
+           LAP02422_xn.jpg       LAP02422               CM1 Chondrite            LAP03718_xn.jpg       LAP03718               CM2 Chondrite           4          11    0.943887 near
+           LAP02422_xn.jpg       LAP02422               CM1 Chondrite            LAP04588_xn.jpg       LAP04588               CM2 Chondrite           4           9    0.909307 near
+           LAP02422_xn.jpg       LAP02422               CM1 Chondrite            LAP04773_xn.jpg       LAP04773    H4 Chondrite (Anomalous)          10          14    0.908817 near
+           LAP02422_xn.jpg       LAP02422               CM1 Chondrite            LAP04796_xn.jpg       LAP04796               CM2 Chondrite           6          12    0.904293 near
+           LAP02422_xn.jpg       LAP02422               CM1 Chondrite            MIL05112_xn.jpg       MIL05112               CM2 Chondrite           2          11    0.941744 near
+           LAP02422_xn.jpg       LAP02422               CM1 Chondrite            MIL05124_xn.jpg       MIL05124               CM2 Chondrite           4           9    0.917301 near
+           LAP02422_xn.jpg       LAP02422               CM1 Chondrite            MIL07674_xn.jpg       MIL07674               CM2 Chondrite           2          11    0.928828 near
+           LAP02422_xn.jpg       LAP02422               CM1 Chondrite            MIL07680_xn.jpg       MIL07680               CM2 Chondrite           2          12    0.930900 near
+           LAP02422_xn.jpg       LAP02422               CM1 Chondrite            MIL07701_xn.jpg       MIL07701               CM2 Chondrite           4          14    0.931963 near
+           LAP02422_xn.jpg       LAP02422               CM1 Chondrite            MIL07703_xn.jpg       MIL07703               CM2 Chondrite           4          11    0.935539 near
+           LAP02422_xn.jpg       LAP02422               CM1 Chondrite            RBT03523_xn.jpg       RBT03523               CM2 Chondrite           0          14    0.934716 near
+          LAP031022_xn.jpg      LAP031022               CM2 Chondrite           LAP031079_xn.jpg      LAP031079               CM1 Chondrite           2          14    0.972936 near
+          LAP031022_xn.jpg      LAP031022               CM2 Chondrite            LAP03718_xn.jpg       LAP03718               CM2 Chondrite           4          14    0.919747 near
+          LAP031022_xn.jpg      LAP031022               CM2 Chondrite            MIL05112_xn.jpg       MIL05112               CM2 Chondrite           4          14    0.919716 near
+          LAP031043_xn.jpg      LAP031043               CM2 Chondrite           LAP031079_xn.jpg      LAP031079               CM1 Chondrite           4          11    0.964820 near
+          LAP031043_xn.jpg      LAP031043               CM2 Chondrite           LAP031117_xn.jpg      LAP031117               CO3 Chondrite           6          14    0.938870 near
+          LAP031043_xn.jpg      LAP031043               CM2 Chondrite           LAP031165_xn.jpg      LAP031165               CM2 Chondrite           4          14    0.972768 near
+          LAP031043_xn.jpg      LAP031043               CM2 Chondrite           LAP031214_xn.jpg      LAP031214               CM2 Chondrite           6          14    0.937389 near
+          LAP031043_xn.jpg      LAP031043               CM2 Chondrite           LAP031371_xn.jpg      LAP031371               CM2 Chondrite           4          11    0.945639 near
+          LAP031043_xn.jpg      LAP031043               CM2 Chondrite            LAP03718_xn.jpg       LAP03718               CM2 Chondrite           4          14    0.925438 near
+          LAP031043_xn.jpg      LAP031043               CM2 Chondrite            LAP04588_xn.jpg       LAP04588               CM2 Chondrite           6          14    0.900387 near
+          LAP031043_xn.jpg      LAP031043               CM2 Chondrite            LAP04796_xn.jpg       LAP04796               CM2 Chondrite           8          13    0.900709 near
+          LAP031043_xn.jpg      LAP031043               CM2 Chondrite            MIL05124_xn.jpg       MIL05124               CM2 Chondrite           6          10    0.911386 near
+          LAP031043_xn.jpg      LAP031043               CM2 Chondrite            MIL07674_xn.jpg       MIL07674               CM2 Chondrite           4          14    0.905380 near
+          LAP031043_xn.jpg      LAP031043               CM2 Chondrite            MIL07703_xn.jpg       MIL07703               CM2 Chondrite           6           8    0.914036 near
+          LAP031079_xn.jpg      LAP031079               CM1 Chondrite           LAP031117_xn.jpg      LAP031117               CO3 Chondrite           6          11    0.944299 near
+          LAP031079_xn.jpg      LAP031079               CM1 Chondrite           LAP031165_xn.jpg      LAP031165               CM2 Chondrite           2          11    0.960676 near
+          LAP031079_xn.jpg      LAP031079               CM1 Chondrite           LAP031166_xn.jpg      LAP031166               CM1 Chondrite           4          12    0.955894 near
+          LAP031079_xn.jpg      LAP031079               CM1 Chondrite           LAP031214_xn.jpg      LAP031214               CM2 Chondrite           2           7    0.943994 near
+          LAP031079_xn.jpg      LAP031079               CM1 Chondrite           LAP031371_xn.jpg      LAP031371               CM2 Chondrite           2           7    0.964531 near
+          LAP031079_xn.jpg      LAP031079               CM1 Chondrite            LAP03718_xn.jpg       LAP03718               CM2 Chondrite           6          11    0.911899 near
+          LAP031079_xn.jpg      LAP031079               CM1 Chondrite            MIL05112_xn.jpg       MIL05112               CM2 Chondrite           6          10    0.911784 near
+          LAP031079_xn.jpg      LAP031079               CM1 Chondrite            MIL07701_xn.jpg       MIL07701               CM2 Chondrite           8          12    0.900849 near
+          LAP031079_xn.jpg      LAP031079               CM1 Chondrite            MIL07703_xn.jpg       MIL07703               CM2 Chondrite           8          11    0.906762 near
+          LAP031117_xn.jpg      LAP031117               CO3 Chondrite           LAP031158_xn.jpg      LAP031158               CK5 Chondrite          10          14    0.940939 near
+          LAP031117_xn.jpg      LAP031117               CO3 Chondrite           LAP031165_xn.jpg      LAP031165               CM2 Chondrite           6          14    0.951910 near
+          LAP031117_xn.jpg      LAP031117               CO3 Chondrite           LAP031214_xn.jpg      LAP031214               CM2 Chondrite           6          14    0.935888 near
+          LAP031117_xn.jpg      LAP031117               CO3 Chondrite           LAP031371_xn.jpg      LAP031371               CM2 Chondrite           6          11    0.942463 near
+          LAP031117_xn.jpg      LAP031117               CO3 Chondrite            LAP03718_xn.jpg       LAP03718               CM2 Chondrite           6          14    0.922400 near
+          LAP031117_xn.jpg      LAP031117               CO3 Chondrite            MIL05112_xn.jpg       MIL05112               CM2 Chondrite           6          12    0.912871 near
+          LAP031117_xn.jpg      LAP031117               CO3 Chondrite            MIL07701_xn.jpg       MIL07701               CM2 Chondrite          10          11    0.903574 near
+          LAP031165_xn.jpg      LAP031165               CM2 Chondrite           LAP031214_xn.jpg      LAP031214               CM2 Chondrite           4          10    0.950326 near
+          LAP031165_xn.jpg      LAP031165               CM2 Chondrite           LAP031371_xn.jpg      LAP031371               CM2 Chondrite           4          14    0.953857 near
+          LAP031165_xn.jpg      LAP031165               CM2 Chondrite            LAP03718_xn.jpg       LAP03718               CM2 Chondrite           8          12    0.937623 near
+          LAP031165_xn.jpg      LAP031165               CM2 Chondrite            MIL05112_xn.jpg       MIL05112               CM2 Chondrite           8          12    0.913044 near
+          LAP031165_xn.jpg      LAP031165               CM2 Chondrite            MIL05119_xn.jpg       MIL05119               CM2 Chondrite           8          14    0.903967 near
+          LAP031165_xn.jpg      LAP031165               CM2 Chondrite            MIL05124_xn.jpg       MIL05124               CM2 Chondrite          10          12    0.905678 near
+          LAP031165_xn.jpg      LAP031165               CM2 Chondrite            MIL07701_xn.jpg       MIL07701               CM2 Chondrite           8          11    0.912375 near
+          LAP031165_xn.jpg      LAP031165               CM2 Chondrite            MIL07703_xn.jpg       MIL07703               CM2 Chondrite          10          14    0.914146 near
+          LAP031165_xn.jpg      LAP031165               CM2 Chondrite            RBT03523_xn.jpg       RBT03523               CM2 Chondrite           6          13    0.902873 near
+          LAP031166_xn.jpg      LAP031166               CM1 Chondrite           LAP031214_xn.jpg      LAP031214               CM2 Chondrite           6          12    0.951481 near
+          LAP031166_xn.jpg      LAP031166               CM1 Chondrite           LAP031371_xn.jpg      LAP031371               CM2 Chondrite           4          13    0.943619 near
+          LAP031166_xn.jpg      LAP031166               CM1 Chondrite            LAP03718_xn.jpg       LAP03718               CM2 Chondrite           6          13    0.924507 near
+          LAP031166_xn.jpg      LAP031166               CM1 Chondrite            MIL07703_xn.jpg       MIL07703               CM2 Chondrite          10          13    0.903848 near
+          LAP031195_xn.jpg      LAP031195               CM2 Chondrite           LAP031371_xn.jpg      LAP031371               CM2 Chondrite          10          12    0.918668 near
+          LAP031214_xn.jpg      LAP031214               CM2 Chondrite           LAP031371_xn.jpg      LAP031371               CM2 Chondrite           4          12    0.935039 near
+          LAP031214_xn.jpg      LAP031214               CM2 Chondrite            LAP03718_xn.jpg       LAP03718               CM2 Chondrite           8          12    0.905857 near
+          LAP031371_xn.jpg      LAP031371               CM2 Chondrite            MIL05112_xn.jpg       MIL05112               CM2 Chondrite           4          12    0.923398 near
+          LAP031371_xn.jpg      LAP031371               CM2 Chondrite            MIL07703_xn.jpg       MIL07703               CM2 Chondrite           8          11    0.905698 near
+          LAP031371_xn.jpg      LAP031371               CM2 Chondrite            RBT03523_xn.jpg       RBT03523               CM2 Chondrite           4          12    0.905733 near
+           LAP03718_xn.jpg       LAP03718               CM2 Chondrite            LAP03785_xn.jpg       LAP03785               CM2 Chondrite           6          12    0.937660 near
+           LAP03718_xn.jpg       LAP03718               CM2 Chondrite            LAP03786_xn.jpg       LAP03786               CM2 Chondrite           4          14    0.937740 near
+           LAP03718_xn.jpg       LAP03718               CM2 Chondrite            LAP04588_xn.jpg       LAP04588               CM2 Chondrite           8          10    0.928162 near
+           LAP03718_xn.jpg       LAP03718               CM2 Chondrite            MIL05112_xn.jpg       MIL05112               CM2 Chondrite           2          10    0.945952 near
+           LAP03718_xn.jpg       LAP03718               CM2 Chondrite            MIL05124_xn.jpg       MIL05124               CM2 Chondrite           4          14    0.934129 near
+           LAP03718_xn.jpg       LAP03718               CM2 Chondrite            MIL07674_xn.jpg       MIL07674               CM2 Chondrite           4          14    0.924604 near
+           LAP03718_xn.jpg       LAP03718               CM2 Chondrite            MIL07703_xn.jpg       MIL07703               CM2 Chondrite           4          12    0.962069 near
+           LAP03718_xn.jpg       LAP03718               CM2 Chondrite            RBT03523_xn.jpg       RBT03523               CM2 Chondrite           4          13    0.934707 near
+           LAP03785_xn.jpg       LAP03785               CM2 Chondrite            LAP03786_xn.jpg       LAP03786               CM2 Chondrite           4          13    0.914477 near
+           LAP03785_xn.jpg       LAP03785               CM2 Chondrite            MIL07703_xn.jpg       MIL07703               CM2 Chondrite           6           7    0.928232 near
+           LAP03786_xn.jpg       LAP03786               CM2 Chondrite            LAP04588_xn.jpg       LAP04588               CM2 Chondrite           6          12    0.901001 near
+           LAP03786_xn.jpg       LAP03786               CM2 Chondrite            MIL07701_xn.jpg       MIL07701               CM2 Chondrite           4          13    0.925919 near
+           LAP03786_xn.jpg       LAP03786               CM2 Chondrite            MIL07703_xn.jpg       MIL07703               CM2 Chondrite           4          10    0.927363 near
+           LAP04588_xn.jpg       LAP04588               CM2 Chondrite            MIL05112_xn.jpg       MIL05112               CM2 Chondrite           6          13    0.911135 near
+           LAP04588_xn.jpg       LAP04588               CM2 Chondrite            MIL05152_xn.jpg       MIL05152               CM2 Chondrite           6          14    0.908288 near
+           LAP04588_xn.jpg       LAP04588               CM2 Chondrite            MIL07703_xn.jpg       MIL07703               CM2 Chondrite           8          11    0.915189 near
+           LAP04757_xn.jpg       LAP04757    H4 Chondrite (Anomalous)            MIL07703_xn.jpg       MIL07703               CM2 Chondrite          12          13    0.905644 near
+           LAP04773_xn.jpg       LAP04773    H4 Chondrite (Anomalous)            LAP04796_xn.jpg       LAP04796               CM2 Chondrite          10          14    0.929031 near
+           LAP04773_xn.jpg       LAP04773    H4 Chondrite (Anomalous)            MIL05112_xn.jpg       MIL05112               CM2 Chondrite          10          11    0.901700 near
+           LAP04773_xn.jpg       LAP04773    H4 Chondrite (Anomalous)            MIL07701_xn.jpg       MIL07701               CM2 Chondrite          12          14    0.904707 near
+           LAP04773_xn.jpg       LAP04773    H4 Chondrite (Anomalous)            MIL07703_xn.jpg       MIL07703               CM2 Chondrite           8           9    0.918562 near
+           LAP04796_xn.jpg       LAP04796               CM2 Chondrite            MIL05112_xn.jpg       MIL05112               CM2 Chondrite           4          13    0.908660 near
+           LAP04796_xn.jpg       LAP04796               CM2 Chondrite            MIL05124_xn.jpg       MIL05124               CM2 Chondrite           4          11    0.906981 near
+           LAP04796_xn.jpg       LAP04796               CM2 Chondrite            MIL07701_xn.jpg       MIL07701               CM2 Chondrite           4          14    0.931035 near
+           MAC02528_xn.jpg       MAC02528 CV 3.1 Chondrite Oxidized B            MAC02779_xn.jpg       MAC02779               CM2 Chondrite          10          14    0.935448 near
+           MAC02658_xn.jpg       MAC02658               CM2 Chondrite            MAC02779_xn.jpg       MAC02779               CM2 Chondrite           4          13    0.918812 near
+           MAC02701_xn.jpg       MAC02701               CM2 Chondrite            MAC02779_xn.jpg       MAC02779               CM2 Chondrite           4          13    0.926581 near
+           MCY05232_xn.jpg       MCY05232               CK4 Chondrite            MET00435_xn.jpg       MET00435               CM2 Chondrite           6          13    0.902248 near
+           MCY05232_xn.jpg       MCY05232               CK4 Chondrite            MET01073_xn.jpg       MET01073               CM1 Chondrite           4          14    0.907534 near
+           MCY05234_xn.jpg       MCY05234             CM1/2 Chondrite            MCY05245_xn.jpg       MCY05245               CM2 Chondrite           2          14    0.960108 near
+           MCY05234_xn.jpg       MCY05234             CM1/2 Chondrite            MCY05251_xn.jpg       MCY05251               CM2 Chondrite           4          10    0.960298 near
+           MCY05234_xn.jpg       MCY05234             CM1/2 Chondrite            MET00435_xn.jpg       MET00435               CM2 Chondrite           6          14    0.903036 near
+           MCY05234_xn.jpg       MCY05234             CM1/2 Chondrite            MET01073_xn.jpg       MET01073               CM1 Chondrite           6          11    0.907873 near
+           MCY05245_xn.jpg       MCY05245               CM2 Chondrite            MET00431_xn.jpg       MET00431               CM2 Chondrite           2          11    0.906681 near
+           MCY05245_xn.jpg       MCY05245               CM2 Chondrite            MET01073_xn.jpg       MET01073               CM1 Chondrite           4           8    0.911324 near
+           MCY05251_xn.jpg       MCY05251               CM2 Chondrite            MET00431_xn.jpg       MET00431               CM2 Chondrite           0           8    0.911884 near
+           MCY05251_xn.jpg       MCY05251               CM2 Chondrite            MET00435_xn.jpg       MET00435               CM2 Chondrite           4          14    0.911472 near
+           MCY05251_xn.jpg       MCY05251               CM2 Chondrite            MET01073_xn.jpg       MET01073               CM1 Chondrite           6          13    0.907612 near
+          MET001012_xn.jpg      MET001012               CM2 Chondrite            MET00431_xn.jpg       MET00431               CM2 Chondrite           8          10    0.912127 near
+           MET00431_xn.jpg       MET00431               CM2 Chondrite            MET00433_xn.jpg       MET00433               CM2 Chondrite          10          14    0.924558 near
+           MET00431_xn.jpg       MET00431               CM2 Chondrite            MET00435_xn.jpg       MET00435               CM2 Chondrite           4          12    0.958112 near
+           MET00431_xn.jpg       MET00431               CM2 Chondrite            MET00781_xn.jpg       MET00781               CM2 Chondrite           6          11    0.925011 near
+           MET00431_xn.jpg       MET00431               CM2 Chondrite            MET01073_xn.jpg       MET01073               CM1 Chondrite           6          11    0.934149 near
+           MET00431_xn.jpg       MET00431               CM2 Chondrite            MET01079_xn.jpg       MET01079               CM1 Chondrite           4          14    0.918173 near
+           MET00431_xn.jpg       MET00431               CM2 Chondrite          QUE94627_5_xn.jpg       QUE94627               CBb Chondrite           6           8    0.914087 near
+         MET00431_refl.jpg       MET00431               CM2 Chondrite      MET01081_1_25refl.JPG       MET01081      Eucrite (Unbrecciated)           6           8    0.926969 near
+           MET00433_xn.jpg       MET00433               CM2 Chondrite            MET00435_xn.jpg       MET00435               CM2 Chondrite           8          14    0.937793 near
+           MET00433_xn.jpg       MET00433               CM2 Chondrite            MET00633_xn.jpg       MET00633               CM2 Chondrite          10          14    0.914709 near
+           MET00435_xn.jpg       MET00435               CM2 Chondrite            MET00781_xn.jpg       MET00781               CM2 Chondrite          10           9    0.905715 near
+           MET00435_xn.jpg       MET00435               CM2 Chondrite            MET01073_xn.jpg       MET01073               CM1 Chondrite           6          11    0.935329 near
+           MET00435_xn.jpg       MET00435               CM2 Chondrite          QUE94627_5_xn.jpg       QUE94627               CBb Chondrite           8          10    0.900649 near
+           MET00435_xn.jpg       MET00435               CM2 Chondrite            QUE99886_xn.jpg       QUE99886               CM2 Chondrite           4          14    0.911695 near
+           MET00633_xn.jpg       MET00633               CM2 Chondrite      MET01081_1_25refl.JPG       MET01081      Eucrite (Unbrecciated)           4          14    0.919019 near
+           MET00781_xn.jpg       MET00781               CM2 Chondrite            MET01073_xn.jpg       MET01073               CM1 Chondrite          10          14    0.908968 near
+           MET01070_xn.jpg       MET01070               CM1 Chondrite            MET01073_xn.jpg       MET01073               CM1 Chondrite           8          14    0.956859 near
+           MET01073_xn.jpg       MET01073               CM1 Chondrite          QUE94627_5_xn.jpg       QUE94627               CBb Chondrite           6          11    0.918367 near
+           MET01073_xn.jpg       MET01073               CM1 Chondrite            QUE97003_xn.jpg       QUE97003               CM2 Chondrite           6          14    0.904949 near
+           MET01073_xn.jpg       MET01073               CM1 Chondrite            QUE99886_xn.jpg       QUE99886               CM2 Chondrite           6          14    0.905898 near
+           MIL05112_xn.jpg       MIL05112               CM2 Chondrite            MIL05124_xn.jpg       MIL05124               CM2 Chondrite           4          10    0.945218 near
+           MIL05112_xn.jpg       MIL05112               CM2 Chondrite            MIL05152_xn.jpg       MIL05152               CM2 Chondrite           4          13    0.977349 near
+           MIL05112_xn.jpg       MIL05112               CM2 Chondrite            MIL07674_xn.jpg       MIL07674               CM2 Chondrite           4          14    0.915570 near
+           MIL05112_xn.jpg       MIL05112               CM2 Chondrite            MIL07680_xn.jpg       MIL07680               CM2 Chondrite           4          13    0.927588 near
+           MIL05112_xn.jpg       MIL05112               CM2 Chondrite            MIL07701_xn.jpg       MIL07701               CM2 Chondrite           4          13    0.938758 near
+           MIL05112_xn.jpg       MIL05112               CM2 Chondrite            MIL07703_xn.jpg       MIL07703               CM2 Chondrite           4          10    0.944614 near
+           MIL05112_xn.jpg       MIL05112               CM2 Chondrite            RBT03523_xn.jpg       RBT03523               CM2 Chondrite           2          13    0.932668 near
+           MIL05124_xn.jpg       MIL05124               CM2 Chondrite            MIL07674_xn.jpg       MIL07674               CM2 Chondrite           4          12    0.941617 near
+           MIL05124_xn.jpg       MIL05124               CM2 Chondrite            MIL07680_xn.jpg       MIL07680               CM2 Chondrite           4          13    0.919138 near
+           MIL05124_xn.jpg       MIL05124               CM2 Chondrite            MIL07701_xn.jpg       MIL07701               CM2 Chondrite           6          13    0.925384 near
+           MIL05124_xn.jpg       MIL05124               CM2 Chondrite            MIL07703_xn.jpg       MIL07703               CM2 Chondrite           2          14    0.934811 near
+           MIL05124_xn.jpg       MIL05124               CM2 Chondrite            RBT03523_xn.jpg       RBT03523               CM2 Chondrite           4          13    0.925613 near
+           MIL05152_xn.jpg       MIL05152               CM2 Chondrite            MIL07497_xn.jpg       MIL07497               CM2 Chondrite           6          11    0.907953 near
+           MIL05152_xn.jpg       MIL05152               CM2 Chondrite            MIL07703_xn.jpg       MIL07703               CM2 Chondrite           4          13    0.937911 near
+           MIL07497_xn.jpg       MIL07497               CM2 Chondrite            MIL07703_xn.jpg       MIL07703               CM2 Chondrite           6          13    0.915938 near
+           MIL07680_xn.jpg       MIL07680               CM2 Chondrite            MIL07703_xn.jpg       MIL07703               CM2 Chondrite           2          11    0.959176 near
+           MIL07680_xn.jpg       MIL07680               CM2 Chondrite            RBT03523_xn.jpg       RBT03523               CM2 Chondrite           2          14    0.933885 near
+           MIL07680_xn.jpg       MIL07680               CM2 Chondrite            RBT04309_xn.jpg       RBT04309               CM2 Chondrite           2          14    0.918532 near
+           MIL07701_xn.jpg       MIL07701               CM2 Chondrite            MIL07703_xn.jpg       MIL07703               CM2 Chondrite           6          11    0.978899 near
+           MIL07701_xn.jpg       MIL07701               CM2 Chondrite            RBT03523_xn.jpg       RBT03523               CM2 Chondrite           4          14    0.920240 near
+           MIL07703_xn.jpg       MIL07703               CM2 Chondrite            RBT03523_xn.jpg       RBT03523               CM2 Chondrite           4          13    0.937609 near
+           MIL07703_xn.jpg       MIL07703               CM2 Chondrite            RBT04309_xn.jpg       RBT04309               CM2 Chondrite           2          13    0.926020 near
+ MIL090010c2_2pt5x_xpl.jpg      MIL090010            CO3.05 Chondrite    MIL090700_2pt5x_xpl.jpg      MIL090700               CM2 Chondrite          10          14    0.914562 near
+ MIL090010c2_1pt25x_rl.jpg      MIL090010            CO3.05 Chondrite   MIL090440_1pt25x_xpl.jpg      MIL090440             CM1/2 Chondrite           4          14    0.903663 near
+MIL090025c2_1pt25x_xpl.jpg      MIL090025            CO3.05 Chondrite   MIL090444_1pt25x_xpl.jpg      MIL090444    CV 3.6 Chondrite Reduced           8          12    0.919928 near
+ MIL090025c2_2pt5x_xpl.jpg      MIL090025            CO3.05 Chondrite  MIL090283c2_2pt5x_xpl.jpg      MIL090283               CM2 Chondrite           4          11    0.969280 near
+ MIL090025c2_2pt5x_xpl.jpg      MIL090025            CO3.05 Chondrite  MIL090532c2_2pt5x_xpl.jpg      MIL090532               CM2 Chondrite           4          14    0.973894 near
+ MIL090038c2_2pt5x_xpl.jpg      MIL090038            CO3.05 Chondrite  MIL090281c2_2pt5x_xpl.jpg      MIL090281               CM2 Chondrite           2          14    0.971300 near
+ MIL090038c2_2pt5x_xpl.jpg      MIL090038            CO3.05 Chondrite  MIL090283c2_2pt5x_xpl.jpg      MIL090283               CM2 Chondrite           0          14    0.968881 near
+ MIL090038c2_2pt5x_xpl.jpg      MIL090038            CO3.05 Chondrite  MIL090288c2_2pt5x_xpl.jpg      MIL090288             CM1/2 Chondrite           2          14    0.978261 near
+ MIL090038c2_2pt5x_xpl.jpg      MIL090038            CO3.05 Chondrite   MIL090696c2_2pt5x_rl.jpg      MIL090696            CO3.05 Chondrite          10          13    0.940383 near
+ MIL090112c2_1pt25x_rl.jpg      MIL090112                   Diogenite  MIL090799c2_1pt25x_rl.jpg      MIL090799    LL Chondrite (Impt Melt)           8          14    0.904427 near
+  MIL090112c2_2pt5x_rl.jpg      MIL090112                   Diogenite   MIL090133c2_2pt5x_rl.jpg      MIL090133            CO3.05 Chondrite          10          13    0.933076 near
+  MIL090118c2_2pt5x_rl.jpg      MIL090118            CO3.05 Chondrite  MIL090122c2_2pt5x_xpl.jpg      MIL090122            CO3.05 Chondrite           6          13    0.949083 near
+ MIL090122c2_2pt5x_xpl.jpg      MIL090122            CO3.05 Chondrite  MIL090478c2_2pt5x_xpl.jpg      MIL090478            CO3.05 Chondrite           8          14    0.936620 near
+ MIL090122c2_2pt5x_xpl.jpg      MIL090122            CO3.05 Chondrite  MIL090558c2_2pt5x_xpl.jpg      MIL090558            CO3.05 Chondrite           6          14    0.945542 near
+ MIL090122c2_2pt5x_xpl.jpg      MIL090122            CO3.05 Chondrite  MIL090598c2_2pt5x_xpl.jpg      MIL090598            CO3.05 Chondrite           4          14    0.952736 near
+ MIL090132c2_1pt25x_rl.jpg      MIL090132            CO3.05 Chondrite  MIL090293c2_1pt25x_rl.jpg      MIL090293            CO3.05 Chondrite           8          14    0.918637 near
+ MIL090132c2_1pt25x_rl.jpg      MIL090132            CO3.05 Chondrite  MIL090532c2_1pt25x_rl.jpg      MIL090532               CM2 Chondrite           8          14    0.951286 near
+ MIL090132c2_1pt25x_rl.jpg      MIL090132            CO3.05 Chondrite MIL090591c2_1pt25x_xpl.jpg      MIL090591            CO3.05 Chondrite           6          14    0.913354 near
+ MIL090132c2_1pt25x_rl.jpg      MIL090132            CO3.05 Chondrite MIL090596c2_1pt25x_xpl.jpg      MIL090596            CO3.05 Chondrite           4          14    0.927239 near
+ MIL090132c2_1pt25x_rl.jpg      MIL090132            CO3.05 Chondrite   MIL090712_1pt25x_xpl.jpg      MIL090712            CO3.05 Chondrite           4          13    0.922007 near
+MIL090134c2_1pt25x_xpl.jpg      MIL090134            CO3.05 Chondrite MIL090463c2_1pt25x_xpl.jpg      MIL090463            CO3.05 Chondrite           6          12    0.900371 near
+ MIL090138c2_1pt25x_rl.jpg      MIL090138            CO3.05 Chondrite  MIL090464c2_1pt25x_rl.jpg      MIL090464            CO3.05 Chondrite           6          14    0.907142 near
+ MIL090139c2_1pt25x_rl.jpg      MIL090139            CO3.05 Chondrite  MIL090696c2_1pt25x_rl.jpg      MIL090696            CO3.05 Chondrite           4          13    0.907343 near
+   MIL090153_1pt25x_rl.jpg      MIL090153        Eucrite (Brecciated)  MIL090464c2_1pt25x_rl.jpg      MIL090464            CO3.05 Chondrite           6          14    0.901495 near
+   MIL090153_1pt25x_rl.jpg      MIL090153        Eucrite (Brecciated)  MIL090532c2_1pt25x_rl.jpg      MIL090532               CM2 Chondrite           6          12    0.927381 near
+    MIL090154_2pt5x_rl.jpg      MIL090154               CK6 Chondrite  MIL090288c2_2pt5x_ppl.jpg      MIL090288             CM1/2 Chondrite           8          12    0.916004 near
+  MIL090174_1pt25x_xpl.jpg      MIL090174 CV 3.7 Chondrite Oxidized A   MIL090216_1pt25x_xpl.jpg      MIL090216            CO3.05 Chondrite           8          14    0.927183 near
+ MIL090231c2_2pt5x_xpl.jpg      MIL090231            CO3.05 Chondrite  MIL090470c2_2pt5x_xpl.jpg      MIL090470            CO3.05 Chondrite           4          14    0.915267 near
+MIL090281c2_1pt25x_xpl.jpg      MIL090281               CM2 Chondrite MIL090283c2_1pt25x_xpl.jpg      MIL090283               CM2 Chondrite           2          14    0.969448 near
+MIL090281c2_1pt25x_xpl.jpg      MIL090281               CM2 Chondrite MIL090288c2_1pt25x_xpl.jpg      MIL090288             CM1/2 Chondrite           4          11    0.979490 near
+MIL090281c2_1pt25x_xpl.jpg      MIL090281               CM2 Chondrite   MIL090354_1pt25x_xpl.jpg      MIL090354    CV 3.6 Chondrite Reduced           2          12    0.951941 near
+MIL090281c2_1pt25x_xpl.jpg      MIL090281               CM2 Chondrite MIL090469c2_1pt25x_xpl.jpg      MIL090469            CO3.05 Chondrite           2          14    0.941857 near
+ MIL090281c2_2pt5x_xpl.jpg      MIL090281               CM2 Chondrite  MIL090283c2_2pt5x_xpl.jpg      MIL090283               CM2 Chondrite           2          14    0.983742 near
+ MIL090281c2_2pt5x_xpl.jpg      MIL090281               CM2 Chondrite  MIL090288c2_2pt5x_xpl.jpg      MIL090288             CM1/2 Chondrite           2           4    0.991178 near
+ MIL090281c2_2pt5x_xpl.jpg      MIL090281               CM2 Chondrite  MIL090288c2_2pt5x_ppl.jpg      MIL090288             CM1/2 Chondrite           8           7    0.968130 near
+ MIL090281c2_2pt5x_xpl.jpg      MIL090281               CM2 Chondrite   MIL090288c2_2pt5x_rl.jpg      MIL090288             CM1/2 Chondrite           2          14    0.986884 near
+ MIL090281c2_2pt5x_xpl.jpg      MIL090281               CM2 Chondrite  MIL090532c2_2pt5x_xpl.jpg      MIL090532               CM2 Chondrite           4           9    0.982041 near
+ MIL090281c2_2pt5x_xpl.jpg      MIL090281               CM2 Chondrite  MIL090558c2_2pt5x_xpl.jpg      MIL090558            CO3.05 Chondrite           2          14    0.964445 near
+ MIL090281c2_2pt5x_xpl.jpg      MIL090281               CM2 Chondrite  MIL090645c2_2pt5x_xpl.jpg      MIL090645               LL6 Chondrite           8          14    0.945399 near
+ MIL090281c2_2pt5x_xpl.jpg      MIL090281               CM2 Chondrite   MIL11040c2_2pt5x_xpl.jpg       MIL11040               CM2 Chondrite           4           7    0.942402 near
+ MIL090281c2_2pt5x_xpl.jpg      MIL090281               CM2 Chondrite   MIL11040c2_2pt5x_ppl.jpg       MIL11040               CM2 Chondrite           8          14    0.901863 near
+ MIL090281c2_2pt5x_xpl.jpg      MIL090281               CM2 Chondrite   MIL11203c2_2pt5x_xpl.jpg       MIL11203            CO3.05 Chondrite           4          13    0.942556 near
+ MIL090281c2_2pt5x_xpl.jpg      MIL090281               CM2 Chondrite   MIL11206c2_2pt5x_xpl.jpg       MIL11206 CV 3.7 Chondrite Oxidized A           2          10    0.943186 near
+ MIL090281c2_1pt25x_rl.jpg      MIL090281               CM2 Chondrite  MIL090288c2_1pt25x_rl.jpg      MIL090288             CM1/2 Chondrite           6          14    0.950625 near
+MIL090283c2_1pt25x_xpl.jpg      MIL090283               CM2 Chondrite MIL090288c2_1pt25x_xpl.jpg      MIL090288             CM1/2 Chondrite           4          13    0.980356 near
+MIL090283c2_1pt25x_xpl.jpg      MIL090283               CM2 Chondrite   MIL090354_1pt25x_xpl.jpg      MIL090354    CV 3.6 Chondrite Reduced           4          12    0.952841 near
+MIL090283c2_1pt25x_xpl.jpg      MIL090283               CM2 Chondrite MIL090532c2_1pt25x_xpl.jpg      MIL090532               CM2 Chondrite           0          13    0.965129 near
+MIL090283c2_1pt25x_xpl.jpg      MIL090283               CM2 Chondrite MIL090535c2_1pt25x_xpl.jpg      MIL090535            CO3.05 Chondrite           2          12    0.965974 near
+MIL090283c2_1pt25x_xpl.jpg      MIL090283               CM2 Chondrite  MIL090799c2_1pt25x_rl.jpg      MIL090799    LL Chondrite (Impt Melt)           6          14    0.918836 near
+MIL090288c2_1pt25x_xpl.jpg      MIL090288             CM1/2 Chondrite   MIL090440_1pt25x_xpl.jpg      MIL090440             CM1/2 Chondrite           4          12    0.959521 near
+MIL090288c2_1pt25x_xpl.jpg      MIL090288             CM1/2 Chondrite   MIL090444_1pt25x_xpl.jpg      MIL090444    CV 3.6 Chondrite Reduced           6          14    0.952275 near
+MIL090288c2_1pt25x_xpl.jpg      MIL090288             CM1/2 Chondrite MIL090532c2_1pt25x_xpl.jpg      MIL090532               CM2 Chondrite           4          12    0.972212 near
+ MIL090288c2_2pt5x_xpl.jpg      MIL090288             CM1/2 Chondrite  MIL090293c2_2pt5x_xpl.jpg      MIL090293            CO3.05 Chondrite           8          14    0.975709 near
+ MIL090288c2_2pt5x_xpl.jpg      MIL090288             CM1/2 Chondrite  MIL090532c2_2pt5x_xpl.jpg      MIL090532               CM2 Chondrite           4          11    0.986438 near
+ MIL090288c2_2pt5x_xpl.jpg      MIL090288             CM1/2 Chondrite  MIL090699c2_2pt5x_xpl.jpg      MIL090699            CO3.05 Chondrite           6          14    0.965925 near
+ MIL090288c2_2pt5x_xpl.jpg      MIL090288             CM1/2 Chondrite   MIL11040c2_2pt5x_xpl.jpg       MIL11040               CM2 Chondrite           6           9    0.923917 near
+ MIL090288c2_2pt5x_xpl.jpg      MIL090288             CM1/2 Chondrite   MIL11111c2_2pt5x_xpl.jpg       MIL11111             CM1/2 Chondrite           6          13    0.900615 near
+ MIL090288c2_2pt5x_xpl.jpg      MIL090288             CM1/2 Chondrite   MIL11203c2_2pt5x_xpl.jpg       MIL11203            CO3.05 Chondrite           6          14    0.923950 near
+ MIL090288c2_2pt5x_xpl.jpg      MIL090288             CM1/2 Chondrite   MIL11206c2_2pt5x_xpl.jpg       MIL11206 CV 3.7 Chondrite Oxidized A           4           8    0.933704 near
+ MIL090288c2_2pt5x_ppl.jpg      MIL090288             CM1/2 Chondrite   MIL090451c2_2pt5x_rl.jpg      MIL090451            CO3.05 Chondrite          10          14    0.925723 near
+ MIL090288c2_2pt5x_ppl.jpg      MIL090288             CM1/2 Chondrite  MIL090532c2_2pt5x_xpl.jpg      MIL090532               CM2 Chondrite           8          14    0.962913 near
+ MIL090288c2_2pt5x_ppl.jpg      MIL090288             CM1/2 Chondrite   MIL090687c2_2pt5x_rl.jpg      MIL090687                     Eucrite           6          13    0.945618 near
+ MIL090288c2_2pt5x_ppl.jpg      MIL090288             CM1/2 Chondrite  MIL090692c2_2pt5x_xpl.jpg      MIL090692            CO3.05 Chondrite          10          14    0.937140 near
+ MIL090288c2_2pt5x_ppl.jpg      MIL090288             CM1/2 Chondrite    MIL090986_2pt5x_xpl.jpg      MIL090986             CM1/2 Chondrite           8          14    0.954006 near
+ MIL090288c2_2pt5x_ppl.jpg      MIL090288             CM1/2 Chondrite   MIL11040c2_2pt5x_xpl.jpg       MIL11040               CM2 Chondrite          10          10    0.901617 near
+ MIL090288c2_2pt5x_ppl.jpg      MIL090288             CM1/2 Chondrite   MIL11203c2_2pt5x_xpl.jpg       MIL11203            CO3.05 Chondrite          10          13    0.901471 near
+ MIL090288c2_2pt5x_ppl.jpg      MIL090288             CM1/2 Chondrite   MIL11206c2_2pt5x_xpl.jpg       MIL11206 CV 3.7 Chondrite Oxidized A           8          11    0.919562 near
+  MIL090288c2_2pt5x_rl.jpg      MIL090288             CM1/2 Chondrite   MIL090465c2_2pt5x_rl.jpg      MIL090465            CO3.05 Chondrite           6          14    0.963291 near
+  MIL090288c2_2pt5x_rl.jpg      MIL090288             CM1/2 Chondrite   MIL090687c2_2pt5x_rl.jpg      MIL090687                     Eucrite           2          14    0.959256 near
+  MIL090288c2_2pt5x_rl.jpg      MIL090288             CM1/2 Chondrite    MIL090807_2pt5x_xpl.jpg      MIL090807   E Chondrite (Impact Melt)           6          13    0.907668 near
+ MIL090293c2_1pt25x_rl.jpg      MIL090293            CO3.05 Chondrite  MIL090451c2_1pt25x_rl.jpg      MIL090451            CO3.05 Chondrite           2          11    0.913082 near
+ MIL090293c2_1pt25x_rl.jpg      MIL090293            CO3.05 Chondrite  MIL090532c2_1pt25x_rl.jpg      MIL090532               CM2 Chondrite           8          12    0.926427 near
+ MIL090293c2_1pt25x_rl.jpg      MIL090293            CO3.05 Chondrite  MIL090699c2_1pt25x_rl.jpg      MIL090699            CO3.05 Chondrite           6          14    0.908232 near
+   MIL090308_2pt5x_xpl.jpg      MIL090308            CO3.05 Chondrite    MIL090338_2pt5x_xpl.jpg      MIL090338               LL6 Chondrite           4          13    0.987572 near
+  MIL090405c2_2pt5x_rl.jpg      MIL090405            Achon. Ungrouped  MIL090461c2_2pt5x_xpl.jpg      MIL090461            CO3.05 Chondrite           8          14    0.931921 near
+  MIL090440_1pt25x_xpl.jpg      MIL090440             CM1/2 Chondrite MIL090645c2_1pt25x_xpl.jpg      MIL090645               LL6 Chondrite           4          14    0.950131 near
+   MIL090440_2pt5x_xpl.jpg      MIL090440             CM1/2 Chondrite   MIL090696c2_2pt5x_rl.jpg      MIL090696            CO3.05 Chondrite           8          14    0.929179 near
+  MIL090444_1pt25x_xpl.jpg      MIL090444    CV 3.6 Chondrite Reduced   MIL090514_1pt25x_xpl.jpg      MIL090514            CO3.05 Chondrite           6          12    0.904945 near
+ MIL090451c2_2pt5x_xpl.jpg      MIL090451            CO3.05 Chondrite  MIL090453c2_2pt5x_xpl.jpg      MIL090453            CO3.05 Chondrite           4          14    0.946824 near
+ MIL090461c2_2pt5x_xpl.jpg      MIL090461            CO3.05 Chondrite   MIL090465c2_2pt5x_rl.jpg      MIL090465            CO3.05 Chondrite           6          14    0.941872 near
+  MIL090461c2_2pt5x_rl.jpg      MIL090461            CO3.05 Chondrite  MIL090598c2_2pt5x_xpl.jpg      MIL090598            CO3.05 Chondrite           8          13    0.915143 near
+  MIL090465c2_2pt5x_rl.jpg      MIL090465            CO3.05 Chondrite   MIL090640c2_2pt5x_rl.jpg      MIL090640        Eucrite (Brecciated)           6          13    0.937200 near
+  MIL090466c2_2pt5x_rl.jpg      MIL090466            CO3.05 Chondrite  MIL090692c2_2pt5x_xpl.jpg      MIL090692            CO3.05 Chondrite          10          12    0.932485 near
+  MIL090487_1pt25x_xpl.jpg      MIL090487             CM1/2 Chondrite MIL090645c2_1pt25x_xpl.jpg      MIL090645               LL6 Chondrite           6          14    0.921150 near
+MIL090532c2_1pt25x_xpl.jpg      MIL090532               CM2 Chondrite  MIL090799c2_1pt25x_rl.jpg      MIL090799    LL Chondrite (Impt Melt)           6          13    0.918384 near
+ MIL090532c2_2pt5x_xpl.jpg      MIL090532               CM2 Chondrite  MIL090535c2_2pt5x_xpl.jpg      MIL090535            CO3.05 Chondrite           2          12    0.981036 near
+ MIL090532c2_2pt5x_xpl.jpg      MIL090532               CM2 Chondrite  MIL090645c2_2pt5x_xpl.jpg      MIL090645               LL6 Chondrite          10          13    0.951821 near
+ MIL090532c2_2pt5x_xpl.jpg      MIL090532               CM2 Chondrite   MIL090645c2_2pt5x_rl.jpg      MIL090645               LL6 Chondrite          10          13    0.932924 near
+ MIL090532c2_2pt5x_xpl.jpg      MIL090532               CM2 Chondrite    MIL090780_2pt5x_xpl.jpg      MIL090780               EL6 Chondrite           0          14    0.977405 near
+ MIL090532c2_2pt5x_xpl.jpg      MIL090532               CM2 Chondrite   MIL11040c2_2pt5x_xpl.jpg       MIL11040               CM2 Chondrite           4          12    0.924073 near
+  MIL090532c2_2pt5x_rl.jpg      MIL090532               CM2 Chondrite  MIL090586c2_2pt5x_xpl.jpg      MIL090586                CH Chondrite           4          14    0.969680 near
+MIL090539c2_1pt25x_xpl.jpg      MIL090539            CO3.05 Chondrite MIL090640c2_1pt25x_xpl.jpg      MIL090640        Eucrite (Brecciated)          10          10    0.904128 near
+ MIL090586c2_2pt5x_xpl.jpg      MIL090586                CH Chondrite   MIL11206c2_2pt5x_xpl.jpg       MIL11206 CV 3.7 Chondrite Oxidized A           2          13    0.929050 near
+ MIL090594c2_1pt25x_rl.jpg      MIL090594            CO3.05 Chondrite  MIL090687c2_1pt25x_rl.jpg      MIL090687                     Eucrite           8          14    0.927103 near
+ MIL090640c2_1pt25x_rl.jpg      MIL090640        Eucrite (Brecciated)  MIL090687c2_1pt25x_rl.jpg      MIL090687                     Eucrite           4          14    0.904440 near
+  MIL090687c2_2pt5x_rl.jpg      MIL090687                     Eucrite    MIL090984_2pt5x_xpl.jpg      MIL090984               CM1 Chondrite           6          14    0.945598 near
+ MIL090696c2_1pt25x_rl.jpg      MIL090696            CO3.05 Chondrite   MIL090723_1pt25x_xpl.jpg      MIL090723            CO3.05 Chondrite           4          14    0.910646 near
+   MIL090984_2pt5x_xpl.jpg      MIL090984               CM1 Chondrite   MIL11040c2_2pt5x_xpl.jpg       MIL11040               CM2 Chondrite           8          13    0.911589 near
+  MIL11040c2_2pt5x_xpl.jpg       MIL11040               CM2 Chondrite   MIL11111c2_2pt5x_xpl.jpg       MIL11111             CM1/2 Chondrite           2          14    0.961604 near
+  MIL11040c2_2pt5x_xpl.jpg       MIL11040               CM2 Chondrite   MIL11203c2_2pt5x_xpl.jpg       MIL11203            CO3.05 Chondrite           0          14    0.978484 near
+  MIL11040c2_2pt5x_xpl.jpg       MIL11040               CM2 Chondrite    MIL11204c2_2pt5x_rl.jpg       MIL11204                   Diogenite           4          14    0.960546 near
+  MIL11040c2_2pt5x_xpl.jpg       MIL11040               CM2 Chondrite   MIL11206c2_2pt5x_xpl.jpg       MIL11206 CV 3.7 Chondrite Oxidized A           4          13    0.966643 near
+  MIL11040c2_2pt5x_ppl.jpg       MIL11040               CM2 Chondrite    MIL11199c2_2pt5x_rl.jpg       MIL11199                   Diogenite           6          13    0.914846 near
+ MIL11111c2_1pt25x_xpl.jpg       MIL11111             CM1/2 Chondrite  MIL11203c2_1pt25x_xpl.jpg       MIL11203            CO3.05 Chondrite           6          14    0.922249 near
+  MIL11111c2_2pt5x_xpl.jpg       MIL11111             CM1/2 Chondrite   MIL11206c2_2pt5x_xpl.jpg       MIL11206 CV 3.7 Chondrite Oxidized A           4          13    0.944670 near
+  MIL11199c2_1pt25x_rl.jpg       MIL11199                   Diogenite   MIL11206c2_1pt25x_rl.jpg       MIL11206 CV 3.7 Chondrite Oxidized A          10          10    0.914223 near
+     MIL13037c2_5x_xpl.jpg       MIL13037               CM1 Chondrite        MIL15081_5x_xpl.jpg       MIL15081               CM2 Chondrite           8          12    0.939089 near
+         QUE94627_5_xn.jpg       QUE94627               CBb Chondrite            QUE97003_xn.jpg       QUE97003               CM2 Chondrite           8          11    0.917618 near
+         QUE94627_5_xn.jpg       QUE94627               CBb Chondrite            QUE97416_xn.jpg       QUE97416               CO3 Chondrite          10          11    0.910200 near
+         QUE94627_5_xn.jpg       QUE94627               CBb Chondrite            QUE99113_xn.jpg       QUE99113               CM2 Chondrite          10          14    0.919425 near
+         QUE94627_5_xn.jpg       QUE94627               CBb Chondrite            QUE99342_xn.jpg       QUE99342               CM2 Chondrite           8          14    0.926017 near
+         QUE94627_5_xn.jpg       QUE94627               CBb Chondrite            QUE99886_xn.jpg       QUE99886               CM2 Chondrite          10          13    0.919036 near
+           QUE99676_xn.jpg       QUE99676               CK4 Chondrite            QUE99680_xn.jpg       QUE99680               CK4 Chondrite          10          14    0.907023 near

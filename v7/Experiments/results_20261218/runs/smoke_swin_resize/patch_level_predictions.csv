@@ -1,0 +1,17 @@
+image_id,patch_pred_coarse,patch_pred_fine,true_coarse,true_fine
+ALHA77256xn.jpg,0,3,0,2
+ALHA77256xn1.jpg,2,5,0,2
+ALHA77256ppl.jpg,2,1,0,2
+ALHA77256ppl1.jpg,0,3,0,2
+ALHA77256refl1.jpg,2,7,0,2
+alha77257xn.jpg,2,8,0,8
+alha77257ppl.jpg,2,1,0,8
+ALH78019xn.jpg,2,0,0,8
+ALH78019ppl.jpg,2,3,0,8
+ALHA78262xn.jpg,2,8,0,8
+ALHA78262ppl.jpg,2,8,0,8
+alha81011xn.jpg,2,3,0,4
+alha81011ppl.jpg,2,0,0,4
+ALH81312_xn.jpg,0,7,1,1
+ALH81312xn2.jpg,3,7,1,1
+ALH81312ppl2.jpg,3,1,1,1

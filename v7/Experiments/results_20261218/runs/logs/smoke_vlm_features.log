@@ -1,0 +1,19 @@
+
+===== 2026-12-18T04:05:10Z /content/venv_mar/bin/python -u vlm/vlm_features.py --adapter none --split-csv /content/v7/splits/pairing_min50_seed0.csv --images-dir /content/variants/mask_all --out-dir /content/drive/MyDrive/meteorite_v7/runs/smoke_vlm_features --limit 8
+24 images in 1 shards; 1 shards to do
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+base model without adapter: unsloth/Llama-3.2-11B-Vision-Instruct-bnb-4bit
+==((====))==  Unsloth 2026.3.15: Fast Mllama patching. Transformers: 4.56.2.
+   \\   /|    NVIDIA A100-SXM4-80GB. Num GPUs = 1. Max memory: 79.251 GB. Platform: Linux.
+O^O/ \_/ \    Torch: 2.10.0+cu128. CUDA: 8.0. CUDA Toolkit: 12.8. Triton: 3.6.0
+\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.35. FA2 = False]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.14s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.29s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.42s/it]
+  24/24 answered (0.86 s per image)
+features saved: ['vision', 'L20', 'L30', 'L40']

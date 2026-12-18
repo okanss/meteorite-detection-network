@@ -1,0 +1,33 @@
+
+===== 2026-12-16T04:28:01Z /content/venv_mar/bin/python -u swin/run_swin.py --split-csv /content/v7/splits/pairing_min50_seed0.csv --images-dir /content/images --out-dir /content/drive/MyDrive/meteorite_v7/runs/S_E2_orig_B0 --amp --cache-images --seed 42 --resume --epochs 20 --num-workers 8 --time-images 200
+split pairing_min50_seed0.csv: train 4290, val 827, test 777; device cuda
+cached 5894 images (22.1 GB)
+  Train dataset: 4290 images -> 79703 patches
+  Eval dataset: 827 images -> 17158 patches
+49800 steps (2490 per epoch), 500 warm-up steps
+epoch 1/20  val fine 0.392  val coarse 0.787  (206.4 s)
+epoch 2/20  val fine 0.401  val coarse 0.797  (202.1 s)
+epoch 3/20  val fine 0.409  val coarse 0.807  (204.3 s)
+epoch 4/20  val fine 0.410  val coarse 0.804  (204.2 s)
+epoch 5/20  val fine 0.415  val coarse 0.804  (203.5 s)
+epoch 6/20  val fine 0.418  val coarse 0.800  (203.8 s)
+epoch 7/20  val fine 0.414  val coarse 0.805  (204.0 s)
+epoch 8/20  val fine 0.407  val coarse 0.790  (201.7 s)
+epoch 9/20  val fine 0.428  val coarse 0.814  (203.3 s)
+epoch 10/20  val fine 0.421  val coarse 0.806  (206.2 s)
+epoch 11/20  val fine 0.424  val coarse 0.805  (202.2 s)
+epoch 12/20  val fine 0.420  val coarse 0.803  (205.0 s)
+epoch 13/20  val fine 0.427  val coarse 0.802  (202.5 s)
+epoch 14/20  val fine 0.422  val coarse 0.805  (203.6 s)
+epoch 15/20  val fine 0.422  val coarse 0.806  (202.3 s)
+epoch 16/20  val fine 0.421  val coarse 0.802  (202.8 s)
+epoch 17/20  val fine 0.420  val coarse 0.804  (203.0 s)
+epoch 18/20  val fine 0.422  val coarse 0.803  (203.0 s)
+epoch 19/20  val fine 0.421  val coarse 0.804  (202.6 s)
+epoch 20/20  val fine 0.421  val coarse 0.804  (202.2 s)
+evaluating checkpoint from epoch 9 (val fine acc 0.42767222286979834)
+  Eval dataset: 827 images -> 17158 patches
+scoring split: test (777 images)
+  Eval dataset: 777 images -> 17147 patches
+notebook metrics: {'fine_mean_accuracy': 0.4414, 'fine_mean_macro_f1': 0.2895, 'fine_mean_macro_pre': 0.3131, 'fine_mean_macro_rec': 0.3024, 'fine_conf_accuracy': 0.444, 'fine_conf_macro_f1': 0.2934, 'fine_conf_macro_pre': 0.328, 'fine_conf_macro_rec': 0.3055, 'coarse_mean_accuracy': 0.8404, 'coarse_mean_macro_f1': 0.7376, 'coarse_mean_macro_pre': 0.8576, 'coarse_mean_macro_rec': 0.6913}
+timing: {'timed_images': 200, 'warmup_images': 5, 'ms_per_image_median': 46.5, 'ms_per_image_mean': 42.4, 'ms_per_image_p95': 55.0, 'images_per_second': 23.58, 'device': 'cuda', 'gpu': 'NVIDIA A100-SXM4-80GB', 'peak_gpu_mem_gb': 0.95, 'precision': 'bfloat16 autocast', 'parameters_total': 27549343, 'note': 'one image at a time (batch = patches of one image); includes JPEG decoding, patching, both heads; synchronised GPU timing after warm-up'}

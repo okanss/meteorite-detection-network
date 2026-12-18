@@ -1,0 +1,82 @@
+e30: same type answer as on the A100: 0.9932, same group: 1.0000
+   q95 vs orig: type answers changed 0.147, mean |logit change| 0.206
+   q95_444 vs orig: type answers changed 0.036, mean |logit change| 0.067
+   mask_all vs q95: type answers changed 0.008, mean |logit change| 0.017
+   random_mask vs q95: type answers changed 0.029, mean |logit change| 0.044
+   mask_all vs random_mask: type answers changed 0.024, mean |logit change| 0.043
+e09: same type answer as on the A100: 0.9966, same group: 0.9989
+   q95 vs orig: type answers changed 0.155, mean |logit change| 0.291
+   q95_444 vs orig: type answers changed 0.043, mean |logit change| 0.105
+   mask_all vs q95: type answers changed 0.009, mean |logit change| 0.026
+   random_mask vs q95: type answers changed 0.027, mean |logit change| 0.068
+   mask_all vs random_mask: type answers changed 0.021, mean |logit change| 0.066
+model      images  level  accuracy  accuracy_low  accuracy_high  macro_f1  macro_f1_low  macro_f1_high
+  e30        orig   fine     0.810         0.743          0.864     0.712         0.619          0.732
+  e30        orig coarse     0.963         0.941          0.978     0.932         0.841          0.965
+  e30         q95   fine     0.732         0.652          0.796     0.604         0.517          0.624
+  e30         q95 coarse     0.930         0.897          0.954     0.874         0.773          0.916
+  e30     q95_444   fine     0.801         0.730          0.858     0.706         0.609          0.726
+  e30     q95_444 coarse     0.958         0.935          0.975     0.924         0.832          0.958
+  e30    mask_all   fine     0.729         0.649          0.791     0.598         0.512          0.618
+  e30    mask_all coarse     0.931         0.899          0.955     0.873         0.771          0.915
+  e30 random_mask   fine     0.722         0.645          0.780     0.593         0.508          0.613
+  e30 random_mask coarse     0.928         0.897          0.951     0.875         0.776          0.915
+  e09        orig   fine     0.788         0.715          0.847     0.679         0.583          0.699
+  e09        orig coarse     0.960         0.938          0.977     0.932         0.859          0.964
+  e09         q95   fine     0.725         0.643          0.791     0.588         0.492          0.606
+  e09         q95 coarse     0.916         0.879          0.945     0.875         0.802          0.913
+  e09     q95_444   fine     0.783         0.706          0.845     0.675         0.580          0.696
+  e09     q95_444 coarse     0.956         0.931          0.974     0.924         0.831          0.959
+  e09    mask_all   fine     0.724         0.641          0.790     0.589         0.493          0.607
+  e09    mask_all coarse     0.916         0.879          0.945     0.867         0.786          0.905
+  e09 random_mask   fine     0.722         0.642          0.785     0.588         0.495          0.606
+  e09 random_mask coarse     0.914         0.876          0.943     0.863         0.783          0.902
+model                           comparison  level   metric    first   second  difference       low      high  p_bootstrap  p_holm
+  e30        labels hidden - re-saved only   fine accuracy 0.728814 0.732203   -0.003390 -0.008018  0.001391       0.2458  1.0000
+  e30        labels hidden - re-saved only   fine macro_f1 0.598338 0.603757   -0.005419 -0.014741  0.001173       0.1548  1.0000
+  e30        labels hidden - re-saved only coarse accuracy 0.931073 0.929944    0.001130 -0.002688  0.005556       0.7738  1.0000
+  e30        labels hidden - re-saved only coarse macro_f1 0.872964 0.873683   -0.000719 -0.009121  0.005409       0.9822  1.0000
+  e30  random areas hidden - re-saved only   fine accuracy 0.722034 0.732203   -0.010169 -0.019203  0.001304       0.0994  0.7952
+  e30  random areas hidden - re-saved only   fine macro_f1 0.593147 0.603757   -0.010610 -0.025139  0.003445       0.1528  1.0000
+  e30  random areas hidden - re-saved only coarse accuracy 0.927684 0.929944   -0.002260 -0.008663  0.005423       0.6256  1.0000
+  e30  random areas hidden - re-saved only coarse macro_f1 0.875232 0.873683    0.001549 -0.010767  0.021221       0.8566  1.0000
+  e30  labels hidden - random areas hidden   fine accuracy 0.728814 0.722034    0.006780 -0.002786  0.014739       0.2348  1.0000
+  e30  labels hidden - random areas hidden   fine macro_f1 0.598338 0.593147    0.005191 -0.006660  0.016792       0.4542  1.0000
+  e30  labels hidden - random areas hidden coarse accuracy 0.931073 0.927684    0.003390 -0.002681  0.009040       0.3300  1.0000
+  e30  labels hidden - random areas hidden coarse macro_f1 0.872964 0.875232   -0.002268 -0.020665  0.006541       0.7814  1.0000
+  e30             re-saved only - original   fine accuracy 0.732203 0.810169   -0.077966 -0.109590 -0.052630       0.0002  0.0024
+  e30             re-saved only - original   fine macro_f1 0.603757 0.711801   -0.108045 -0.149661 -0.063076       0.0002  0.0024
+  e30             re-saved only - original coarse accuracy 0.929944 0.962712   -0.032768 -0.052364 -0.018779       0.0002  0.0024
+  e30             re-saved only - original coarse macro_f1 0.873683 0.932265   -0.058582 -0.105641 -0.027111       0.0014  0.0140
+  e30 re-saved with full colour - original   fine accuracy 0.801130 0.810169   -0.009040 -0.021771  0.001330       0.1132  0.7952
+  e30 re-saved with full colour - original   fine macro_f1 0.706080 0.711801   -0.005721 -0.030585  0.014324       0.5074  1.0000
+  e30 re-saved with full colour - original coarse accuracy 0.958192 0.962712   -0.004520 -0.011252  0.000000       0.1342  0.8052
+  e30 re-saved with full colour - original coarse macro_f1 0.924028 0.932265   -0.008237 -0.021607 -0.000508       0.0332  0.2656
+  e30             labels hidden - original   fine accuracy 0.728814 0.810169   -0.081356 -0.114086 -0.055503       0.0002  0.0024
+  e30             labels hidden - original   fine macro_f1 0.598338 0.711801   -0.113463 -0.155868 -0.068793       0.0002  0.0024
+  e30             labels hidden - original coarse accuracy 0.931073 0.962712   -0.031638 -0.050589 -0.017982       0.0002  0.0024
+  e30             labels hidden - original coarse macro_f1 0.872964 0.932265   -0.059301 -0.107082 -0.027594       0.0014  0.0140
+  e09        labels hidden - re-saved only   fine accuracy 0.724294 0.725424   -0.001130 -0.005489  0.002759       0.8032  1.0000
+  e09        labels hidden - re-saved only   fine macro_f1 0.588811 0.587547    0.001263 -0.003594  0.006947       0.6704  1.0000
+  e09        labels hidden - re-saved only coarse accuracy 0.916384 0.916384    0.000000 -0.003231  0.003330       1.0000  1.0000
+  e09        labels hidden - re-saved only coarse macro_f1 0.866567 0.875170   -0.008604 -0.032166  0.000922       0.1250  0.8750
+  e09  random areas hidden - re-saved only   fine accuracy 0.722034 0.725424   -0.003390 -0.010403  0.005249       0.5056  1.0000
+  e09  random areas hidden - re-saved only   fine macro_f1 0.587636 0.587547    0.000089 -0.008523  0.011854       0.7784  1.0000
+  e09  random areas hidden - re-saved only coarse accuracy 0.914124 0.916384   -0.002260 -0.008578  0.003078       0.5446  1.0000
+  e09  random areas hidden - re-saved only coarse macro_f1 0.863355 0.875170   -0.011815 -0.036756 -0.000114       0.0468  0.3744
+  e09  labels hidden - random areas hidden   fine accuracy 0.724294 0.722034    0.002260 -0.005953  0.008915       0.6900  1.0000
+  e09  labels hidden - random areas hidden   fine macro_f1 0.588811 0.587636    0.001174 -0.010627  0.010213       0.9974  1.0000
+  e09  labels hidden - random areas hidden coarse accuracy 0.916384 0.914124    0.002260 -0.003145  0.008535       0.5468  1.0000
+  e09  labels hidden - random areas hidden coarse macro_f1 0.866567 0.863355    0.003212 -0.003264  0.010457       0.3362  1.0000
+  e09             re-saved only - original   fine accuracy 0.725424 0.787571   -0.062147 -0.091732 -0.037261       0.0002  0.0024
+  e09             re-saved only - original   fine macro_f1 0.587547 0.678563   -0.091016 -0.143498 -0.043731       0.0002  0.0024
+  e09             re-saved only - original coarse accuracy 0.916384 0.960452   -0.044068 -0.069701 -0.025592       0.0002  0.0024
+  e09             re-saved only - original coarse macro_f1 0.875170 0.931930   -0.056760 -0.092460 -0.024058       0.0074  0.0666
+  e09 re-saved with full colour - original   fine accuracy 0.783051 0.787571   -0.004520 -0.019609  0.007454       0.5674  1.0000
+  e09 re-saved with full colour - original   fine macro_f1 0.675402 0.678563   -0.003161 -0.026831  0.017613       0.7690  1.0000
+  e09 re-saved with full colour - original coarse accuracy 0.955932 0.960452   -0.004520 -0.014431  0.003632       0.3454  1.0000
+  e09 re-saved with full colour - original coarse macro_f1 0.924342 0.931930   -0.007588 -0.046576  0.007201       0.3776  1.0000
+  e09             labels hidden - original   fine accuracy 0.724294 0.787571   -0.063277 -0.093473 -0.037944       0.0002  0.0024
+  e09             labels hidden - original   fine macro_f1 0.588811 0.678563   -0.089752 -0.142132 -0.042170       0.0002  0.0024
+  e09             labels hidden - original coarse accuracy 0.916384 0.960452   -0.044068 -0.069552 -0.025571       0.0002  0.0024
+  e09             labels hidden - original coarse macro_f1 0.866567 0.931930   -0.065363 -0.104465 -0.034607       0.0024  0.0240

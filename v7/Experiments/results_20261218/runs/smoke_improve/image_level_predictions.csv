@@ -1,0 +1,17 @@
+image_id,true_fine_idx,true_fine_label,true_coarse_idx,true_coarse_label,pred_fine_mean_idx,pred_fine_mean_label,pred_fine_conf_idx,pred_fine_conf_label,pred_coarse_mean_idx,pred_coarse_mean_label,fine_mean_correct,fine_conf_correct,coarse_mean_correct
+ALH09010c2_1pt25x_xpl.jpg,6,L3.4 Chondrite,3,Ordinary Chondrites,6,L3.4 Chondrite,6,L3.4 Chondrite,0,Achondrites,True,True,False
+ALH09010c2_2pt5x_xpl.jpg,6,L3.4 Chondrite,3,Ordinary Chondrites,6,L3.4 Chondrite,6,L3.4 Chondrite,0,Achondrites,True,True,False
+ALH09010c2_1pt25x_ppl.jpg,6,L3.4 Chondrite,3,Ordinary Chondrites,7,L3.5 Chondrite,7,L3.5 Chondrite,0,Achondrites,False,False,False
+ALH09010c2_2pt5x_ppl.jpg,6,L3.4 Chondrite,3,Ordinary Chondrites,3,EH3 Chondrite,3,EH3 Chondrite,3,Ordinary Chondrites,False,False,True
+ALH09010c2_1pt25x_rl.jpg,6,L3.4 Chondrite,3,Ordinary Chondrites,5,Howardite,5,Howardite,0,Achondrites,False,False,False
+ALH09010c2_2pt5x_rl.jpg,6,L3.4 Chondrite,3,Ordinary Chondrites,3,EH3 Chondrite,3,EH3 Chondrite,0,Achondrites,False,False,False
+ALHA77156xn.JPG,3,EH3 Chondrite,2,Enstatite Chondrites,1,CM2 Chondrite,1,CM2 Chondrite,0,Achondrites,False,False,False
+ALHA77156ppl.JPG,3,EH3 Chondrite,2,Enstatite Chondrites,5,Howardite,5,Howardite,3,Ordinary Chondrites,False,False,False
+ALHA77295xn.JPG,3,EH3 Chondrite,2,Enstatite Chondrites,1,CM2 Chondrite,1,CM2 Chondrite,3,Ordinary Chondrites,False,False,False
+ALHA77295ppl.JPG,3,EH3 Chondrite,2,Enstatite Chondrites,3,EH3 Chondrite,3,EH3 Chondrite,3,Ordinary Chondrites,True,True,False
+alha78006xn.jpg,5,Howardite,0,Achondrites,3,EH3 Chondrite,3,EH3 Chondrite,1,Carbonaceous Chondrites,False,False,False
+alh78006ppl.jpg,5,Howardite,0,Achondrites,4,Eucrite (Polymict),4,Eucrite (Polymict),1,Carbonaceous Chondrites,False,False,False
+alha78113xn.jpg,0,Aubrite,0,Achondrites,5,Howardite,5,Howardite,0,Achondrites,False,False,True
+alha78113ppl.jpg,0,Aubrite,0,Achondrites,3,EH3 Chondrite,3,EH3 Chondrite,1,Carbonaceous Chondrites,False,False,False
+ALHA78133xn.jpg,7,L3.5 Chondrite,3,Ordinary Chondrites,6,L3.4 Chondrite,6,L3.4 Chondrite,3,Ordinary Chondrites,False,False,True
+ALHA78133ppl.jpg,7,L3.5 Chondrite,3,Ordinary Chondrites,6,L3.4 Chondrite,6,L3.4 Chondrite,0,Achondrites,False,False,False

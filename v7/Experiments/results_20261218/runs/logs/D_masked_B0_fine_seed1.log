@@ -1,0 +1,73 @@
+
+===== 2026-12-17T03:36:49Z /content/venv_mar/bin/python -u densenet/train_densenet.py --recipe flat --task fine --split-csv /content/v7/splits/pairing_min50_seed1.csv --images-dir /content/variants/mask_all --out-dir /content/drive/MyDrive/meteorite_v7/runs/D_masked_B0_fine_seed1 --seed 42 --num-workers 8
+split pairing_min50_seed1.csv: {'train': 4291, 'val': 825, 'test': 778}; recipe flat; device cuda
+Downloading: "https://download.pytorch.org/models/densenet121-a639ec97.pth" to /root/.cache/torch/hub/checkpoints/densenet121-a639ec97.pth
+
+  0%|          | 0.00/30.8M [00:00<?, ?B/s]
+ 68%|██████▊   | 21.1M/30.8M [00:00<00:00, 221MB/s]
+100%|██████████| 30.8M/30.8M [00:00<00:00, 223MB/s]
+epoch 1/64  train_acc 0.397  val_acc 0.251
+epoch 2/64  train_acc 0.522  val_acc 0.299
+epoch 3/64  train_acc 0.576  val_acc 0.336
+epoch 4/64  train_acc 0.601  val_acc 0.326
+epoch 5/64  train_acc 0.644  val_acc 0.381
+epoch 6/64  train_acc 0.663  val_acc 0.368
+epoch 7/64  train_acc 0.680  val_acc 0.376
+epoch 8/64  train_acc 0.685  val_acc 0.364
+epoch 9/64  train_acc 0.721  val_acc 0.381
+epoch 10/64  train_acc 0.735  val_acc 0.366
+epoch 11/64  train_acc 0.771  val_acc 0.411
+epoch 12/64  train_acc 0.784  val_acc 0.333
+epoch 13/64  train_acc 0.783  val_acc 0.360
+epoch 14/64  train_acc 0.798  val_acc 0.390
+epoch 15/64  train_acc 0.818  val_acc 0.410
+epoch 16/64  train_acc 0.836  val_acc 0.404
+epoch 17/64  train_acc 0.851  val_acc 0.419
+epoch 18/64  train_acc 0.899  val_acc 0.404
+epoch 19/64  train_acc 0.887  val_acc 0.419
+epoch 20/64  train_acc 0.884  val_acc 0.450
+epoch 21/64  train_acc 0.922  val_acc 0.418
+epoch 22/64  train_acc 0.912  val_acc 0.427
+epoch 23/64  train_acc 0.932  val_acc 0.408
+epoch 24/64  train_acc 0.943  val_acc 0.446
+epoch 25/64  train_acc 0.947  val_acc 0.419
+epoch 26/64  train_acc 0.957  val_acc 0.404
+epoch 27/64  train_acc 0.957  val_acc 0.427
+epoch 28/64  train_acc 0.929  val_acc 0.436
+epoch 29/64  train_acc 0.979  val_acc 0.446
+epoch 30/64  train_acc 0.976  val_acc 0.436
+epoch 31/64  train_acc 0.966  val_acc 0.424
+epoch 32/64  train_acc 0.962  val_acc 0.430
+epoch 33/64  train_acc 0.979  val_acc 0.418
+epoch 34/64  train_acc 0.964  val_acc 0.440
+epoch 35/64  train_acc 0.975  val_acc 0.434
+epoch 36/64  train_acc 0.989  val_acc 0.424
+epoch 37/64  train_acc 0.981  val_acc 0.425
+epoch 38/64  train_acc 0.994  val_acc 0.469
+epoch 39/64  train_acc 0.994  val_acc 0.464
+epoch 40/64  train_acc 0.994  val_acc 0.458
+epoch 41/64  train_acc 0.995  val_acc 0.467
+epoch 42/64  train_acc 0.994  val_acc 0.445
+epoch 43/64  train_acc 0.995  val_acc 0.444
+epoch 44/64  train_acc 0.997  val_acc 0.452
+epoch 45/64  train_acc 0.993  val_acc 0.444
+epoch 46/64  train_acc 0.994  val_acc 0.451
+epoch 47/64  train_acc 0.998  val_acc 0.459
+epoch 48/64  train_acc 0.997  val_acc 0.461
+epoch 49/64  train_acc 0.998  val_acc 0.445
+epoch 50/64  train_acc 0.998  val_acc 0.459
+epoch 51/64  train_acc 0.997  val_acc 0.450
+epoch 52/64  train_acc 0.999  val_acc 0.451
+epoch 53/64  train_acc 0.999  val_acc 0.464
+epoch 54/64  train_acc 0.998  val_acc 0.459
+epoch 55/64  train_acc 0.998  val_acc 0.461
+epoch 56/64  train_acc 0.999  val_acc 0.465
+epoch 57/64  train_acc 1.000  val_acc 0.458
+epoch 58/64  train_acc 0.999  val_acc 0.461
+epoch 59/64  train_acc 0.999  val_acc 0.461
+epoch 60/64  train_acc 1.000  val_acc 0.465
+epoch 61/64  train_acc 1.000  val_acc 0.458
+epoch 62/64  train_acc 1.000  val_acc 0.461
+epoch 63/64  train_acc 1.000  val_acc 0.461
+epoch 64/64  train_acc 0.999  val_acc 0.461
+{'test_fine_accuracy': 0.4139, 'test_fine_macro_f1': 0.2648, 'test_fine_weighted_f1': 0.3962}

@@ -1,0 +1,225 @@
+family,comparison,level,unit,metric,first,second,difference,low,high,p_bootstrap,splits,difference_per_split,cohens_h,"mcnemar_first_only / second_only / p, per split",p_holm
+A models (three splits),Swin patches - DenseNet,type,image,accuracy,0.4494441,0.4168852,0.0325589,0.0033478,0.0604736,0.027,3,+0.035 / +0.021 / +0.042,0.0657199,,0.108
+A models (three splits),Swin patches - DenseNet,type,image,macro_f1,0.2961449,0.2654667,0.0306782,-0.0011154,0.0541846,0.0588,3,+0.030 / +0.017 / +0.045,,,0.294
+A models (three splits),Swin patches - DenseNet,type,meteorite,accuracy,0.5132728,0.477839,0.0354337,-0.0062734,0.0748026,0.0952,3,+0.047 / +0.000 / +0.059,0.0708851,28/17/0.135; 24/24/1; 30/17/0.0789,0.476
+A models (three splits),Swin patches - DenseNet,type,meteorite,macro_f1,0.3559151,0.3028965,0.0530186,-0.0014898,0.0938137,0.0566,3,+0.080 / +0.009 / +0.070,,,0.2264
+A models (three splits),Swin whole image - Swin patches,type,image,accuracy,0.4623025,0.4494441,0.0128584,-0.0178321,0.0454077,0.4188,3,+0.017 / +0.017 / +0.005,0.0258184,,1.0
+A models (three splits),Swin whole image - Swin patches,type,image,macro_f1,0.2970441,0.2961449,0.0008991,-0.0273255,0.0358454,0.828,3,+0.019 / -0.009 / -0.006,,,1.0
+A models (three splits),Swin whole image - Swin patches,type,meteorite,accuracy,0.5117576,0.5132728,-0.0015152,-0.0432505,0.0433026,0.9516,3,+0.000 / +0.000 / -0.005,-0.0030313,25/25/1; 23/23/1; 27/28/1,1.0
+A models (three splits),Swin whole image - Swin patches,type,meteorite,macro_f1,0.3164936,0.3559151,-0.0394215,-0.081948,0.0210105,0.2416,3,-0.054 / -0.028 / -0.036,,,0.7248
+A models (three splits),Swin whole image - Swin patches,group,image,accuracy,0.8316348,0.8316359,-1.1e-06,-0.0269865,0.0265873,0.9834,3,+0.000 / -0.003 / +0.003,-2.9e-06,,1.0
+A models (three splits),Swin whole image - Swin patches,group,image,macro_f1,0.7192577,0.7021809,0.0170768,-0.060451,0.0877382,0.636,3,+0.023 / +0.019 / +0.010,,,1.0
+A models (three splits),Swin whole image - Swin patches,group,meteorite,accuracy,0.8668609,0.8655829,0.001278,-0.0292018,0.0318691,0.9416,3,+0.017 / -0.013 / +0.000,0.0037543,15/11/0.557; 11/14/0.69; 13/13/1,1.0
+A models (three splits),Swin whole image - Swin patches,group,meteorite,macro_f1,0.7864524,0.7549211,0.0315312,-0.0594277,0.1275472,0.469,3,+0.064 / +0.026 / +0.004,,,0.938
+A models (three splits),Swin balanced - Swin whole image,type,image,accuracy,0.4066145,0.4623025,-0.055688,-0.0850733,-0.0265398,0.0002,3,-0.040 / -0.063 / -0.064,-0.1124076,,0.001
+A models (three splits),Swin balanced - Swin whole image,type,image,macro_f1,0.3159511,0.2970441,0.018907,-0.0036741,0.0375918,0.1044,3,+0.026 / +0.019 / +0.012,,,0.4176
+A models (three splits),Swin balanced - Swin whole image,type,meteorite,accuracy,0.5132721,0.5117576,0.0015144,-0.0346727,0.036655,0.927,3,+0.009 / -0.022 / +0.018,0.0030298,16/14/0.856; 20/25/0.551; 20/16/0.618,1.0
+A models (three splits),Swin balanced - Swin whole image,type,meteorite,macro_f1,0.3874164,0.3164936,0.0709228,0.0282449,0.1054834,0.0002,3,+0.064 / +0.055 / +0.094,,,0.001
+A models (three splits),Swin balanced - Swin whole image,group,image,accuracy,0.8354759,0.8316348,0.0038412,-0.0126409,0.0212148,0.6414,3,-0.018 / +0.013 / +0.017,0.0103126,,1.0
+A models (three splits),Swin balanced - Swin whole image,group,image,macro_f1,0.7287833,0.7192577,0.0095255,-0.0216192,0.0421861,0.5388,3,-0.018 / +0.031 / +0.016,,,1.0
+A models (three splits),Swin balanced - Swin whole image,group,meteorite,accuracy,0.8833592,0.8668609,0.0164983,-0.0029977,0.0367817,0.0982,3,+0.000 / +0.022 / +0.027,0.0499303,4/4/1; 9/4/0.267; 12/6/0.238,0.476
+A models (three splits),Swin balanced - Swin whole image,group,meteorite,macro_f1,0.7916207,0.7864524,0.0051683,-0.0339751,0.0475989,0.7826,3,-0.021 / +0.012 / +0.025,,,0.938
+B VLM (split 1),VLM - Swin patches,type,image,accuracy,0.4285714,0.4581725,-0.029601,-0.0736735,0.0139776,0.1952,1,-0.030,-0.0595946,,0.4194
+B VLM (split 1),VLM - Swin patches,type,image,macro_f1,0.2879977,0.2972796,-0.0092819,-0.0539601,0.0337252,0.6382,1,-0.009,,,1.0
+B VLM (split 1),VLM - Swin patches,type,meteorite,accuracy,0.4849785,0.5193133,-0.0343348,-0.0978723,0.0295359,0.3132,1,-0.034,-0.0686837,23/31/0.341,0.7248
+B VLM (split 1),VLM - Swin patches,type,meteorite,macro_f1,0.2832306,0.374634,-0.0914034,-0.1450059,-0.0094189,0.0282,1,-0.091,,,0.1128
+B VLM (split 1),VLM - Swin patches,group,image,accuracy,0.8301158,0.8545689,-0.024453,-0.0649359,0.0143421,0.2332,1,-0.024,-0.0671473,,0.4194
+B VLM (split 1),VLM - Swin patches,group,image,macro_f1,0.7130336,0.7449879,-0.0319543,-0.1338458,0.0802752,0.553,1,-0.032,,,1.0
+B VLM (split 1),VLM - Swin patches,group,meteorite,accuracy,0.8454936,0.8755365,-0.0300429,-0.0775862,0.0170959,0.2416,1,-0.030,-0.086832,11/18/0.265,0.7248
+B VLM (split 1),VLM - Swin patches,group,meteorite,macro_f1,0.7587034,0.7842134,-0.02551,-0.1885314,0.1319488,0.6966,1,-0.026,,,0.6966
+B VLM (split 1),VLM - Swin whole image,type,image,accuracy,0.4285714,0.4749035,-0.046332,-0.0872569,-0.0039729,0.0348,1,-0.046,-0.0931334,,0.1392
+B VLM (split 1),VLM - Swin whole image,type,image,macro_f1,0.2879977,0.3158401,-0.0278424,-0.0695445,0.0128241,0.1796,1,-0.028,,,0.5388
+B VLM (split 1),VLM - Swin whole image,type,meteorite,accuracy,0.4849785,0.5193133,-0.0343348,-0.0913328,0.0224266,0.2812,1,-0.034,-0.0686837,19/27/0.302,0.7248
+B VLM (split 1),VLM - Swin whole image,type,meteorite,macro_f1,0.2832306,0.3207956,-0.0375649,-0.0960902,0.0239727,0.2682,1,-0.038,,,0.5364
+B VLM (split 1),VLM - Swin whole image,group,image,accuracy,0.8301158,0.8545689,-0.024453,-0.0566057,0.0065445,0.1398,1,-0.024,-0.0671473,,0.4194
+B VLM (split 1),VLM - Swin whole image,group,image,macro_f1,0.7130336,0.7680795,-0.055046,-0.1214198,0.0089207,0.0868,1,-0.055,,,0.3472
+B VLM (split 1),VLM - Swin whole image,group,meteorite,accuracy,0.8454936,0.8927039,-0.0472103,-0.0929204,0.0,0.0534,1,-0.047,-0.1405008,10/21/0.0708,0.2136
+B VLM (split 1),VLM - Swin whole image,group,meteorite,macro_f1,0.7587034,0.8485504,-0.089847,-0.2374723,0.0073713,0.0742,1,-0.090,,,0.2226
+"C labels, new falls (split 1)",all labels hidden - original,type,image,accuracy,0.4581725,0.4414414,0.016731,-0.0091039,0.0425265,0.2284,1,+0.017,0.0336336,,1.0
+"C labels, new falls (split 1)",all labels hidden - original,type,image,macro_f1,0.2972796,0.2895278,0.0077517,-0.021706,0.0321068,0.6042,1,+0.008,,,1.0
+"C labels, new falls (split 1)",all labels hidden - original,type,meteorite,accuracy,0.5193133,0.5193133,0.0,-0.0301757,0.0297872,1.0,1,+0.000,0.0,6/6/1,1.0
+"C labels, new falls (split 1)",all labels hidden - original,type,meteorite,macro_f1,0.374634,0.3751807,-0.0005467,-0.0343898,0.0394363,0.9488,1,-0.001,,,1.0
+"C labels, new falls (split 1)",all labels hidden - original,group,image,accuracy,0.8545689,0.8404118,0.014157,0.0,0.0287582,0.0506,1,+0.014,0.0393879,,0.506
+"C labels, new falls (split 1)",all labels hidden - original,group,image,macro_f1,0.7449879,0.7376155,0.0073724,-0.0129392,0.0222229,0.3392,1,+0.007,,,1.0
+"C labels, new falls (split 1)",all labels hidden - original,group,meteorite,accuracy,0.8755365,0.8755365,0.0,-0.021097,0.0215517,1.0,1,+0.000,0.0,3/3/1,1.0
+"C labels, new falls (split 1)",all labels hidden - original,group,meteorite,macro_f1,0.7842134,0.781643,0.0025705,-0.014713,0.0221791,0.7892,1,+0.003,,,1.0
+"C labels, new falls (split 1)",number hidden - original,type,image,accuracy,0.4543115,0.4414414,0.01287,-0.0141177,0.0397028,0.379,1,+0.013,0.0258818,,1.0
+"C labels, new falls (split 1)",number hidden - original,type,image,macro_f1,0.2998252,0.2895278,0.0102974,-0.0154234,0.0363626,0.415,1,+0.010,,,1.0
+"C labels, new falls (split 1)",number hidden - original,type,meteorite,accuracy,0.5150215,0.5193133,-0.0042918,-0.0349345,0.026087,0.8736,1,-0.004,-0.0085888,6/7/1,1.0
+"C labels, new falls (split 1)",number hidden - original,type,meteorite,macro_f1,0.3549228,0.3751807,-0.020258,-0.0547446,0.0204779,0.3688,1,-0.020,,,1.0
+"C labels, new falls (split 1)",number hidden - original,group,image,accuracy,0.8610039,0.8404118,0.020592,0.0046295,0.0380286,0.0162,1,+0.021,0.0578131,,0.1782
+"C labels, new falls (split 1)",number hidden - original,group,image,macro_f1,0.7569251,0.7376155,0.0193096,0.0028913,0.0375502,0.02,1,+0.019,,,0.22
+"C labels, new falls (split 1)",number hidden - original,group,meteorite,accuracy,0.8798283,0.8755365,0.0042918,-0.0133333,0.0228311,0.8284,1,+0.004,0.0130992,3/2/1,1.0
+"C labels, new falls (split 1)",number hidden - original,group,meteorite,macro_f1,0.7887589,0.781643,0.0071159,-0.0092968,0.0257173,0.4126,1,+0.007,,,1.0
+"C labels, new falls (split 1)",scale bar hidden - original,type,image,accuracy,0.4555985,0.4414414,0.014157,-0.0119363,0.040817,0.3114,1,+0.014,0.0284663,,1.0
+"C labels, new falls (split 1)",scale bar hidden - original,type,image,macro_f1,0.3001766,0.2895278,0.0106487,-0.0198206,0.0375072,0.5168,1,+0.011,,,1.0
+"C labels, new falls (split 1)",scale bar hidden - original,type,meteorite,accuracy,0.5150215,0.5193133,-0.0042918,-0.0352423,0.0254237,0.8794,1,-0.004,-0.0085888,6/7/1,1.0
+"C labels, new falls (split 1)",scale bar hidden - original,type,meteorite,macro_f1,0.3415404,0.3751807,-0.0336403,-0.0655088,0.0123423,0.1818,1,-0.034,,,1.0
+"C labels, new falls (split 1)",scale bar hidden - original,group,image,accuracy,0.8545689,0.8404118,0.014157,-0.002611,0.0323015,0.1314,1,+0.014,0.0393879,,1.0
+"C labels, new falls (split 1)",scale bar hidden - original,group,image,macro_f1,0.7514837,0.7376155,0.0138682,-0.0042376,0.0329647,0.1302,1,+0.014,,,1.0
+"C labels, new falls (split 1)",scale bar hidden - original,group,meteorite,accuracy,0.8755365,0.8755365,0.0,-0.021097,0.0215517,1.0,1,+0.000,0.0,3/3/1,1.0
+"C labels, new falls (split 1)",scale bar hidden - original,group,meteorite,macro_f1,0.7842134,0.781643,0.0025705,-0.014713,0.0221791,0.7892,1,+0.003,,,1.0
+"C labels, new falls (split 1)",all labels hidden - random areas hidden,type,image,accuracy,0.4581725,0.4620335,-0.003861,-0.0238732,0.0169718,0.741,1,-0.004,-0.0077467,,1.0
+"C labels, new falls (split 1)",all labels hidden - random areas hidden,type,image,macro_f1,0.2972796,0.3054155,-0.0081359,-0.0344043,0.0131857,0.444,1,-0.008,,,1.0
+"C labels, new falls (split 1)",all labels hidden - random areas hidden,type,meteorite,accuracy,0.5193133,0.5150215,0.0042918,-0.0286915,0.0373483,0.9086,1,+0.004,0.0085888,8/7/1,1.0
+"C labels, new falls (split 1)",all labels hidden - random areas hidden,type,meteorite,macro_f1,0.374634,0.3382798,0.0363542,-0.0049407,0.0774922,0.0934,1,+0.036,,,1.0
+"C labels, new falls (split 1)",all labels hidden - random areas hidden,group,image,accuracy,0.8545689,0.8481338,0.006435,-0.0025975,0.0153851,0.2108,1,+0.006,0.0180899,,1.0
+"C labels, new falls (split 1)",all labels hidden - random areas hidden,group,image,macro_f1,0.7449879,0.7450662,-7.84e-05,-0.0205151,0.01266,0.8988,1,-0.000,,,1.0
+"C labels, new falls (split 1)",all labels hidden - random areas hidden,group,meteorite,accuracy,0.8755365,0.8712446,0.0042918,0.0,0.0132159,0.731,1,+0.004,0.0129069,1/0/1,1.0
+"C labels, new falls (split 1)",all labels hidden - random areas hidden,group,meteorite,macro_f1,0.7842134,0.7812415,0.0029719,0.0,0.0097967,0.731,1,+0.003,,,1.0
+"C labels, new falls (split 1)",labels only - labels hidden,type,image,accuracy,0.2136422,0.4581725,-0.2445302,-0.2980648,-0.1947743,0.0002,1,-0.245,-0.5260617,,0.0026
+"C labels, new falls (split 1)",labels only - labels hidden,type,image,macro_f1,0.0680931,0.2972796,-0.2291865,-0.2720712,-0.176435,0.0002,1,-0.229,,,0.0026
+"C labels, new falls (split 1)",labels only - labels hidden,type,meteorite,accuracy,0.2961373,0.5193133,-0.223176,-0.2900433,-0.1596639,0.0002,1,-0.223,-0.4585977,9/61/1.28e-10,0.0026
+"C labels, new falls (split 1)",labels only - labels hidden,type,meteorite,macro_f1,0.1033082,0.374634,-0.2713258,-0.3237194,-0.1939422,0.0002,1,-0.271,,,0.0026
+"C labels, new falls (split 1)",labels only - labels hidden,group,image,accuracy,0.5971686,0.8545689,-0.2574003,-0.3137279,-0.2036792,0.0002,1,-0.257,-0.5926928,,0.0026
+"C labels, new falls (split 1)",labels only - labels hidden,group,image,macro_f1,0.3118181,0.7449879,-0.4331698,-0.5372064,-0.3081947,0.0002,1,-0.433,,,0.0026
+"C labels, new falls (split 1)",labels only - labels hidden,group,meteorite,accuracy,0.6223176,0.8755365,-0.2532189,-0.3179916,-0.1924686,0.0002,1,-0.253,-0.6025423,1/60/5.38e-17,0.0026
+"C labels, new falls (split 1)",labels only - labels hidden,group,meteorite,macro_f1,0.2938481,0.7842134,-0.4903653,-0.5915224,-0.3349807,0.0002,1,-0.490,,,0.0026
+"C labels, new falls (split 1)",DenseNet: labels hidden - original,type,image,accuracy,0.4234234,0.4144144,0.009009,-0.0229318,0.0426749,0.6202,1,+0.009,0.01826,,1.0
+"C labels, new falls (split 1)",DenseNet: labels hidden - original,type,image,macro_f1,0.2669051,0.2542542,0.0126508,-0.0199569,0.0544047,0.3854,1,+0.013,,,1.0
+"C labels, new falls (split 1)",DenseNet: labels hidden - original,type,meteorite,accuracy,0.472103,0.472103,0.0,-0.0504202,0.0502092,1.0,1,+0.000,0.0,17/17/1,1.0
+"C labels, new falls (split 1)",DenseNet: labels hidden - original,type,meteorite,macro_f1,0.2942313,0.2695031,0.0247282,-0.0303696,0.0721524,0.4402,1,+0.025,,,1.0
+"C labels, new falls (split 1)",Swin trained on original: tested with labels hidden - re-saved only,type,image,accuracy,0.4543115,0.4543115,0.0,0.0,0.0,1.0,1,+0.000,0.0,,1.0
+"C labels, new falls (split 1)",Swin trained on original: tested with labels hidden - re-saved only,type,image,macro_f1,0.2985326,0.2993009,-0.0007683,-0.0029676,0.0016779,0.5508,1,-0.001,,,1.0
+"C labels, new falls (split 1)",Swin trained on original: tested with labels hidden - re-saved only,type,meteorite,accuracy,0.5107296,0.5107296,0.0,0.0,0.0,1.0,1,+0.000,0.0,0/0/1,1.0
+"C labels, new falls (split 1)",Swin trained on original: tested with labels hidden - re-saved only,type,meteorite,macro_f1,0.3362051,0.3363981,-0.000193,-0.0006817,0.0,0.756,1,-0.000,,,1.0
+"C labels, new falls (split 1)",Swin trained on original: tested with labels hidden - re-saved only,group,image,accuracy,0.8172458,0.8172458,0.0,-0.0051348,0.005168,1.0,1,+0.000,0.0,,1.0
+"C labels, new falls (split 1)",Swin trained on original: tested with labels hidden - re-saved only,group,image,macro_f1,0.6994384,0.6972568,0.0021815,-0.0052557,0.0130476,0.6452,1,+0.002,,,1.0
+"C labels, new falls (split 1)",Swin trained on original: tested with labels hidden - re-saved only,group,meteorite,accuracy,0.832618,0.8412017,-0.0085837,-0.0262009,0.0,0.7458,1,-0.009,-0.0232357,0/2/0.5,1.0
+"C labels, new falls (split 1)",Swin trained on original: tested with labels hidden - re-saved only,group,meteorite,macro_f1,0.7310322,0.7419925,-0.0109603,-0.032328,0.0,0.7458,1,-0.011,,,1.0
+"D labels, v6 split",Swin: labels hidden at test - original,type,image,accuracy,0.740113,0.8146893,-0.0745763,-0.1105665,-0.0471603,0.0002,1,-0.075,-0.1798409,,0.0024
+"D labels, v6 split",Swin: labels hidden at test - original,type,image,macro_f1,0.6060532,0.7186629,-0.1126097,-0.1571819,-0.0653594,0.0002,1,-0.113,,,0.0024
+"D labels, v6 split",Swin: labels hidden at test - original,type,meteorite,accuracy,0.7659884,0.8212209,-0.0552326,-0.0932786,-0.0272314,0.0002,1,-0.055,-0.1367471,15/53/4.12e-06,0.0024
+"D labels, v6 split",Swin: labels hidden at test - original,type,meteorite,macro_f1,0.6427222,0.7229591,-0.0802369,-0.1361701,-0.0370032,0.0008,1,-0.080,,,0.0072
+"D labels, v6 split",Swin: labels hidden at test - original,group,image,accuracy,0.9288136,0.960452,-0.0316384,-0.0518006,-0.0168065,0.0002,1,-0.032,-0.1397555,,0.0024
+"D labels, v6 split",Swin: labels hidden at test - original,group,image,macro_f1,0.8755435,0.9279036,-0.0523601,-0.0995146,-0.0075554,0.0326,1,-0.052,,,0.163
+"D labels, v6 split",Swin: labels hidden at test - original,group,meteorite,accuracy,0.9418605,0.9622093,-0.0203488,-0.038143,-0.0065962,0.0042,1,-0.020,-0.0957544,5/19/0.00661,0.021
+"D labels, v6 split",Swin: labels hidden at test - original,group,meteorite,macro_f1,0.9063093,0.9328097,-0.0265004,-0.0686662,0.0306339,0.2278,1,-0.027,,,1.0
+"D labels, v6 split",VLM: labels hidden at test - original,type,image,accuracy,0.4101695,0.8090395,-0.3988701,-0.5312506,-0.2656468,0.0002,1,-0.399,-0.8469387,,0.0024
+"D labels, v6 split",VLM: labels hidden at test - original,type,image,macro_f1,0.3389597,0.7468298,-0.4078701,-0.4470112,-0.3338418,0.0002,1,-0.408,,,0.0024
+"D labels, v6 split",VLM: labels hidden at test - original,type,meteorite,accuracy,0.4244186,0.8212209,-0.3968023,-0.5231177,-0.2673451,0.0002,1,-0.397,-0.8494249,19/292/5.54e-64,0.0024
+"D labels, v6 split",VLM: labels hidden at test - original,type,meteorite,macro_f1,0.3358209,0.7643677,-0.4285468,-0.4693612,-0.3430815,0.0002,1,-0.429,,,0.0024
+"D labels, v6 split",VLM: labels hidden at test - original,group,image,accuracy,0.7943503,0.9254237,-0.1310734,-0.1670892,-0.0875693,0.0002,1,-0.131,-0.3881457,,0.0024
+"D labels, v6 split",VLM: labels hidden at test - original,group,image,macro_f1,0.7191863,0.8720818,-0.1528955,-0.2406036,-0.0929945,0.0002,1,-0.153,,,0.0024
+"D labels, v6 split",VLM: labels hidden at test - original,group,meteorite,accuracy,0.8212209,0.9273256,-0.1061047,-0.1413998,-0.065358,0.0002,1,-0.106,-0.3271982,17/90/3.51e-13,0.0024
+"D labels, v6 split",VLM: labels hidden at test - original,group,meteorite,macro_f1,0.7349738,0.862968,-0.1279942,-0.2256948,-0.0616448,0.0008,1,-0.128,,,0.0072
+"D labels, v6 split",VLM: re-saved only - original,type,image,accuracy,0.8045198,0.8090395,-0.0045198,-0.0167066,0.0068105,0.4868,1,-0.005,-0.0114477,,0.6
+"D labels, v6 split",VLM: re-saved only - original,type,image,macro_f1,0.7444609,0.7468298,-0.0023689,-0.0234624,0.0257405,0.9448,1,-0.002,,,0.9448
+"D labels, v6 split",VLM: re-saved only - original,type,meteorite,accuracy,0.818314,0.8212209,-0.002907,-0.0151745,0.0088969,0.7314,1,-0.003,-0.0075628,11/13/0.839,1.0
+"D labels, v6 split",VLM: re-saved only - original,type,meteorite,macro_f1,0.7667964,0.7643677,0.0024287,-0.0233879,0.0358782,0.73,1,+0.002,,,1.0
+"D labels, v6 split",VLM: re-saved only - original,group,image,accuracy,0.919774,0.9254237,-0.0056497,-0.014531,0.0029631,0.2436,1,-0.006,-0.0211454,,0.6
+"D labels, v6 split",VLM: re-saved only - original,group,image,macro_f1,0.8596187,0.8720818,-0.0124631,-0.0321529,0.0053985,0.1724,1,-0.012,,,0.6896
+"D labels, v6 split",VLM: re-saved only - original,group,meteorite,accuracy,0.9229651,0.9273256,-0.0043605,-0.0128578,0.0048154,0.3924,1,-0.004,-0.0165715,3/6/0.508,1.0
+"D labels, v6 split",VLM: re-saved only - original,group,meteorite,macro_f1,0.8574222,0.862968,-0.0055458,-0.0232134,0.0140441,0.527,1,-0.006,,,1.0
+"D labels, v6 split",VLM: number hidden at test - original,type,image,accuracy,0.4112994,0.8090395,-0.3977401,-0.5385274,-0.2552893,0.0002,1,-0.398,-0.8446419,,0.0024
+"D labels, v6 split",VLM: number hidden at test - original,type,image,macro_f1,0.3363693,0.7468298,-0.4104605,-0.4532285,-0.3367522,0.0002,1,-0.410,,,0.0024
+"D labels, v6 split",VLM: number hidden at test - original,type,meteorite,accuracy,0.4084302,0.8212209,-0.4127907,-0.54987,-0.2730762,0.0002,1,-0.413,-0.8818595,15/299/9.77e-70,0.0024
+"D labels, v6 split",VLM: number hidden at test - original,type,meteorite,macro_f1,0.3247703,0.7643677,-0.4395974,-0.4822552,-0.3606748,0.0002,1,-0.440,,,0.0024
+"D labels, v6 split",VLM: number hidden at test - original,group,image,accuracy,0.8316384,0.9254237,-0.0937853,-0.1274092,-0.0641762,0.0002,1,-0.094,-0.2924072,,0.0024
+"D labels, v6 split",VLM: number hidden at test - original,group,image,macro_f1,0.7445949,0.8720818,-0.1274869,-0.2555369,-0.0713707,0.0002,1,-0.127,,,0.0024
+"D labels, v6 split",VLM: number hidden at test - original,group,meteorite,accuracy,0.8502907,0.9273256,-0.0770349,-0.1125935,-0.0462248,0.0002,1,-0.077,-0.2486667,15/68/3.2e-09,0.0024
+"D labels, v6 split",VLM: number hidden at test - original,group,meteorite,macro_f1,0.7560582,0.862968,-0.1069098,-0.2363814,-0.0459535,0.0014,1,-0.107,,,0.0084
+"D labels, v6 split",VLM: random areas hidden at test - original,type,image,accuracy,0.7943503,0.8090395,-0.0146893,-0.0354195,0.0021742,0.0986,1,-0.015,-0.0368464,,0.3944
+"D labels, v6 split",VLM: random areas hidden at test - original,type,image,macro_f1,0.7298237,0.7468298,-0.0170061,-0.0456857,0.0142824,0.279,1,-0.017,,,0.837
+"D labels, v6 split",VLM: random areas hidden at test - original,type,meteorite,accuracy,0.7994186,0.8212209,-0.0218023,-0.0437832,-0.0039928,0.0206,1,-0.022,-0.055632,14/29/0.0315,0.0824
+"D labels, v6 split",VLM: random areas hidden at test - original,type,meteorite,macro_f1,0.7399922,0.7643677,-0.0243755,-0.056276,0.0138119,0.207,1,-0.024,,,1.0
+"D labels, v6 split",VLM: random areas hidden at test - original,group,image,accuracy,0.9163842,0.9254237,-0.0090395,-0.0239047,0.0039528,0.2,1,-0.009,-0.0335066,,0.6
+"D labels, v6 split",VLM: random areas hidden at test - original,group,image,macro_f1,0.8611149,0.8720818,-0.0109669,-0.0517842,0.0161574,0.4224,1,-0.011,,,0.8448
+"D labels, v6 split",VLM: random areas hidden at test - original,group,meteorite,accuracy,0.9229651,0.9273256,-0.0043605,-0.0169753,0.0088968,0.5724,1,-0.004,-0.0165715,8/11/0.648,1.0
+"D labels, v6 split",VLM: random areas hidden at test - original,group,meteorite,macro_f1,0.8658879,0.862968,0.0029199,-0.0352994,0.0337753,0.8766,1,+0.003,,,1.0
+"D labels, v6 split",VLM: labels hidden at test - random areas hidden at test,type,image,accuracy,0.4101695,0.7943503,-0.3841808,-0.5196925,-0.2476554,0.0002,1,-0.384,-0.8100922,,0.0024
+"D labels, v6 split",VLM: labels hidden at test - random areas hidden at test,type,image,macro_f1,0.3389597,0.7298237,-0.390864,-0.4287656,-0.3197232,0.0002,1,-0.391,,,0.0024
+"D labels, v6 split",VLM: labels hidden at test - random areas hidden at test,type,meteorite,accuracy,0.4244186,0.7994186,-0.375,-0.5066403,-0.2394874,0.0002,1,-0.375,-0.7937929,24/282/4.86e-57,0.0024
+"D labels, v6 split",VLM: labels hidden at test - random areas hidden at test,type,meteorite,macro_f1,0.3358209,0.7399922,-0.4041713,-0.4469688,-0.3226859,0.0002,1,-0.404,,,0.0024
+"D labels, v6 split",VLM: labels hidden at test - random areas hidden at test,group,image,accuracy,0.7943503,0.9163842,-0.1220339,-0.1592424,-0.0764063,0.0002,1,-0.122,-0.3546391,,0.0024
+"D labels, v6 split",VLM: labels hidden at test - random areas hidden at test,group,image,macro_f1,0.7191863,0.8611149,-0.1419286,-0.2175872,-0.0839372,0.0002,1,-0.142,,,0.0024
+"D labels, v6 split",VLM: labels hidden at test - random areas hidden at test,group,meteorite,accuracy,0.8212209,0.9229651,-0.1017442,-0.1362985,-0.0618174,0.0002,1,-0.102,-0.3106266,16/86/9.13e-13,0.0024
+"D labels, v6 split",VLM: labels hidden at test - random areas hidden at test,group,meteorite,macro_f1,0.7349738,0.8658879,-0.1309141,-0.2181438,-0.0661658,0.001,1,-0.131,,,0.0072
+E design choices (split 1),fine head only - both heads,type,image,accuracy,0.4350064,0.4581725,-0.023166,-0.0445003,-0.0025706,0.035,1,-0.023,-0.046603,,0.315
+E design choices (split 1),fine head only - both heads,type,image,macro_f1,0.2853253,0.2972796,-0.0119543,-0.0320557,0.0121165,0.3566,1,-0.012,,,1.0
+E design choices (split 1),fine head only - both heads,type,meteorite,accuracy,0.5064378,0.5193133,-0.0128755,-0.0408186,0.0137615,0.464,1,-0.013,-0.0257603,4/7/0.549,1.0
+E design choices (split 1),fine head only - both heads,type,meteorite,macro_f1,0.3479961,0.374634,-0.0266379,-0.0640459,0.0088702,0.1616,1,-0.027,,,1.0
+E design choices (split 1),group head only - both heads,group,image,accuracy,0.8519949,0.8545689,-0.002574,-0.0233992,0.0173916,0.8654,1,-0.003,-0.0072749,,1.0
+E design choices (split 1),group head only - both heads,group,image,macro_f1,0.7373073,0.7449879,-0.0076806,-0.0313359,0.0135689,0.4982,1,-0.008,,,1.0
+E design choices (split 1),group head only - both heads,group,meteorite,accuracy,0.8712446,0.8755365,-0.0042918,-0.030303,0.0211864,0.8626,1,-0.004,-0.0129069,5/6/1,1.0
+E design choices (split 1),group head only - both heads,group,meteorite,macro_f1,0.7807712,0.7842134,-0.0034422,-0.0238936,0.0160805,0.7316,1,-0.003,,,1.0
+E design choices (split 1),hierarchy loss 0.2 - none,type,image,accuracy,0.4607465,0.4581725,0.002574,-0.0069045,0.012016,0.685,1,+0.003,0.005165,,1.0
+E design choices (split 1),hierarchy loss 0.2 - none,type,image,macro_f1,0.300505,0.2972796,0.0032254,-0.0031871,0.01101,0.3218,1,+0.003,,,1.0
+E design choices (split 1),hierarchy loss 0.2 - none,type,meteorite,accuracy,0.5107296,0.5193133,-0.0085837,-0.0263158,0.0084034,0.4512,1,-0.009,-0.0171753,1/3/0.625,1.0
+E design choices (split 1),hierarchy loss 0.2 - none,type,meteorite,macro_f1,0.3287032,0.374634,-0.0459308,-0.0850827,0.0009394,0.0588,1,-0.046,,,0.5292
+E design choices (split 1),hierarchy loss 0.2 - none,group,image,accuracy,0.8545689,0.8545689,0.0,-0.003861,0.0038218,1.0,1,+0.000,0.0,,1.0
+E design choices (split 1),hierarchy loss 0.2 - none,group,image,macro_f1,0.748187,0.7449879,0.0031991,-0.0071025,0.0192757,0.6138,1,+0.003,,,1.0
+E design choices (split 1),hierarchy loss 0.2 - none,group,meteorite,accuracy,0.8755365,0.8755365,0.0,0.0,0.0,1.0,1,+0.000,0.0,0/0/1,1.0
+E design choices (split 1),hierarchy loss 0.2 - none,group,meteorite,macro_f1,0.7838413,0.7842134,-0.0003721,-0.0015357,0.0,0.7544,1,-0.000,,,1.0
+E design choices (split 1),hierarchy loss 0.5 - none,type,image,accuracy,0.4581725,0.4581725,0.0,-0.012179,0.0123288,1.0,1,+0.000,0.0,,1.0
+E design choices (split 1),hierarchy loss 0.5 - none,type,image,macro_f1,0.2987634,0.2972796,0.0014839,-0.008831,0.0118084,0.7918,1,+0.001,,,1.0
+E design choices (split 1),hierarchy loss 0.5 - none,type,meteorite,accuracy,0.5236052,0.5193133,0.0042918,-0.0174672,0.0266667,0.8494,1,+0.004,0.0085916,4/3/1,1.0
+E design choices (split 1),hierarchy loss 0.5 - none,type,meteorite,macro_f1,0.3502396,0.374634,-0.0243944,-0.0658547,0.0197783,0.329,1,-0.024,,,1.0
+E design choices (split 1),hierarchy loss 0.5 - none,group,image,accuracy,0.8507079,0.8545689,-0.003861,-0.0105267,0.0026561,0.3434,1,-0.004,-0.0108927,,1.0
+E design choices (split 1),hierarchy loss 0.5 - none,group,image,macro_f1,0.7472269,0.7449879,0.002239,-0.0057615,0.0173319,0.6876,1,+0.002,,,1.0
+E design choices (split 1),hierarchy loss 0.5 - none,group,meteorite,accuracy,0.8755365,0.8755365,0.0,-0.0128205,0.0128755,1.0,1,+0.000,0.0,1/1/1,1.0
+E design choices (split 1),hierarchy loss 0.5 - none,group,meteorite,macro_f1,0.785672,0.7842134,0.0014585,-0.0068488,0.0123606,0.929,1,+0.001,,,1.0
+E design choices (split 1),grey - colour,type,image,accuracy,0.4324324,0.4581725,-0.02574,-0.0596031,0.0091271,0.1542,1,-0.026,-0.0517969,,1.0
+E design choices (split 1),grey - colour,type,image,macro_f1,0.270413,0.2972796,-0.0268666,-0.0576643,0.0065572,0.1136,1,-0.027,,,1.0
+E design choices (split 1),grey - colour,type,meteorite,accuracy,0.472103,0.5193133,-0.0472103,-0.093617,0.0,0.0558,1,-0.047,-0.0944592,8/19/0.0522,0.558
+E design choices (split 1),grey - colour,type,meteorite,macro_f1,0.3000786,0.374634,-0.0745554,-0.1208792,-0.014133,0.0148,1,-0.075,,,0.148
+E design choices (split 1),grey - colour,group,image,accuracy,0.8545689,0.8545689,0.0,-0.0207792,0.020592,1.0,1,+0.000,0.0,,1.0
+E design choices (split 1),grey - colour,group,image,macro_f1,0.7308096,0.7449879,-0.0141783,-0.0516976,0.0170046,0.395,1,-0.014,,,1.0
+E design choices (split 1),grey - colour,group,meteorite,accuracy,0.8841202,0.8755365,0.0085837,-0.0176991,0.0352423,0.6346,1,+0.009,0.0264021,6/4/0.754,1.0
+E design choices (split 1),grey - colour,group,meteorite,macro_f1,0.7790771,0.7842134,-0.0051364,-0.0409245,0.0223737,0.7978,1,-0.005,,,1.0
+E design choices (split 1),colour-normalised - colour,type,image,accuracy,0.4259974,0.4581725,-0.032175,-0.0579918,-0.0066399,0.0142,1,-0.032,-0.0647979,,0.142
+E design choices (split 1),colour-normalised - colour,type,image,macro_f1,0.2755449,0.2972796,-0.0217346,-0.0459056,0.0056818,0.1244,1,-0.022,,,1.0
+E design choices (split 1),colour-normalised - colour,type,meteorite,accuracy,0.4849785,0.5193133,-0.0343348,-0.0711297,0.0042199,0.0908,1,-0.034,-0.0686837,7/15/0.134,0.8172
+E design choices (split 1),colour-normalised - colour,type,meteorite,macro_f1,0.3434061,0.374634,-0.0312279,-0.06705,0.008618,0.126,1,-0.031,,,1.0
+E design choices (split 1),colour-normalised - colour,group,image,accuracy,0.8429858,0.8545689,-0.011583,-0.032698,0.0078849,0.2852,1,-0.012,-0.0323362,,1.0
+E design choices (split 1),colour-normalised - colour,group,image,macro_f1,0.7385063,0.7449879,-0.0064816,-0.030916,0.0199369,0.6092,1,-0.006,,,1.0
+E design choices (split 1),colour-normalised - colour,group,meteorite,accuracy,0.8540773,0.8755365,-0.0214592,-0.0546218,0.0087336,0.2294,1,-0.021,-0.0628048,4/9/0.267,1.0
+E design choices (split 1),colour-normalised - colour,group,meteorite,macro_f1,0.7578553,0.7842134,-0.0263581,-0.079036,0.0311631,0.335,1,-0.026,,,1.0
+E design choices (split 1),patch-trained on whole images - patches,type,image,accuracy,0.3114543,0.4581725,-0.1467181,-0.1975321,-0.0987955,0.0002,1,-0.147,-0.3029009,,0.0024
+E design choices (split 1),patch-trained on whole images - patches,type,image,macro_f1,0.202382,0.2972796,-0.0948976,-0.1345402,-0.0448515,0.0002,1,-0.095,,,0.0024
+E design choices (split 1),patch-trained on whole images - patches,type,meteorite,accuracy,0.3648069,0.5193133,-0.1545064,-0.2276432,-0.0826087,0.0002,1,-0.155,-0.3124304,18/54/2.57e-05,0.0024
+E design choices (split 1),patch-trained on whole images - patches,type,meteorite,macro_f1,0.2142523,0.374634,-0.1603817,-0.2258002,-0.0716117,0.0006,1,-0.160,,,0.0072
+E design choices (split 1),patch-trained on whole images - patches,group,image,accuracy,0.7567568,0.8545689,-0.0978121,-0.1450088,-0.0496703,0.0004,1,-0.098,-0.2490001,,0.0044
+E design choices (split 1),patch-trained on whole images - patches,group,image,macro_f1,0.5775256,0.7449879,-0.1674623,-0.2408649,-0.0775459,0.0002,1,-0.167,,,0.0024
+E design choices (split 1),patch-trained on whole images - patches,group,meteorite,accuracy,0.776824,0.8755365,-0.0987124,-0.1610205,-0.0364354,0.002,1,-0.099,-0.2629471,13/36/0.0014,0.022
+E design choices (split 1),patch-trained on whole images - patches,group,meteorite,macro_f1,0.5534028,0.7842134,-0.2308106,-0.3520997,-0.0611697,0.0048,1,-0.231,,,0.0528
+"H VLM, labels visible (split 1)",VLM: original - labels hidden,type,image,accuracy,0.3101673,0.4285714,-0.1184041,-0.1662406,-0.0714263,0.0002,1,-0.118,-0.246087,,0.0004
+"H VLM, labels visible (split 1)",VLM: original - labels hidden,type,image,macro_f1,0.1705764,0.2879977,-0.1174213,-0.1572432,-0.0666129,0.0002,1,-0.117,,,0.0004
+"H VLM, labels visible (split 1)",VLM: original - labels hidden,type,meteorite,accuracy,0.3433476,0.4849785,-0.1416309,-0.2035418,-0.0789474,0.0002,1,-0.142,-0.2886235,12/45/1.31e-05,0.0004
+"H VLM, labels visible (split 1)",VLM: original - labels hidden,type,meteorite,macro_f1,0.174221,0.2832306,-0.1090096,-0.1674406,-0.043895,0.001,1,-0.109,,,0.001
+"H VLM, labels visible (split 1)",VLM: original - labels hidden,group,image,accuracy,0.7168597,0.8301158,-0.1132561,-0.1572106,-0.0697322,0.0002,1,-0.113,-0.2725106,,0.0004
+"H VLM, labels visible (split 1)",VLM: original - labels hidden,group,image,macro_f1,0.5197218,0.7130336,-0.1933118,-0.2688042,-0.0995358,0.0002,1,-0.193,,,0.0004
+"H VLM, labels visible (split 1)",VLM: original - labels hidden,group,meteorite,accuracy,0.7553648,0.8454936,-0.0901288,-0.1434787,-0.0371901,0.001,1,-0.090,-0.2268205,11/32/0.00191,0.001
+"H VLM, labels visible (split 1)",VLM: original - labels hidden,group,meteorite,macro_f1,0.517948,0.7587034,-0.2407554,-0.3411478,-0.0882723,0.0002,1,-0.241,,,0.0004
+I VLM without further training,VLM limited to 32 types - VLM free answer,type,image,accuracy,0.4594595,0.4285714,0.030888,0.0188013,0.0438833,0.0002,1,+0.031,0.0621774,,0.0016
+I VLM without further training,VLM limited to 32 types - VLM free answer,type,image,macro_f1,0.3030808,0.2879977,0.0150831,0.002459,0.0340145,0.023,1,+0.015,,,0.161
+I VLM without further training,VLM limited to 32 types - VLM free answer,type,meteorite,accuracy,0.5407725,0.4849785,0.055794,0.0254237,0.0890688,0.0004,1,+0.056,0.1116831,14/1/0.000977,0.0032
+I VLM without further training,VLM limited to 32 types - VLM free answer,type,meteorite,macro_f1,0.3354145,0.2832306,0.0521839,0.0094241,0.0949593,0.0144,1,+0.052,,,0.1152
+I VLM without further training,VLM limited to 32 types - VLM free answer,group,image,accuracy,0.8365508,0.8301158,0.006435,-0.0077821,0.0209879,0.4262,1,+0.006,0.0172677,,1.0
+I VLM without further training,VLM limited to 32 types - VLM free answer,group,image,macro_f1,0.7252716,0.7130336,0.012238,-0.0258763,0.0634544,0.564,1,+0.012,,,1.0
+I VLM without further training,VLM limited to 32 types - VLM free answer,group,meteorite,accuracy,0.8583691,0.8454936,0.0128755,-0.0204939,0.0456432,0.5258,1,+0.013,0.0362598,9/6/0.607,1.0
+I VLM without further training,VLM limited to 32 types - VLM free answer,group,meteorite,macro_f1,0.8138163,0.7587034,0.0551129,-0.0351152,0.1945371,0.2692,1,+0.055,,,1.0
+I VLM without further training,VLM limited to 32 types - Swin whole image,type,image,accuracy,0.4594595,0.4749035,-0.015444,-0.0559712,0.0257893,0.4922,1,-0.015,-0.030956,,1.0
+I VLM without further training,VLM limited to 32 types - Swin whole image,type,image,macro_f1,0.3030808,0.3158401,-0.0127593,-0.0497071,0.0304624,0.5968,1,-0.013,,,1.0
+I VLM without further training,VLM limited to 32 types - Swin whole image,type,meteorite,accuracy,0.5407725,0.5193133,0.0214592,-0.0355731,0.0794979,0.499,1,+0.021,0.0429995,24/19/0.542,1.0
+I VLM without further training,VLM limited to 32 types - Swin whole image,type,meteorite,macro_f1,0.3354145,0.3207956,0.0146189,-0.0414921,0.0777134,0.5898,1,+0.015,,,1.0
+I VLM without further training,VLM limited to 32 types - Swin whole image,group,image,accuracy,0.8365508,0.8545689,-0.018018,-0.0481644,0.0113069,0.2608,1,-0.018,-0.0498796,,1.0
+I VLM without further training,VLM limited to 32 types - Swin whole image,group,image,macro_f1,0.7252716,0.7680795,-0.042808,-0.0976231,0.0175921,0.1462,1,-0.043,,,0.731
+I VLM without further training,VLM limited to 32 types - Swin whole image,group,meteorite,accuracy,0.8583691,0.8927039,-0.0343348,-0.0752212,0.0043864,0.1136,1,-0.034,-0.104241,8/16/0.152,0.7952
+I VLM without further training,VLM limited to 32 types - Swin whole image,group,meteorite,macro_f1,0.8138163,0.8485504,-0.0347341,-0.1033583,0.0313579,0.2822,1,-0.035,,,1.0
+I VLM without further training,"VLM features, original model - Swin whole image",type,image,accuracy,0.372338,0.4623025,-0.0899645,-0.1249128,-0.055773,0.0002,3,-0.080 / -0.087 / -0.103,-0.1827161,,0.0016
+I VLM without further training,"VLM features, original model - Swin whole image",type,image,macro_f1,0.2687687,0.2970441,-0.0282753,-0.0578012,0.0001109,0.0506,3,-0.032 / -0.016 / -0.037,,,0.3036
+I VLM without further training,"VLM features, original model - Swin whole image",type,meteorite,accuracy,0.4836288,0.5117576,-0.0281288,-0.0731443,0.0167719,0.2136,3,-0.030 / -0.009 / -0.045,-0.0562656,26/33/0.435; 27/29/0.894; 22/32/0.22,1.0
+I VLM without further training,"VLM features, original model - Swin whole image",type,meteorite,macro_f1,0.3332633,0.3164936,0.0167697,-0.0294527,0.0575457,0.4908,3,+0.001 / +0.050 / -0.000,,,1.0
+I VLM without further training,"VLM features, original model - Swin whole image",group,image,accuracy,0.7716551,0.8316348,-0.0599796,-0.0885124,-0.0303834,0.0002,3,-0.064 / -0.044 / -0.072,-0.1508041,,0.0016
+I VLM without further training,"VLM features, original model - Swin whole image",group,image,macro_f1,0.6574866,0.7192577,-0.0617712,-0.1043261,-0.0212717,0.0032,3,-0.083 / -0.045 / -0.057,,,0.0256
+I VLM without further training,"VLM features, original model - Swin whole image",group,meteorite,accuracy,0.8390702,0.8668609,-0.0277906,-0.063932,0.0093239,0.1416,3,-0.047 / -0.009 / -0.027,-0.078554,8/19/0.0522; 13/15/0.851; 17/23/0.43,0.8496
+I VLM without further training,"VLM features, original model - Swin whole image",group,meteorite,macro_f1,0.741595,0.7864524,-0.0448574,-0.1049912,0.0208913,0.1878,3,-0.103 / -0.022 / -0.010,,,1.0
+I VLM without further training,"VLM features, fine-tuned model - VLM free answer",type,image,accuracy,0.4414414,0.4285714,0.01287,-0.0272867,0.0528216,0.559,1,+0.013,0.025961,,1.0
+I VLM without further training,"VLM features, fine-tuned model - VLM free answer",type,image,macro_f1,0.3037794,0.2879977,0.0157818,-0.0220521,0.0558406,0.4124,1,+0.016,,,1.0
+I VLM without further training,"VLM features, fine-tuned model - VLM free answer",type,meteorite,accuracy,0.527897,0.4849785,0.0429185,-0.0210993,0.1061947,0.2124,1,+0.043,0.0858704,31/21/0.212,1.0
+I VLM without further training,"VLM features, fine-tuned model - VLM free answer",type,meteorite,macro_f1,0.365254,0.2832306,0.0820234,0.0082474,0.1400869,0.028,1,+0.082,,,0.196
+I VLM without further training,"VLM features, fine-tuned model - VLM free answer",group,image,accuracy,0.8365508,0.8301158,0.006435,-0.0261793,0.0402152,0.7518,1,+0.006,0.0172677,,1.0
+I VLM without further training,"VLM features, fine-tuned model - VLM free answer",group,image,macro_f1,0.7339389,0.7130336,0.0209053,-0.0394847,0.0831847,0.5208,1,+0.021,,,1.0
+I VLM without further training,"VLM features, fine-tuned model - VLM free answer",group,meteorite,accuracy,0.8712446,0.8454936,0.0257511,-0.024796,0.0752212,0.368,1,+0.026,0.0739251,19/13/0.377,1.0
+I VLM without further training,"VLM features, fine-tuned model - VLM free answer",group,meteorite,macro_f1,0.7980521,0.7587034,0.0393488,-0.0730324,0.1822324,0.4762,1,+0.039,,,1.0

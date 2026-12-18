@@ -1,0 +1,13 @@
+level,comparison,best_single,metric,difference,low,high,p_bootstrap,p_holm
+fine,"all images vs one image, best single model",swin_patch,accuracy,0.0353,0.008,0.0628,0.0104,0.0832
+fine,"all images vs one image, best single model",swin_patch,macro_f1,0.0532,0.0109,0.0816,0.0106,0.0832
+fine,"combined models vs best single model, all images",swin_patch,accuracy,0.0558,0.0123,0.1022,0.0162,0.0972
+fine,"combined models vs best single model, all images",swin_patch,macro_f1,0.0349,-0.02,0.1032,0.1742,0.5226
+fine,combined models and all images vs best single model and one image,swin_patch,accuracy,0.0911,0.0506,0.1328,0.0,0.0
+fine,combined models and all images vs best single model and one image,swin_patch,macro_f1,0.0881,0.0399,0.1375,0.0,0.0
+coarse,"all images vs one image, best single model",vlm,accuracy,0.0177,-0.0007,0.0366,0.0596,0.242
+coarse,"all images vs one image, best single model",vlm,macro_f1,0.0339,-0.0469,0.0889,0.3648,0.5244
+coarse,"combined models vs best single model, all images",vlm,accuracy,0.0515,0.0183,0.086,0.0018,0.0162
+coarse,"combined models vs best single model, all images",vlm,macro_f1,0.0772,-0.0672,0.2307,0.2622,0.5244
+coarse,combined models and all images vs best single model and one image,vlm,accuracy,0.0692,0.0413,0.0985,0.0,0.0
+coarse,combined models and all images vs best single model and one image,vlm,macro_f1,0.1111,0.0009,0.201,0.0484,0.242

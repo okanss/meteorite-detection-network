@@ -1,0 +1,43 @@
+
+===== 2026-12-18T03:54:06Z /content/venv_mar/bin/python -u vlm/vlm_label_scores.py --adapter /content/drive/MyDrive/meteorite_v7/runs/V_masked_B0/adapter --split-csv /content/v7/splits/pairing_min50_seed0.csv --eval-split test --images-dir /content/variants/mask_all --out-dir /content/drive/MyDrive/meteorite_v7/runs/V_masked_B0_only32_test --free-answers /content/drive/MyDrive/meteorite_v7/runs/V_masked_B0_test/answers.csv
+scoring split: test; 32 allowed types; images: 777, already scored 0, to do 777
+/content/v7/code/vlm/vlm_label_scores.py:102: UserWarning: WARNING: Unsloth should be imported before [transformers, peft] to ensure all optimizations are applied. Your code may run slower or encounter memory issues without these optimizations.
+
+Please restructure your imports with 'import unsloth' at the top of your file.
+  from unsloth import FastVisionModel
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+base model: unsloth/llama-3.2-11b-vision-instruct-bnb-4bit | adapter: /content/drive/MyDrive/meteorite_v7/runs/V_masked_B0/adapter
+==((====))==  Unsloth 2026.3.15: Fast Mllama patching. Transformers: 4.56.2.
+   \\   /|    NVIDIA A100-SXM4-80GB. Num GPUs = 1. Max memory: 79.251 GB. Platform: Linux.
+O^O/ \_/ \    Torch: 2.10.0+cu128. CUDA: 8.0. CUDA Toolkit: 12.8. Triton: 3.6.0
+\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.35. FA2 = False]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.47s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.42s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.58s/it]
+prompt 33 tokens; answers 3-13 tokens
+  check 1: largest difference from the ordinary forward pass 0.1843 (all 32 answers: 0.3756), same answer: True
+  check 2: largest difference from the ordinary forward pass 0.1752 (all 32 answers: 0.8564), same answer: True
+  check 3: largest difference from the ordinary forward pass 0.0975 (all 32 answers: 0.6556), same answer: True
+  50/777 answered (1.6 s per image)
+  100/777 answered (1.1 s per image)
+  150/777 answered (1.0 s per image)
+  200/777 answered (0.9 s per image)
+  250/777 answered (0.9 s per image)
+  300/777 answered (0.9 s per image)
+  350/777 answered (0.9 s per image)
+  400/777 answered (0.8 s per image)
+  450/777 answered (0.8 s per image)
+  500/777 answered (0.8 s per image)
+  550/777 answered (0.8 s per image)
+  600/777 answered (0.8 s per image)
+  650/777 answered (0.8 s per image)
+  700/777 answered (0.8 s per image)
+  750/777 answered (0.8 s per image)
+  777/777 answered (0.8 s per image)
+free answers outside the 32 types: 92 of 777; same answer for the others: 0.9897810218978103
+{'allowed_types': 32, 'test_fine_accuracy': 0.4595, 'test_fine_macro_f1': 0.3031, 'mean_probability_of_the_allowed_types': 0.8735660055815406, 'free_answers_outside_the_types': 92}

@@ -1,0 +1,143 @@
+CALIBRATION (mean of three splits)
+                                                    T  accuracy  mean_confidence    ece  brier    nll
+model                       level  temperature                                                       
+Swin, patches               coarse after        1.050     0.832            0.816  0.059  0.250  0.529
+                                   before       1.000     0.832            0.831  0.051  0.250  0.525
+                            fine   after        1.221     0.449            0.471  0.067  0.713  2.175
+                                   before       1.000     0.449            0.589  0.140  0.736  2.217
+Swin, whole image           coarse after        0.890     0.832            0.812  0.038  0.238  0.476
+                                   before       1.000     0.832            0.782  0.059  0.241  0.491
+                            fine   after        1.095     0.462            0.485  0.052  0.686  1.911
+                                   before       1.000     0.462            0.527  0.078  0.692  1.920
+Swin, whole image, balanced coarse after        0.934     0.835            0.818  0.041  0.244  0.496
+                                   before       1.000     0.835            0.801  0.050  0.245  0.501
+                            fine   after        1.159     0.407            0.432  0.048  0.737  2.030
+                                   before       1.000     0.407            0.497  0.093  0.746  2.050
+
+SELECTIVE, per meteorite (mean of three splits)
+                                    accuracy_all   aurc  accuracy_top25%  accuracy_top50%  accuracy_top75%  coverage_at_target  accuracy_at_target
+model                       level                                                                                                                 
+Swin, patches               coarse         0.866  0.037            0.988            0.974            0.953               0.678               0.960
+                            fine           0.510  0.273            0.846            0.713            0.605               0.263               0.860
+Swin, whole image           coarse         0.867  0.024            1.000            0.997            0.975               0.803               0.956
+                            fine           0.510  0.255            0.887            0.731            0.603               0.378               0.817
+Swin, whole image, balanced coarse         0.883  0.023            0.994            0.994            0.968               0.832               0.957
+                            fine           0.512  0.290            0.781            0.680            0.601               0.132               0.893
+
+TRAINING FALLS (three splits pooled)
+                      model training_falls  level  images  types  accuracy      low     high
+              Swin, patches      <10 falls   fine     909     18  0.220022 0.151193 0.301770
+              Swin, patches      <10 falls coarse     909     18  0.756876 0.670139 0.827148
+              Swin, patches    10-29 falls   fine     909     13  0.433443 0.374866 0.493584
+              Swin, patches    10-29 falls coarse     909     13  0.819582 0.771703 0.866461
+              Swin, patches     >=30 falls   fine     516      1  0.881783 0.826586 0.930797
+              Swin, patches     >=30 falls coarse     516      1  0.984496 0.971174 0.995807
+          Swin, whole image      <10 falls   fine     909     18  0.223322 0.164207 0.290466
+          Swin, whole image      <10 falls coarse     909     18  0.795380 0.724350 0.853135
+          Swin, whole image    10-29 falls   fine     909     13  0.457646 0.396791 0.518681
+          Swin, whole image    10-29 falls coarse     909     13  0.783278 0.734977 0.830723
+          Swin, whole image     >=30 falls   fine     516      1  0.891473 0.849122 0.931313
+          Swin, whole image     >=30 falls coarse     516      1  0.980620 0.964992 0.993915
+Swin, whole image, balanced      <10 falls   fine     909     18  0.255225 0.191061 0.329296
+Swin, whole image, balanced      <10 falls coarse     909     18  0.797580 0.734694 0.849617
+Swin, whole image, balanced    10-29 falls   fine     909     13  0.451045 0.392817 0.508828
+Swin, whole image, balanced    10-29 falls coarse     909     13  0.797580 0.749206 0.842859
+Swin, whole image, balanced     >=30 falls   fine     516      1  0.594961 0.519784 0.672038
+Swin, whole image, balanced     >=30 falls coarse     516      1  0.968992 0.947859 0.986487
+          DenseNet121, fine      <10 falls   fine     909     18  0.201320 0.141904 0.272303
+          DenseNet121, fine      <10 falls coarse     909     18  0.706271 0.623186 0.773752
+          DenseNet121, fine    10-29 falls   fine     909     13  0.389439 0.337913 0.443947
+          DenseNet121, fine    10-29 falls coarse     909     13  0.750275 0.701268 0.797457
+          DenseNet121, fine     >=30 falls   fine     516      1  0.844961 0.800429 0.887352
+          DenseNet121, fine     >=30 falls coarse     516      1  0.976744 0.961460 0.990080
+
+LIGHT (three splits pooled)
+                      model  level                               set     light   n  accuracy       low     high
+          Swin, whole image   fine                        all images       PPL 858  0.473193  0.418697 0.528895
+          Swin, whole image   fine                        all images       XPL 889  0.478065  0.421335 0.538096
+          Swin, whole image   fine                        all images        RL 587  0.422487  0.354740 0.495758
+          Swin, whole image   fine same meteorites, all three lights       PPL 413  0.505044  0.437943 0.576406
+          Swin, whole image   fine same meteorites, all three lights       XPL 413  0.504843  0.434271 0.580247
+          Swin, whole image   fine same meteorites, all three lights        RL 413  0.444310  0.373883 0.516242
+          Swin, whole image   fine       same meteorites, difference XPL - PPL 413 -0.000202 -0.041961 0.041561
+          Swin, whole image   fine       same meteorites, difference  XPL - RL 413  0.060533  0.003288 0.118927
+          Swin, whole image   fine       same meteorites, difference  PPL - RL 413  0.060734  0.008473 0.112758
+          Swin, whole image coarse                        all images       PPL 858  0.803030  0.761511 0.842945
+          Swin, whole image coarse                        all images       XPL 889  0.851519  0.815943 0.883042
+          Swin, whole image coarse                        all images        RL 587  0.843271  0.794595 0.887350
+          Swin, whole image coarse same meteorites, all three lights       PPL 413  0.840194  0.794905 0.881797
+          Swin, whole image coarse same meteorites, all three lights       XPL 413  0.858353  0.815950 0.897620
+          Swin, whole image coarse same meteorites, all three lights        RL 413  0.853511  0.807987 0.894543
+          Swin, whole image coarse       same meteorites, difference XPL - PPL 413  0.018160 -0.017943 0.055433
+          Swin, whole image coarse       same meteorites, difference  XPL - RL 413  0.004843 -0.040964 0.051284
+          Swin, whole image coarse       same meteorites, difference  PPL - RL 413 -0.013317 -0.063107 0.037130
+Swin, whole image, balanced   fine                        all images       PPL 858  0.428904  0.375861 0.483875
+Swin, whole image, balanced   fine                        all images       XPL 889  0.444319  0.392000 0.499430
+Swin, whole image, balanced   fine                        all images        RL 587  0.316865  0.258706 0.381226
+Swin, whole image, balanced   fine same meteorites, all three lights       PPL 413  0.452784  0.389274 0.518382
+Swin, whole image, balanced   fine same meteorites, all three lights       XPL 413  0.472760  0.408745 0.539744
+Swin, whole image, balanced   fine same meteorites, all three lights        RL 413  0.358353  0.295399 0.424880
+Swin, whole image, balanced   fine       same meteorites, difference XPL - PPL 413  0.019976 -0.027602 0.069314
+Swin, whole image, balanced   fine       same meteorites, difference  XPL - RL 413  0.114407  0.047074 0.181763
+Swin, whole image, balanced   fine       same meteorites, difference  PPL - RL 413  0.094431  0.034438 0.155760
+Swin, whole image, balanced coarse                        all images       PPL 858  0.829837  0.793788 0.865097
+Swin, whole image, balanced coarse                        all images       XPL 889  0.845894  0.808603 0.879195
+Swin, whole image, balanced coarse                        all images        RL 587  0.827939  0.778759 0.873484
+Swin, whole image, balanced coarse same meteorites, all three lights       PPL 413  0.854722  0.814132 0.892231
+Swin, whole image, balanced coarse same meteorites, all three lights       XPL 413  0.866828  0.825268 0.904878
+Swin, whole image, balanced coarse same meteorites, all three lights        RL 413  0.835351  0.785045 0.880769
+Swin, whole image, balanced coarse       same meteorites, difference XPL - PPL 413  0.012106 -0.026895 0.050633
+Swin, whole image, balanced coarse       same meteorites, difference  XPL - RL 413  0.031477 -0.019609 0.083951
+Swin, whole image, balanced coarse       same meteorites, difference  PPL - RL 413  0.019370 -0.030174 0.072520
+
+METEORITE-DISJOINT
+                            images_of  level  images  falls  accuracy      low     high
+                                  all   fine     890    195  0.679775 0.586538 0.759036
+                                  all coarse     890    195  0.924719 0.883844 0.954947
+                fall also in training   fine     527     65  0.802656 0.698549 0.870325
+                fall also in training coarse     527     65  0.973434 0.937007 0.994792
+                             new fall   fine     363    130  0.501377 0.429721 0.572674
+                             new fall coarse     363    130  0.853994 0.796922 0.905984
+fall also in training, without CO3.05   fine     372     63  0.747312 0.670806 0.821919
+             new fall, without CO3.05   fine     354    127  0.494350 0.423186 0.566155
+
+RECALL BY TYPE, whole image
+                             images  falls  recall
+true_fine                                         
+CM2 Chondrite                   516     85   0.891
+Ureilite                         77     22   0.883
+L6 Chondrite                     69     11   0.594
+EH3 Chondrite                    85     14   0.576
+Mesosiderite                     55     10   0.564
+Howardite                       126     31   0.563
+Diogenite                       115     23   0.530
+Eucrite (Unbrecciated)           50     16   0.440
+CR2 Chondrite                    69     13   0.406
+Aubrite                          45      1   0.400
+Eucrite (Brecciated)            111     32   0.378
+CK6 Chondrite                    27      4   0.370
+L3.6 Chondrite                   33      8   0.364
+CO3.05 Chondrite                 45      4   0.356
+CK5 Chondrite                   111     12   0.315
+Eucrite (Polymict)               48      9   0.312
+EL6 Chondrite                    42      7   0.310
+CK4 Chondrite                    39      6   0.308
+L4 Chondrite                     24      5   0.292
+H5 Chondrite                     51     14   0.235
+LL6 Chondrite                    48     11   0.188
+CV 3.6 Chondrite Reduced         96      3   0.177
+CV 3.7 Chondrite Oxidized A     102      2   0.176
+L3.5 Chondrite                   72     12   0.111
+L3.8 Chondrite                   24      4   0.083
+CM1 Chondrite                    39      9   0.026
+CM1/2 Chondrite                  69      9   0.014
+L Chondrite (Impact Melt)        27      3   0.000
+L5 Chondrite                     29      8   0.000
+L3.4 Chondrite                   27      1   0.000
+CO3 Chondrite                    36      6   0.000
+Achon. Ungrouped                 27      2   0.000
+
+                      model  type_errors  share_within_right_group
+              Swin, patches         1285                     0.661
+          Swin, whole image         1255                     0.689
+Swin, whole image, balanced         1385                     0.704

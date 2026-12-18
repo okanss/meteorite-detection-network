@@ -1,0 +1,92 @@
+label,precision,recall,f1,support
+CM2 Chondrite,0.6215,0.7733,0.6891,172
+Howardite,0.3833,0.5476,0.451,42
+Diogenite,0.3333,0.2051,0.254,39
+CK5 Chondrite,0.1111,0.027,0.0435,37
+Eucrite (Brecciated),0.325,0.3514,0.3377,37
+CV 3.7 Chondrite Oxidized A,0.0,0.0,0.0,34
+CV 3.6 Chondrite Reduced,0.0,0.0,0.0,32
+EH3 Chondrite,0.5833,0.25,0.35,28
+Ureilite,0.4167,0.4,0.4082,25
+L3.5 Chondrite,0.0,0.0,0.0,24
+CM1/2 Chondrite,0.2,0.0435,0.0714,23
+CR2 Chondrite,0.0,0.0,0.0,23
+L6 Chondrite,0.1739,0.1739,0.1739,23
+Mesosiderite,0.125,0.0556,0.0769,18
+H5 Chondrite,0.375,0.3529,0.3636,17
+LL6 Chondrite,0.4444,0.25,0.32,16
+Eucrite (Unbrecciated),0.1538,0.125,0.1379,16
+Eucrite (Polymict),0.3529,0.75,0.48,16
+CO3.05 Chondrite,0.1212,0.2667,0.1667,15
+Aubrite,0.0,0.0,0.0,15
+EL6 Chondrite,0.25,0.2857,0.2667,14
+CK4 Chondrite,0.2857,0.3077,0.2963,13
+CM1 Chondrite,0.087,0.1538,0.1111,13
+CO3 Chondrite,0.0,0.0,0.0,12
+L3.6 Chondrite,0.0,0.0,0.0,11
+L5 Chondrite,0.0,0.0,0.0,10
+CK6 Chondrite,0.0909,0.2222,0.129,9
+L3.4 Chondrite,0.0,0.0,0.0,9
+L Chondrite (Impact Melt),0.0,0.0,0.0,9
+Achon. Ungrouped,0.0,0.0,0.0,9
+H6 Chondrite,0.0,0.0,0.0,8
+L4 Chondrite,0.0,0.0,0.0,8
+L3.8 Chondrite,0.0,0.0,0.0,8
+Shergottite,0.0,0.0,0.0,7
+CV 3.6 Chondrite Oxidized B,0.0,0.0,0.0,7
+Acapulcoite,0.5,0.4286,0.4615,7
+CM Chondrite (Anomalous),0.0,0.0,0.0,6
+CV3 Chondrite (Reduced),0.0,0.0,0.0,6
+CH Chondrite,0.0,0.0,0.0,6
+Eucrite,0.8,0.6667,0.7273,6
+R6 Chondrite,0.0,0.0,0.0,6
+LL Chondrite (Impt Melt),0.0,0.0,0.0,6
+Ureilite (Aug-Bearing),0.0,0.0,0.0,6
+H4 Chondrite,0.0,0.0,0.0,6
+Iron-IAB,0.5,0.2,0.2857,5
+Lunar-Anorth. Breccia,0.0,0.0,0.0,5
+LL5 Chondrite,0.0,0.0,0.0,5
+EL3 Chondrite,0.3333,0.6,0.4286,5
+Lodranite,0.0,0.0,0.0,4
+H3.7 Chondrite,0.0,0.0,0.0,4
+H3.5 Chondrite,0.1667,0.25,0.2,4
+CV3 Chondrite,0.6,0.75,0.6667,4
+Lunar-Basaltic Breccia,0.0667,0.25,0.1053,4
+H5-6 Chondrite,0.0,0.0,0.0,4
+R3 Chondrite,0.0,0.0,0.0,3
+R4 Chondrite,0.4,0.6667,0.5,3
+H Chondrite (Impact Melt),0.0,0.0,0.0,3
+CH3 Chondrite,0.0,0.0,0.0,3
+CV 3.7 Chondrite Reduced,0.0,0.0,0.0,3
+H4 Chondrite (Anomalous),0.0,0.0,0.0,3
+Pallasite,0.0,0.0,0.0,3
+H3.6 Chondrite,0.0,0.0,0.0,3
+CV 3.1 Chondrite Oxidized B,0.0,0.0,0.0,2
+CBb Chondrite,0.0,0.0,0.0,2
+Acapulcoite/Lodranite,0.0,0.0,0.0,2
+CO3.2 Chondrite,0.0,0.0,0.0,2
+Angrite,0.0,0.0,0.0,2
+LL3.8 Chondrite,0.0,0.0,0.0,2
+EL5 Chondrite,0.0,0.0,0.0,2
+H3.4 Chondrite,0.0,0.0,0.0,2
+H5 Chondrite (Anomalous),0.0,0.0,0.0,2
+EH4 Chondrite,0.0,0.0,0.0,2
+L3 Chondrite,0.0,0.0,0.0,2
+H3.8 Chondrite,0.0,0.0,0.0,2
+L3.05 Chondrite,0.0,0.0,0.0,2
+LL3.4 Chondrite,0.0,0.0,0.0,2
+LL3.7 Chondrite,0.0,0.0,0.0,2
+LL3.6 Chondrite,0.0,0.0,0.0,2
+LL3.5 Chondrite,0.0,0.0,0.0,2
+L3.00 Chondrite,0.0,0.0,0.0,2
+LL3.3 Chondrite,0.0,0.0,0.0,2
+L3.2 Chondrite,0.0,0.0,0.0,2
+L3.7 Chondrite,0.0,0.0,0.0,2
+Ureilite (Anomalous),0.0,0.0,0.0,2
+Lunar Anorthositic Regolith Breccia,1.0,0.5,0.6667,2
+Winonaite,0.0,0.0,0.0,2
+CO3.4 Chondrite,0.0,0.0,0.0,1
+Iron-IVA,0.0,0.0,0.0,1
+Iron-IIAB,0.0,0.0,0.0,1
+Iron-Ungrouped,0.0,0.0,0.0,1
+Diogenite (Olivine),0.0,0.0,0.0,1

@@ -1,0 +1,19 @@
+kind       same_meteorite  same_field_of_view
+candidate  False           False                 858
+                           True                    2
+           True            False                 146
+                           True                  458
+exact      True            True                    8
+near       False           False                 287
+                           True                    1
+           True            False                  35
+                           True                  229
+
+cross-meteorite pairs showing the same field of view: 3
+        image_id_i meteorite_id_i   fine_label_i         image_id_j meteorite_id_j  fine_label_j  thumb_corr  ransac_inliers  inlier_ratio
+   LAP02302_xn.jpg       LAP02302  CM2 Chondrite    LAP03785_xn.jpg       LAP03785 CM2 Chondrite    0.910738            69.0      0.920000
+  PRE95401-xpl.jpg       PRE95401 L3.4 Chondrite PRE95411_2_5xn.JPG       PRE95411  R3 Chondrite    0.855635           527.0      0.986891
+PRE95401_2_5xn.JPG       PRE95401 L3.4 Chondrite   PRE95411-xpl.jpg       PRE95411  R3 Chondrite    0.799126           349.0      0.966759
+
+inlier distribution, cross-meteorite candidates: {'count': 1148.0, 'mean': 3.2, 'std': 19.1, 'min': 0.0, '25%': 0.0, '50%': 0.0, '75%': 5.0, 'max': 527.0}
+inlier distribution, same-meteorite candidates: {'count': 868.0, 'mean': 242.6, 'std': 300.9, 'min': 0.0, '25%': 52.8, '50%': 139.0, '75%': 340.5, 'max': 2920.0}

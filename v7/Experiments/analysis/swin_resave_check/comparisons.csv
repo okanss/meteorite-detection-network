@@ -1,0 +1,49 @@
+model,comparison,level,metric,first,second,difference,low,high,p_bootstrap,p_holm
+e30,labels hidden - re-saved only,fine,accuracy,0.7288136,0.7322034,-0.0033898,-0.0080184,0.0013909,0.2458,1.0
+e30,labels hidden - re-saved only,fine,macro_f1,0.598338,0.6037566,-0.0054186,-0.0147407,0.0011734,0.1548,1.0
+e30,labels hidden - re-saved only,coarse,accuracy,0.9310734,0.9299435,0.0011299,-0.0026882,0.0055557,0.7738,1.0
+e30,labels hidden - re-saved only,coarse,macro_f1,0.8729636,0.8736831,-0.0007194,-0.0091209,0.0054089,0.9822,1.0
+e30,random areas hidden - re-saved only,fine,accuracy,0.7220339,0.7322034,-0.0101695,-0.0192025,0.0013038,0.0994,0.7952
+e30,random areas hidden - re-saved only,fine,macro_f1,0.593147,0.6037566,-0.0106096,-0.0251386,0.0034447,0.1528,1.0
+e30,random areas hidden - re-saved only,coarse,accuracy,0.9276836,0.9299435,-0.0022599,-0.008663,0.0054231,0.6256,1.0
+e30,random areas hidden - re-saved only,coarse,macro_f1,0.875232,0.8736831,0.001549,-0.010767,0.0212206,0.8566,1.0
+e30,labels hidden - random areas hidden,fine,accuracy,0.7288136,0.7220339,0.0067797,-0.0027855,0.0147393,0.2348,1.0
+e30,labels hidden - random areas hidden,fine,macro_f1,0.598338,0.593147,0.005191,-0.0066605,0.0167918,0.4542,1.0
+e30,labels hidden - random areas hidden,coarse,accuracy,0.9310734,0.9276836,0.0033898,-0.0026813,0.0090397,0.33,1.0
+e30,labels hidden - random areas hidden,coarse,macro_f1,0.8729636,0.875232,-0.0022684,-0.020665,0.0065414,0.7814,1.0
+e30,re-saved only - original,fine,accuracy,0.7322034,0.8101695,-0.0779661,-0.1095898,-0.0526304,0.0002,0.0024
+e30,re-saved only - original,fine,macro_f1,0.6037566,0.7118014,-0.1080448,-0.1496606,-0.0630763,0.0002,0.0024
+e30,re-saved only - original,coarse,accuracy,0.9299435,0.9627119,-0.0327684,-0.0523637,-0.0187793,0.0002,0.0024
+e30,re-saved only - original,coarse,macro_f1,0.8736831,0.9322648,-0.0585817,-0.1056412,-0.0271111,0.0014,0.014
+e30,re-saved with full colour - original,fine,accuracy,0.8011299,0.8101695,-0.0090395,-0.0217707,0.0013298,0.1132,0.7952
+e30,re-saved with full colour - original,fine,macro_f1,0.7060804,0.7118014,-0.005721,-0.0305846,0.0143241,0.5074,1.0
+e30,re-saved with full colour - original,coarse,accuracy,0.9581921,0.9627119,-0.0045198,-0.0112518,0.0,0.1342,0.8052
+e30,re-saved with full colour - original,coarse,macro_f1,0.9240282,0.9322648,-0.0082366,-0.0216067,-0.0005076,0.0332,0.2656
+e30,labels hidden - original,fine,accuracy,0.7288136,0.8101695,-0.0813559,-0.1140855,-0.0555032,0.0002,0.0024
+e30,labels hidden - original,fine,macro_f1,0.598338,0.7118014,-0.1134634,-0.1558682,-0.0687935,0.0002,0.0024
+e30,labels hidden - original,coarse,accuracy,0.9310734,0.9627119,-0.0316384,-0.0505889,-0.017982,0.0002,0.0024
+e30,labels hidden - original,coarse,macro_f1,0.8729636,0.9322648,-0.0593011,-0.1070825,-0.0275944,0.0014,0.014
+e09,labels hidden - re-saved only,fine,accuracy,0.7242938,0.7254237,-0.0011299,-0.0054886,0.0027586,0.8032,1.0
+e09,labels hidden - re-saved only,fine,macro_f1,0.5888107,0.5875472,0.0012634,-0.003594,0.006947,0.6704,1.0
+e09,labels hidden - re-saved only,coarse,accuracy,0.9163842,0.9163842,0.0,-0.0032311,0.0033298,1.0,1.0
+e09,labels hidden - re-saved only,coarse,macro_f1,0.8665665,0.87517,-0.0086035,-0.0321661,0.0009216,0.125,0.875
+e09,random areas hidden - re-saved only,fine,accuracy,0.7220339,0.7254237,-0.0033898,-0.0104032,0.0052495,0.5056,1.0
+e09,random areas hidden - re-saved only,fine,macro_f1,0.5876361,0.5875472,8.89e-05,-0.0085229,0.0118543,0.7784,1.0
+e09,random areas hidden - re-saved only,coarse,accuracy,0.9141243,0.9163842,-0.0022599,-0.0085785,0.0030779,0.5446,1.0
+e09,random areas hidden - re-saved only,coarse,macro_f1,0.8633548,0.87517,-0.0118152,-0.036756,-0.000114,0.0468,0.3744
+e09,labels hidden - random areas hidden,fine,accuracy,0.7242938,0.7220339,0.0022599,-0.0059529,0.0089154,0.69,1.0
+e09,labels hidden - random areas hidden,fine,macro_f1,0.5888107,0.5876361,0.0011745,-0.0106274,0.0102129,0.9974,1.0
+e09,labels hidden - random areas hidden,coarse,accuracy,0.9163842,0.9141243,0.0022599,-0.0031454,0.0085349,0.5468,1.0
+e09,labels hidden - random areas hidden,coarse,macro_f1,0.8665665,0.8633548,0.0032117,-0.0032639,0.0104575,0.3362,1.0
+e09,re-saved only - original,fine,accuracy,0.7254237,0.7875706,-0.0621469,-0.091732,-0.0372608,0.0002,0.0024
+e09,re-saved only - original,fine,macro_f1,0.5875472,0.6785629,-0.0910156,-0.143498,-0.0437314,0.0002,0.0024
+e09,re-saved only - original,coarse,accuracy,0.9163842,0.960452,-0.0440678,-0.0697014,-0.0255923,0.0002,0.0024
+e09,re-saved only - original,coarse,macro_f1,0.87517,0.9319298,-0.0567597,-0.0924604,-0.0240581,0.0074,0.0666
+e09,re-saved with full colour - original,fine,accuracy,0.7830508,0.7875706,-0.0045198,-0.0196095,0.0074536,0.5674,1.0
+e09,re-saved with full colour - original,fine,macro_f1,0.6754023,0.6785629,-0.0031605,-0.0268311,0.0176127,0.769,1.0
+e09,re-saved with full colour - original,coarse,accuracy,0.9559322,0.960452,-0.0045198,-0.0144311,0.0036321,0.3454,1.0
+e09,re-saved with full colour - original,coarse,macro_f1,0.9243419,0.9319298,-0.0075879,-0.046576,0.0072008,0.3776,1.0
+e09,labels hidden - original,fine,accuracy,0.7242938,0.7875706,-0.0632768,-0.0934731,-0.0379436,0.0002,0.0024
+e09,labels hidden - original,fine,macro_f1,0.5888107,0.6785629,-0.0897522,-0.1421317,-0.0421697,0.0002,0.0024
+e09,labels hidden - original,coarse,accuracy,0.9163842,0.960452,-0.0440678,-0.0695524,-0.0255713,0.0002,0.0024
+e09,labels hidden - original,coarse,macro_f1,0.8665665,0.9319298,-0.0653632,-0.1044645,-0.0346068,0.0024,0.024

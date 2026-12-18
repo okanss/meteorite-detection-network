@@ -1,0 +1,29 @@
+
+===== 2026-12-16T19:52:43Z /content/venv_mar/bin/python -u explain/shap_eval.py --split-csv /content/v7/splits/pairing_min50_seed0.csv --images-dir /content/images --masks-dir /content/v7/masks/masks --model orig=/content/drive/MyDrive/meteorite_v7/runs/S_E2_orig_B0:/content/images --model masked=/content/drive/MyDrive/meteorite_v7/runs/S_E5_masked_B0:/content/variants/mask_all --out-dir /content/drive/MyDrive/meteorite_v7/runs/X_shap_B0 --n-images 100 --n-samples 400 --amp
+/content/v7/code/explain/shap_eval.py:97: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  t[:, :H, :W] = torch.from_numpy(img).permute(2, 0, 1).float() / 255.0  # black padding as pad_to_patch
+explained 1/100 images (6.6 s per image)
+explained 6/100 images (8.1 s per image)
+explained 11/100 images (8.9 s per image)
+explained 16/100 images (8.7 s per image)
+explained 21/100 images (9.2 s per image)
+explained 26/100 images (9.4 s per image)
+explained 31/100 images (9.3 s per image)
+explained 36/100 images (9.3 s per image)
+explained 41/100 images (9.1 s per image)
+explained 46/100 images (9.1 s per image)
+explained 51/100 images (8.9 s per image)
+explained 56/100 images (8.8 s per image)
+explained 61/100 images (9.0 s per image)
+explained 66/100 images (8.9 s per image)
+explained 71/100 images (8.9 s per image)
+explained 76/100 images (8.7 s per image)
+explained 81/100 images (8.9 s per image)
+explained 86/100 images (9.0 s per image)
+explained 91/100 images (9.3 s per image)
+explained 96/100 images (9.4 s per image)
+ model   head  annotation_area_share  annotation_attr_share  annotation_enrichment  top10pct_abs_share  gini_abs  deletion_auc  deletion_auc_random  insertion_auc  insertion_auc_random   n
+masked coarse                  0.043                  0.032                  1.253               0.299     0.468         0.600                0.727          0.826                 0.725 100
+masked   fine                  0.043                  0.024                  0.750               0.336     0.513         0.246                0.402          0.568                 0.400 100
+  orig coarse                  0.043                  0.043                  1.481               0.298     0.465         0.618                0.737          0.825                 0.732 100
+  orig   fine                  0.043                  0.030                  1.141               0.331     0.505         0.280                0.435          0.594                 0.430 100
