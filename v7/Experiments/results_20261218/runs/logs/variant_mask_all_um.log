@@ -1,0 +1,10 @@
+collection mean (OpenCV 8-bit Lab) [130.2 128.3 130.4]
+       changed_fraction_mask_all_um
+count                     7555.0000
+mean                         0.0464
+std                          0.0184
+min                          0.0000
+25%                          0.0396
+50%                          0.0474
+75%                          0.0563
+max                          0.1402

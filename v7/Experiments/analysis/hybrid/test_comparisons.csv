@@ -1,0 +1,9 @@
+swin,comparison,metric,diff,ci_low,ci_high,p_bootstrap,p_holm
+patch,hybrid (both) - vlm,accuracy,0.03861,0.0149254,0.0642961,0.0016,0.0112
+patch,hybrid (both) - vlm,macro_f1,0.0297908,0.0004789,0.0607518,0.0466,0.233
+patch,hybrid (both) - swin,accuracy,0.009009,-0.0249742,0.044391,0.6368,1.0
+patch,hybrid (both) - swin,macro_f1,0.0205089,-0.0095853,0.0519731,0.1758,0.7032
+whole,hybrid (offlist) - vlm,accuracy,0.036036,0.0215463,0.0524783,0.0,0.0
+whole,hybrid (offlist) - vlm,macro_f1,0.0189784,0.0039026,0.039843,0.0154,0.0924
+whole,hybrid (offlist) - swin,accuracy,-0.010296,-0.0464838,0.0281339,0.6294,1.0
+whole,hybrid (offlist) - swin,macro_f1,-0.008864,-0.0426458,0.0285385,0.6866,1.0

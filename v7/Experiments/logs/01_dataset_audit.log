@@ -1,0 +1,50 @@
+                                                  item manuscript_value  found                                         rule match
+                       source records (ANSMET samples)            23175  23175        len(samples) in the metadata snapshot   yes
+                           thin-section image listings             7560   7560           images with image_category == 'ts'   yes
+                          distinct thin-section images                    7555 distinct file names (de-duplicated listings)      
+                                    duplicate listings                       5             listings whose file name repeats      
+          distinct images present in the image archive                    7555                         matched by file name      
+                   meteorites with thin-section images             2111   2110        distinct sample_id with >= 1 ts image    NO
+                      fine types (ts images, labelled)              173    173                     classification, stripped   yes
+                             coarse groups (ts images)                7      7                         class1name, stripped   yes
+                           coarse groups (all samples)                       7           class1name over all 23,175 records      
+                          fine types with >= 50 images               32     32              rule of the reported Swin split   yes
+                  filtered images (types >= 50 images)             5899   5899                                                yes
+                                   filtered meteorites             1591   1591                                                yes
+                         coarse groups after filtering                5      5                                                yes
+                         XPL images (manuscript 2,869)             2869   2868     description field, file name as fallback    NO
+                         PPL images (manuscript 2,763)             2763   2760     description field, file name as fallback    NO
+                          RL images (manuscript 1,911)             1911   1910     description field, file name as fallback    NO
+                    XPL images, description field only                    2723                                                   
+                    PPL images, description field only                    2614                                                   
+                     RL images, description field only                    1753                                                   
+                    images with no single illumination                      17              see illumination_unassigned.csv      
+                          meteorites with a PAIR entry                    1209                            basic_record.PAIR      
+                       meteorites with a PAIRING entry                    1208                 petrographic records PAIRING      
+duplicate listings with conflicting meteorite or label                       3                                                   
+
+illumination (combined): {'XPL': np.int64(2868), 'PPL': np.int64(2760), 'RL': np.int64(1910), '': np.int64(17)}
+illum source: {'description': np.int64(7090), 'file name': np.int64(448), 'none': np.int64(17)}
+
+coarse groups over ts images: {'Carbonaceous Chondrites': np.int64(3662), 'Achondrites': np.int64(1695), 'Ordinary Chondrites': np.int64(1528), 'Enstatite Chondrites': np.int64(391), 'Stony Irons': np.int64(133), 'Other Chondrites': np.int64(81), 'Irons': np.int64(65)}
+fine types mapped to >1 coarse group: []
+
+unassigned illumination examples:
+         image_id                             description illum_desc illum_file
+    S83-37969.jpg  Thin Section Photo of Sample ALH 81005                      
+    S83-37970.jpg  Thin Section Photo of Sample ALH 81005                      
+    S83-37971.jpg  Thin Section Photo of Sample ALH 81005                      
+    S83-37972.jpg  Thin Section Photo of Sample ALH 81005                      
+    S83-37973.jpg  Thin Section Photo of Sample ALH 81005                      
+    S83-37967.jpg  Thin Section Photo of Sample ALH 81005                      
+    S83-37968.jpg  Thin Section Photo of Sample ALH 81005                      
+    S83-26747.jpg  Thin Section Photo of Sample ALH 81005                      
+    S83-26749.jpg  Thin Section Photo of Sample ALH 81005                      
+    S83-26750.jpg  Thin Section Photo of Sample ALH 81005                      
+    S83-26751.jpg  Thin Section Photo of Sample ALH 81005                      
+    S83-30487.jpg  Thin Section Photo of Sample ALH 81005                      
+    S83-30488.jpg  Thin Section Photo of Sample ALH 81005                      
+    S83-26678.jpg  Thin Section Photo of Sample ALH 81005                      
+    S83-26679.jpg  Thin Section Photo of Sample ALH 81005                      
+    S83-26680.jpg  Thin Section Photo of Sample ALH 81005                      
+gro06050slice.JPG Photograph of Slice of Sample GRO 06050                      

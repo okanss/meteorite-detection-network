@@ -1,0 +1,2 @@
+epoch,train_loss,train_fine_acc,train_coarse_acc,val_loss,val_fine_acc,val_coarse_acc,lr,seconds
+1,1.8514,0.1979,0.4062,2.0545,0.0793,0.2439,0.0,1.8

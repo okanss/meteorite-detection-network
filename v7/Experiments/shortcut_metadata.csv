@@ -1,0 +1,31 @@
+protocol,level,features,accuracy,macro_f1,n_test
+A_image_level,fine_label,majority baseline,0.18531073446327684,0.009771210676835082,885
+A_image_level,fine_label,id_prefix,0.40790960451977404,0.2022958034916581,885
+A_image_level,fine_label,image_size,0.3593220338983051,0.1088003642422063,885
+A_image_level,fine_label,file_style,0.39887005649717516,0.19606346780188677,885
+A_image_level,fine_label,all,0.5751412429378531,0.43609130621385517,885
+A_image_level,coarse_label,majority baseline,0.5627118644067797,0.1440347071583514,885
+A_image_level,coarse_label,id_prefix,0.6248587570621469,0.31600297968956015,885
+A_image_level,coarse_label,image_size,0.6508474576271186,0.46822522678302103,885
+A_image_level,coarse_label,file_style,0.6734463276836158,0.38108438193930416,885
+A_image_level,coarse_label,all,0.7988700564971751,0.750252292253682,885
+B_fall_disjoint,fine_label,majority baseline,0.019305019305019305,0.0011837121212121212,777
+B_fall_disjoint,fine_label,id_prefix,0.17117117117117117,0.045259880673095845,777
+B_fall_disjoint,fine_label,image_size,0.20334620334620335,0.08014621776258186,777
+B_fall_disjoint,fine_label,file_style,0.23809523809523808,0.0882761836893855,777
+B_fall_disjoint,fine_label,all,0.22393822393822393,0.0764734368628883,777
+B_fall_disjoint,coarse_label,majority baseline,0.4929214929214929,0.1320689655172414,777
+B_fall_disjoint,coarse_label,id_prefix,0.3783783783783784,0.2091936289901574,777
+B_fall_disjoint,coarse_label,image_size,0.555984555984556,0.3564503123618175,777
+B_fall_disjoint,coarse_label,file_style,0.6267696267696268,0.32969751864771224,777
+B_fall_disjoint,coarse_label,all,0.6203346203346203,0.4603214906378647,777
+B_meteorite_disjoint,fine_label,majority baseline,0.1842696629213483,0.009724857685009488,890
+B_meteorite_disjoint,fine_label,id_prefix,0.3831460674157303,0.13646310927310187,890
+B_meteorite_disjoint,fine_label,image_size,0.3865168539325843,0.1348654099725538,890
+B_meteorite_disjoint,fine_label,file_style,0.3550561797752809,0.13562714035501539,890
+B_meteorite_disjoint,fine_label,all,0.5280898876404494,0.30878831646138294,890
+B_meteorite_disjoint,coarse_label,majority baseline,0.5617977528089888,0.14388489208633093,890
+B_meteorite_disjoint,coarse_label,id_prefix,0.5876404494382023,0.2986261137372731,890
+B_meteorite_disjoint,coarse_label,image_size,0.6550561797752809,0.49449327891469574,890
+B_meteorite_disjoint,coarse_label,file_style,0.6449438202247191,0.2869842514095772,890
+B_meteorite_disjoint,coarse_label,all,0.7865168539325843,0.664916276675352,890

@@ -1,0 +1,9 @@
+
+===== 2026-12-15T15:25:03Z /content/venv_mar/bin/python -u swin/run_swin.py --eval-only --checkpoint /content/drive/MyDrive/meteorite_v7/runs/smoke_swin/best_model.pth --split-csv /content/v7/splits/pairing_min50_seed0.csv --images-dir /content/images --out-dir /content/drive/MyDrive/meteorite_v7/runs/smoke_swin_eval --amp --num-workers 8 --limit-per-split 16 --time-images 20
+split pairing_min50_seed0.csv: train 16, val 16, test 16; device cuda
+evaluating checkpoint from epoch 1 (val fine acc 0.049132947976878616)
+  Eval dataset: 16 images -> 346 patches
+scoring split: test (16 images)
+  Eval dataset: 16 images -> 480 patches
+notebook metrics: {'fine_mean_accuracy': 0.125, 'fine_mean_macro_f1': 0.0816, 'fine_mean_macro_pre': 0.0571, 'fine_mean_macro_rec': 0.1429, 'fine_conf_accuracy': 0.0625, 'fine_conf_macro_f1': 0.0476, 'fine_conf_macro_pre': 0.0357, 'fine_conf_macro_rec': 0.0714, 'coarse_mean_accuracy': 0.5625, 'coarse_mean_macro_f1': 0.18, 'coarse_mean_macro_pre': 0.1875, 'coarse_mean_macro_rec': 0.1731}
+timing: {'timed_images': 11, 'warmup_images': 5, 'ms_per_image_median': 48.4, 'ms_per_image_mean': 46.1, 'ms_per_image_p95': 50.2, 'images_per_second': 21.7, 'device': 'cuda', 'gpu': 'NVIDIA A100-SXM4-80GB', 'peak_gpu_mem_gb': 0.6, 'precision': 'bfloat16 autocast', 'parameters_total': 27530887, 'note': 'one image at a time (batch = patches of one image); includes JPEG decoding, patching, both heads; synchronised GPU timing after warm-up'}

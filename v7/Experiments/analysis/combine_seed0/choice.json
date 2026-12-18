@@ -1,0 +1,99 @@
+{
+  "seed": 0,
+  "criterion": "validation macro-F1 per meteorite",
+  "models": [
+    "swin_patch",
+    "swin_whole",
+    "densenet",
+    "vlm"
+  ],
+  "systems": {
+    "fine|swin_patch": {
+      "weights": {
+        "swin_patch": 1.0
+      },
+      "method": "majority",
+      "val_macro_f1": 0.3621163209,
+      "val_accuracy": 0.5078740157
+    },
+    "fine|swin_whole": {
+      "weights": {
+        "swin_whole": 1.0
+      },
+      "method": "mean_logp",
+      "val_macro_f1": 0.3244240249,
+      "val_accuracy": 0.5118110236
+    },
+    "fine|densenet": {
+      "weights": {
+        "densenet": 1.0
+      },
+      "method": "mean_logp",
+      "val_macro_f1": 0.3202839139,
+      "val_accuracy": 0.5039370079
+    },
+    "fine|vlm": {
+      "weights": {
+        "vlm": 1.0
+      },
+      "method": "mean_logp",
+      "val_macro_f1": 0.3077144193,
+      "val_accuracy": 0.4960629921
+    },
+    "fine|combined": {
+      "weights": {
+        "swin_patch": 0.5,
+        "swin_whole": 0.25,
+        "vlm": 0.25
+      },
+      "method": "majority",
+      "val_macro_f1": 0.3831902629,
+      "val_accuracy": 0.5590551181
+    },
+    "coarse|swin_patch": {
+      "weights": {
+        "swin_patch": 1.0
+      },
+      "method": "light_mean",
+      "val_macro_f1": 0.6819375829,
+      "val_accuracy": 0.8346456693
+    },
+    "coarse|swin_whole": {
+      "weights": {
+        "swin_whole": 1.0
+      },
+      "method": "mean_logp",
+      "val_macro_f1": 0.6846229455,
+      "val_accuracy": 0.8700787402
+    },
+    "coarse|densenet": {
+      "weights": {
+        "densenet": 1.0
+      },
+      "method": "mean_logp",
+      "val_macro_f1": 0.6517331446,
+      "val_accuracy": 0.8543307087
+    },
+    "coarse|vlm": {
+      "weights": {
+        "vlm": 1.0
+      },
+      "method": "mean_prob",
+      "val_macro_f1": 0.6939947183,
+      "val_accuracy": 0.8661417323
+    },
+    "coarse|combined": {
+      "weights": {
+        "swin_patch": 0.25,
+        "swin_whole": 0.5,
+        "vlm": 0.25
+      },
+      "method": "mean_logp",
+      "val_macro_f1": 0.7933568467,
+      "val_accuracy": 0.9015748031
+    }
+  },
+  "best_single_fine": "swin_patch",
+  "best_single_coarse": "vlm",
+  "settings_tried": 390
+}

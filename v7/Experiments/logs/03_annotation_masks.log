@@ -1,0 +1,14 @@
+images: 7555
+  has_sample_id    0.819
+  has_scale_value  0.635
+  has_scale_bar    0.843
+  has_other_text   0.015
+  any annotation   0.960
+  mask fraction: mean 0.0428 median 0.0456
+              has_sample_id  has_scale_bar  mask_fraction
+illumination                                             
+                      0.059          0.118          0.003
+PPL                   0.677          0.741          0.037
+RL                    0.887          0.853          0.042
+XPL                   0.914          0.938          0.049
+python3 -I Experiments/scripts/03_annotation_masks.py --image-table       3422.61s user 311.96s system 692% cpu 8:59.16 total

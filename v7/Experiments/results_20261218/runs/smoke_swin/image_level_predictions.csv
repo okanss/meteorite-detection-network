@@ -1,0 +1,17 @@
+image_id,true_fine_idx,true_fine_label,true_coarse_idx,true_coarse_label,pred_fine_mean_idx,pred_fine_mean_label,pred_fine_conf_idx,pred_fine_conf_label,pred_coarse_mean_idx,pred_coarse_mean_label,fine_mean_correct,fine_conf_correct,coarse_mean_correct
+ALHA77256xn.jpg,2,Diogenite,0,Achondrites,4,Eucrite (Polymict),4,Eucrite (Polymict),0,Achondrites,False,False,True
+ALHA77256xn1.jpg,2,Diogenite,0,Achondrites,5,Howardite,5,Howardite,0,Achondrites,False,False,True
+ALHA77256ppl.jpg,2,Diogenite,0,Achondrites,4,Eucrite (Polymict),4,Eucrite (Polymict),0,Achondrites,False,False,True
+ALHA77256ppl1.jpg,2,Diogenite,0,Achondrites,7,L3.5 Chondrite,5,Howardite,0,Achondrites,False,False,True
+ALHA77256refl1.jpg,2,Diogenite,0,Achondrites,4,Eucrite (Polymict),4,Eucrite (Polymict),0,Achondrites,False,False,True
+alha77257xn.jpg,8,Ureilite,0,Achondrites,1,CM2 Chondrite,1,CM2 Chondrite,0,Achondrites,False,False,True
+alha77257ppl.jpg,8,Ureilite,0,Achondrites,1,CM2 Chondrite,1,CM2 Chondrite,2,Enstatite Chondrites,False,False,False
+ALH78019xn.jpg,8,Ureilite,0,Achondrites,4,Eucrite (Polymict),4,Eucrite (Polymict),0,Achondrites,False,False,True
+ALH78019ppl.jpg,8,Ureilite,0,Achondrites,1,CM2 Chondrite,7,L3.5 Chondrite,0,Achondrites,False,False,True
+ALHA78262xn.jpg,8,Ureilite,0,Achondrites,3,EH3 Chondrite,7,L3.5 Chondrite,2,Enstatite Chondrites,False,False,False
+ALHA78262ppl.jpg,8,Ureilite,0,Achondrites,7,L3.5 Chondrite,7,L3.5 Chondrite,0,Achondrites,False,False,True
+alha81011xn.jpg,4,Eucrite (Polymict),0,Achondrites,4,Eucrite (Polymict),4,Eucrite (Polymict),2,Enstatite Chondrites,True,True,False
+alha81011ppl.jpg,4,Eucrite (Polymict),0,Achondrites,4,Eucrite (Polymict),4,Eucrite (Polymict),0,Achondrites,True,True,True
+ALH81312_xn.jpg,1,CM2 Chondrite,1,Carbonaceous Chondrites,7,L3.5 Chondrite,7,L3.5 Chondrite,0,Achondrites,False,False,False
+ALH81312xn2.jpg,1,CM2 Chondrite,1,Carbonaceous Chondrites,7,L3.5 Chondrite,7,L3.5 Chondrite,0,Achondrites,False,False,False
+ALH81312ppl2.jpg,1,CM2 Chondrite,1,Carbonaceous Chondrites,7,L3.5 Chondrite,7,L3.5 Chondrite,0,Achondrites,False,False,False

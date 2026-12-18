@@ -1,0 +1,9 @@
+image_id,true_label,answer,pred_exact,in_vocabulary,true_legacy,pred_legacy
+ALH09010c2_1pt25x_xpl.jpg,L3.4 Chondrite,Aubrite.,Aubrite,True,L3,Aubrite
+ALH09010c2_2pt5x_xpl.jpg,L3.4 Chondrite,Chondrite.,Chondrite,False,L3,Chondrite
+ALH09010c2_1pt25x_ppl.jpg,L3.4 Chondrite,Achondrite.,Achondrite,False,L3,Achondrite
+ALH09010c2_2pt5x_ppl.jpg,L3.4 Chondrite,Chondrite.,Chondrite,False,L3,Chondrite
+ALH09010c2_1pt25x_rl.jpg,L3.4 Chondrite,Chondrite.,Chondrite,False,L3,Chondrite
+ALH09010c2_2pt5x_rl.jpg,L3.4 Chondrite,Larvikite.,Larvikite,False,L3,Larvikite
+alha77005xn.jpg,Shergottite,Chondrite.,Chondrite,False,Shergottite,Chondrite
+ALHA77005xn1.jpg,Shergottite,Chondrite.,Chondrite,False,Shergottite,Chondrite

@@ -1,0 +1,8 @@
+
+===== 2026-12-16T12:53:28Z /content/venv_mar/bin/python -u swin/run_swin.py --eval-only --checkpoint /content/ckpt/C_swin_e09/best_model.pth --split-csv /content/v7/splits/swin_min50.csv --images-dir /content/images --out-dir /content/drive/MyDrive/meteorite_v7/runs/A_C_swin_e09_test --amp --num-workers 8
+split swin_min50.csv: train 4129, val 885, test 885; device cuda
+evaluating checkpoint from epoch 9 (val fine acc 0.7312615347978806)
+  Eval dataset: 885 images -> 16797 patches
+scoring split: test (885 images)
+  Eval dataset: 885 images -> 17388 patches
+notebook metrics: {'fine_mean_accuracy': 0.7864, 'fine_mean_macro_f1': 0.6793, 'fine_mean_macro_pre': 0.7267, 'fine_mean_macro_rec': 0.6637, 'fine_conf_accuracy': 0.7842, 'fine_conf_macro_f1': 0.6787, 'fine_conf_macro_pre': 0.7275, 'fine_conf_macro_rec': 0.6627, 'coarse_mean_accuracy': 0.9616, 'coarse_mean_macro_f1': 0.9329, 'coarse_mean_macro_pre': 0.9587, 'coarse_mean_macro_rec': 0.9111}

@@ -1,0 +1,155 @@
+                      model level      unit  accuracy  accuracy_low  accuracy_high  macro_f1  macro_f1_low  macro_f1_high    accuracy_per_split
+              Swin, patches  type     image  0.449444      0.395958       0.506217  0.296145      0.253124       0.330654 0.458 / 0.434 / 0.456
+              Swin, patches  type meteorite  0.513273      0.459341       0.568210  0.355915      0.293402       0.394684 0.519 / 0.498 / 0.523
+              Swin, patches group     image  0.831636      0.795088       0.864872  0.702181      0.620022       0.772439 0.855 / 0.824 / 0.816
+              Swin, patches group meteorite  0.865583      0.830268       0.897949  0.754921      0.649549       0.826723 0.876 / 0.867 / 0.855
+          Swin, whole image  type     image  0.462303      0.411934       0.515631  0.297044      0.259785       0.333631 0.475 / 0.451 / 0.461
+          Swin, whole image  type meteorite  0.511758      0.460837       0.566014  0.316494      0.268772       0.360718 0.519 / 0.498 / 0.518
+          Swin, whole image group     image  0.831635      0.799275       0.861826  0.719258      0.653816       0.762281 0.855 / 0.821 / 0.819
+          Swin, whole image group meteorite  0.866861      0.832423       0.897770  0.786452      0.693136       0.842369 0.893 / 0.853 / 0.855
+Swin, whole image, balanced  type     image  0.406614      0.362230       0.453610  0.315951      0.273644       0.352388 0.435 / 0.388 / 0.397
+Swin, whole image, balanced  type meteorite  0.513272      0.461949       0.565590  0.387416      0.331109       0.431962 0.528 / 0.476 / 0.536
+Swin, whole image, balanced group     image  0.835476      0.804572       0.863475  0.728783      0.659190       0.774855 0.837 / 0.834 / 0.836
+Swin, whole image, balanced group meteorite  0.883359      0.850937       0.912230  0.791621      0.699931       0.850149 0.893 / 0.876 / 0.882
+          DenseNet121, fine  type     image  0.416885      0.367372       0.469034  0.265467      0.229966       0.300422 0.423 / 0.414 / 0.413
+          DenseNet121, fine  type meteorite  0.477839      0.425274       0.531878  0.302897      0.250804       0.344635 0.472 / 0.498 / 0.464
+          DenseNet121, fine group     image  0.783214      0.748338       0.816723  0.649191      0.579175       0.692800 0.802 / 0.767 / 0.780
+          DenseNet121, fine group meteorite  0.809611      0.770497       0.845995  0.665686      0.562199       0.730923 0.820 / 0.800 / 0.809
+
+A models (three splits)
+                      comparison level   metric  first  second  difference    low   high  p_holm     difference_per_split
+         Swin patches - DenseNet  type accuracy  0.449   0.417       0.033  0.003  0.060   0.108 +0.035 / +0.021 / +0.042
+         Swin patches - DenseNet  type macro_f1  0.296   0.265       0.031 -0.001  0.054   0.294 +0.030 / +0.017 / +0.045
+ Swin whole image - Swin patches  type accuracy  0.462   0.449       0.013 -0.018  0.045   1.000 +0.017 / +0.017 / +0.005
+ Swin whole image - Swin patches  type macro_f1  0.297   0.296       0.001 -0.027  0.036   1.000 +0.019 / -0.009 / -0.006
+ Swin whole image - Swin patches group accuracy  0.832   0.832      -0.000 -0.027  0.027   1.000 +0.000 / -0.003 / +0.003
+ Swin whole image - Swin patches group macro_f1  0.719   0.702       0.017 -0.060  0.088   1.000 +0.023 / +0.019 / +0.010
+Swin balanced - Swin whole image  type accuracy  0.407   0.462      -0.056 -0.085 -0.027   0.001 -0.040 / -0.063 / -0.064
+Swin balanced - Swin whole image  type macro_f1  0.316   0.297       0.019 -0.004  0.038   0.418 +0.026 / +0.019 / +0.012
+Swin balanced - Swin whole image group accuracy  0.835   0.832       0.004 -0.013  0.021   1.000 -0.018 / +0.013 / +0.017
+Swin balanced - Swin whole image group macro_f1  0.729   0.719       0.010 -0.022  0.042   1.000 -0.018 / +0.031 / +0.016
+
+B VLM (split 1)
+            comparison level   metric  first  second  difference    low   high  p_holm difference_per_split
+    VLM - Swin patches  type accuracy  0.429   0.458      -0.030 -0.074  0.014   0.419               -0.030
+    VLM - Swin patches  type macro_f1  0.288   0.297      -0.009 -0.054  0.034   1.000               -0.009
+    VLM - Swin patches group accuracy  0.830   0.855      -0.024 -0.065  0.014   0.419               -0.024
+    VLM - Swin patches group macro_f1  0.713   0.745      -0.032 -0.134  0.080   1.000               -0.032
+VLM - Swin whole image  type accuracy  0.429   0.475      -0.046 -0.087 -0.004   0.139               -0.046
+VLM - Swin whole image  type macro_f1  0.288   0.316      -0.028 -0.070  0.013   0.539               -0.028
+VLM - Swin whole image group accuracy  0.830   0.855      -0.024 -0.057  0.007   0.419               -0.024
+VLM - Swin whole image group macro_f1  0.713   0.768      -0.055 -0.121  0.009   0.347               -0.055
+
+C labels, new falls (split 1)
+                                                         comparison level   metric  first  second  difference    low   high  p_holm difference_per_split
+                                       all labels hidden - original  type accuracy  0.458   0.441       0.017 -0.009  0.043   1.000               +0.017
+                                       all labels hidden - original  type macro_f1  0.297   0.290       0.008 -0.022  0.032   1.000               +0.008
+                                       all labels hidden - original group accuracy  0.855   0.840       0.014  0.000  0.029   0.506               +0.014
+                                       all labels hidden - original group macro_f1  0.745   0.738       0.007 -0.013  0.022   1.000               +0.007
+                                           number hidden - original  type accuracy  0.454   0.441       0.013 -0.014  0.040   1.000               +0.013
+                                           number hidden - original  type macro_f1  0.300   0.290       0.010 -0.015  0.036   1.000               +0.010
+                                           number hidden - original group accuracy  0.861   0.840       0.021  0.005  0.038   0.178               +0.021
+                                           number hidden - original group macro_f1  0.757   0.738       0.019  0.003  0.038   0.220               +0.019
+                                        scale bar hidden - original  type accuracy  0.456   0.441       0.014 -0.012  0.041   1.000               +0.014
+                                        scale bar hidden - original  type macro_f1  0.300   0.290       0.011 -0.020  0.038   1.000               +0.011
+                                        scale bar hidden - original group accuracy  0.855   0.840       0.014 -0.003  0.032   1.000               +0.014
+                                        scale bar hidden - original group macro_f1  0.751   0.738       0.014 -0.004  0.033   1.000               +0.014
+                            all labels hidden - random areas hidden  type accuracy  0.458   0.462      -0.004 -0.024  0.017   1.000               -0.004
+                            all labels hidden - random areas hidden  type macro_f1  0.297   0.305      -0.008 -0.034  0.013   1.000               -0.008
+                            all labels hidden - random areas hidden group accuracy  0.855   0.848       0.006 -0.003  0.015   1.000               +0.006
+                            all labels hidden - random areas hidden group macro_f1  0.745   0.745      -0.000 -0.021  0.013   1.000               -0.000
+                                        labels only - labels hidden  type accuracy  0.214   0.458      -0.245 -0.298 -0.195   0.003               -0.245
+                                        labels only - labels hidden  type macro_f1  0.068   0.297      -0.229 -0.272 -0.176   0.003               -0.229
+                                        labels only - labels hidden group accuracy  0.597   0.855      -0.257 -0.314 -0.204   0.003               -0.257
+                                        labels only - labels hidden group macro_f1  0.312   0.745      -0.433 -0.537 -0.308   0.003               -0.433
+                                 DenseNet: labels hidden - original  type accuracy  0.423   0.414       0.009 -0.023  0.043   1.000               +0.009
+                                 DenseNet: labels hidden - original  type macro_f1  0.267   0.254       0.013 -0.020  0.054   1.000               +0.013
+Swin trained on original: tested with labels hidden - re-saved only  type accuracy  0.454   0.454       0.000  0.000  0.000   1.000               +0.000
+Swin trained on original: tested with labels hidden - re-saved only  type macro_f1  0.299   0.299      -0.001 -0.003  0.002   1.000               -0.001
+Swin trained on original: tested with labels hidden - re-saved only group accuracy  0.817   0.817       0.000 -0.005  0.005   1.000               +0.000
+Swin trained on original: tested with labels hidden - re-saved only group macro_f1  0.699   0.697       0.002 -0.005  0.013   1.000               +0.002
+
+D labels, v6 split
+                            comparison level   metric  first  second  difference    low   high  p_holm difference_per_split
+Swin: labels hidden at test - original  type accuracy  0.740   0.815      -0.075 -0.111 -0.047   0.001               -0.075
+Swin: labels hidden at test - original  type macro_f1  0.606   0.719      -0.113 -0.157 -0.065   0.001               -0.113
+Swin: labels hidden at test - original group accuracy  0.929   0.960      -0.032 -0.052 -0.017   0.001               -0.032
+Swin: labels hidden at test - original group macro_f1  0.876   0.928      -0.052 -0.100 -0.008   0.098               -0.052
+ VLM: labels hidden at test - original  type accuracy  0.410   0.809      -0.399 -0.531 -0.266   0.001               -0.399
+ VLM: labels hidden at test - original  type macro_f1  0.339   0.747      -0.408 -0.447 -0.334   0.001               -0.408
+ VLM: labels hidden at test - original group accuracy  0.794   0.925      -0.131 -0.167 -0.088   0.001               -0.131
+ VLM: labels hidden at test - original group macro_f1  0.719   0.872      -0.153 -0.241 -0.093   0.001               -0.153
+         VLM: re-saved only - original  type accuracy  0.805   0.809      -0.005 -0.017  0.007   0.487               -0.005
+         VLM: re-saved only - original  type macro_f1  0.744   0.747      -0.002 -0.023  0.026   0.945               -0.002
+         VLM: re-saved only - original group accuracy  0.920   0.925      -0.006 -0.015  0.003   0.487               -0.006
+         VLM: re-saved only - original group macro_f1  0.860   0.872      -0.012 -0.032  0.005   0.345               -0.012
+
+E design choices (split 1)
+                             comparison level   metric  first  second  difference    low   high  p_holm difference_per_split
+            fine head only - both heads  type accuracy  0.435   0.458      -0.023 -0.045 -0.003   0.315               -0.023
+            fine head only - both heads  type macro_f1  0.285   0.297      -0.012 -0.032  0.012   1.000               -0.012
+           group head only - both heads group accuracy  0.852   0.855      -0.003 -0.023  0.017   1.000               -0.003
+           group head only - both heads group macro_f1  0.737   0.745      -0.008 -0.031  0.014   1.000               -0.008
+              hierarchy loss 0.2 - none  type accuracy  0.461   0.458       0.003 -0.007  0.012   1.000               +0.003
+              hierarchy loss 0.2 - none  type macro_f1  0.301   0.297       0.003 -0.003  0.011   1.000               +0.003
+              hierarchy loss 0.2 - none group accuracy  0.855   0.855       0.000 -0.004  0.004   1.000               +0.000
+              hierarchy loss 0.2 - none group macro_f1  0.748   0.745       0.003 -0.007  0.019   1.000               +0.003
+              hierarchy loss 0.5 - none  type accuracy  0.458   0.458       0.000 -0.012  0.012   1.000               +0.000
+              hierarchy loss 0.5 - none  type macro_f1  0.299   0.297       0.001 -0.009  0.012   1.000               +0.001
+              hierarchy loss 0.5 - none group accuracy  0.851   0.855      -0.004 -0.011  0.003   1.000               -0.004
+              hierarchy loss 0.5 - none group macro_f1  0.747   0.745       0.002 -0.006  0.017   1.000               +0.002
+                          grey - colour  type accuracy  0.432   0.458      -0.026 -0.060  0.009   1.000               -0.026
+                          grey - colour  type macro_f1  0.270   0.297      -0.027 -0.058  0.007   1.000               -0.027
+                          grey - colour group accuracy  0.855   0.855       0.000 -0.021  0.021   1.000               +0.000
+                          grey - colour group macro_f1  0.731   0.745      -0.014 -0.052  0.017   1.000               -0.014
+             colour-normalised - colour  type accuracy  0.426   0.458      -0.032 -0.058 -0.007   0.142               -0.032
+             colour-normalised - colour  type macro_f1  0.276   0.297      -0.022 -0.046  0.006   1.000               -0.022
+             colour-normalised - colour group accuracy  0.843   0.855      -0.012 -0.033  0.008   1.000               -0.012
+             colour-normalised - colour group macro_f1  0.739   0.745      -0.006 -0.031  0.020   1.000               -0.006
+patch-trained on whole images - patches  type accuracy  0.311   0.458      -0.147 -0.198 -0.099   0.002               -0.147
+patch-trained on whole images - patches  type macro_f1  0.202   0.297      -0.095 -0.135 -0.045   0.002               -0.095
+patch-trained on whole images - patches group accuracy  0.757   0.855      -0.098 -0.145 -0.050   0.004               -0.098
+patch-trained on whole images - patches group macro_f1  0.578   0.745      -0.167 -0.241 -0.078   0.002               -0.167
+
+per meteorite, accuracy
+                                                         comparison level  first  second  difference    low   high  p_holm mcnemar_first_only / second_only / p, per split
+                                            Swin patches - DenseNet  type  0.513   0.478       0.035 -0.006  0.075   0.476              28/17/0.135; 24/24/1; 30/17/0.0789
+                                    Swin whole image - Swin patches  type  0.512   0.513      -0.002 -0.043  0.043   1.000                       25/25/1; 23/23/1; 27/28/1
+                                    Swin whole image - Swin patches group  0.867   0.866       0.001 -0.029  0.032   1.000                15/11/0.557; 11/14/0.69; 13/13/1
+                                   Swin balanced - Swin whole image  type  0.513   0.512       0.002 -0.035  0.037   1.000           16/14/0.856; 20/25/0.551; 20/16/0.618
+                                   Swin balanced - Swin whole image group  0.883   0.867       0.016 -0.003  0.037   0.476                    4/4/1; 9/4/0.267; 12/6/0.238
+                                                 VLM - Swin patches  type  0.485   0.519      -0.034 -0.098  0.030   0.725                                     23/31/0.341
+                                                 VLM - Swin patches group  0.845   0.876      -0.030 -0.078  0.017   0.725                                     11/18/0.265
+                                             VLM - Swin whole image  type  0.485   0.519      -0.034 -0.091  0.022   0.725                                     19/27/0.302
+                                             VLM - Swin whole image group  0.845   0.893      -0.047 -0.093  0.000   0.214                                    10/21/0.0708
+                                       all labels hidden - original  type  0.519   0.519       0.000 -0.030  0.030   1.000                                           6/6/1
+                                       all labels hidden - original group  0.876   0.876       0.000 -0.021  0.022   1.000                                           3/3/1
+                                           number hidden - original  type  0.515   0.519      -0.004 -0.035  0.026   1.000                                           6/7/1
+                                           number hidden - original group  0.880   0.876       0.004 -0.013  0.023   1.000                                           3/2/1
+                                        scale bar hidden - original  type  0.515   0.519      -0.004 -0.035  0.025   1.000                                           6/7/1
+                                        scale bar hidden - original group  0.876   0.876       0.000 -0.021  0.022   1.000                                           3/3/1
+                            all labels hidden - random areas hidden  type  0.519   0.515       0.004 -0.029  0.037   1.000                                           8/7/1
+                            all labels hidden - random areas hidden group  0.876   0.871       0.004  0.000  0.013   1.000                                           1/0/1
+                                        labels only - labels hidden  type  0.296   0.519      -0.223 -0.290 -0.160   0.003                                   9/61/1.28e-10
+                                        labels only - labels hidden group  0.622   0.876      -0.253 -0.318 -0.192   0.003                                   1/60/5.38e-17
+                                 DenseNet: labels hidden - original  type  0.472   0.472       0.000 -0.050  0.050   1.000                                         17/17/1
+Swin trained on original: tested with labels hidden - re-saved only  type  0.511   0.511       0.000  0.000  0.000   1.000                                           0/0/1
+Swin trained on original: tested with labels hidden - re-saved only group  0.833   0.841      -0.009 -0.026  0.000   1.000                                         0/2/0.5
+                             Swin: labels hidden at test - original  type  0.766   0.821      -0.055 -0.093 -0.027   0.001                                  15/53/4.12e-06
+                             Swin: labels hidden at test - original group  0.942   0.962      -0.020 -0.038 -0.007   0.013                                    5/19/0.00661
+                              VLM: labels hidden at test - original  type  0.424   0.821      -0.397 -0.523 -0.267   0.001                                 19/292/5.54e-64
+                              VLM: labels hidden at test - original group  0.821   0.927      -0.106 -0.141 -0.065   0.001                                  17/90/3.51e-13
+                                      VLM: re-saved only - original  type  0.818   0.821      -0.003 -0.015  0.009   0.785                                     11/13/0.839
+                                      VLM: re-saved only - original group  0.923   0.927      -0.004 -0.013  0.005   0.785                                       3/6/0.508
+                                        fine head only - both heads  type  0.506   0.519      -0.013 -0.041  0.014   1.000                                       4/7/0.549
+                                       group head only - both heads group  0.871   0.876      -0.004 -0.030  0.021   1.000                                           5/6/1
+                                          hierarchy loss 0.2 - none  type  0.511   0.519      -0.009 -0.026  0.008   1.000                                       1/3/0.625
+                                          hierarchy loss 0.2 - none group  0.876   0.876       0.000  0.000  0.000   1.000                                           0/0/1
+                                          hierarchy loss 0.5 - none  type  0.524   0.519       0.004 -0.017  0.027   1.000                                           4/3/1
+                                          hierarchy loss 0.5 - none group  0.876   0.876       0.000 -0.013  0.013   1.000                                           1/1/1
+                                                      grey - colour  type  0.472   0.519      -0.047 -0.094  0.000   0.558                                     8/19/0.0522
+                                                      grey - colour group  0.884   0.876       0.009 -0.018  0.035   1.000                                       6/4/0.754
+                                         colour-normalised - colour  type  0.485   0.519      -0.034 -0.071  0.004   0.817                                      7/15/0.134
+                                         colour-normalised - colour group  0.854   0.876      -0.021 -0.055  0.009   1.000                                       4/9/0.267
+                            patch-trained on whole images - patches  type  0.365   0.519      -0.155 -0.228 -0.083   0.002                                  18/54/2.57e-05
+                            patch-trained on whole images - patches group  0.777   0.876      -0.099 -0.161 -0.036   0.022                                    13/36/0.0014

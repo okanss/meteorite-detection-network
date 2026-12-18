@@ -1,0 +1,9 @@
+images_of,level,images,falls,accuracy,low,high
+all,fine,890,195,0.6797753,0.5865381,0.7590361
+all,coarse,890,195,0.9247191,0.8838437,0.9549465
+fall also in training,fine,527,65,0.8026565,0.698549,0.8703247
+fall also in training,coarse,527,65,0.9734345,0.9370073,0.9947917
+new fall,fine,363,130,0.5013774,0.4297214,0.5726744
+new fall,coarse,363,130,0.8539945,0.7969219,0.9059835
+"fall also in training, without CO3.05",fine,372,63,0.7473118,0.6708065,0.8219186
+"new fall, without CO3.05",fine,354,127,0.4943503,0.4231856,0.5661549

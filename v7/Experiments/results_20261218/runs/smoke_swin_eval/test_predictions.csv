@@ -1,0 +1,17 @@
+image_id,true_coarse_label,pred_coarse_label,true_fine_label,pred_fine_label
+ALHA77256xn.jpg,Achondrites,Achondrites,Diogenite,Eucrite (Polymict)
+ALHA77256xn1.jpg,Achondrites,Achondrites,Diogenite,Howardite
+ALHA77256ppl.jpg,Achondrites,Achondrites,Diogenite,Eucrite (Polymict)
+ALHA77256ppl1.jpg,Achondrites,Achondrites,Diogenite,L3.5 Chondrite
+ALHA77256refl1.jpg,Achondrites,Achondrites,Diogenite,L3.5 Chondrite
+alha77257xn.jpg,Achondrites,Ordinary Chondrites,Ureilite,CM2 Chondrite
+alha77257ppl.jpg,Achondrites,Enstatite Chondrites,Ureilite,CM2 Chondrite
+ALH78019xn.jpg,Achondrites,Achondrites,Ureilite,Eucrite (Polymict)
+ALH78019ppl.jpg,Achondrites,Achondrites,Ureilite,CM2 Chondrite
+ALHA78262xn.jpg,Achondrites,Enstatite Chondrites,Ureilite,EH3 Chondrite
+ALHA78262ppl.jpg,Achondrites,Achondrites,Ureilite,L3.5 Chondrite
+alha81011xn.jpg,Achondrites,Enstatite Chondrites,Eucrite (Polymict),Eucrite (Polymict)
+alha81011ppl.jpg,Achondrites,Achondrites,Eucrite (Polymict),Eucrite (Polymict)
+ALH81312_xn.jpg,Carbonaceous Chondrites,Achondrites,CM2 Chondrite,L3.5 Chondrite
+ALH81312xn2.jpg,Carbonaceous Chondrites,Achondrites,CM2 Chondrite,L3.5 Chondrite
+ALH81312ppl2.jpg,Carbonaceous Chondrites,Achondrites,CM2 Chondrite,L3.5 Chondrite

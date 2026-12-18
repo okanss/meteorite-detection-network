@@ -1,0 +1,78 @@
+{
+  "chosen": "balfull",
+  "what": "falls and types balanced, full (powers 0)",
+  "folders": [
+    "I_balfull_s0",
+    "I_balfull_s1",
+    "I_balfull_s2"
+  ],
+  "variant": "mask_all",
+  "options": [
+    "--input",
+    "resize"
+  ],
+  "baseline_folders": [
+    "S_resizeA_masked_B0",
+    "I_base_s1",
+    "I_base_s2"
+  ],
+  "criterion": "validation fine macro-F1 per meteorite, mean of splits 0-2; better than the baseline on at least 2 of 3 splits",
+  "scores": {
+    "balfull": {
+      "mean": 0.3861,
+      "per_split": [
+        0.3892,
+        0.4122,
+        0.3567
+      ]
+    },
+    "scale": {
+      "mean": 0.3745,
+      "per_split": [
+        0.3949,
+        0.3956,
+        0.3329
+      ]
+    },
+    "bal": {
+      "mean": 0.3675,
+      "per_split": [
+        0.3797,
+        0.3903,
+        0.3326
+      ]
+    },
+    "patch": {
+      "mean": 0.348,
+      "per_split": [
+        0.3534,
+        0.3633,
+        0.3275
+      ]
+    },
+    "balaug": {
+      "mean": 0.331,
+      "per_split": [
+        0.3411,
+        0.3363,
+        0.3158
+      ]
+    },
+    "base": {
+      "mean": 0.3229,
+      "per_split": [
+        0.2996,
+        0.3594,
+        0.3097
+      ]
+    },
+    "aug": {
+      "mean": 0.2887,
+      "per_split": [
+        0.3078,
+        0.2903,
+        0.2679
+      ]
+    }
+  }
+}

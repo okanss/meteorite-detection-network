@@ -1,0 +1,13 @@
+images 7555 | batches 1060 | templates 357
+  sample_id    detected 0.819  + template 0.061
+  scale_bar    detected 0.840  + template 0.069
+  scale_value  detected 0.635  + template 0.208
+  meteorite number masked (detected or template): 0.879
+  scale bar or value masked:                      0.934
+  final mask fraction: mean 0.0464, median 0.0474, 95th pct 0.0747
+              id_masked  scale_masked  mask_fraction_final
+illumination                                              
+                  0.059         0.118                0.003
+PPL               0.794         0.925                0.048
+RL                0.937         0.913                0.047
+XPL               0.928         0.961                0.045

@@ -1,0 +1,174 @@
+fine_label,coarse_label,n_coarse_labels,n_images,n_meteorites,in_min50
+CO3.05 Chondrite,Carbonaceous Chondrites,1,1092,218,True
+CM2 Chondrite,Carbonaceous Chondrites,1,1000,284,True
+Howardite,Achondrites,1,273,88,True
+Diogenite,Achondrites,1,251,65,True
+Eucrite (Brecciated),Achondrites,1,241,88,True
+CK5 Chondrite,Carbonaceous Chondrites,1,228,60,True
+CV 3.7 Chondrite Oxidized A,Carbonaceous Chondrites,1,207,53,True
+CV 3.6 Chondrite Reduced,Carbonaceous Chondrites,1,189,40,True
+EH3 Chondrite,Enstatite Chondrites,1,170,54,True
+Ureilite,Achondrites,1,169,54,True
+L3.5 Chondrite,Ordinary Chondrites,1,160,65,True
+CR2 Chondrite,Carbonaceous Chondrites,1,151,47,True
+L6 Chondrite,Ordinary Chondrites,1,151,30,True
+CM1/2 Chondrite,Carbonaceous Chondrites,1,138,37,True
+Mesosiderite,Stony Irons,1,118,35,True
+Eucrite (Unbrecciated),Achondrites,1,111,37,True
+Eucrite (Polymict),Achondrites,1,110,51,True
+Aubrite,Achondrites,1,109,27,True
+H5 Chondrite,Ordinary Chondrites,1,108,28,True
+LL6 Chondrite,Ordinary Chondrites,1,105,22,True
+EL6 Chondrite,Enstatite Chondrites,1,91,19,True
+CK4 Chondrite,Carbonaceous Chondrites,1,88,24,True
+CM1 Chondrite,Carbonaceous Chondrites,1,84,22,True
+CO3 Chondrite,Carbonaceous Chondrites,1,81,16,True
+L3.6 Chondrite,Ordinary Chondrites,1,72,23,True
+L5 Chondrite,Ordinary Chondrites,1,62,15,True
+CK6 Chondrite,Carbonaceous Chondrites,1,61,13,True
+L3.4 Chondrite,Ordinary Chondrites,1,59,25,True
+Achon. Ungrouped,Achondrites,1,57,12,True
+L Chondrite (Impact Melt),Ordinary Chondrites,1,56,10,True
+L4 Chondrite,Ordinary Chondrites,1,55,11,True
+L3.8 Chondrite,Ordinary Chondrites,1,52,18,True
+CO3.15 Chondrite,Carbonaceous Chondrites,1,48,8,False
+H6 Chondrite,Ordinary Chondrites,1,47,9,False
+CV 3.6 Chondrite Oxidized B,Carbonaceous Chondrites,1,46,13,False
+Acapulcoite,Achondrites,1,45,17,False
+LL3.8 Chondrite,Ordinary Chondrites,1,44,11,False
+Shergottite,Achondrites,1,42,10,False
+LL Chondrite (Impt Melt),Ordinary Chondrites,1,40,8,False
+H4 Chondrite,Ordinary Chondrites,1,39,7,False
+L3.2 Chondrite,Ordinary Chondrites,1,38,17,False
+Lunar-Anorth. Breccia,Achondrites,1,38,7,False
+CH Chondrite,Carbonaceous Chondrites,1,36,6,False
+LL5 Chondrite,Ordinary Chondrites,1,34,9,False
+Lunar-Basaltic Breccia,Achondrites,1,32,12,False
+CBa Chondrite,Carbonaceous Chondrites,1,30,7,False
+Enstatite Meteorite Ungr,Enstatite Chondrites,1,30,8,False
+CM Chondrite (Anomalous),Carbonaceous Chondrites,1,30,10,False
+Iron-IAB,Irons,1,28,10,False
+EL3 Chondrite,Enstatite Chondrites,1,27,9,False
+Lunar-Basalt,Achondrites,1,26,7,False
+Eucrite,Achondrites,1,26,5,False
+H Chondrite (Impact Melt),Ordinary Chondrites,1,25,6,False
+Lodranite,Achondrites,1,24,5,False
+R3 Chondrite,Other Chondrites,1,24,8,False
+Ureilite (Aug-Bearing),Achondrites,1,24,11,False
+H4 Chondrite (Anomalous),Ordinary Chondrites,1,23,5,False
+H3.7 Chondrite,Ordinary Chondrites,1,22,9,False
+R6 Chondrite,Other Chondrites,1,22,3,False
+H3.5 Chondrite,Ordinary Chondrites,1,22,8,False
+CV3 Chondrite (Reduced),Carbonaceous Chondrites,1,21,2,False
+LL3.4 Chondrite,Ordinary Chondrites,1,19,8,False
+CBb Chondrite,Carbonaceous Chondrites,1,19,5,False
+H3.6 Chondrite,Ordinary Chondrites,1,18,9,False
+H3.8 Chondrite,Ordinary Chondrites,1,17,11,False
+LL3.6 Chondrite,Ordinary Chondrites,1,17,6,False
+Acapulcoite/Lodranite,Achondrites,1,17,5,False
+EH4 Chondrite,Enstatite Chondrites,1,17,5,False
+L3.7 Chondrite,Ordinary Chondrites,1,16,8,False
+LL4 Chondrite,Ordinary Chondrites,1,16,2,False
+Winonaite,Achondrites,1,16,4,False
+L3.15 Chondrite,Ordinary Chondrites,1,15,8,False
+R4 Chondrite,Other Chondrites,1,15,5,False
+LL3.7 Chondrite,Ordinary Chondrites,1,15,6,False
+Pallasite,Stony Irons,1,15,6,False
+Nakhlite,Achondrites,1,14,4,False
+H5 Chondrite (Anomalous),Ordinary Chondrites,1,14,3,False
+LL3.5 Chondrite,Ordinary Chondrites,1,14,5,False
+L3.05 Chondrite,Ordinary Chondrites,1,12,6,False
+E3 Chondrite (Anomalous),Enstatite Chondrites,1,12,4,False
+E Chondrite (Impact Melt),Enstatite Chondrites,1,12,2,False
+L3.00 Chondrite,Ordinary Chondrites,1,12,6,False
+CH3 Chondrite,Carbonaceous Chondrites,1,12,3,False
+LL3.2 Chondrite,Ordinary Chondrites,1,12,2,False
+EL4 Chondrite,Enstatite Chondrites,1,10,3,False
+L3.3 Chondrite,Ordinary Chondrites,1,10,5,False
+CO3.00 Chondrite,Carbonaceous Chondrites,1,10,2,False
+H5-6 Chondrite,Ordinary Chondrites,1,10,2,False
+Diogenite (Olivine),Achondrites,1,10,4,False
+CO3.6 Chondrite,Carbonaceous Chondrites,1,10,4,False
+Iron-IVA,Irons,1,9,3,False
+CV 3.7 Chondrite Reduced,Carbonaceous Chondrites,1,9,2,False
+Iron-IIIAB,Irons,1,9,3,False
+CV3 Chondrite,Carbonaceous Chondrites,1,9,2,False
+EH4/5 Chondrite,Enstatite Chondrites,1,9,7,False
+LL3.3 Chondrite,Ordinary Chondrites,1,8,4,False
+SNC Orthopyroxenite,Achondrites,1,8,1,False
+EL5 Chondrite,Enstatite Chondrites,1,8,2,False
+Lunar Anorthositic Regolith Breccia,Achondrites,1,8,4,False
+Brachinite,Achondrites,1,8,3,False
+L Chondrite,Ordinary Chondrites,1,7,1,False
+H3.4 Chondrite,Ordinary Chondrites,1,7,4,False
+Ureilite (Anomalous),Achondrites,1,7,3,False
+CR3 Chondrite,Carbonaceous Chondrites,1,6,1,False
+Iron-Ungrouped,Irons,1,6,5,False
+CV 3.1-3.6 Chondrite Reduced,Carbonaceous Chondrites,1,6,1,False
+CK3-6 Chondrite,Carbonaceous Chondrites,1,6,1,False
+R3.8-6 Chondrite,Other Chondrites,1,6,2,False
+H3.9 Chondrite,Ordinary Chondrites,1,6,3,False
+Lunar Polymict Regolith Breccia,Achondrites,1,5,1,False
+Angrite,Achondrites,1,5,2,False
+CV 3.1 Chondrite Oxidized B,Carbonaceous Chondrites,1,5,2,False
+Iron-IAB (Anomalous),Irons,1,5,2,False
+Chondrite Ungrouped,Other Chondrites,1,5,1,False
+CO3.2 Chondrite,Carbonaceous Chondrites,1,5,2,False
+L3 Chondrite,Ordinary Chondrites,1,5,2,False
+Lunar Polymict Anorthositic Regolith Breccia,Achondrites,1,4,1,False
+Eucrite (Cumulate),Achondrites,1,4,2,False
+L3.9 Chondrite,Ordinary Chondrites,1,4,2,False
+CO3.5 Chondrite,Carbonaceous Chondrites,1,4,2,False
+H3 Chondrite,Ordinary Chondrites,1,4,2,False
+CV 3.5 Chondrite Oxidized A,Carbonaceous Chondrites,1,4,1,False
+L3.10 Chondrite,Ordinary Chondrites,1,4,3,False
+Ureilite (Polymict),Achondrites,1,4,1,False
+CK5-6 Chondrite,Carbonaceous Chondrites,1,4,1,False
+CO3 Chondrite (Anomalous),Carbonaceous Chondrites,1,3,1,False
+H6 Chondrite (Anomalous),Ordinary Chondrites,1,3,1,False
+Iron-IIAB,Irons,1,3,2,False
+CO3.4 Chondrite,Carbonaceous Chondrites,1,3,2,False
+CK5/6 Chondrite,Carbonaceous Chondrites,1,3,1,False
+EH6 Chondrite,Enstatite Chondrites,1,3,1,False
+L Melt Breccia,Ordinary Chondrites,1,3,1,False
+Diogenite (Unique),Achondrites,1,3,1,False
+R5 Chondrite,Other Chondrites,1,3,1,False
+CK3 Chondrite,Carbonaceous Chondrites,1,3,1,False
+CR1 Chondrite,Carbonaceous Chondrites,1,3,1,False
+EH5 Chondrite,Enstatite Chondrites,1,2,1,False
+CV 3.05 Chondrite Reduced,Carbonaceous Chondrites,1,2,1,False
+H3.2-3.7 Chondrite,Ordinary Chondrites,1,2,1,False
+R3.6 Chondrite,Other Chondrites,1,2,1,False
+Aubrite (Anomalous),Achondrites,1,2,1,False
+Ureilite (Polymict ?),Achondrites,1,2,1,False
+CV 3.5 Chondrite Oxidized B,Carbonaceous Chondrites,1,2,1,False
+CO3.0 Chondrite,Carbonaceous Chondrites,1,2,1,False
+H Metal,Other Chondrites,1,2,1,False
+Chon. (Kakangari-Like),Other Chondrites,1,2,1,False
+CV 3.5 Chondrite Reduced,Carbonaceous Chondrites,1,2,1,False
+L3.2-3.5 Chondrite,Ordinary Chondrites,1,2,1,False
+H3.3 Chondrite,Ordinary Chondrites,1,2,1,False
+L3.7-3.9 Chondrite,Ordinary Chondrites,1,2,1,False
+L3.3-3.5 Chondrite,Ordinary Chondrites,1,2,1,False
+L3.3-3.6 Chondrite,Ordinary Chondrites,1,2,1,False
+L3.3-3.7 Chondrite,Ordinary Chondrites,1,2,1,False
+L3.4-3.7 Chondrite,Ordinary Chondrites,1,2,1,False
+L3.0-3.9 Chondrite,Ordinary Chondrites,1,2,1,False
+L3.5-3.7 Chondrite,Ordinary Chondrites,1,2,1,False
+L3.5-3.8 Chondrite,Ordinary Chondrites,1,2,1,False
+L3.5-3.9 Chondrite,Ordinary Chondrites,1,2,1,False
+L3.6-4 Chondrite,Ordinary Chondrites,1,2,1,False
+L3.0-3.7 Chondrite,Ordinary Chondrites,1,2,1,False
+L3.7-4 Chondrite,Ordinary Chondrites,1,2,1,False
+H3.5-4 Chondrite,Ordinary Chondrites,1,2,1,False
+L3-6 Chondrite,Ordinary Chondrites,1,2,1,False
+L7 Chondrite,Ordinary Chondrites,1,2,1,False
+LL3.1-3.5 Chondrite,Ordinary Chondrites,1,2,1,False
+Iron-IVB,Irons,1,2,1,False
+LL3.2/3.4 Chondrite,Ordinary Chondrites,1,2,1,False
+LL3.2/3.5 Chondrite,Ordinary Chondrites,1,2,1,False
+Iron-IIE,Irons,1,2,1,False
+L3.2-3.6 Chondrite,Ordinary Chondrites,1,2,1,False
+L/LL3.2 Chondrite,Ordinary Chondrites,1,1,1,False
+Iron IAB-IIICD,Irons,1,1,1,False
+L3.0 Chondrite,Ordinary Chondrites,1,1,1,False

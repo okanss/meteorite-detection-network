@@ -1,0 +1,2 @@
+train_runtime,train_samples_per_second,train_steps_per_second,total_flos,train_loss,epoch,step
+52.07,0.154,0.019,20573953446816.0,3.078925132751465,1.0,1

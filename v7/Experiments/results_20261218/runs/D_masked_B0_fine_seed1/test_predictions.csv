@@ -1,0 +1,779 @@
+image_id,true_fine_label,pred_fine_label
+ALHA77156xn.JPG,EH3 Chondrite,CK5 Chondrite
+ALHA77156ppl.JPG,EH3 Chondrite,EH3 Chondrite
+ALHA77295xn.JPG,EH3 Chondrite,L3.5 Chondrite
+ALHA77295ppl.JPG,EH3 Chondrite,EH3 Chondrite
+alha81001xn.jpg,Eucrite (Unbrecciated),Eucrite (Unbrecciated)
+alha81001ppl.jpg,Eucrite (Unbrecciated),Eucrite (Unbrecciated)
+alha81208xn.jpg,Mesosiderite,Mesosiderite
+ALHA81208ppl.jpg,Mesosiderite,Mesosiderite
+ALHA81208refl.jpg,Mesosiderite,Mesosiderite
+ALH84086xn.jpg,L3.8 Chondrite,Aubrite
+ALH84086ppl.jpg,L3.8 Chondrite,Aubrite
+ALH85070xn.jpg,L3.6 Chondrite,L3.5 Chondrite
+ALH85070ppl.jpg,L3.6 Chondrite,L3.8 Chondrite
+AMU17290_2.5_xn.jpg,CM2 Chondrite,CM2 Chondrite
+AMU17290_5x_xn.jpg,CM2 Chondrite,CM2 Chondrite
+AMU17290_2.5_ppl.jpg,CM2 Chondrite,CM2 Chondrite
+AMU17290_2.5_refl.jpg,CM2 Chondrite,CM2 Chondrite
+DNG06004xn.jpg,CM2 Chondrite,CM2 Chondrite
+DNG06004ppl.jpg,CM2 Chondrite,CM2 Chondrite
+DOM03182_xn.jpg,CM2 Chondrite,CM2 Chondrite
+DOM03182_ppl.jpg,CM2 Chondrite,CM2 Chondrite
+DOM03182_refl.jpg,CM2 Chondrite,CM2 Chondrite
+DOM08001_2.5XN_EUC.jpg,Eucrite (Brecciated),Eucrite (Brecciated)
+DOM08001_2.5PPL_EUC.jpg,Eucrite (Brecciated),Eucrite (Brecciated)
+DOM08008_2.5XN_EUC.jpg,Eucrite (Brecciated),Eucrite (Brecciated)
+DOM08008_2.5PPL_EUC.jpg,Eucrite (Brecciated),Eucrite (Brecciated)
+DOM08009_1pt25x_xpl.jpg,CM2 Chondrite,CM2 Chondrite
+DOM08009_1pt25x_ppl.jpg,CM2 Chondrite,CM1/2 Chondrite
+DOM08009_1pt25x_rpl.jpg,CM2 Chondrite,CM2 Chondrite
+DOM08009_2pt5x_xpl.jpg,CM2 Chondrite,CM2 Chondrite
+DOM08009_2pt5x_ppl.jpg,CM2 Chondrite,CO3.05 Chondrite
+DOM08009_2pt5x_rpl.jpg,CM2 Chondrite,CO3.05 Chondrite
+DOM08011Euc_5x_xpl.jpg,Eucrite (Brecciated),CV 3.7 Chondrite Oxidized A
+DOM08011Euc_5x_ppl.jpg,Eucrite (Brecciated),CV 3.7 Chondrite Oxidized A
+DOM08011Euc_2_5x_ppl.jpg,Eucrite (Brecciated),CV 3.7 Chondrite Oxidized A
+DOM08012UR_2_5x_xpl.jpg,Ureilite,CV 3.7 Chondrite Oxidized A
+DOM08012UR_2_5x_ppl.jpg,Ureilite,Mesosiderite
+DOM08014EUC_2_5x_xpl.jpg,Eucrite (Brecciated),Eucrite (Brecciated)
+DOM08014EUC_5x_xpl.jpg,Eucrite (Brecciated),Eucrite (Unbrecciated)
+DOM08014EUC_2_5x_ppl.jpg,Eucrite (Brecciated),Eucrite (Brecciated)
+DOM08014EUC_5x_ppl.jpg,Eucrite (Brecciated),Eucrite (Brecciated)
+DOM08099_1pt25x_xpl.jpg,L6 Chondrite,LL6 Chondrite
+DOM08099_1pt25x_ppl.jpg,L6 Chondrite,H5 Chondrite
+DOM08099_1pt25x_rl.jpg,L6 Chondrite,L6 Chondrite
+DOM08099_2pt5x_xpl.jpg,L6 Chondrite,L5 Chondrite
+DOM08099_2pt5x_ppl.jpg,L6 Chondrite,Diogenite
+DOM08099_2pt5x_rl.jpg,L6 Chondrite,L6 Chondrite
+DOM08468_1pt25x_xpl.jpg,L3.5 Chondrite,CO3.05 Chondrite
+DOM08468_1pt25x_ppl.jpg,L3.5 Chondrite,CO3.05 Chondrite
+DOM08468_1pt25x_rpl.jpg,L3.5 Chondrite,CO3.05 Chondrite
+DOM08468_2pt5x_xpl.jpg,L3.5 Chondrite,L4 Chondrite
+DOM08468_2pt5x_ppl.jpg,L3.5 Chondrite,CO3.05 Chondrite
+DOM08468_2pt5x_rpl.jpg,L3.5 Chondrite,Eucrite (Brecciated)
+DOM10102_1pt25x_xpl.jpg,CV 3.6 Chondrite Reduced,CV 3.7 Chondrite Oxidized A
+DOM10102_1pt25x_ppl.jpg,CV 3.6 Chondrite Reduced,CV 3.7 Chondrite Oxidized A
+DOM10102_1pt25x_rl.jpg,CV 3.6 Chondrite Reduced,Eucrite (Brecciated)
+DOM10102_2pt5x_xpl.jpg,CV 3.6 Chondrite Reduced,LL6 Chondrite
+DOM10102_2pt5x_ppl.jpg,CV 3.6 Chondrite Reduced,L3.8 Chondrite
+DOM10102_2pt5x_rl.jpg,CV 3.6 Chondrite Reduced,CO3.05 Chondrite
+dom10122c2_1pt25x_rl.jpg,Mesosiderite,CO3.05 Chondrite
+dom10122c2_2pt5x_rl.jpg,Mesosiderite,Eucrite (Brecciated)
+DOM10257c2_1pt25x_xpl.jpg,CV 3.6 Chondrite Reduced,CR2 Chondrite
+DOM10257c2_2pt5x_xpl.jpg,CV 3.6 Chondrite Reduced,CR2 Chondrite
+DOM10257c2_1pt25x_ppl.jpg,CV 3.6 Chondrite Reduced,CR2 Chondrite
+DOM10257c2_2pt5x_ppl.jpg,CV 3.6 Chondrite Reduced,CR2 Chondrite
+DOM10257c2_1pt25x_rl.jpg,CV 3.6 Chondrite Reduced,CM2 Chondrite
+DOM10257c2_2pt5x_rl.jpg,CV 3.6 Chondrite Reduced,L3.6 Chondrite
+DOM10350_1pt25x_xpl.jpg,Diogenite,Eucrite (Unbrecciated)
+DOM10350_1pt25x_ppl.jpg,Diogenite,Achon. Ungrouped
+DOM10350_1pt25x_rl.jpg,Diogenite,Ureilite
+DOM10350_2pt5x_xpl.jpg,Diogenite,Eucrite (Unbrecciated)
+DOM10350_2pt5x_ppl.jpg,Diogenite,L Chondrite (Impact Melt)
+DOM10350_2pt5x_rl.jpg,Diogenite,Diogenite
+DOM10351_1pt25x_xpl.jpg,CV 3.6 Chondrite Reduced,CV 3.7 Chondrite Oxidized A
+DOM10351_1pt25x_ppl.jpg,CV 3.6 Chondrite Reduced,CV 3.7 Chondrite Oxidized A
+DOM10351_1pt25x_rl.jpg,CV 3.6 Chondrite Reduced,CV 3.7 Chondrite Oxidized A
+DOM10351_2pt5x_xpl.jpg,CV 3.6 Chondrite Reduced,CO3.05 Chondrite
+DOM10351_2pt5x_ppl.jpg,CV 3.6 Chondrite Reduced,CR2 Chondrite
+DOM10351_2pt5x_rl.jpg,CV 3.6 Chondrite Reduced,CV 3.7 Chondrite Oxidized A
+DOM10900_1pt25x_xpl.jpg,CO3.05 Chondrite,CO3.05 Chondrite
+DOM10900_1pt25x_ppl.jpg,CO3.05 Chondrite,CO3.05 Chondrite
+DOM10900_2pt5x_xpl.jpg,CO3.05 Chondrite,CO3.05 Chondrite
+DOM10900_2pt5x_ppl.jpg,CO3.05 Chondrite,CO3.05 Chondrite
+DOM10900_2pt5x_rl.jpg,CO3.05 Chondrite,CO3.05 Chondrite
+DOM14201c2_1pt25x_XPL.jpg,L3.6 Chondrite,L3.6 Chondrite
+DOM14201c2_1pt25x_PPL.jpg,L3.6 Chondrite,CO3.05 Chondrite
+DOM14201c2_1pt25x_RL.jpg,L3.6 Chondrite,CM2 Chondrite
+DOM14225c2_1pt25x_XPL.jpg,L3.8 Chondrite,H5 Chondrite
+DOM14225c2_1pt25x_PPL.jpg,L3.8 Chondrite,L4 Chondrite
+DOM14225c2_1pt25x_RL.jpg,L3.8 Chondrite,H5 Chondrite
+DOM14289c2_1pt25x_XPL.jpg,Achon. Ungrouped,CM2 Chondrite
+DOM14289c2_2pt5x_XPL.jpg,Achon. Ungrouped,CV 3.7 Chondrite Oxidized A
+DOM14289c2_5x_XPL.jpg,Achon. Ungrouped,Eucrite (Unbrecciated)
+DOM14289c2_1pt25x_PPL.jpg,Achon. Ungrouped,Ureilite
+DOM14289c2_1pt25x_RL.jpg,Achon. Ungrouped,Ureilite
+DOM14289c4_2pt5x_RL.jpg,Achon. Ungrouped,CM2 Chondrite
+DOM14359c2_2pt5x_XPL.jpg,CO3.05 Chondrite,CO3.05 Chondrite
+DOM14359c2_5x_XPL.jpg,CO3.05 Chondrite,CM2 Chondrite
+DOM14359c2_2pt5x_PPL.jpg,CO3.05 Chondrite,EH3 Chondrite
+DOM14359c2_5x_PPL.jpg,CO3.05 Chondrite,CM2 Chondrite
+DOM14359c2_2pt5x_RL.jpg,CO3.05 Chondrite,EH3 Chondrite
+DOM14359c2_5x_RL.jpg,CO3.05 Chondrite,Eucrite (Brecciated)
+DOM18070-5X-xn.jpg,CO3.05 Chondrite,CV 3.6 Chondrite Reduced
+DOM18070-5X-ppl.jpg,CO3.05 Chondrite,CV 3.6 Chondrite Reduced
+DOM18071c2_2pt5x_xpl.jpg,CO3.05 Chondrite,CO3.05 Chondrite
+DOM18071c2_2pt5x_ppl.jpg,CO3.05 Chondrite,CM2 Chondrite
+DOM18160c2_5x_xn.JPG,L5 Chondrite,CV 3.6 Chondrite Reduced
+DOM18160c2_5x_ppl.JPG,L5 Chondrite,L6 Chondrite
+DOM18160c2_5x_refl.JPG,L5 Chondrite,Eucrite (Brecciated)
+DOM18166c2_2pt5x_xpl.jpg,L5 Chondrite,CK5 Chondrite
+DOM18166c2_2pt5x_ppl.jpg,L5 Chondrite,CK5 Chondrite
+DOM18293-5X-xn.jpg,Eucrite (Brecciated),Eucrite (Polymict)
+DOM18293-5X-ppl.jpg,Eucrite (Brecciated),Eucrite (Polymict)
+DOM18420c2_5x_xpl_Medium_Resolution.JPG,L3.6 Chondrite,L3.6 Chondrite
+DOM18420c2_5x_ppl_Medium_Resolution.JPG,L3.6 Chondrite,L3.6 Chondrite
+DOM18420c2_5x_rl_Medium_Resolution.JPG,L3.6 Chondrite,L3.6 Chondrite
+DOM18447c2_5x_xpl_Medium_Resolution.JPG,L3.5 Chondrite,L5 Chondrite
+DOM18447c2_5x_ppl_Medium_Resolution.JPG,L3.5 Chondrite,CK5 Chondrite
+DOM18447c2_5x_rl_Medium_Resolution.JPG,L3.5 Chondrite,CO3 Chondrite
+DOM18506c2_5x_xpl_Medium_Resolution.JPG,H5 Chondrite,L5 Chondrite
+DOM18506c2_5x_ppl_Medium_Resolution.JPG,H5 Chondrite,H5 Chondrite
+DOM18506c2_5x_rl_Medium_Resolution.JPG,H5 Chondrite,CR2 Chondrite
+DOM18623c2_5x_xpl.JPG,L Chondrite (Impact Melt),CK5 Chondrite
+DOM18623c2_5x_ppl.JPG,L Chondrite (Impact Melt),CV 3.6 Chondrite Reduced
+DOM18623c2_5x_rl.JPG,L Chondrite (Impact Melt),Ureilite
+DOM18787c2_1pt25x_xpl.jpg,Howardite,Howardite
+DOM18787c2_1pt25x_ppl.jpg,Howardite,Howardite
+DOM19035_2_5x_xpl.JPG,CK6 Chondrite,CK5 Chondrite
+DOM19035_2_5x_ppl.JPG,CK6 Chondrite,CK5 Chondrite
+DOM19035_2_5x_rl.JPG,CK6 Chondrite,CK5 Chondrite
+DOM19120_5_0x_xpl.jpg,CR2 Chondrite,CV 3.6 Chondrite Reduced
+DOM19120_5_0x_ppl.jpg,CR2 Chondrite,CV 3.6 Chondrite Reduced
+DOM19346_2_5x_xpl.JPG,Eucrite (Brecciated),Eucrite (Polymict)
+DOM19346_2_5x_ppl.JPG,Eucrite (Brecciated),Eucrite (Polymict)
+DOM19346_2_5x_rl.JPG,Eucrite (Brecciated),L6 Chondrite
+EET16100c2_2pt5x_xpl.jpg,CM1 Chondrite,CM1 Chondrite
+EET16100c2_2pt5x_ppl.jpg,CM1 Chondrite,CM1 Chondrite
+EET16100c2_2pt5x_rl.jpg,CM1 Chondrite,CM2 Chondrite
+EET16154-5X-xn.jpg,L3.5 Chondrite,Ureilite
+EET16154-5X-ppl.jpg,L3.5 Chondrite,Ureilite
+EET16154-5X-refl.jpg,L3.5 Chondrite,L3.6 Chondrite
+eet83212xn.jpg,Eucrite (Polymict),Howardite
+eet83212ppl.jpg,Eucrite (Polymict),Eucrite (Polymict)
+eet83250xn.jpg,CM2 Chondrite,CM1/2 Chondrite
+eet83250ppl.jpg,CM2 Chondrite,CM1/2 Chondrite
+EET83250refl.JPG,CM2 Chondrite,CM1/2 Chondrite
+eet83334xn.jpg,CM1 Chondrite,CM2 Chondrite
+eet83334ppl.jpg,CM1 Chondrite,CM1/2 Chondrite
+EET83334refl.JPG,CM1 Chondrite,CM2 Chondrite
+eet83389xn.jpg,CM2 Chondrite,CM2 Chondrite
+eet83389ppl.jpg,CM2 Chondrite,CM2 Chondrite
+EET83389refl.JPG,CM2 Chondrite,CM1/2 Chondrite
+eet87528xn.jpg,Howardite,Howardite
+eet87528ppl.jpg,Howardite,Diogenite
+eet90029xn.jpg,Eucrite (Unbrecciated),Eucrite (Brecciated)
+eet90029ppl.jpg,Eucrite (Unbrecciated),Eucrite (Brecciated)
+eet90029refl.jpg,Eucrite (Unbrecciated),CM2 Chondrite
+EET90083xn.jpg,L3.5 Chondrite,L3.4 Chondrite
+EET90083ppl.jpg,L3.5 Chondrite,L3.8 Chondrite
+EET90248xn.jpg,CO3 Chondrite,CO3.05 Chondrite
+eet90248ppl.jpg,CO3 Chondrite,CO3.05 Chondrite
+EET_92_003_13_PPL_30X.jpg,Eucrite (Brecciated),Howardite
+EET_92_003_13_REF_30X.jpg,Eucrite (Brecciated),Howardite
+EET_92_003_13_XN_30X.jpg,Eucrite (Brecciated),CK5 Chondrite
+EET96003-xpl.jpg,Howardite,Diogenite
+EET96003_2_5xn.JPG,Howardite,L3.6 Chondrite
+EET96004-xpl.jpg,Howardite,CK5 Chondrite
+EET96004_2_5xn.JPG,Howardite,CK5 Chondrite
+EET96160_2_5xn.JPG,L3.6 Chondrite,L3.6 Chondrite
+EET99430_xn.jpg,CK4 Chondrite,CK4 Chondrite
+EET99430_ppl.jpg,CK4 Chondrite,CK4 Chondrite
+EET99430_refl.jpg,CK4 Chondrite,CK4 Chondrite
+EET99437_xn.jpg,CM2 Chondrite,CM2 Chondrite
+EET99437_ppl.jpg,CM2 Chondrite,CM2 Chondrite
+EET99437_refl.jpg,CM2 Chondrite,CM2 Chondrite
+EET_99_443_6_PPL_30X.jpg,Howardite,Howardite
+EET_99_443_6_REF_30X.jpg,Howardite,Eucrite (Brecciated)
+EET_99_443_6_XN_30X.jpg,Howardite,Eucrite (Brecciated)
+GRA06131refl.jpg,CM2 Chondrite,CM1/2 Chondrite
+GRA06172xn.jpg,CM2 Chondrite,CM2 Chondrite
+GRA06172ppl.jpg,CM2 Chondrite,CM2 Chondrite
+gra95205xn.jpg,Ureilite,Ureilite
+GRA95205ppl.jpg,Ureilite,Ureilite
+GRA98030_1_25xn.jpg,Howardite,Howardite
+GRA98032_1_25xn.jpg,Ureilite,Ureilite
+gra98032xn.jpg,Ureilite,Ureilite
+gra98032ppl.jpg,Ureilite,Ureilite
+GRO17009-5X-xn.jpg,L3.8 Chondrite,CV 3.6 Chondrite Reduced
+GRO17009-5X-ppl.jpg,L3.8 Chondrite,CV 3.6 Chondrite Reduced
+GRO17009-5X-refl.jpg,L3.8 Chondrite,EH3 Chondrite
+GRO17026-5X-xn.jpg,L3.4 Chondrite,L3.6 Chondrite
+GRO17026-5X-ppl.jpg,L3.4 Chondrite,L3.6 Chondrite
+GRO17026-5X-refl.jpg,L3.4 Chondrite,CR2 Chondrite
+GRO17039_2.5_xn.jpg,Eucrite (Polymict),Eucrite (Unbrecciated)
+GRO17039_2.5_ppl.jpg,Eucrite (Polymict),Eucrite (Polymict)
+GRO17060c2_5x_xn.JPG,EH3 Chondrite,L3.6 Chondrite
+GRO17060c2_5x_ppl.JPG,EH3 Chondrite,L3.6 Chondrite
+GRO17060c2_5x_refl.JPG,EH3 Chondrite,L4 Chondrite
+GRO17119c2_5x_xpl.JPG,Achon. Ungrouped,CV 3.6 Chondrite Reduced
+GRO17119c2_5x_ppl.JPG,Achon. Ungrouped,H5 Chondrite
+GRO17119c2_5x_rl.JPG,Achon. Ungrouped,Eucrite (Unbrecciated)
+GRO17167-5X-xn.jpg,L3.4 Chondrite,L3.6 Chondrite
+GRO17167-5X-ppl.jpg,L3.4 Chondrite,L3.6 Chondrite
+GRO17167-5X-refl.jpg,L3.4 Chondrite,H5 Chondrite
+GRO17168_2.5_xn.jpg,Eucrite (Polymict),CK5 Chondrite
+GRO17168_2.5_ppl.jpg,Eucrite (Polymict),CK5 Chondrite
+GRO17168_5x_ppl.jpg,Eucrite (Polymict),CK6 Chondrite
+GRO17169_2.5_xn.jpg,CK4 Chondrite,CK5 Chondrite
+GRO17169_2.5_ppl.jpg,CK4 Chondrite,CK5 Chondrite
+GRO17169_2.5_refl.jpg,CK4 Chondrite,CR2 Chondrite
+GRO17169_5x_refl.jpg,CK4 Chondrite,CR2 Chondrite
+GRO17177-5X-xn.jpg,L3.4 Chondrite,CO3 Chondrite
+GRO17177-5X-ppl.jpg,L3.4 Chondrite,CO3 Chondrite
+GRO17177-5X-refl.jpg,L3.4 Chondrite,H5 Chondrite
+GRO17189_2.5_xn.jpg,Eucrite (Polymict),CK5 Chondrite
+GRO17189_2.5_xn2.jpg,Eucrite (Polymict),CK5 Chondrite
+GRO17189_2.5_ppl2.jpg,Eucrite (Polymict),CK5 Chondrite
+GRO17189_2.5_ppl.jpg,Eucrite (Polymict),CK5 Chondrite
+GRO17211_2.5_xn.jpg,Eucrite (Polymict),Howardite
+GRO17211_5x_xn.jpg,Eucrite (Polymict),Eucrite (Unbrecciated)
+GRO17211_2.5_ppl.jpg,Eucrite (Polymict),CK5 Chondrite
+GRO95517xn.JPG,EH3 Chondrite,CM1/2 Chondrite
+GRO95517ppl.JPG,EH3 Chondrite,EH3 Chondrite
+GRO95645-xpl.jpg,CM1 Chondrite,CM2 Chondrite
+GRO95645_2_5xn.JPG,CM1 Chondrite,CM2 Chondrite
+GRO95645-ppl.jpg,CM1 Chondrite,CM2 Chondrite
+GRO95645_2_5ppl.JPG,CM1 Chondrite,CM2 Chondrite
+how88401xn.jpg,Eucrite (Brecciated),Eucrite (Brecciated)
+how88401ppl.jpg,Eucrite (Brecciated),Eucrite (Brecciated)
+LAP02336_xn.jpg,CM2 Chondrite,CM2 Chondrite
+LAP02336_ppl.jpg,CM2 Chondrite,CM2 Chondrite
+LAP02336_refl.jpg,CM2 Chondrite,CM2 Chondrite
+LAP02342_xn.jpg,CR2 Chondrite,CR2 Chondrite
+LAP02342_ppl.jpg,CR2 Chondrite,CR2 Chondrite
+LAP02342_refl.jpg,CR2 Chondrite,CR2 Chondrite
+LAP02349_xn.jpg,CM2 Chondrite,CM2 Chondrite
+LAP02349_ppl.jpg,CM2 Chondrite,CM2 Chondrite
+LAP02349_refl.jpg,CM2 Chondrite,Eucrite (Brecciated)
+LAP031158_xn.jpg,CK5 Chondrite,CK4 Chondrite
+LAP031158_ppl.jpg,CK5 Chondrite,CM2 Chondrite
+LAP031158_refl.jpg,CK5 Chondrite,CO3.05 Chondrite
+LAP031214_xn.jpg,CM2 Chondrite,CM1 Chondrite
+LAP031214_ppl.jpg,CM2 Chondrite,CM1 Chondrite
+LAP031214_refl.jpg,CM2 Chondrite,CM2 Chondrite
+LAP_03_569_6_PPL_30X.jpg,Diogenite,Diogenite
+LAP_03_569_6_REF_30X.jpg,Diogenite,Diogenite
+LAP_03_569_6_XN_30X.jpg,Diogenite,Diogenite
+Thin_Section_LAP_03_587_9_PPL_30X_medium_resolution.jpg,Ureilite,Ureilite
+Thin_Section_LAP_03_587_9_REF_30X_medium_resolution.jpg,Ureilite,Ureilite
+Thin_Section_LAP_03_587_9_XN_30X_medium_resolution.jpg,Ureilite,Ureilite
+LAP03784_xn.jpg,CK5 Chondrite,CM2 Chondrite
+LAP03784_ppl.jpg,CK5 Chondrite,CK4 Chondrite
+LAP03784_refl.jpg,CK5 Chondrite,CO3.05 Chondrite
+LAP04514xn.jpg,CM2 Chondrite,CM2 Chondrite
+LAP04572xn2.jpg,CK5 Chondrite,CM2 Chondrite
+LAP04572xn1.jpg,CK5 Chondrite,CM2 Chondrite
+LAP04572ppl.jpg,CK5 Chondrite,CM2 Chondrite
+LAP04572ppl2.jpg,CK5 Chondrite,CM2 Chondrite
+LAP04572refl.jpg,CK5 Chondrite,CM1/2 Chondrite
+LAP04672refl.jpg,H5 Chondrite,L3.5 Chondrite
+LAP04689refl.jpg,H5 Chondrite,CM2 Chondrite
+lap04720xn.JPG,CR2 Chondrite,CR2 Chondrite
+lap04720ppl.JPG,CR2 Chondrite,L3.5 Chondrite
+lap04720refl.JPG,CR2 Chondrite,L3.5 Chondrite
+lap04721xn.JPG,CR2 Chondrite,CR2 Chondrite
+lap04721ppl.JPG,CR2 Chondrite,L3.5 Chondrite
+LAP04741refl.jpg,H5 Chondrite,CM2 Chondrite
+lap04754xn.JPG,CM2 Chondrite,CM2 Chondrite
+lap04754ppl.JPG,CM2 Chondrite,CM2 Chondrite
+LAP_04_838_5_PPL_30X.jpg,Howardite,Aubrite
+LAP_04_838_5_REF_30X.jpg,Howardite,Howardite
+LAP_04_838_5_XN_30X.jpg,Howardite,Howardite
+LAP10030_1pt25x_xpl.jpg,CK5 Chondrite,CK4 Chondrite
+LAP10030_1pt25x_ppl.jpg,CK5 Chondrite,CK4 Chondrite
+LAP10030_1pt25x_rl.jpg,CK5 Chondrite,CO3.05 Chondrite
+LAP10030_2pt5x_xpl.jpg,CK5 Chondrite,CK4 Chondrite
+LAP10030_2pt5x_ppl.jpg,CK5 Chondrite,CK4 Chondrite
+LAP10030_2pt5x_rl.jpg,CK5 Chondrite,LL6 Chondrite
+LAP10030_xn.jpg,CK5 Chondrite,CK4 Chondrite
+LAP10030_xn2.jpg,CK5 Chondrite,CK4 Chondrite
+LAP10030_ppl.jpg,CK5 Chondrite,CK4 Chondrite
+LAP10030_ppl2.jpg,CK5 Chondrite,CK4 Chondrite
+LAP10030_refl.jpg,CK5 Chondrite,CK5 Chondrite
+LAP10030_refl2.jpg,CK5 Chondrite,LL6 Chondrite
+LAP10101c2_2pt5x_xpl.jpg,Howardite,Howardite
+LAP10101c2_1pt25x_xpl.jpg,Howardite,Howardite
+LAP10101c2_2pt5x_ppl.jpg,Howardite,Howardite
+LAP10101c2_1pt25x_ppl.jpg,Howardite,Howardite
+LAP10101c2_1pt25x_rl.jpg,Howardite,Howardite
+LAP10101c2_2pt5x_rl.jpg,Howardite,Diogenite
+LAP10130c2_1pt25x_xpl.jpg,EL6 Chondrite,L5 Chondrite
+LAP10130c2_2pt5x_xpl.jpg,EL6 Chondrite,Eucrite (Unbrecciated)
+LAP10130c2_1pt25x_ppl.jpg,EL6 Chondrite,CK5 Chondrite
+LAP10130c2_2pt5x_ppl.jpg,EL6 Chondrite,EL6 Chondrite
+LAP10130c2_1pt25x_rl.jpg,EL6 Chondrite,CO3.05 Chondrite
+LAP10130c2_2pt5x_rl.jpg,EL6 Chondrite,L6 Chondrite
+LAR04319_xn.jpg,CM2 Chondrite,CM2 Chondrite
+LAR04319_ppl.jpg,CM2 Chondrite,CM2 Chondrite
+LAR04319_refl.jpg,CM2 Chondrite,CM2 Chondrite
+LAR06502_2.5XN_LIM.jpg,H5 Chondrite,EH3 Chondrite
+LAR06502_2.5PPL_LIM.jpg,H5 Chondrite,EH3 Chondrite
+LAR06502_2.5REF_LIM.jpg,H5 Chondrite,CV 3.6 Chondrite Reduced
+LAR06618_2.5PPL_UR.jpg,Ureilite,Ureilite
+LAR06618_2.5XPL_UR.jpg,Ureilite,Ureilite
+LAR06621xn.jpg,Howardite,CM2 Chondrite
+LAR06621ppl.jpg,Howardite,EH3 Chondrite
+LAR06654LIM_2.5x_xpl.jpg,L5 Chondrite,Eucrite (Brecciated)
+LAR06654LIM_2.5x_ppl.jpg,L5 Chondrite,Aubrite
+LAR06654LIM_5x_xpl.jpg,L5 Chondrite,L4 Chondrite
+LAR06654LIM_5x_ppl.jpg,L5 Chondrite,Aubrite
+LAR06691MESO_2.5x_xpl.jpg,Mesosiderite,Howardite
+LAR06691MESO_2.5x_ppl.jpg,Mesosiderite,Eucrite (Brecciated)
+LAR06691MESO_5x_xpl.jpg,Mesosiderite,CR2 Chondrite
+LAR06691MESO_5x_ppl.jpg,Mesosiderite,CR2 Chondrite
+LAR06719_6_5x_xpl.jpg,Ureilite,Ureilite
+LAR06719_6_2.5x_xpl.jpg,Ureilite,Ureilite
+LAR06719_6_5x_ppl.jpg,Ureilite,Ureilite
+LAR06719_6_5x_ppl_1.jpg,Ureilite,Ureilite
+LAR06719_6_2.5x_ppl.jpg,Ureilite,Ureilite
+LAR12128c2_2pt5x_XPL.jpg,EH3 Chondrite,CM2 Chondrite
+LAR12128c2_5x_XPL.jpg,EH3 Chondrite,Ureilite
+LAR12128c2_2pt5x_PPL.jpg,EH3 Chondrite,L3.6 Chondrite
+LAR12128c2_5x_PPL.jpg,EH3 Chondrite,L6 Chondrite
+LAR12128c2_2pt5x_RL.jpg,EH3 Chondrite,EH3 Chondrite
+LAR12128c2_5x_RL.jpg,EH3 Chondrite,EH3 Chondrite
+LAR12244c2_2.5x_xpl.jpg,EH3 Chondrite,EH3 Chondrite
+LAR12244c2_5x_xpl.jpg,EH3 Chondrite,EH3 Chondrite
+LAR12244c2_2.5x_ppl.jpg,EH3 Chondrite,EH3 Chondrite
+LAR12244c2_5x_ppl.jpg,EH3 Chondrite,Mesosiderite
+LAR12244c2_2.5x_rl.jpg,EH3 Chondrite,EH3 Chondrite
+LAR12244c2_5x_rl.jpg,EH3 Chondrite,EH3 Chondrite
+LAR12246c2_2pt5x_xpl.jpg,CO3 Chondrite,CO3 Chondrite
+LAR12246c2_1pt25x_xpl.jpg,CO3 Chondrite,CM2 Chondrite
+LAR12246c2_2pt5x_ppl.jpg,CO3 Chondrite,CM2 Chondrite
+LAR12246c2_1pt25x_ppl.jpg,CO3 Chondrite,CM2 Chondrite
+LAR12246c2_1pt25x_rl.jpg,CO3 Chondrite,CO3 Chondrite
+LAR12246c2_2pt5x_rl.jpg,CO3 Chondrite,CO3 Chondrite
+LAR12279c2_2.5x_xpl.jpg,EL6 Chondrite,CV 3.6 Chondrite Reduced
+LAR12279c2_5x_xpl.jpg,EL6 Chondrite,EH3 Chondrite
+LAR12279c2_2.5x_ppl.jpg,EL6 Chondrite,CV 3.6 Chondrite Reduced
+LAR12279c2_5x_ppl.jpg,EL6 Chondrite,EH3 Chondrite
+LAR12279c2_2.5x_rl.jpg,EL6 Chondrite,CV 3.6 Chondrite Reduced
+LAR12279c2_5x_rl.jpg,EL6 Chondrite,L6 Chondrite
+lew85305xn.jpg,Eucrite (Unbrecciated),Eucrite (Unbrecciated)
+lew85305ppl.jpg,Eucrite (Unbrecciated),Eucrite (Polymict)
+lew85305refl.jpg,Eucrite (Unbrecciated),Eucrite (Unbrecciated)
+lew85313xn.jpg,Howardite,Howardite
+lew85313ppl.jpg,Howardite,Aubrite
+lew85441xn.jpg,Howardite,Eucrite (Polymict)
+lew85441ppl.jpg,Howardite,Howardite
+lew86001xn.jpg,Eucrite (Polymict),Eucrite (Brecciated)
+lew86001ppl.jpg,Eucrite (Polymict),Eucrite (Brecciated)
+lew86002xn.jpg,Eucrite (Brecciated),Eucrite (Unbrecciated)
+lew86002ppl.jpg,Eucrite (Brecciated),Eucrite (Polymict)
+lew87006xn.jpg,Mesosiderite,Mesosiderite
+LEW87006ppl.jpg,Mesosiderite,Mesosiderite
+LEW87006refl.jpg,Mesosiderite,Mesosiderite
+LEW_87_007_10_PPL_30X.jpg,Aubrite,Diogenite
+LEW_87_007_10_REF_30X.jpg,Aubrite,Aubrite
+LEW_87_007_10_XN_30X.jpg,Aubrite,Eucrite (Brecciated)
+lew87007xn.jpg,Aubrite,Aubrite
+LEW87007ppl.jpg,Aubrite,Aubrite
+lew87010xn.jpg,Eucrite (Unbrecciated),Eucrite (Unbrecciated)
+lew87010ppl.jpg,Eucrite (Unbrecciated),Eucrite (Polymict)
+LEW_87_020_7_PPL_30X.jpg,Aubrite,Diogenite
+LEW_87_020_7_REF_30X.jpg,Aubrite,Aubrite
+LEW_87_020_7_XN_30X.jpg,Aubrite,Diogenite
+LEW87020xn.jpg,Aubrite,Aubrite
+lew87020ppl.jpg,Aubrite,Aubrite
+LEW87271xn.JPG,CM2 Chondrite,CM2 Chondrite
+LEW87271ppl.JPG,CM2 Chondrite,CO3.05 Chondrite
+LEW87271refl.JPG,CM2 Chondrite,CM2 Chondrite
+LEW_87_294_4_PPL_30X.jpg,Aubrite,Howardite
+LEW_87_294_4_REF_30X.jpg,Aubrite,Howardite
+LEW_87_294_4_XN_30X.jpg,Aubrite,Howardite
+lew87294xn.jpg,Aubrite,CM2 Chondrite
+LEW87294ppl.jpg,Aubrite,Eucrite (Brecciated)
+LEW88008xn.jpg,Diogenite,Eucrite (Brecciated)
+LEW88008ppl.jpg,Diogenite,Eucrite (Unbrecciated)
+LEW_88_011_4_PPL_30X.jpg,Diogenite,Eucrite (Brecciated)
+LEW_88_011_4_REF_30X.jpg,Diogenite,Eucrite (Brecciated)
+LEW_88_011_4_XN_30X.jpg,Diogenite,CM2 Chondrite
+LEW_88_220_3_PPL_30X.jpg,L6 Chondrite,CV 3.6 Chondrite Reduced
+LEW_88_220_3_REF_30X.jpg,L6 Chondrite,Howardite
+LEW_88_220_3_XN_30X.jpg,L6 Chondrite,Eucrite (Unbrecciated)
+lew88772xn.jpg,Ureilite,Ureilite
+lew88772ppl.jpg,Ureilite,Ureilite
+LEW90500xn.JPG,CM2 Chondrite,CM2 Chondrite
+LEW90500ppl.JPG,CM2 Chondrite,CM2 Chondrite
+LEW90500refl.JPG,CM2 Chondrite,CM2 Chondrite
+LON94100xn.JPG,EL6 Chondrite,EL6 Chondrite
+LON94100ppl.JPG,EL6 Chondrite,EL6 Chondrite
+MAC02658_xn.jpg,CM2 Chondrite,CM2 Chondrite
+MAC02658_ppl.jpg,CM2 Chondrite,CM2 Chondrite
+MAC02658_refl.jpg,CM2 Chondrite,CM2 Chondrite
+MAC_02_666_5_PPL_30X.jpg,Howardite,Howardite
+MAC_02_666_5_REF_30X.jpg,Howardite,Eucrite (Brecciated)
+MAC_02_666_5_XN_30X.jpg,Howardite,Howardite
+MAC02701_xn.jpg,CM2 Chondrite,CM2 Chondrite
+MAC02701_ppl.jpg,CM2 Chondrite,CM2 Chondrite
+MAC02701_refl.jpg,CM2 Chondrite,Diogenite
+MAC02820_xn.jpg,CM1/2 Chondrite,CM2 Chondrite
+MAC02820_ppl.jpg,CM1/2 Chondrite,CM2 Chondrite
+MAC02820_refl.jpg,CM1/2 Chondrite,CV 3.7 Chondrite Oxidized A
+MAC02869_xn.jpg,CM1 Chondrite,CM1 Chondrite
+MAC02869_ppl.jpg,CM1 Chondrite,Eucrite (Brecciated)
+MAC02869_refl.jpg,CM1 Chondrite,CM2 Chondrite
+MAC041169_1_25xn.JPG,Eucrite (Unbrecciated),Eucrite (Unbrecciated)
+MAC041169_1_25ppl.JPG,Eucrite (Unbrecciated),Eucrite (Unbrecciated)
+MAC041169_1_25refl.JPG,Eucrite (Unbrecciated),Diogenite
+MAC041219_xn.jpg,CM2 Chondrite,CM2 Chondrite
+MAC041219_ppl.jpg,CM2 Chondrite,CM2 Chondrite
+MAC041219_refl.jpg,CM2 Chondrite,Diogenite
+MAC87302xn.JPG,L4 Chondrite,CK5 Chondrite
+MAC87302ppl.JPG,L4 Chondrite,H5 Chondrite
+MAC88100xn.JPG,CM2 Chondrite,CM2 Chondrite
+MAC88100ppl.JPG,CM2 Chondrite,EH3 Chondrite
+MAC88100refl.JPG,CM2 Chondrite,CM1/2 Chondrite
+MAC88101xn.JPG,CM2 Chondrite,CM2 Chondrite
+MAC88101ppl.JPG,CM2 Chondrite,CM2 Chondrite
+MAC88101refl.JPG,CM2 Chondrite,CM2 Chondrite
+MAC88176_5_PPL_30X.jpg,CM2 Chondrite,CM2 Chondrite
+MAC88176_5_REF_30X.jpg,CM2 Chondrite,CM2 Chondrite
+MAC88176_5_XN_30X.jpg,CM2 Chondrite,CO3.05 Chondrite
+MAC88176xn.JPG,CM2 Chondrite,CM2 Chondrite
+MAC88176ppl.JPG,CM2 Chondrite,CM2 Chondrite
+MAC88176refl.JPG,CM2 Chondrite,CM2 Chondrite
+MCY05231_xn.jpg,CM2 Chondrite,CM2 Chondrite
+MCY05231_ppl.jpg,CM2 Chondrite,CM2 Chondrite
+MCY05231_refl.jpg,CM2 Chondrite,CM2 Chondrite
+MET_00_424_15_PPL_30X.jpg,Diogenite,Diogenite
+MET_00_424_15_REF_30X.jpg,Diogenite,Diogenite
+MET_00_424_15_XN_30X.jpg,Diogenite,L6 Chondrite
+MET_00_425_14_PPL_30X.jpg,Diogenite,Diogenite
+MET_00_425_14_REF_30X.jpg,Diogenite,Diogenite
+MET_00_425_14_XN_30X.jpg,Diogenite,Diogenite
+MET00426_xn.jpg,CR2 Chondrite,CV 3.7 Chondrite Oxidized A
+MET00426_ppl.jpg,CR2 Chondrite,CK4 Chondrite
+MET00426_refl.jpg,CR2 Chondrite,CK4 Chondrite
+MIL05069xn.jpg,EH3 Chondrite,CM2 Chondrite
+MIL05069ppl.jpg,EH3 Chondrite,L3.5 Chondrite
+MIL05119_xn.jpg,CM2 Chondrite,CM2 Chondrite
+MIL05119_ppl.jpg,CM2 Chondrite,CV 3.7 Chondrite Oxidized A
+MIL05119_refl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL05152_xn.jpg,CM2 Chondrite,CM2 Chondrite
+MIL05152_ppl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL05152_refl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL07268_5XN.jpg,LL6 Chondrite,L4 Chondrite
+MIL07268_5PPL.jpg,LL6 Chondrite,Eucrite (Brecciated)
+MIL07310_2pt5_xpl.jpg,CM1/2 Chondrite,CO3 Chondrite
+MIL07310_2pt5_ppl.jpg,CM1/2 Chondrite,CM2 Chondrite
+MIL07447_2_5xnURE.jpg,Ureilite,Ureilite
+MIL07447_2_5pplURE.jpg,Ureilite,CV 3.6 Chondrite Reduced
+MIL07513_1.25x_xpl.jpg,CR2 Chondrite,CV 3.6 Chondrite Reduced
+MIL07513_2.5x_xpl.jpg,CR2 Chondrite,CV 3.7 Chondrite Oxidized A
+MIL07513_1.25x_ppl.jpg,CR2 Chondrite,CR2 Chondrite
+MIL07513_2.5x_ppl.jpg,CR2 Chondrite,CV 3.7 Chondrite Oxidized A
+MIL07570_2.5XN.jpg,LL6 Chondrite,L5 Chondrite
+MIL07570_2.5PPL.jpg,LL6 Chondrite,L5 Chondrite
+MIL07662_5_5x_xpl.jpg,Eucrite (Brecciated),Eucrite (Brecciated)
+MIL07662_5_2.5x_xpl.jpg,Eucrite (Brecciated),Howardite
+MIL07662_5_5x_ppl.jpg,Eucrite (Brecciated),CM2 Chondrite
+MIL07662_5_2.5x_ppl.jpg,Eucrite (Brecciated),Eucrite (Brecciated)
+MIL07672_5XN_c.jpg,CM2 Chondrite,CM2 Chondrite
+MIL07672_5XN.jpg,CM2 Chondrite,CM2 Chondrite
+MIL07672_5XN_b.jpg,CM2 Chondrite,CM2 Chondrite
+MIL07672_5PPL.jpg,CM2 Chondrite,Eucrite (Brecciated)
+MIL07702_2.5XNCM.jpg,CM2 Chondrite,CM2 Chondrite
+MIL07702_2.5pplCM.jpg,CM2 Chondrite,CM2 Chondrite
+MIL07702_2.5REFCM.jpg,CM2 Chondrite,CM2 Chondrite
+MIL090073_2_1.25x_xpl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL090073_2_1.25x_ppl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL090076_2_1.25x_xpl.jpg,Ureilite,Ureilite
+MIL090076_2_1.25x_ppl.jpg,Ureilite,Ureilite
+MIL090169_1pt25x_xpl.jpg,L4 Chondrite,CO3.05 Chondrite
+MIL090169_1pt25x_ppl.jpg,L4 Chondrite,Eucrite (Polymict)
+MIL090169_1pt25x_rl.jpg,L4 Chondrite,Eucrite (Unbrecciated)
+MIL090169_2pt5x_xpl.jpg,L4 Chondrite,H5 Chondrite
+MIL090169_2pt5x_ppl.jpg,L4 Chondrite,L3.8 Chondrite
+MIL090169_2pt5x_rl.jpg,L4 Chondrite,L4 Chondrite
+MIL090180_1pt25x_xpl.jpg,L Chondrite (Impact Melt),EH3 Chondrite
+MIL090180_1pt25x_ppl.jpg,L Chondrite (Impact Melt),EH3 Chondrite
+MIL090180_1pt25x_rpl.jpg,L Chondrite (Impact Melt),EH3 Chondrite
+MIL090180_2pt5x_xpl.jpg,L Chondrite (Impact Melt),CO3.05 Chondrite
+MIL090180_2pt5x_ppl.jpg,L Chondrite (Impact Melt),CO3.05 Chondrite
+MIL090180_2pt5x_rpl.jpg,L Chondrite (Impact Melt),L3.6 Chondrite
+MIL090440_1pt25x_xpl.jpg,CM1/2 Chondrite,CM2 Chondrite
+MIL090440_1pt25x_ppl.jpg,CM1/2 Chondrite,CK6 Chondrite
+MIL090440_1pt25x_rl.jpg,CM1/2 Chondrite,CK6 Chondrite
+MIL090440_2pt5x_xpl.jpg,CM1/2 Chondrite,CM2 Chondrite
+MIL090440_2pt5x_ppl.jpg,CM1/2 Chondrite,Eucrite (Brecciated)
+MIL090440_2pt5x_rl.jpg,CM1/2 Chondrite,CM2 Chondrite
+MIL090443_2pt5x_xpl.jpg,CM2 Chondrite,CO3.05 Chondrite
+MIL090443_2pt5x_ppl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL090443_2pt5x_rl.jpg,CM2 Chondrite,CM1/2 Chondrite
+MIL090495_2pt5x_xpl.jpg,L6 Chondrite,Diogenite
+MIL090495_2pt5x_ppl.jpg,L6 Chondrite,Ureilite
+MIL090495_2pt5x_rl.jpg,L6 Chondrite,CV 3.7 Chondrite Oxidized A
+MIL090660_2pt5x_ppl.jpg,LL6 Chondrite,L6 Chondrite
+MIL090660_1pt25x_xpl.jpg,LL6 Chondrite,CK6 Chondrite
+MIL090660_2pt5x_xpl.jpg,LL6 Chondrite,H5 Chondrite
+MIL090660_1pt25x_ppl.jpg,LL6 Chondrite,LL6 Chondrite
+MIL090660_1pt25x_rl.jpg,LL6 Chondrite,H5 Chondrite
+MIL090660_2pt5x_rl.jpg,LL6 Chondrite,L3.8 Chondrite
+MIL090871c2_1pt25x_xpl.jpg,L6 Chondrite,L Chondrite (Impact Melt)
+MIL090871c2_2pt5x_xpl.jpg,L6 Chondrite,Diogenite
+MIL090871c2_1pt25x_ppl.jpg,L6 Chondrite,L6 Chondrite
+MIL090871c2_2pt5x_ppl.jpg,L6 Chondrite,L6 Chondrite
+MIL090871c2_1pt25x_rl.jpg,L6 Chondrite,CM1/2 Chondrite
+MIL090871c2_2pt5x_rl.jpg,L6 Chondrite,L4 Chondrite
+MIL090948_1pt25x_xpl.jpg,LL6 Chondrite,L6 Chondrite
+MIL090948_2pt5x_xpl.jpg,LL6 Chondrite,LL6 Chondrite
+MIL090948_1pt25x_ppl.jpg,LL6 Chondrite,LL6 Chondrite
+MIL090948_2pt5x_ppl.jpg,LL6 Chondrite,Diogenite
+MIL090948_1pt25x_rl.jpg,LL6 Chondrite,L6 Chondrite
+MIL090948_2pt5x_rl.jpg,LL6 Chondrite,L6 Chondrite
+MIL090995_4_1.25x_xpl.jpg,Diogenite,CO3.05 Chondrite
+MIL090995_4_2.5x_xpl.jpg,Diogenite,Howardite
+MIL090995_4_1.25x_ppl.jpg,Diogenite,CO3.05 Chondrite
+MIL090995_4_2.5x_ppl.jpg,Diogenite,CM1/2 Chondrite
+MIL11053c2_1pt25x_xpl.jpg,L6 Chondrite,LL6 Chondrite
+MIL11053c2_2pt5x_xpl.jpg,L6 Chondrite,L6 Chondrite
+MIL11053c2_1pt25x_ppl.jpg,L6 Chondrite,L5 Chondrite
+MIL11053c2_1pt25x_rl.jpg,L6 Chondrite,L6 Chondrite
+MIL11053c2_2pt5x_rl.jpg,L6 Chondrite,L3.6 Chondrite
+MIL11100c2_1pt25x_xpl.jpg,Howardite,CO3.05 Chondrite
+MIL11100c2_2pt5x_xpl.jpg,Howardite,Howardite
+MIL11100c2_1pt25x_ppl.jpg,Howardite,Howardite
+MIL11100c2_2pt5x_ppl.jpg,Howardite,Howardite
+MIL11100c2_1pt25x_rl.jpg,Howardite,Howardite
+MIL11100c2_2pt5x_rl.jpg,Howardite,Eucrite (Brecciated)
+MIL11272c2_1pt25x_xpl2.jpg,CM1/2 Chondrite,CM2 Chondrite
+MIL11272c2_2pt5x_xpl.jpg,CM1/2 Chondrite,CM2 Chondrite
+MIL11272c2_1pt25x_ppl.jpg,CM1/2 Chondrite,CM2 Chondrite
+MIL11272c2_2pt5x_ppl.jpg,CM1/2 Chondrite,CM2 Chondrite
+MIL11272c2_1pt25x_rl.jpg,CM1/2 Chondrite,CM1 Chondrite
+MIL11272c2_2pt5x_rl.jpg,CM1/2 Chondrite,CO3.05 Chondrite
+MIL13005c2_2pt5x_XPL.jpg,CM1/2 Chondrite,CM2 Chondrite
+MIL13005c2_5x_XPL.jpg,CM1/2 Chondrite,CM2 Chondrite
+MIL13005c2_2pt5x_PPL.jpg,CM1/2 Chondrite,CM2 Chondrite
+MIL13005c2_5x_PPL.jpg,CM1/2 Chondrite,CO3.05 Chondrite
+MIL13005c2_2pt5x_RL.jpg,CM1/2 Chondrite,CM2 Chondrite
+MIL13005c2_5x_RL.jpg,CM1/2 Chondrite,CO3 Chondrite
+MIL13032c2_2.5x_xpl.jpg,CV 3.7 Chondrite Oxidized A,CM2 Chondrite
+MIL13032c2_5x_xpl.jpg,CV 3.7 Chondrite Oxidized A,CM2 Chondrite
+MIL13032c2_2.5x_ppl.jpg,CV 3.7 Chondrite Oxidized A,CM2 Chondrite
+MIL13032c2_5x_ppl.jpg,CV 3.7 Chondrite Oxidized A,CM2 Chondrite
+MIL13032c2_2.5x_rl.jpg,CV 3.7 Chondrite Oxidized A,CV 3.7 Chondrite Oxidized A
+MIL13032c2_5x_rl.jpg,CV 3.7 Chondrite Oxidized A,CM2 Chondrite
+MIL13062c2_2pt5x_XPL.jpg,CK5 Chondrite,CK5 Chondrite
+MIL13062c2_5x_XPL.jpg,CK5 Chondrite,CK5 Chondrite
+MIL13062c2_2pt5x_PPL.jpg,CK5 Chondrite,CM2 Chondrite
+MIL13062c2_5x_PPL.jpg,CK5 Chondrite,CM2 Chondrite
+MIL13062c2_2pt5x_RL.jpg,CK5 Chondrite,CM2 Chondrite
+MIL13062c2_5x_RL.jpg,CK5 Chondrite,CM2 Chondrite
+MIL13065c2_2.5x_xpl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13065c2_5x_xpl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13065c2_2.5x_ppl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13065c2_5x_ppl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13065c2_2.5x_rl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13065c2_5x_rl.jpg,CM2 Chondrite,CV 3.6 Chondrite Reduced
+MIL13067c2_1pt25x_XPL.jpg,CV 3.7 Chondrite Oxidized A,CR2 Chondrite
+MIL13067c2_1pt25x_PPL.jpg,CV 3.7 Chondrite Oxidized A,CV 3.7 Chondrite Oxidized A
+MIL13118c1_2pt5x_XPL.jpg,CV 3.7 Chondrite Oxidized A,CM2 Chondrite
+MIL13118c1_5x_XPL.jpg,CV 3.7 Chondrite Oxidized A,CM2 Chondrite
+MIL13118c1_2pt5x_PPL.jpg,CV 3.7 Chondrite Oxidized A,CV 3.7 Chondrite Oxidized A
+MIL13118c1_5x_PPL.jpg,CV 3.7 Chondrite Oxidized A,CV 3.6 Chondrite Reduced
+MIL13118c1_2pt5x_RL.jpg,CV 3.7 Chondrite Oxidized A,CM2 Chondrite
+MIL13118c1_5x_RL.jpg,CV 3.7 Chondrite Oxidized A,CV 3.6 Chondrite Reduced
+MIL13137_2.5x_xpl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13137_5x_xpl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13137_2.5x_ppl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13137_5x_ppl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13137_2.5x_rl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13137_5x_rl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13211c2_2.5x_xpl.jpg,EH3 Chondrite,EH3 Chondrite
+MIL13211c2_5x_xpl.jpg,EH3 Chondrite,CM2 Chondrite
+MIL13211c2_2.5x_ppl.jpg,EH3 Chondrite,EH3 Chondrite
+MIL13211c2_5x_ppl.jpg,EH3 Chondrite,CO3.05 Chondrite
+MIL13211c2_2.5x_rl.jpg,EH3 Chondrite,EH3 Chondrite
+MIL13211c2_5x_rl.jpg,EH3 Chondrite,CV 3.6 Chondrite Reduced
+MIL13233c2_2.5x_xpl.jpg,CM2 Chondrite,CM1 Chondrite
+MIL13233c2_5x_xpl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13233c2_2.5x_ppl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13233c2_5x_ppl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13233c2_2.5x_rl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13233c2_5x_rl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13241c2_2.5x_xpl.jpg,CV 3.7 Chondrite Oxidized A,CO3.05 Chondrite
+MIL13241c2_5x_xpl.jpg,CV 3.7 Chondrite Oxidized A,CV 3.6 Chondrite Reduced
+MIL13241c2_2.5x_ppl.jpg,CV 3.7 Chondrite Oxidized A,EL6 Chondrite
+MIL13241c2_5x_ppl.jpg,CV 3.7 Chondrite Oxidized A,EL6 Chondrite
+MIL13241c2_2.5x_rl.jpg,CV 3.7 Chondrite Oxidized A,CM1 Chondrite
+MIL13241c2_5x_rl.jpg,CV 3.7 Chondrite Oxidized A,CM1 Chondrite
+MIL13247c2_2.5x_xpl.jpg,CK6 Chondrite,CK5 Chondrite
+MIL13247c2_5x_xpl.jpg,CK6 Chondrite,CK5 Chondrite
+MIL13247c2_2.5x_ppl.jpg,CK6 Chondrite,CV 3.6 Chondrite Reduced
+MIL13247c2_5x_ppl.jpg,CK6 Chondrite,CV 3.6 Chondrite Reduced
+MIL13247c2_2.5x_rl.jpg,CK6 Chondrite,Ureilite
+MIL13247c2_5x_rl.jpg,CK6 Chondrite,CM1 Chondrite
+MIL13269_2.5x_xpl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13269_1.25x_ppl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13269_1.25x_ppl_2.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13269_2.5x_ppl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13269_1.25x_rl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13269_2.5x_rl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13322_2.5x_xpl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13322_5x_xpl.jpg,CM2 Chondrite,CV 3.6 Chondrite Reduced
+MIL13322_2.5x_ppl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13322_5x_ppl.jpg,CM2 Chondrite,CV 3.6 Chondrite Reduced
+MIL13322_2.5x_rl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13322_5x_rl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13326_2.5x_xpl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13326_5x_xpl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13326_2.5x_ppl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13326_5x_ppl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13326_2.5x_rl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13326_5x_rl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13328c2_2pt5x_XPL.jpg,CV 3.7 Chondrite Oxidized A,CV 3.6 Chondrite Reduced
+MIL13328c2_5x_XPL.jpg,CV 3.7 Chondrite Oxidized A,CV 3.6 Chondrite Reduced
+MIL13328c2_2pt5x_PPL.jpg,CV 3.7 Chondrite Oxidized A,CV 3.6 Chondrite Reduced
+MIL13328c2_5x_PPL.jpg,CV 3.7 Chondrite Oxidized A,CV 3.6 Chondrite Reduced
+MIL13329c2_2pt5x_XPL.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13329c2_5x_XPL.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13329c2_2pt5x_PPL.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13329c2_5x_PPL.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13329c2_2pt5x_RL.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13329c2_5x_RL.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13330c2_2pt5x_XPL.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13330c2_5x_XPL.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13330c2_2pt5x_PPL.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13330c2_5x_PPL.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13330c2_2pt5x_RL.jpg,CM2 Chondrite,CM2 Chondrite
+MIL13330c2_5x_RL.jpg,CM2 Chondrite,CR2 Chondrite
+MIL15031_2.5x_xpl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL15031_5x_xpl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL15031_2.5x_ppl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL15031_5x_ppl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL15031_2.5x_rl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL15031_5x_rl.jpg,CM2 Chondrite,CM2 Chondrite
+MIL15053c2_2pt5x_xpl.jpg,L3.5 Chondrite,L3.6 Chondrite
+MIL15053c2_5x_xpl.jpg,L3.5 Chondrite,Eucrite (Brecciated)
+MIL15053c2_2pt5x_ppl.jpg,L3.5 Chondrite,CV 3.6 Chondrite Reduced
+MIL15053c2_5x_ppl.jpg,L3.5 Chondrite,Eucrite (Brecciated)
+MIL15053c2_2pt5x_rl.jpg,L3.5 Chondrite,CV 3.6 Chondrite Reduced
+MIL15053c2_5x_rl.jpg,L3.5 Chondrite,CV 3.6 Chondrite Reduced
+MIL15181c2_2pt5x_xpl.jpg,Mesosiderite,Mesosiderite
+MIL15181c2_5x_xpl.jpg,Mesosiderite,Eucrite (Brecciated)
+MIL15181c2_2pt5x_ppl.jpg,Mesosiderite,Mesosiderite
+MIL15181c2_5x_ppl.jpg,Mesosiderite,Eucrite (Brecciated)
+MIL15181c2_2pt5x_rl.jpg,Mesosiderite,CV 3.6 Chondrite Reduced
+MIL15181c2_5x_rl.jpg,Mesosiderite,EH3 Chondrite
+MIL15230c2_2pt5x_XPL.jpg,CV 3.7 Chondrite Oxidized A,CV 3.6 Chondrite Reduced
+MIL15230c2_5x_XPL.jpg,CV 3.7 Chondrite Oxidized A,CV 3.6 Chondrite Reduced
+MIL15230c2_2pt5x_PPL.jpg,CV 3.7 Chondrite Oxidized A,CV 3.6 Chondrite Reduced
+MIL15230c2_5x_PPL.jpg,CV 3.7 Chondrite Oxidized A,CV 3.6 Chondrite Reduced
+MIL15230c2_2pt5x_RL.jpg,CV 3.7 Chondrite Oxidized A,CM1 Chondrite
+MIL15230c2_5x_RL.jpg,CV 3.7 Chondrite Oxidized A,CK5 Chondrite
+MIL15307-2.5x-xn.jpg,CK5 Chondrite,CK5 Chondrite
+MIL15307-5x-xn.jpg,CK5 Chondrite,CK5 Chondrite
+MIL15307-2.5x-ppl.jpg,CK5 Chondrite,CK5 Chondrite
+MIL15307-5x-ppl.jpg,CK5 Chondrite,L3.5 Chondrite
+MIL15307-2.5x-refl.jpg,CK5 Chondrite,CV 3.6 Chondrite Reduced
+MIL15307-5x-refl.jpg,CK5 Chondrite,CV 3.6 Chondrite Reduced
+MIL15328_2.5x_xpl.jpg,CR2 Chondrite,L3.5 Chondrite
+MIL15328_5x_xpl.jpg,CR2 Chondrite,Ureilite
+MIL15328_2.5x_ppl.jpg,CR2 Chondrite,Ureilite
+MIL15328_5x_ppl.jpg,CR2 Chondrite,Ureilite
+MIL15328_2.5x_rl.jpg,CR2 Chondrite,CK5 Chondrite
+MIL15328_5x_rl.jpg,CR2 Chondrite,Ureilite
+MIL15381c2_2pt5x_XPL.jpg,CV 3.6 Chondrite Reduced,CV 3.6 Chondrite Reduced
+MIL15381c2_5x_XPL.jpg,CV 3.6 Chondrite Reduced,Ureilite
+MIL15381c2_2pt5x_PPL.jpg,CV 3.6 Chondrite Reduced,CV 3.6 Chondrite Reduced
+MIL15381c2_5x_PPL.jpg,CV 3.6 Chondrite Reduced,CV 3.6 Chondrite Reduced
+MIL15381c2_2pt5x_RL.jpg,CV 3.6 Chondrite Reduced,Eucrite (Brecciated)
+MIL15381c2_5x_RL.jpg,CV 3.6 Chondrite Reduced,Eucrite (Brecciated)
+MIL15550c2_2pt5x_xpl.jpg,H5 Chondrite,L5 Chondrite
+MIL15550c2_5x_xpl.jpg,H5 Chondrite,EH3 Chondrite
+MIL15550c2_2pt5x_ppl.jpg,H5 Chondrite,L5 Chondrite
+MIL15550c2_5x_ppl.jpg,H5 Chondrite,Ureilite
+MIL15550c2_2pt5x_rl.jpg,H5 Chondrite,Eucrite (Brecciated)
+MIL15550c2_5x_rl.jpg,H5 Chondrite,L3.5 Chondrite
+PAT10308c2_1pt25x_rl.jpg,H5 Chondrite,CV 3.7 Chondrite Oxidized A
+PAT10308c2_2pt5x_rl.jpg,H5 Chondrite,CV 3.7 Chondrite Oxidized A
+PCA_02_008_8_PPL_30X.jpg,Diogenite,Diogenite
+PCA_02_008_8_REF_30X.jpg,Diogenite,Howardite
+PCA_02_008_8_XN_30X.jpg,Diogenite,Aubrite
+PCA_02_017_4_PPL_30X.jpg,Diogenite,Diogenite
+PCA_02_017_4_REF_30X.jpg,Diogenite,CK5 Chondrite
+PCA_02_017_4_XN_30X.jpg,Diogenite,Howardite
+PCA82501xn.jpg,Eucrite (Unbrecciated),Eucrite (Unbrecciated)
+PCA82501ppl.jpg,Eucrite (Unbrecciated),Eucrite (Unbrecciated)
+PCA82501refl.jpg,Eucrite (Unbrecciated),Eucrite (Unbrecciated)
+PCA82506c25xxn.JPG,Ureilite,Ureilite
+pca82506xn.jpg,Ureilite,Ureilite
+pca82506ppl.jpg,Ureilite,Ureilite
+PCA91077xn.jpg,Diogenite,Diogenite
+PCA91077ppl.jpg,Diogenite,Diogenite
+QUE93005_xn.jpg,CM2 Chondrite,CM2 Chondrite
+QUE93005_ppl.jpg,CM2 Chondrite,CM2 Chondrite
+QUE93005_refl.jpg,CM2 Chondrite,CM1 Chondrite
+QUE93007ppl.jpg,CK5 Chondrite,CK5 Chondrite
+QUE93007xn.jpg,CK5 Chondrite,L3.8 Chondrite
+QUE_93_009_9_PPL_30X.jpg,Diogenite,Diogenite
+QUE_93_009_9_REF_30X.jpg,Diogenite,Diogenite
+QUE_93_009_9_XN_30X.jpg,Diogenite,Diogenite
+que93018ppl.jpg,CM2 Chondrite,CM2 Chondrite
+QUE93018refl.JPG,CM2 Chondrite,CM1/2 Chondrite
+que93018xn.jpg,CM2 Chondrite,CM1/2 Chondrite
+QUE93520xn.jpg,L3.5 Chondrite,L3.4 Chondrite
+QUE93520ppl.jpg,L3.5 Chondrite,L3.5 Chondrite
+QUE93607xn.jpg,L3.5 Chondrite,L3.5 Chondrite
+QUE93607ppl.jpg,L3.5 Chondrite,L3.5 Chondrite
+QUE93639xn.jpg,CV 3.7 Chondrite Oxidized A,CV 3.7 Chondrite Oxidized A
+que93639ppl.jpg,CV 3.7 Chondrite Oxidized A,CV 3.7 Chondrite Oxidized A
+Thin_Section_QUE_93_723_5_REF_30X_medium_resolution.jpg,Howardite,Eucrite (Brecciated)
+Thin_Section_QUE_93_723_5_XN_30X_medium_resolution.jpg,Howardite,Howardite
+Thin_Section_QUE_93_723_5_PPL_30X_medium_resolution.jpg,Howardite,Howardite
+QUE94537xn.jpg,L3.6 Chondrite,L3.4 Chondrite
+QUE94537ppl.jpg,L3.6 Chondrite,L3.4 Chondrite
+que94616xn.jpg,Howardite,Howardite
+QUE94616ppl.jpg,Howardite,Eucrite (Brecciated)
+QUE94688ppl.jpg,CV 3.7 Chondrite Oxidized A,CV 3.7 Chondrite Oxidized A
+que94688xn.jpg,CV 3.7 Chondrite Oxidized A,CV 3.7 Chondrite Oxidized A
+QUE97002_2_5xn.JPG,Howardite,Eucrite (Polymict)
+QUE97416_xn.jpg,CO3 Chondrite,CM2 Chondrite
+QUE97416_1_25xn.jpg,CO3 Chondrite,CO3.05 Chondrite
+QUE97416_ppl.jpg,CO3 Chondrite,CO3.05 Chondrite
+QUE97416_refl.jpg,CO3 Chondrite,CO3.05 Chondrite
+QUE97430_1_25xn.jpg,Eucrite (Brecciated),Eucrite (Brecciated)
+QUE97613_1_25xn.jpg,L5 Chondrite,Eucrite (Brecciated)
+QUE97676_xn.jpg,CM2 Chondrite,CM2 Chondrite
+QUE97676_1_25xn.jpg,CM2 Chondrite,CM2 Chondrite
+QUE97676_ppl.jpg,CM2 Chondrite,CM2 Chondrite
+QUE97676_1_25ppl.jpg,CM2 Chondrite,CM2 Chondrite
+QUE97676_refl.jpg,CM2 Chondrite,CM2 Chondrite
+QUE_99_005_8_PPL_30X.jpg,Eucrite (Brecciated),CK5 Chondrite
+QUE_99_005_8_REF_30X.jpg,Eucrite (Brecciated),Eucrite (Brecciated)
+QUE_99_005_8_XN_30X.jpg,Eucrite (Brecciated),CK5 Chondrite
+QUE99342_xn.jpg,CM2 Chondrite,CK4 Chondrite
+QUE99342_ppl.jpg,CM2 Chondrite,CM2 Chondrite
+QUE99342_refl.jpg,CM2 Chondrite,CM2 Chondrite
+QUE99355_xn.jpg,CM2 Chondrite,CM2 Chondrite
+QUE99355_ppl.jpg,CM2 Chondrite,CM2 Chondrite
+QUE99355_refl.jpg,CM2 Chondrite,CM2 Chondrite
+RBT03523_xn.jpg,CM2 Chondrite,CM2 Chondrite
+RBT03523_ppl.jpg,CM2 Chondrite,CM2 Chondrite
+RBT03523_refl.jpg,CM2 Chondrite,CM2 Chondrite
+RBT04133xn.jpg,CV 3.6 Chondrite Reduced,CR2 Chondrite
+RBT04133ppl.jpg,CV 3.6 Chondrite Reduced,CR2 Chondrite
+RBT04133refl.jpg,CV 3.6 Chondrite Reduced,CR2 Chondrite
+RBT04143xn.jpg,CV 3.6 Chondrite Reduced,L3.5 Chondrite
+RBT04143ppl.jpg,CV 3.6 Chondrite Reduced,L3.5 Chondrite
+RBT04302_xn.jpg,CV 3.6 Chondrite Reduced,CK4 Chondrite
+RBT04302_ppl.jpg,CV 3.6 Chondrite Reduced,CV 3.6 Chondrite Reduced
+RBT04302_refl.jpg,CV 3.6 Chondrite Reduced,CM1 Chondrite
+rkp92403xn.jpg,Eucrite (Brecciated),Eucrite (Brecciated)
+rkp92403ppl.jpg,Eucrite (Brecciated),Eucrite (Brecciated)
+SAN_03_473_10_PPL_30X.jpg,Diogenite,Diogenite
+SAN_03_473_10_REF_30X.jpg,Diogenite,Diogenite
+SAN_03_473_10_XN_30X.jpg,Diogenite,Ureilite
+sco06013xn.JPG,CM2 Chondrite,CM2 Chondrite
+sco06013ppl.JPG,CM2 Chondrite,CM2 Chondrite
+sco06013refl.JPG,CM2 Chondrite,CM1 Chondrite
+sco06014xn.JPG,CM2 Chondrite,CM2 Chondrite
+SCO06014ppl.JPG,CM2 Chondrite,CM2 Chondrite
+sco06014refl.JPG,CM2 Chondrite,CO3.05 Chondrite
+SCO06041xn.jpg,Eucrite (Brecciated),CM2 Chondrite
+SCO06041xn2.jpg,Eucrite (Brecciated),CM2 Chondrite
+SCO06041ppl.jpg,Eucrite (Brecciated),CM2 Chondrite
+SCO06041ppl2.jpg,Eucrite (Brecciated),CM2 Chondrite
+sco06042ppl.JPG,CM2 Chondrite,CM2 Chondrite
+sco06042refl.JPG,CM2 Chondrite,CM2 Chondrite
+SZA12430c2_2pt5x_xpl.jpg,CK4 Chondrite,CK4 Chondrite
+SZA12430c2_1pt25x_xpl.jpg,CK4 Chondrite,H5 Chondrite
+SZA12430c2_1pt25x_ppl.jpg,CK4 Chondrite,L5 Chondrite
+SZA12430c2_2pt5x_ppl.jpg,CK4 Chondrite,CK4 Chondrite
+SZA12430c2_2pt5x_rl.jpg,CK4 Chondrite,CO3 Chondrite
+SZA12430c2_1pt25x_rl.jpg,CK4 Chondrite,CO3 Chondrite

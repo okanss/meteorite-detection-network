@@ -1,0 +1,13 @@
+
+===== 2026-12-15T15:29:17Z /content/venv_mar/bin/python -u swin/run_swin.py --split-csv /content/v7/splits/pairing_min50_seed0.csv --images-dir /content/variants/mask_all --out-dir /content/drive/MyDrive/meteorite_v7/runs/timing_swin_1epoch --amp --cache-images --seed 42 --resume --epochs 1 --num-workers 8
+split pairing_min50_seed0.csv: train 4290, val 827, test 777; device cuda
+cached 5894 images (22.1 GB)
+  Train dataset: 4290 images -> 79703 patches
+  Eval dataset: 827 images -> 17158 patches
+2490 steps (2490 per epoch), 249 warm-up steps
+epoch 1/1  val fine 0.368  val coarse 0.777  (204.2 s)
+evaluating checkpoint from epoch 1 (val fine acc 0.36799160741345144)
+  Eval dataset: 827 images -> 17158 patches
+scoring split: test (777 images)
+  Eval dataset: 777 images -> 17147 patches
+notebook metrics: {'fine_mean_accuracy': 0.4337, 'fine_mean_macro_f1': 0.2573, 'fine_mean_macro_pre': 0.2754, 'fine_mean_macro_rec': 0.2838, 'fine_conf_accuracy': 0.4363, 'fine_conf_macro_f1': 0.2551, 'fine_conf_macro_pre': 0.2807, 'fine_conf_macro_rec': 0.284, 'coarse_mean_accuracy': 0.8082, 'coarse_mean_macro_f1': 0.7, 'coarse_mean_macro_pre': 0.802, 'coarse_mean_macro_rec': 0.6479}
