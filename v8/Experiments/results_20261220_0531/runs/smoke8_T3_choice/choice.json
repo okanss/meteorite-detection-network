@@ -1,0 +1,18 @@
+{
+ "rule": "type macro-F1 per meteorite, validation falls",
+ "candidates": 2,
+ "chosen": {
+  "name": "e1",
+  "scores_dir": "/content/drive/MyDrive/meteorite_v8/runs/smoke8_T3_val_e1",
+  "adapter": "/content/drive/MyDrive/meteorite_v8/runs/smoke8_T3/adapter_e1",
+  "T": 21.999999999999996,
+  "images": 8,
+  "meteorites": 2,
+  "type_f1_meteorite": 0.0,
+  "type_accuracy_meteorite": 0.0,
+  "type_accuracy_image": 0.0,
+  "type_f1_image": 0.0,
+  "group_accuracy_meteorite": 0.0,
+  "group_accuracy_image": 0.0
+ }
+}

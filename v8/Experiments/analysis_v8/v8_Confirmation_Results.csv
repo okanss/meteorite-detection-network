@@ -1,0 +1,65 @@
+system,label,split,level,unit,accuracy,accuracy_low,accuracy_high,macro_f1,macro_f1_low,macro_f1_high,per_split
+swin,"Swin, whole image (reference)",split 1,type,image,0.4749035,0.4126125,0.5394026,0.3158401,0.2627761,0.3628197,
+swin,"Swin, whole image (reference)",split 1,type,meteorite,0.5193133,0.4493392,0.5895197,0.3207956,0.2571641,0.380121,
+swin,"Swin, whole image (reference)",split 1,group,image,0.8545689,0.815853,0.88875,0.7680795,0.67746,0.8306394,
+swin,"Swin, whole image (reference)",split 1,group,meteorite,0.8927039,0.8506224,0.9303305,0.8485504,0.7373545,0.9114839,
+swin,"Swin, whole image (reference)",split 2,type,image,0.4511568,0.3865334,0.5176772,0.2720706,0.2291838,0.3161,
+swin,"Swin, whole image (reference)",split 2,type,meteorite,0.4977778,0.4285714,0.5682819,0.2975422,0.2413077,0.35505,
+swin,"Swin, whole image (reference)",split 2,group,image,0.8213368,0.7745082,0.8644758,0.7139673,0.6289659,0.7779815,
+swin,"Swin, whole image (reference)",split 2,group,meteorite,0.8533333,0.8054299,0.8982301,0.7819734,0.663448,0.8576994,
+swin,"Swin, whole image (reference)",split 3,type,image,0.4608472,0.3983849,0.5250025,0.3032215,0.2543042,0.3521491,
+swin,"Swin, whole image (reference)",split 3,type,meteorite,0.5181818,0.4508929,0.5868545,0.3311431,0.2638579,0.3881272,
+swin,"Swin, whole image (reference)",split 3,group,image,0.8189987,0.7724784,0.8614322,0.6757264,0.5875227,0.7413941,
+swin,"Swin, whole image (reference)",split 3,group,meteorite,0.8545455,0.8047619,0.8995824,0.7288333,0.5765975,0.8303491,
+swin,"Swin, whole image (reference)",three-split average,type,image,0.4623025,0.411934,0.5156311,0.2970441,0.2597846,0.3336311,0.4749 / 0.4512 / 0.4608
+swin,"Swin, whole image (reference)",three-split average,type,meteorite,0.5117576,0.4608371,0.5660145,0.3164936,0.2687719,0.3607184,0.5193 / 0.4978 / 0.5182
+swin,"Swin, whole image (reference)",three-split average,group,image,0.8316348,0.7992746,0.8618259,0.7192577,0.653816,0.7622807,0.8546 / 0.8213 / 0.8190
+swin,"Swin, whole image (reference)",three-split average,group,meteorite,0.8668609,0.8324234,0.8977696,0.7864524,0.6931363,0.842369,0.8927 / 0.8533 / 0.8545
+chosen,T2: probe on features of the v7 VLM recipe + Swin (chosen),split 1,type,image,0.4826255,0.4226415,0.5471737,0.321826,0.271811,0.3697377,
+chosen,T2: probe on features of the v7 VLM recipe + Swin (chosen),split 1,type,meteorite,0.5708155,0.4979592,0.6437768,0.3930085,0.3164626,0.4563964,
+chosen,T2: probe on features of the v7 VLM recipe + Swin (chosen),split 1,group,image,0.8455598,0.805949,0.8818187,0.7418943,0.6390682,0.8056013,
+chosen,T2: probe on features of the v7 VLM recipe + Swin (chosen),split 1,group,meteorite,0.8755365,0.8298755,0.9159672,0.8243324,0.7130117,0.8914952,
+chosen,T2: probe on features of the v7 VLM recipe + Swin (chosen),split 2,type,image,0.4691517,0.4086014,0.532061,0.321149,0.2684139,0.3642119,
+chosen,T2: probe on features of the v7 VLM recipe + Swin (chosen),split 2,type,meteorite,0.5555556,0.4852289,0.626087,0.3614791,0.2952226,0.4229685,
+chosen,T2: probe on features of the v7 VLM recipe + Swin (chosen),split 2,group,image,0.8213368,0.7771949,0.8599753,0.7085338,0.6233574,0.7655485,
+chosen,T2: probe on features of the v7 VLM recipe + Swin (chosen),split 2,group,meteorite,0.8666667,0.8201754,0.9090909,0.7880869,0.6930886,0.8644707,
+chosen,T2: probe on features of the v7 VLM recipe + Swin (chosen),split 3,type,image,0.4351733,0.3791391,0.494937,0.2952808,0.2493329,0.3427027,
+chosen,T2: probe on features of the v7 VLM recipe + Swin (chosen),split 3,type,meteorite,0.5272727,0.4575472,0.6,0.3445931,0.2783839,0.4070022,
+chosen,T2: probe on features of the v7 VLM recipe + Swin (chosen),split 3,group,image,0.8369705,0.79427,0.8750035,0.7150194,0.6263537,0.7733204,
+chosen,T2: probe on features of the v7 VLM recipe + Swin (chosen),split 3,group,meteorite,0.8863636,0.8394495,0.9285714,0.7923046,0.6836627,0.873965,
+chosen,T2: probe on features of the v7 VLM recipe + Swin (chosen),three-split average,type,image,0.4623168,0.4151679,0.5120438,0.3127519,0.2744688,0.3485101,0.4826 / 0.4692 / 0.4352
+chosen,T2: probe on features of the v7 VLM recipe + Swin (chosen),three-split average,type,meteorite,0.5512146,0.4967336,0.6065287,0.3663603,0.314025,0.4116279,0.5708 / 0.5556 / 0.5273
+chosen,T2: probe on features of the v7 VLM recipe + Swin (chosen),three-split average,group,image,0.8346224,0.8045648,0.8628274,0.7218158,0.6559009,0.7598473,0.8456 / 0.8213 / 0.8370
+chosen,T2: probe on features of the v7 VLM recipe + Swin (chosen),three-split average,group,meteorite,0.8761889,0.8438973,0.905209,0.8015746,0.7284456,0.8496395,0.8755 / 0.8667 / 0.8864
+probe,"T2: probe on features of the v7 VLM recipe, alone",split 1,type,image,0.4710425,0.4131711,0.5341544,0.3143906,0.2672329,0.3612086,
+probe,"T2: probe on features of the v7 VLM recipe, alone",split 1,type,meteorite,0.5751073,0.5042735,0.6470588,0.4012204,0.3252594,0.4640142,
+probe,"T2: probe on features of the v7 VLM recipe, alone",split 1,group,image,0.8455598,0.8056318,0.8812013,0.7396247,0.637919,0.8021513,
+probe,"T2: probe on features of the v7 VLM recipe, alone",split 1,group,meteorite,0.8798283,0.8333333,0.9207048,0.8410557,0.7326181,0.9062925,
+probe,"T2: probe on features of the v7 VLM recipe, alone",split 2,type,image,0.4640103,0.4045595,0.525539,0.31754,0.2671189,0.360539,
+probe,"T2: probe on features of the v7 VLM recipe, alone",split 2,type,meteorite,0.5644444,0.4930876,0.6359649,0.3809412,0.3131797,0.4437827,
+probe,"T2: probe on features of the v7 VLM recipe, alone",split 2,group,image,0.8174807,0.7754789,0.8545893,0.7072215,0.6236364,0.7626073,
+probe,"T2: probe on features of the v7 VLM recipe, alone",split 2,group,meteorite,0.8622222,0.8153153,0.9051724,0.7830396,0.6876605,0.8586337,
+probe,"T2: probe on features of the v7 VLM recipe, alone",split 3,type,image,0.406932,0.353427,0.4639182,0.2854081,0.239407,0.3308274,
+probe,"T2: probe on features of the v7 VLM recipe, alone",split 3,type,meteorite,0.5090909,0.4399954,0.5803643,0.3373884,0.2736103,0.4019308,
+probe,"T2: probe on features of the v7 VLM recipe, alone",split 3,group,image,0.8292683,0.786908,0.8671792,0.7007397,0.6172122,0.7552046,
+probe,"T2: probe on features of the v7 VLM recipe, alone",split 3,group,meteorite,0.8818182,0.8349046,0.9244444,0.7899881,0.6817826,0.8721747,
+probe,"T2: probe on features of the v7 VLM recipe, alone",three-split average,type,image,0.4473282,0.401675,0.4959122,0.3057796,0.2691407,0.3404595,0.4710 / 0.4640 / 0.4069
+probe,"T2: probe on features of the v7 VLM recipe, alone",three-split average,type,meteorite,0.5495475,0.4950076,0.6047589,0.3731833,0.3212055,0.4189222,0.5751 / 0.5644 / 0.5091
+probe,"T2: probe on features of the v7 VLM recipe, alone",three-split average,group,image,0.8307696,0.8012913,0.858618,0.715862,0.6517322,0.752764,0.8456 / 0.8175 / 0.8293
+probe,"T2: probe on features of the v7 VLM recipe, alone",three-split average,group,meteorite,0.8746229,0.8415987,0.9045523,0.8046945,0.7318363,0.8530904,0.8798 / 0.8622 / 0.8818
+base,T2: probe on original-model features + Swin (exploratory),split 1,type,image,0.4658945,0.4012979,0.5350889,0.3192362,0.2662506,0.3645903,
+base,T2: probe on original-model features + Swin (exploratory),split 1,type,meteorite,0.5321888,0.4584939,0.6077586,0.3486298,0.2815678,0.4033551,
+base,T2: probe on original-model features + Swin (exploratory),split 1,group,image,0.8326898,0.7934211,0.8683582,0.7504277,0.6208385,0.8156027,
+base,T2: probe on original-model features + Swin (exploratory),split 1,group,meteorite,0.8412017,0.787234,0.8908297,0.7596846,0.6236932,0.8439021,
+base,T2: probe on original-model features + Swin (exploratory),split 2,type,image,0.4807198,0.4160194,0.5481687,0.3051032,0.2578541,0.3506718,
+base,T2: probe on original-model features + Swin (exploratory),split 2,type,meteorite,0.5377778,0.4669604,0.6090909,0.3551201,0.284503,0.410953,
+base,T2: probe on original-model features + Swin (exploratory),split 2,group,image,0.8316195,0.7913941,0.8683843,0.7217321,0.6423727,0.7778786,
+base,T2: probe on original-model features + Swin (exploratory),split 2,group,meteorite,0.8666667,0.8198198,0.9090909,0.7954512,0.6877236,0.8718955,
+base,T2: probe on original-model features + Swin (exploratory),split 3,type,image,0.4775353,0.4176094,0.5408177,0.3258317,0.2769689,0.3713672,
+base,T2: probe on original-model features + Swin (exploratory),split 3,type,meteorite,0.5454545,0.4764146,0.6164384,0.3716218,0.2974379,0.4307677,
+base,T2: probe on original-model features + Swin (exploratory),split 3,group,image,0.8151476,0.7722513,0.8540548,0.7221242,0.6402219,0.7826478,
+base,T2: probe on original-model features + Swin (exploratory),split 3,group,meteorite,0.8818182,0.8372067,0.9234047,0.7759092,0.6408994,0.8629974,
+base,T2: probe on original-model features + Swin (exploratory),three-split average,type,image,0.4747165,0.4224303,0.5291654,0.3167237,0.2784294,0.3505362,0.4659 / 0.4807 / 0.4775
+base,T2: probe on original-model features + Swin (exploratory),three-split average,type,meteorite,0.5384737,0.4822271,0.5955041,0.3584572,0.3058694,0.3971219,0.5322 / 0.5378 / 0.5455
+base,T2: probe on original-model features + Swin (exploratory),three-split average,group,image,0.8264857,0.7963837,0.8551365,0.731428,0.6663519,0.7698992,0.8327 / 0.8316 / 0.8151
+base,T2: probe on original-model features + Swin (exploratory),three-split average,group,meteorite,0.8632289,0.8281312,0.8954537,0.777015,0.6887182,0.8331939,0.8412 / 0.8667 / 0.8818

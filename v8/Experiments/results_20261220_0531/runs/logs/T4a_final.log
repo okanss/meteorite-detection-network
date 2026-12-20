@@ -1,0 +1,5 @@
+
+===== 2026-12-18T17:46:17Z /content/venv_mar/bin/python -u vlm/v8_choose.py finish --choice /content/drive/MyDrive/meteorite_v8/runs/T4a_choice --out /content/drive/MyDrive/meteorite_v8/runs/T4a_final --test-scores /content/drive/MyDrive/meteorite_v8/runs/T4a_test --splits-dir /content/v8/splits
+chosen on validation: e3
+name  images  meteorites  type_f1_meteorite  type_accuracy_meteorite  type_accuracy_image  type_f1_image  group_accuracy_meteorite  group_accuracy_image
+  e3     777         233              0.309                    0.476                 0.36           0.25                     0.858                 0.806

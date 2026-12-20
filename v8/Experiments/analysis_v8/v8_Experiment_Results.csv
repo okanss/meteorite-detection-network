@@ -1,0 +1,57 @@
+system,label,level,unit,accuracy,accuracy_low,accuracy_high,macro_f1,macro_f1_low,macro_f1_high
+V_masked_B0_only32_test,"VLM of v7, 32-type answers (reference)",type,image,0.4594595,0.3955597,0.5254914,0.3030808,0.254008,0.348564
+V_masked_B0_only32_test,"VLM of v7, 32-type answers (reference)",type,meteorite,0.5407725,0.4669421,0.6153846,0.3354145,0.2739976,0.3951186
+V_masked_B0_only32_test,"VLM of v7, 32-type answers (reference)",group,image,0.8365508,0.7928369,0.8755775,0.7252716,0.6380293,0.7800342
+V_masked_B0_only32_test,"VLM of v7, 32-type answers (reference)",group,meteorite,0.8583691,0.8095238,0.9032258,0.8138163,0.6959596,0.8806702
+S_resizeA_masked_B0,"Swin, whole image (reference)",type,image,0.4749035,0.4126125,0.5394026,0.3158401,0.2627761,0.3628197
+S_resizeA_masked_B0,"Swin, whole image (reference)",type,meteorite,0.5193133,0.4493392,0.5895197,0.3207956,0.2571641,0.380121
+S_resizeA_masked_B0,"Swin, whole image (reference)",group,image,0.8545689,0.815853,0.88875,0.7680795,0.67746,0.8306394
+S_resizeA_masked_B0,"Swin, whole image (reference)",group,meteorite,0.8927039,0.8506224,0.9303305,0.8485504,0.7373545,0.9114839
+T1,T1: v7 VLM 32-type answers + Swin,type,image,0.4851995,0.4184492,0.5544561,0.3077737,0.2573008,0.3566323
+T1,T1: v7 VLM 32-type answers + Swin,type,meteorite,0.5708155,0.4978898,0.6441493,0.3529796,0.2954813,0.4144699
+T1,T1: v7 VLM 32-type answers + Swin,group,image,0.8584299,0.8175936,0.8945872,0.7759644,0.6783682,0.8399393
+T1,T1: v7 VLM 32-type answers + Swin,group,meteorite,0.8841202,0.8378349,0.925,0.8448927,0.7368638,0.9063616
+T2_base,T2: probe on original-model features + Swin,type,image,0.4658945,0.4012979,0.5350889,0.3192362,0.2662506,0.3645903
+T2_base,T2: probe on original-model features + Swin,type,meteorite,0.5321888,0.4584939,0.6077586,0.3486298,0.2815678,0.4033551
+T2_base,T2: probe on original-model features + Swin,group,image,0.8326898,0.7934211,0.8683582,0.7504277,0.6208385,0.8156027
+T2_base,T2: probe on original-model features + Swin,group,meteorite,0.8412017,0.787234,0.8908297,0.7596846,0.6236932,0.8439021
+T2_v7tuned,T2: probe on v7 fine-tuned features + Swin,type,image,0.4826255,0.4226415,0.5471737,0.321826,0.271811,0.3697377
+T2_v7tuned,T2: probe on v7 fine-tuned features + Swin,type,meteorite,0.5708155,0.4979592,0.6437768,0.3930085,0.3164626,0.4563964
+T2_v7tuned,T2: probe on v7 fine-tuned features + Swin,group,image,0.8455598,0.805949,0.8818187,0.7418943,0.6390682,0.8056013
+T2_v7tuned,T2: probe on v7 fine-tuned features + Swin,group,meteorite,0.8755365,0.8298755,0.9159672,0.8243324,0.7130117,0.8914952
+T2_T3,T2: probe on T3 features + Swin,type,image,0.4491634,0.3882035,0.5145512,0.3004335,0.2487961,0.3472204
+T2_T3,T2: probe on T3 features + Swin,type,meteorite,0.5321888,0.4588745,0.6086957,0.3313595,0.2669407,0.388837
+T2_T3,T2: probe on T3 features + Swin,group,image,0.8326898,0.7913853,0.8703478,0.7252471,0.6199432,0.792083
+T2_T3,T2: probe on T3 features + Swin,group,meteorite,0.8626609,0.8153153,0.9054098,0.7691467,0.6553051,0.8481147
+T2_T5,T2: probe on T5 features + Swin,type,image,0.4633205,0.4048913,0.5267398,0.2997044,0.2516453,0.3465702
+T2_T5,T2: probe on T5 features + Swin,type,meteorite,0.5493562,0.4788136,0.6218487,0.3605026,0.2838068,0.4194812
+T2_T5,T2: probe on T5 features + Swin,group,image,0.8339768,0.7936708,0.8697484,0.7277127,0.626088,0.7927674
+T2_T5,T2: probe on T5 features + Swin,group,meteorite,0.8798283,0.8296919,0.9243697,0.82584,0.7077591,0.8932377
+T3,"T3: balanced fine-tuning, 3 epochs",type,image,0.3359073,0.2838697,0.3926314,0.2505005,0.2080525,0.2910498
+T3,"T3: balanced fine-tuning, 3 epochs",type,meteorite,0.4420601,0.3706534,0.5150247,0.2969966,0.2341464,0.3547875
+T3,"T3: balanced fine-tuning, 3 epochs",group,image,0.7734878,0.730053,0.8149567,0.6612558,0.5525957,0.726374
+T3,"T3: balanced fine-tuning, 3 epochs",group,meteorite,0.8240343,0.7709251,0.8744589,0.7454744,0.5904835,0.8308863
+T4a,T4a: T3 + look-alike pair questions,type,image,0.3603604,0.3077897,0.4188425,0.2501646,0.2086728,0.2933115
+T4a,T4a: T3 + look-alike pair questions,type,meteorite,0.4763948,0.407563,0.5491071,0.3088489,0.2484824,0.3635345
+T4a,T4a: T3 + look-alike pair questions,group,image,0.8056628,0.7613211,0.8470298,0.67325,0.5835135,0.7530166
+T4a,T4a: T3 + look-alike pair questions,group,meteorite,0.8583691,0.8075084,0.9047619,0.818175,0.7053921,0.8834349
+T5,T5: reinforcement fine-tuning from the v7 VLM,type,image,0.4440154,0.386363,0.5054095,0.2901649,0.2475446,0.3373257
+T5,T5: reinforcement fine-tuning from the v7 VLM,type,meteorite,0.5579399,0.489083,0.6270492,0.356918,0.2952331,0.4156875
+T5,T5: reinforcement fine-tuning from the v7 VLM,group,image,0.8429858,0.8025149,0.8804348,0.733627,0.6429712,0.791306
+T5,T5: reinforcement fine-tuning from the v7 VLM,group,meteorite,0.8755365,0.8304348,0.9166667,0.827542,0.7169684,0.8904126
+T2_base_probe_only,T2: probe on original-model features (probe alone),type,image,0.4414414,0.3829774,0.5046611,0.3082657,0.2576829,0.3513312
+T2_base_probe_only,T2: probe on original-model features (probe alone),type,meteorite,0.5150215,0.4425513,0.5895197,0.340264,0.2748832,0.3934327
+T2_base_probe_only,T2: probe on original-model features (probe alone),group,image,0.8095238,0.7676054,0.8497972,0.7264464,0.5986058,0.7944459
+T2_base_probe_only,T2: probe on original-model features (probe alone),group,meteorite,0.8240343,0.7675439,0.8755365,0.747884,0.611724,0.8327743
+T2_v7tuned_probe_only,T2: probe on v7 fine-tuned features (probe alone),type,image,0.4710425,0.4131711,0.5341544,0.3143906,0.2672329,0.3612086
+T2_v7tuned_probe_only,T2: probe on v7 fine-tuned features (probe alone),type,meteorite,0.5751073,0.5042735,0.6470588,0.4012204,0.3252594,0.4640142
+T2_v7tuned_probe_only,T2: probe on v7 fine-tuned features (probe alone),group,image,0.8455598,0.8056318,0.8812013,0.7396247,0.637919,0.8021513
+T2_v7tuned_probe_only,T2: probe on v7 fine-tuned features (probe alone),group,meteorite,0.8798283,0.8333333,0.9207048,0.8410557,0.7326181,0.9062925
+T2_T3_probe_only,T2: probe on T3 features (probe alone),type,image,0.4285714,0.3722791,0.4903054,0.2884992,0.2364743,0.3343242
+T2_T3_probe_only,T2: probe on T3 features (probe alone),type,meteorite,0.5236052,0.4514731,0.5973451,0.3219793,0.2588045,0.3770749
+T2_T3_probe_only,T2: probe on T3 features (probe alone),group,image,0.8172458,0.7751018,0.8571429,0.7149003,0.603265,0.7818099
+T2_T3_probe_only,T2: probe on T3 features (probe alone),group,meteorite,0.8497854,0.7982063,0.8953975,0.7542202,0.6393759,0.833568
+T2_T5_probe_only,T2: probe on T5 features (probe alone),type,image,0.4633205,0.4048913,0.5267398,0.2997044,0.2516453,0.3465702
+T2_T5_probe_only,T2: probe on T5 features (probe alone),type,meteorite,0.5493562,0.4788136,0.6218487,0.3605026,0.2838068,0.4194812
+T2_T5_probe_only,T2: probe on T5 features (probe alone),group,image,0.8339768,0.7936708,0.8697484,0.7277127,0.626088,0.7927674
+T2_T5_probe_only,T2: probe on T5 features (probe alone),group,meteorite,0.8798283,0.8296919,0.9243697,0.82584,0.7077591,0.8932377

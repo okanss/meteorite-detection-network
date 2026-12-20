@@ -1,0 +1,6 @@
+
+===== 2026-12-18T09:13:01Z /content/venv_mar/bin/python -u vlm/v8_choose.py choose --cand e1=/content/drive/MyDrive/meteorite_v8/runs/smoke8_T3_val_e1=/content/drive/MyDrive/meteorite_v8/runs/smoke8_T3/adapter_e1 --cand e2=/content/drive/MyDrive/meteorite_v8/runs/smoke8_T3_val_e2=/content/drive/MyDrive/meteorite_v8/runs/smoke8_T3/adapter_e2 --splits-dir /content/v8/splits --out /content/drive/MyDrive/meteorite_v8/runs/smoke8_T3_choice --partial
+name  type_f1_meteorite  type_accuracy_meteorite  type_accuracy_image
+  e1                0.0                      0.0                  0.0
+  e2                0.0                      0.0                  0.0
+chosen on validation: e1 /content/drive/MyDrive/meteorite_v8/runs/smoke8_T3/adapter_e1

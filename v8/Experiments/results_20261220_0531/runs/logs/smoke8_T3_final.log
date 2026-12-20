@@ -1,0 +1,5 @@
+
+===== 2026-12-18T09:14:38Z /content/venv_mar/bin/python -u vlm/v8_choose.py finish --choice /content/drive/MyDrive/meteorite_v8/runs/smoke8_T3_choice --out /content/drive/MyDrive/meteorite_v8/runs/smoke8_T3_final --test-scores /content/drive/MyDrive/meteorite_v8/runs/smoke8_T3_test --splits-dir /content/v8/splits --partial
+chosen on validation: e1
+name  images  meteorites  type_f1_meteorite  type_accuracy_meteorite  type_accuracy_image  type_f1_image  group_accuracy_meteorite  group_accuracy_image
+  e1       8           3                0.0                      0.0                  0.0            0.0                       0.0                 0.125

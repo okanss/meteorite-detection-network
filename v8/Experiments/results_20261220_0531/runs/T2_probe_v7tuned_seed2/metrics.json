@@ -1,0 +1,57 @@
+{
+  "choice": {
+    "chosen_per_split": {
+      "2": {
+        "feature": "L40",
+        "classifier": "linbal|0.0001",
+        "validation_macro_f1": 0.37620492700728336
+      }
+    },
+    "candidates": 72
+  },
+  "fusion": {
+    "2": {
+      "w": 0.1,
+      "T_swin": 1.113352261833538,
+      "validation_macro_f1": 0.3812683496490913
+    }
+  },
+  "test_mean": {
+    "probe": {
+      "type_f1_meteorite": 0.33739,
+      "type_accuracy_meteorite": 0.50909,
+      "type_accuracy_image": 0.40693,
+      "type_f1_image": 0.28541,
+      "group_accuracy_meteorite": 0.88182,
+      "group_accuracy_image": 0.82927
+    },
+    "probe + Swin": {
+      "type_f1_meteorite": 0.34459,
+      "type_accuracy_meteorite": 0.52727,
+      "type_accuracy_image": 0.43517,
+      "type_f1_image": 0.29528,
+      "group_accuracy_meteorite": 0.88636,
+      "group_accuracy_image": 0.83697
+    }
+  },
+  "environment": {
+    "python": "3.12.3",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "torch": "2.10.0",
+    "torchvision": "0.25.0",
+    "timm": "1.0.31",
+    "transformers": "4.56.2",
+    "peft": "0.18.1",
+    "trl": "0.24.0",
+    "unsloth": "2026.3.15",
+    "bitsandbytes": "0.49.2",
+    "triton": "3.6.0",
+    "scikit-learn": "1.8.0",
+    "numpy": "2.4.3",
+    "pandas": "3.0.1",
+    "pillow": "12.1.1",
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "gpu_memory_gb": 85.1,
+    "cuda": "12.8"
+  }
+}

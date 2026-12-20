@@ -1,0 +1,18 @@
+{
+ "rule": "type macro-F1 per meteorite, validation falls",
+ "candidates": 2,
+ "chosen": {
+  "name": "v7",
+  "scores_dir": "/content/drive/MyDrive/meteorite_v7/runs/V_masked_B0_only32_val",
+  "adapter": "/content/drive/MyDrive/meteorite_v7/runs/V_masked_B0/adapter",
+  "T": 4.72351345156803,
+  "images": 827,
+  "meteorites": 254,
+  "type_f1_meteorite": 0.3342043547763614,
+  "type_accuracy_meteorite": 0.531496062992126,
+  "type_accuracy_image": 0.4558645707376058,
+  "type_f1_image": 0.281066149572886,
+  "group_accuracy_meteorite": 0.8818897637795275,
+  "group_accuracy_image": 0.8162031438935913
+ }
+}

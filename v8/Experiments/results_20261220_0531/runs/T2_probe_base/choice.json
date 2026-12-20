@@ -1,0 +1,20 @@
+{
+  "chosen_per_split": {
+    "0": {
+      "feature": "vision",
+      "classifier": "linbal|1e-06",
+      "validation_macro_f1": 0.35987884006997684
+    },
+    "1": {
+      "feature": "vision",
+      "classifier": "lin|1e-06",
+      "validation_macro_f1": 0.3801793565324503
+    },
+    "2": {
+      "feature": "vision",
+      "classifier": "linbal|1e-06",
+      "validation_macro_f1": 0.36230946538708975
+    }
+  },
+  "candidates": 72
+}
