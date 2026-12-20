@@ -1,0 +1,24 @@
+type,trained_partner,test_images,correct_S_resizeA_masked_B0,correct_T1,correct_T2_T3,correct_T2_T5,correct_T2_base,correct_T2_v7tuned,correct_T3,correct_T4a,correct_T5,correct_V_masked_B0_only32_test,named_partner_S_resizeA_masked_B0,named_partner_T1,named_partner_T2_T3,named_partner_T2_T5,named_partner_T2_base,named_partner_T2_v7tuned,named_partner_T3,named_partner_T4a,named_partner_T5,named_partner_V_masked_B0_only32_test
+Achon. Ungrouped,Mesosiderite,9,0,0,0,0,0,0,0,1,0,0,1,1,2,1,1,1,1,2,1,1
+CK4 Chondrite,CK5 Chondrite,13,3,4,6,2,8,4,4,6,6,5,2,5,2,6,2,5,2,1,3,4
+CK5 Chondrite,CK4 Chondrite,37,12,15,7,14,7,14,1,2,9,13,10,12,15,10,14,12,15,18,12,13
+CK6 Chondrite,CK5 Chondrite,9,5,0,4,2,5,2,1,3,0,0,0,2,1,2,0,1,0,0,1,1
+CM1 Chondrite,CM2 Chondrite,13,0,0,2,1,1,0,2,0,0,1,5,6,4,5,6,6,2,3,6,5
+CM1/2 Chondrite,CM2 Chondrite,23,0,0,1,0,2,1,6,2,1,1,17,20,13,13,11,16,5,8,19,20
+CM2 Chondrite,CM1/2 Chondrite,172,151,157,131,146,140,149,84,100,143,151,2,1,4,2,4,4,11,10,3,2
+CO3 Chondrite,CO3.05 Chondrite,12,0,0,1,1,2,1,1,0,1,0,8,6,5,7,6,6,3,2,6,4
+CO3.05 Chondrite,CM2 Chondrite,15,6,5,4,5,5,5,4,5,7,5,5,7,2,2,3,2,0,1,2,3
+CR2 Chondrite,CV 3.6 Chondrite Reduced,23,12,10,16,15,14,13,6,8,10,6,0,0,0,0,0,1,0,2,0,0
+CV 3.6 Chondrite Reduced,CV 3.7 Chondrite Oxidized A,32,7,6,2,2,2,3,2,6,4,9,10,7,6,11,4,11,7,7,12,6
+CV 3.7 Chondrite Oxidized A,CV 3.6 Chondrite Reduced,34,8,3,7,11,2,10,2,2,10,2,11,18,10,7,9,13,18,18,13,20
+Diogenite,Howardite,39,19,26,25,25,26,24,19,18,16,21,7,4,4,6,5,6,3,5,5,4
+EH3 Chondrite,CO3.05 Chondrite,28,22,19,18,12,20,15,9,16,15,16,0,0,0,0,0,0,0,0,0,0
+EL6 Chondrite,CO3.05 Chondrite,14,5,5,9,7,8,7,7,5,7,5,0,1,1,2,0,1,1,1,2,1
+Eucrite (Brecciated),Howardite,37,13,16,16,18,18,12,17,20,11,20,5,5,3,2,4,7,6,5,4,2
+Eucrite (Polymict),Eucrite (Brecciated),16,6,10,12,10,12,13,7,3,14,13,4,4,2,3,2,1,9,10,0,2
+Howardite,Eucrite (Brecciated),42,22,26,23,23,23,24,22,22,23,19,10,9,7,6,10,10,10,12,8,12
+L3.5 Chondrite,L3.6 Chondrite,24,1,3,3,3,5,3,3,2,4,3,11,12,6,7,7,9,8,4,6,10
+L3.6 Chondrite,L3.5 Chondrite,11,4,5,2,3,1,3,4,3,3,5,0,1,1,0,0,1,0,0,3,1
+L5 Chondrite,L6 Chondrite,10,0,0,0,0,1,0,0,0,0,0,1,0,1,0,1,0,0,0,0,1
+L6 Chondrite,L5 Chondrite,23,16,10,5,5,3,7,7,8,6,7,4,4,6,1,6,2,6,5,4,4
+Mesosiderite,Achon. Ungrouped,18,11,11,11,10,10,11,8,6,8,8,0,0,0,0,1,0,0,0,0,0

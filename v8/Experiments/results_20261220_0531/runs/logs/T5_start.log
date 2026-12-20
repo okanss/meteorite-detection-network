@@ -1,0 +1,6 @@
+
+===== 2026-12-18T18:42:35Z /content/venv_mar/bin/python -u vlm/v8_choose.py choose --cand v7=/content/drive/MyDrive/meteorite_v7/runs/V_masked_B0_only32_val=/content/drive/MyDrive/meteorite_v7/runs/V_masked_B0/adapter --cand T3=@/content/drive/MyDrive/meteorite_v8/runs/T3_choice/choice.json --splits-dir /content/v8/splits --out /content/drive/MyDrive/meteorite_v8/runs/T5_start
+name  type_f1_meteorite  type_accuracy_meteorite  type_accuracy_image
+  v7              0.334                    0.531                0.456
+  T3              0.324                    0.441                0.331
+chosen on validation: v7 /content/drive/MyDrive/meteorite_v7/runs/V_masked_B0/adapter

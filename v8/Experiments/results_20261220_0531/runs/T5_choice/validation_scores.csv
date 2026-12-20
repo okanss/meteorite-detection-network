@@ -1,0 +1,4 @@
+name,scores_dir,adapter,T,images,meteorites,type_f1_meteorite,type_accuracy_meteorite,type_accuracy_image,type_f1_image,group_accuracy_meteorite,group_accuracy_image
+c1,/content/drive/MyDrive/meteorite_v8/runs/T5_val_c1,/content/drive/MyDrive/meteorite_v8/runs/T5/adapter_c1,4.482987,827,254,0.345702,0.519685,0.470375,0.307278,0.885827,0.82104
+c2,/content/drive/MyDrive/meteorite_v8/runs/T5_val_c2,/content/drive/MyDrive/meteorite_v8/runs/T5/adapter_c2,4.51023,827,254,0.34131,0.531496,0.459492,0.30281,0.870079,0.825877
+c3,/content/drive/MyDrive/meteorite_v8/runs/T5_val_c3,/content/drive/MyDrive/meteorite_v8/runs/T5/adapter_c3,4.528527,827,254,0.343735,0.503937,0.460701,0.307083,0.877953,0.829504

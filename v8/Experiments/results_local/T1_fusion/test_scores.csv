@@ -1,0 +1,4 @@
+system,kind,w,images,meteorites,type_f1_meteorite,type_accuracy_meteorite,type_accuracy_image,type_f1_image,group_accuracy_meteorite,group_accuracy_image
+T1 chosen,fusion,0.4,777,233,0.35298,0.570815,0.485199,0.307774,0.88412,0.85843
+"VLM, 32 types (v7)",,,777,233,0.335415,0.540773,0.459459,0.303081,0.858369,0.836551
+"Swin, whole image (v7)",,,777,233,0.320567,0.519313,0.474903,0.31584,0.866953,0.836551

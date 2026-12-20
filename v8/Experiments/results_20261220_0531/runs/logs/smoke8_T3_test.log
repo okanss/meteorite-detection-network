@@ -1,0 +1,29 @@
+
+===== 2026-12-18T09:13:03Z /content/venv_mar/bin/python -u vlm/vlm_label_scores.py --adapter /content/drive/MyDrive/meteorite_v8/runs/smoke8_T3_choice/choice.json --split-csv /content/v8/splits/pairing_min50_seed0.csv --eval-split test --images-dir /content/variants/mask_all --out-dir /content/drive/MyDrive/meteorite_v8/runs/smoke8_T3_test --limit 8
+scoring split: test; 32 allowed types; images: 8, already scored 0, to do 8
+adapter chosen on validation: /content/drive/MyDrive/meteorite_v8/runs/smoke8_T3/adapter_e1
+/content/v8/code/vlm/vlm_label_scores.py:112: UserWarning: WARNING: Unsloth should be imported before [transformers, peft] to ensure all optimizations are applied. Your code may run slower or encounter memory issues without these optimizations.
+
+Please restructure your imports with 'import unsloth' at the top of your file.
+  from unsloth import FastVisionModel
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+base model: unsloth/llama-3.2-11b-vision-instruct-bnb-4bit | adapter: /content/drive/MyDrive/meteorite_v8/runs/smoke8_T3/adapter_e1
+==((====))==  Unsloth 2026.3.15: Fast Mllama patching. Transformers: 4.56.2.
+   \\   /|    NVIDIA A100-SXM4-40GB. Num GPUs = 1. Max memory: 39.494 GB. Platform: Linux.
+O^O/ \_/ \    Torch: 2.10.0+cu128. CUDA: 8.0. CUDA Toolkit: 12.8. Triton: 3.6.0
+\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.35. FA2 = False]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.03s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.22s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.34s/it]
+prompt 33 tokens; answers 3-13 tokens
+  check 1: largest difference from the ordinary forward pass 0.2130 (all 32 answers: 0.4224), same answer: True
+  check 2: largest difference from the ordinary forward pass 0.3007 (all 32 answers: 0.3007), same answer: True
+  check 3: largest difference from the ordinary forward pass 0.2051 (all 32 answers: 0.3147), same answer: True
+  8/8 answered (6.1 s per image)
+adapter chosen on validation: /content/drive/MyDrive/meteorite_v8/runs/smoke8_T3/adapter_e1
+{'allowed_types': 32, 'test_fine_accuracy': 0.0, 'test_fine_macro_f1': 0.0, 'mean_probability_of_the_allowed_types': 0.0008118090334877166}

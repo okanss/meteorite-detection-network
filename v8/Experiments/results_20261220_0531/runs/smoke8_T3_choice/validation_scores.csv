@@ -1,0 +1,3 @@
+name,scores_dir,adapter,T,images,meteorites,type_f1_meteorite,type_accuracy_meteorite,type_accuracy_image,type_f1_image,group_accuracy_meteorite,group_accuracy_image
+e1,/content/drive/MyDrive/meteorite_v8/runs/smoke8_T3_val_e1,/content/drive/MyDrive/meteorite_v8/runs/smoke8_T3/adapter_e1,22.0,8,2,0.0,0.0,0.0,0.0,0.0,0.0
+e2,/content/drive/MyDrive/meteorite_v8/runs/smoke8_T3_val_e2,/content/drive/MyDrive/meteorite_v8/runs/smoke8_T3/adapter_e2,22.0,8,2,0.0,0.0,0.0,0.0,0.0,0.0

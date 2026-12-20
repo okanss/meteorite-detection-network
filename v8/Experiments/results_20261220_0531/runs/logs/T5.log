@@ -1,0 +1,87 @@
+
+===== 2026-12-18T18:42:38Z /content/venv_mar/bin/python -u vlm/vlm_rl.py --adapter /content/drive/MyDrive/meteorite_v8/runs/T5_start/choice.json --split-csv /content/v8/splits/pairing_min50_seed0.csv --images-dir /content/variants/mask_all --out-dir /content/drive/MyDrive/meteorite_v8/runs/T5 --resume
+adapter chosen on validation: /content/drive/MyDrive/meteorite_v7/runs/V_masked_B0/adapter
+/content/v8/code/vlm/vlm_rl.py:62: UserWarning: WARNING: Unsloth should be imported before [transformers, peft] to ensure all optimizations are applied. Your code may run slower or encounter memory issues without these optimizations.
+
+Please restructure your imports with 'import unsloth' at the top of your file.
+  from unsloth import FastVisionModel
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+base model: unsloth/llama-3.2-11b-vision-instruct-bnb-4bit | starting adapter: /content/drive/MyDrive/meteorite_v7/runs/V_masked_B0/adapter
+==((====))==  Unsloth 2026.3.15: Fast Mllama patching. Transformers: 4.56.2.
+   \\   /|    NVIDIA A100-SXM4-40GB. Num GPUs = 1. Max memory: 39.494 GB. Platform: Linux.
+O^O/ \_/ \    Torch: 2.10.0+cu128. CUDA: 8.0. CUDA Toolkit: 12.8. Triton: 3.6.0
+\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.35. FA2 = False]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.07s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.24s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.37s/it]
+4290 training images, 4290 used, 537 steps of 8; adapters after steps [179, 358, 537]; trainable parameters 134,348,800
+Unsloth: Will smartly offload gradients to save VRAM!
+/content/v8/code/vlm/vlm_rl.py:129: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  stats.append((float(er), float(p[y]), float(p.sum())))
+  step 10/537: expected reward 0.9008, P(true type) 0.8590, P(any of the 32) 0.999
+  step 20/537: expected reward 0.9772, P(true type) 0.9694, P(any of the 32) 0.996
+  step 30/537: expected reward 0.9296, P(true type) 0.9064, P(any of the 32) 0.985
+  step 40/537: expected reward 0.9131, P(true type) 0.8798, P(any of the 32) 0.994
+  step 50/537: expected reward 0.8056, P(true type) 0.7773, P(any of the 32) 0.992
+  step 60/537: expected reward 0.8214, P(true type) 0.7599, P(any of the 32) 0.965
+  step 70/537: expected reward 0.9928, P(true type) 0.9906, P(any of the 32) 0.999
+  step 80/537: expected reward 0.9861, P(true type) 0.9842, P(any of the 32) 0.990
+  step 90/537: expected reward 0.8612, P(true type) 0.8455, P(any of the 32) 0.988
+  step 100/537: expected reward 0.8742, P(true type) 0.8266, P(any of the 32) 0.985
+  step 110/537: expected reward 0.9074, P(true type) 0.8712, P(any of the 32) 0.992
+  step 120/537: expected reward 0.7758, P(true type) 0.7262, P(any of the 32) 0.893
+  step 130/537: expected reward 0.9044, P(true type) 0.8635, P(any of the 32) 1.000
+  step 140/537: expected reward 0.8900, P(true type) 0.8466, P(any of the 32) 0.997
+  step 150/537: expected reward 0.9108, P(true type) 0.8730, P(any of the 32) 0.999
+  step 160/537: expected reward 0.9083, P(true type) 0.8699, P(any of the 32) 0.999
+  step 170/537: expected reward 0.9593, P(true type) 0.9434, P(any of the 32) 0.996
+  step 179/537: expected reward 0.9966, P(true type) 0.9963, P(any of the 32) 0.998
+saved adapter_c1 after step 179
+  step 180/537: expected reward 0.8529, P(true type) 0.8370, P(any of the 32) 0.996
+  step 190/537: expected reward 0.8617, P(true type) 0.8419, P(any of the 32) 0.976
+  step 200/537: expected reward 0.9739, P(true type) 0.9721, P(any of the 32) 0.992
+  step 210/537: expected reward 0.9658, P(true type) 0.9515, P(any of the 32) 0.999
+  step 220/537: expected reward 0.8375, P(true type) 0.7693, P(any of the 32) 0.998
+  step 230/537: expected reward 0.8682, P(true type) 0.8265, P(any of the 32) 0.967
+  step 240/537: expected reward 0.9924, P(true type) 0.9896, P(any of the 32) 0.999
+  step 250/537: expected reward 0.9465, P(true type) 0.9456, P(any of the 32) 0.999
+  step 260/537: expected reward 0.6504, P(true type) 0.5781, P(any of the 32) 0.997
+  step 270/537: expected reward 0.9893, P(true type) 0.9855, P(any of the 32) 1.000
+  step 280/537: expected reward 0.9961, P(true type) 0.9958, P(any of the 32) 1.000
+  step 290/537: expected reward 0.7898, P(true type) 0.7003, P(any of the 32) 0.999
+  step 300/537: expected reward 0.9997, P(true type) 0.9996, P(any of the 32) 1.000
+  step 310/537: expected reward 0.9880, P(true type) 0.9829, P(any of the 32) 1.000
+  step 320/537: expected reward 0.7280, P(true type) 0.7084, P(any of the 32) 0.951
+  step 330/537: expected reward 0.9974, P(true type) 0.9967, P(any of the 32) 1.000
+  step 340/537: expected reward 0.9442, P(true type) 0.9206, P(any of the 32) 1.000
+  step 350/537: expected reward 0.7107, P(true type) 0.6452, P(any of the 32) 0.987
+  step 358/537: expected reward 0.8238, P(true type) 0.7729, P(any of the 32) 0.992
+saved adapter_c2 after step 358
+  step 360/537: expected reward 0.9776, P(true type) 0.9762, P(any of the 32) 0.996
+  step 370/537: expected reward 0.8728, P(true type) 0.8239, P(any of the 32) 0.991
+  step 380/537: expected reward 0.9026, P(true type) 0.8612, P(any of the 32) 0.999
+  step 390/537: expected reward 0.9221, P(true type) 0.8895, P(any of the 32) 0.998
+  step 400/537: expected reward 0.7617, P(true type) 0.6926, P(any of the 32) 0.942
+  step 410/537: expected reward 0.9866, P(true type) 0.9810, P(any of the 32) 1.000
+  step 420/537: expected reward 0.8431, P(true type) 0.7763, P(any of the 32) 0.999
+  step 430/537: expected reward 0.7213, P(true type) 0.6369, P(any of the 32) 0.999
+  step 440/537: expected reward 0.8659, P(true type) 0.8229, P(any of the 32) 0.973
+  step 450/537: expected reward 0.9959, P(true type) 0.9948, P(any of the 32) 0.998
+  step 460/537: expected reward 0.8684, P(true type) 0.8646, P(any of the 32) 0.992
+  step 470/537: expected reward 0.8271, P(true type) 0.8126, P(any of the 32) 0.992
+  step 480/537: expected reward 0.9070, P(true type) 0.8690, P(any of the 32) 0.999
+  step 490/537: expected reward 0.9955, P(true type) 0.9943, P(any of the 32) 0.998
+  step 500/537: expected reward 0.8787, P(true type) 0.8450, P(any of the 32) 0.973
+  step 510/537: expected reward 0.9284, P(true type) 0.8990, P(any of the 32) 0.998
+  step 520/537: expected reward 0.9273, P(true type) 0.8966, P(any of the 32) 0.999
+  step 530/537: expected reward 0.9164, P(true type) 0.9018, P(any of the 32) 0.999
+  step 537/537: expected reward 0.9983, P(true type) 0.9982, P(any of the 32) 1.000
+saved adapter_c3 after step 537
+adapter chosen on validation: /content/drive/MyDrive/meteorite_v7/runs/V_masked_B0/adapter
+training finished

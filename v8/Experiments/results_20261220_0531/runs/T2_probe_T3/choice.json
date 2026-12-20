@@ -1,0 +1,10 @@
+{
+  "chosen_per_split": {
+    "0": {
+      "feature": "L30",
+      "classifier": "linbal|1e-05",
+      "validation_macro_f1": 0.3726417373848604
+    }
+  },
+  "candidates": 72
+}

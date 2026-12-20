@@ -1,0 +1,80 @@
+
+===== 2026-12-18T17:49:34Z /content/venv_mar/bin/python -u vlm/vlm_feature_probe.py --features /content/drive/MyDrive/meteorite_v7/runs/V_feat_tuned --splits-dir /content/v8/splits --seeds 0 --penalties 1e-08,1e-07,1e-06,1e-05,0.0001,0.001,0.01,0.1 --fuse-swin 0=/content/drive/MyDrive/meteorite_v7/runs/S_resizeA_masked_B0 --out-dir /content/drive/MyDrive/meteorite_v8/runs/T2_probe_v7tuned
+5894 images; features [('vision', 4096), ('L20', 4096), ('L30', 4096), ('L40', 4096)]; splits [0]; device cuda
+  vision  knn5           validation type macro-F1 per meteorite 0.286
+  vision  knn20          validation type macro-F1 per meteorite 0.296
+  vision  lin|1e-08      validation type macro-F1 per meteorite 0.329
+  vision  lin|1e-07      validation type macro-F1 per meteorite 0.323
+  vision  lin|1e-06      validation type macro-F1 per meteorite 0.326
+  vision  lin|1e-05      validation type macro-F1 per meteorite 0.298
+  vision  lin|0.0001     validation type macro-F1 per meteorite 0.257
+  vision  lin|0.001      validation type macro-F1 per meteorite 0.127
+  vision  lin|0.01       validation type macro-F1 per meteorite 0.015
+  vision  lin|0.1        validation type macro-F1 per meteorite 0.004
+  vision  linbal|1e-08   validation type macro-F1 per meteorite 0.345
+  vision  linbal|1e-07   validation type macro-F1 per meteorite 0.341
+  vision  linbal|1e-06   validation type macro-F1 per meteorite 0.360
+  vision  linbal|1e-05   validation type macro-F1 per meteorite 0.332
+  vision  linbal|0.0001  validation type macro-F1 per meteorite 0.295
+  vision  linbal|0.001   validation type macro-F1 per meteorite 0.220
+  vision  linbal|0.01    validation type macro-F1 per meteorite 0.132
+  vision  linbal|0.1     validation type macro-F1 per meteorite 0.117
+  L20     knn5           validation type macro-F1 per meteorite 0.295
+  L20     knn20          validation type macro-F1 per meteorite 0.274
+  L20     lin|1e-08      validation type macro-F1 per meteorite 0.320
+  L20     lin|1e-07      validation type macro-F1 per meteorite 0.322
+  L20     lin|1e-06      validation type macro-F1 per meteorite 0.323
+  L20     lin|1e-05      validation type macro-F1 per meteorite 0.323
+  L20     lin|0.0001     validation type macro-F1 per meteorite 0.229
+  L20     lin|0.001      validation type macro-F1 per meteorite 0.148
+  L20     lin|0.01       validation type macro-F1 per meteorite 0.021
+  L20     lin|0.1        validation type macro-F1 per meteorite 0.004
+  L20     linbal|1e-08   validation type macro-F1 per meteorite 0.316
+  L20     linbal|1e-07   validation type macro-F1 per meteorite 0.311
+  L20     linbal|1e-06   validation type macro-F1 per meteorite 0.305
+  L20     linbal|1e-05   validation type macro-F1 per meteorite 0.358
+  L20     linbal|0.0001  validation type macro-F1 per meteorite 0.308
+  L20     linbal|0.001   validation type macro-F1 per meteorite 0.210
+  L20     linbal|0.01    validation type macro-F1 per meteorite 0.142
+  L20     linbal|0.1     validation type macro-F1 per meteorite 0.126
+  L30     knn5           validation type macro-F1 per meteorite 0.305
+  L30     knn20          validation type macro-F1 per meteorite 0.305
+  L30     lin|1e-08      validation type macro-F1 per meteorite 0.352
+  L30     lin|1e-07      validation type macro-F1 per meteorite 0.375
+  L30     lin|1e-06      validation type macro-F1 per meteorite 0.371
+  L30     lin|1e-05      validation type macro-F1 per meteorite 0.344
+  L30     lin|0.0001     validation type macro-F1 per meteorite 0.282
+  L30     lin|0.001      validation type macro-F1 per meteorite 0.150
+  L30     lin|0.01       validation type macro-F1 per meteorite 0.031
+  L30     lin|0.1        validation type macro-F1 per meteorite 0.004
+  L30     linbal|1e-08   validation type macro-F1 per meteorite 0.362
+  L30     linbal|1e-07   validation type macro-F1 per meteorite 0.372
+  L30     linbal|1e-06   validation type macro-F1 per meteorite 0.375
+  L30     linbal|1e-05   validation type macro-F1 per meteorite 0.384
+  L30     linbal|0.0001  validation type macro-F1 per meteorite 0.369
+  L30     linbal|0.001   validation type macro-F1 per meteorite 0.335
+  L30     linbal|0.01    validation type macro-F1 per meteorite 0.207
+  L30     linbal|0.1     validation type macro-F1 per meteorite 0.195
+  L40     knn5           validation type macro-F1 per meteorite 0.299
+  L40     knn20          validation type macro-F1 per meteorite 0.321
+  L40     lin|1e-08      validation type macro-F1 per meteorite 0.372
+  L40     lin|1e-07      validation type macro-F1 per meteorite 0.371
+  L40     lin|1e-06      validation type macro-F1 per meteorite 0.374
+  L40     lin|1e-05      validation type macro-F1 per meteorite 0.355
+  L40     lin|0.0001     validation type macro-F1 per meteorite 0.313
+  L40     lin|0.001      validation type macro-F1 per meteorite 0.187
+  L40     lin|0.01       validation type macro-F1 per meteorite 0.020
+  L40     lin|0.1        validation type macro-F1 per meteorite 0.004
+  L40     linbal|1e-08   validation type macro-F1 per meteorite 0.392
+  L40     linbal|1e-07   validation type macro-F1 per meteorite 0.397
+  L40     linbal|1e-06   validation type macro-F1 per meteorite 0.398
+  L40     linbal|1e-05   validation type macro-F1 per meteorite 0.382
+  L40     linbal|0.0001  validation type macro-F1 per meteorite 0.367
+  L40     linbal|0.001   validation type macro-F1 per meteorite 0.344
+  L40     linbal|0.01    validation type macro-F1 per meteorite 0.312
+  L40     linbal|0.1     validation type macro-F1 per meteorite 0.301
+chosen on validation: {'0': ('L40', 'linbal|1e-06')}
+fusion weight of Swin chosen on validation: {'0': 0.2}
+ split       system  images  type_f1_meteorite  type_accuracy_meteorite  type_accuracy_image  type_f1_image  group_accuracy_meteorite  group_accuracy_image  w_swin
+     0        probe     777              0.401                    0.575                0.471          0.314                     0.880                 0.846     NaN
+     0 probe + Swin     777              0.393                    0.571                0.483          0.322                     0.876                 0.846     0.2

@@ -1,0 +1,18 @@
+{
+ "rule": "type macro-F1 per meteorite, validation falls of split 1",
+ "candidates": 15,
+ "chosen": {
+  "kind": "fusion",
+  "w": 0.4,
+  "images": 827,
+  "meteorites": 254,
+  "type_f1_meteorite": 0.35690960942820216,
+  "type_accuracy_meteorite": 0.547244094488189,
+  "type_accuracy_image": 0.501813784764208,
+  "type_f1_image": 0.3115761680957624,
+  "group_accuracy_meteorite": 0.8937007874015748,
+  "group_accuracy_image": 0.8234582829504232,
+  "T_vlm": 4.72351345156803,
+  "T_swin": 1.1022409618152393
+ }
+}

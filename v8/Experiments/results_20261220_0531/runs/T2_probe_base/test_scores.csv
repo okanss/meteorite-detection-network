@@ -1,0 +1,7 @@
+split,system,images,type_f1_meteorite,type_accuracy_meteorite,type_accuracy_image,type_f1_image,group_accuracy_meteorite,group_accuracy_image,w_swin
+0,probe,777,0.34026,0.51502,0.44144,0.30827,0.82403,0.80952,
+0,probe + Swin,777,0.34863,0.53219,0.46589,0.31924,0.8412,0.83269,0.3
+1,probe,778,0.37176,0.54667,0.44216,0.27862,0.85333,0.78021,
+1,probe + Swin,778,0.35512,0.53778,0.48072,0.3051,0.86667,0.83162,0.7
+2,probe,779,0.31946,0.49545,0.44031,0.29778,0.84545,0.78434,
+2,probe + Swin,779,0.37162,0.54545,0.47754,0.32583,0.88182,0.81515,0.6

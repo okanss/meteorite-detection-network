@@ -1,0 +1,3 @@
+931a21ebb941f6f6f87efabe1179814815c122550e144604dbd1c705085a2bac  V8_Protocol.md
+written 2026-12-18T07:39:54Z, before any v8 result
+The hash above covers lines 1-42 (the protocol as written before any result); check with: head -n 42 V8_Protocol.md | shasum -a 256. Dated notes were added below line 42 afterwards.
