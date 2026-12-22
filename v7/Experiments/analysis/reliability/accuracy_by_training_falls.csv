@@ -1,0 +1,25 @@
+model,training_falls,level,images,types,accuracy,low,high
+"Swin, patches",<10 falls,fine,909,18,0.220022,0.1511932,0.3017696
+"Swin, patches",<10 falls,coarse,909,18,0.7568757,0.6701386,0.8271483
+"Swin, patches",10-29 falls,fine,909,13,0.4334433,0.3748657,0.4935841
+"Swin, patches",10-29 falls,coarse,909,13,0.819582,0.7717033,0.8664608
+"Swin, patches",>=30 falls,fine,516,1,0.8817829,0.8265864,0.9307967
+"Swin, patches",>=30 falls,coarse,516,1,0.9844961,0.9711741,0.9958071
+"Swin, whole image",<10 falls,fine,909,18,0.2233223,0.164207,0.2904664
+"Swin, whole image",<10 falls,coarse,909,18,0.7953795,0.7243498,0.8531346
+"Swin, whole image",10-29 falls,fine,909,13,0.4576458,0.3967914,0.5186814
+"Swin, whole image",10-29 falls,coarse,909,13,0.7832783,0.7349773,0.8307235
+"Swin, whole image",>=30 falls,fine,516,1,0.8914729,0.8491222,0.9313131
+"Swin, whole image",>=30 falls,coarse,516,1,0.9806202,0.9649921,0.9939148
+"Swin, whole image, balanced",<10 falls,fine,909,18,0.2552255,0.1910609,0.3292955
+"Swin, whole image, balanced",<10 falls,coarse,909,18,0.7975798,0.7346939,0.849617
+"Swin, whole image, balanced",10-29 falls,fine,909,13,0.4510451,0.3928172,0.5088276
+"Swin, whole image, balanced",10-29 falls,coarse,909,13,0.7975798,0.7492058,0.8428592
+"Swin, whole image, balanced",>=30 falls,fine,516,1,0.5949612,0.5197836,0.6720385
+"Swin, whole image, balanced",>=30 falls,coarse,516,1,0.9689922,0.9478585,0.9864865
+"DenseNet121, fine",<10 falls,fine,909,18,0.2013201,0.1419044,0.2723025
+"DenseNet121, fine",<10 falls,coarse,909,18,0.7062706,0.6231864,0.7737515
+"DenseNet121, fine",10-29 falls,fine,909,13,0.3894389,0.3379129,0.4439466
+"DenseNet121, fine",10-29 falls,coarse,909,13,0.750275,0.7012684,0.7974568
+"DenseNet121, fine",>=30 falls,fine,516,1,0.8449612,0.800429,0.8873518
+"DenseNet121, fine",>=30 falls,coarse,516,1,0.9767442,0.9614604,0.9900799

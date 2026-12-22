@@ -1,0 +1,6 @@
+{
+  "chosen": "mlp|wd=0.0001",
+  "test_type_accuracy_image": 0.47361647361647363,
+  "test_images": 777,
+  "model": "facebook/dinov2-base"
+}

@@ -1,0 +1,10 @@
+
+===== 2026-12-15T15:29:02Z /content/venv_mar/bin/python -u explain/shap_eval.py --split-csv /content/v7/splits/pairing_min50_seed0.csv --images-dir /content/images --masks-dir /content/v7/masks/masks --model orig=/content/drive/MyDrive/meteorite_v7/runs/smoke_swin:/content/images --model masked=/content/drive/MyDrive/meteorite_v7/runs/smoke_swin:/content/variants/mask_all --out-dir /content/drive/MyDrive/meteorite_v7/runs/smoke_shap --n-images 2 --n-samples 30 --amp
+/content/v7/code/explain/shap_eval.py:97: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  t[:, :H, :W] = torch.from_numpy(img).permute(2, 0, 1).float() / 255.0  # black padding as pad_to_patch
+explained 1/2 images (6.2 s per image)
+ model   head  annotation_area_share  annotation_attr_share  annotation_enrichment  top10pct_abs_share  gini_abs  deletion_auc  deletion_auc_random  insertion_auc  insertion_auc_random  n
+masked coarse                  0.055                  0.079                  1.212               0.246     0.466         0.387                0.405          0.421                 0.404  2
+masked   fine                  0.055                  0.134                  2.883               0.218     0.415         0.276                0.261          0.272                 0.271  2
+  orig coarse                  0.055                  0.038                  0.579               0.246     0.477         0.367                0.396          0.422                 0.392  2
+  orig   fine                  0.055                  0.181                  3.622               0.227     0.372         0.276                0.262          0.268                 0.270  2

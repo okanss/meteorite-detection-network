@@ -1,0 +1,2 @@
+fine_mean_accuracy,fine_mean_macro_f1,fine_mean_macro_pre,fine_mean_macro_rec,fine_conf_accuracy,fine_conf_macro_f1,fine_conf_macro_pre,fine_conf_macro_rec,coarse_mean_accuracy,coarse_mean_macro_f1,coarse_mean_macro_pre,coarse_mean_macro_rec
+0.6335,0.4283,0.4658,0.4357,0.6335,0.4283,0.4658,0.4357,0.9061,0.8471,0.8488,0.849

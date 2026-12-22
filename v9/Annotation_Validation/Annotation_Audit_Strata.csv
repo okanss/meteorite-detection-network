@@ -1,0 +1,76 @@
+factor,level,population_images,sample_part1,sample_part2,sample_total
+stratum,XPL | microscope field | OCR match,2484,35,14,49
+stratum,PPL | microscope field | OCR match,1728,30,11,41
+stratum,RL | microscope field | OCR match,1555,28,10,38
+stratum,PPL | microscope field | batch template,324,13,3,16
+stratum,PPL | microscope field | not flagged,292,12,4,16
+stratum,PPL | microscope field | label geometry,271,12,2,14
+stratum,PPL | whole-section scan | OCR match,139,8,1,9
+stratum,RL | whole-section scan | OCR match,139,8,1,9
+stratum,XPL | whole-section scan | OCR match,133,8,1,9
+stratum,XPL | microscope field | not flagged,115,8,0,8
+stratum,RL | microscope field | batch template,94,7,0,7
+stratum,XPL | microscope field | label geometry,79,6,2,8
+stratum,RL | microscope field | label geometry,63,6,0,6
+stratum,RL | microscope field | not flagged,55,5,1,6
+stratum,XPL | microscope field | batch template,42,5,0,5
+stratum,unassigned | microscope field | not flagged,16,3,0,3
+stratum,XPL | whole-section scan | not flagged,10,2,0,2
+stratum,PPL | whole-section scan | not flagged,5,2,0,2
+stratum,RL | whole-section scan | not flagged,3,2,0,2
+coarse_label,Carbonaceous Chondrites,3662,65,9,74
+coarse_label,Achondrites,1695,66,12,78
+coarse_label,Ordinary Chondrites,1523,48,16,64
+coarse_label,Enstatite Chondrites,391,12,2,14
+coarse_label,Stony Irons,133,5,1,6
+coarse_label,Other Chondrites,79,3,4,7
+coarse_label,Irons,64,1,6,7
+illumination,XPL,2863,64,17,81
+illumination,PPL,2759,77,21,98
+illumination,RL,1909,56,12,68
+illumination,unassigned,16,3,0,3
+acquisition,microscope field,7118,170,47,217
+acquisition,whole-section scan,429,30,3,33
+v7_id_route,OCR match,6178,117,38,155
+v7_id_route,not flagged,496,34,5,39
+v7_id_route,batch template,460,25,3,28
+v7_id_route,label geometry,413,24,4,28
+label_colour,white,6071,116,35,151
+label_colour,none detected,496,34,5,39
+label_colour,template (colour not measured),460,25,3,28
+label_colour,black,408,23,3,26
+label_colour,grey (low-contrast white),112,2,4,6
+label_position,bottom-left,6341,137,36,173
+label_position,top-left,586,24,8,32
+label_position,none detected,496,34,5,39
+label_position,bottom-right,60,3,0,3
+label_position,top-centre,40,2,0,2
+label_position,bottom-centre,19,0,1,1
+label_position,top-right,5,0,0,0
+size_class,501-720 px,3976,79,16,95
+size_class,721-1000 px,2123,56,20,76
+size_class,<=500 px,918,34,10,44
+size_class,>1000 px,530,31,4,35
+mask_area_bin,"(4,6%]",4387,80,17,97
+mask_area_bin,"(2,4%]",1202,32,20,52
+mask_area_bin,"(6,8%]",1031,31,7,38
+mask_area_bin,"(0,2%]",613,36,4,40
+mask_area_bin,>8%,215,9,0,9
+mask_area_bin,0 (nothing masked),99,12,2,14
+season_bin,2005-09,2178,36,15,51
+season_bin,2010-14,1606,35,7,42
+season_bin,>=2015,857,17,10,27
+season_bin,<=1984,668,25,5,30
+season_bin,2000-04,627,29,6,35
+season_bin,1985-89,586,23,3,26
+season_bin,1990-94,551,13,2,15
+season_bin,1995-99,474,22,2,24
+file_extension,jpg,6703,177,39,216
+file_extension,JPG,835,23,10,33
+file_extension,jpeg,9,0,1,1
+fine_label,(distinct levels),173,78,43,104
+fall_group_id,(distinct levels),1120,198,49,247
+image_size,(distinct levels),559,61,15,65
+naming_family,(distinct levels),131,32,35,57
+batch,(distinct levels),1055,116,48,156
+season_year,(distinct levels),44,41,27,41

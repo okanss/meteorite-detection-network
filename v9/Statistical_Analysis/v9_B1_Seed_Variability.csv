@@ -1,0 +1,25 @@
+model,level,unit,metric,sd_over_seeds_mean_within_split,sd_over_seeds_max,sd_over_split_means,range_all_runs
+bal,group,fall-balanced meteorite,accuracy,0.0079643,0.0141938,0.010221,0.0333265
+bal,group,fall-balanced meteorite,macro_f1,0.019518,0.0238985,0.0289269,0.0945949
+bal,group,image,accuracy,0.008327,0.0104685,0.005592,0.0280824
+bal,group,image,macro_f1,0.0128814,0.0179031,0.0207797,0.062641
+bal,group,meteorite,accuracy,0.0081638,0.0142869,0.0127268,0.0375758
+bal,group,meteorite,macro_f1,0.0168177,0.0173291,0.0408691,0.113265
+bal,type,fall-balanced meteorite,accuracy,0.010426,0.0243104,0.0102907,0.047619
+bal,type,fall-balanced meteorite,macro_f1,0.0105825,0.0171309,0.0120618,0.0413088
+bal,type,image,accuracy,0.010259,0.0148975,0.0148229,0.0494106
+bal,type,image,macro_f1,0.0101998,0.0121991,0.0124509,0.0403607
+bal,type,meteorite,accuracy,0.0127079,0.0228783,0.0210837,0.0672844
+bal,type,meteorite,macro_f1,0.0106026,0.0166668,0.0155928,0.0423273
+swin,group,fall-balanced meteorite,accuracy,0.0125033,0.0147487,0.0093627,0.045298
+swin,group,fall-balanced meteorite,macro_f1,0.0487491,0.0640353,0.0515648,0.1951764
+swin,group,image,accuracy,0.0096101,0.0159475,0.0081457,0.0304056
+swin,group,image,macro_f1,0.0160247,0.0231974,0.0311528,0.1018938
+swin,group,meteorite,accuracy,0.0100799,0.0114391,0.0099513,0.0399809
+swin,group,meteorite,macro_f1,0.0459266,0.0581208,0.0562387,0.2017608
+swin,type,fall-balanced meteorite,accuracy,0.0110477,0.0151239,0.0071719,0.0392866
+swin,type,fall-balanced meteorite,macro_f1,0.0095386,0.0142173,0.0146726,0.0526001
+swin,type,image,accuracy,0.0197785,0.0227109,0.0148531,0.0699549
+swin,type,image,macro_f1,0.0200174,0.0267307,0.0117948,0.0650735
+swin,type,meteorite,accuracy,0.0120078,0.0172088,0.0137702,0.0581935
+swin,type,meteorite,macro_f1,0.0095169,0.017632,0.0142006,0.0527594

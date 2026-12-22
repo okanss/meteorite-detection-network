@@ -1,0 +1,43 @@
+
+===== 2026-12-18T03:12:02Z /content/venv_mar/bin/python -u vlm/vlm_single_stage.py eval --level fine --adapter /content/drive/MyDrive/meteorite_v7/runs/V_orig_B0/adapter --split-csv /content/v7/splits/pairing_all_seed0.csv --eval-split test --images-dir /content/images --out-dir /content/drive/MyDrive/meteorite_v7/runs/V_orig_B0_test
+/content/v7/code/vlm/vlm_single_stage.py:202: UserWarning: WARNING: Unsloth should be imported before [transformers, peft] to ensure all optimizations are applied. Your code may run slower or encounter memory issues without these optimizations.
+
+Please restructure your imports with 'import unsloth' at the top of your file.
+  from unsloth import FastVisionModel
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+scoring split: test
+test images: 975; already answered: 0; to do: 975
+base model: unsloth/llama-3.2-11b-vision-instruct-bnb-4bit | adapter: /content/drive/MyDrive/meteorite_v7/runs/V_orig_B0/adapter
+==((====))==  Unsloth 2026.3.15: Fast Mllama patching. Transformers: 4.56.2.
+   \\   /|    NVIDIA A100-SXM4-80GB. Num GPUs = 1. Max memory: 79.251 GB. Platform: Linux.
+O^O/ \_/ \    Torch: 2.10.0+cu128. CUDA: 8.0. CUDA Toolkit: 12.8. Triton: 3.6.0
+\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.35. FA2 = False]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.11s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.28s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.41s/it]
+  50/975 answered (1.7 s per image)
+  100/975 answered (1.6 s per image)
+  150/975 answered (1.6 s per image)
+  200/975 answered (1.6 s per image)
+  250/975 answered (1.6 s per image)
+  300/975 answered (1.6 s per image)
+  350/975 answered (1.6 s per image)
+  400/975 answered (1.6 s per image)
+  450/975 answered (1.6 s per image)
+  500/975 answered (1.6 s per image)
+  550/975 answered (1.6 s per image)
+  600/975 answered (1.6 s per image)
+  650/975 answered (1.6 s per image)
+  700/975 answered (1.6 s per image)
+  750/975 answered (1.6 s per image)
+  800/975 answered (1.6 s per image)
+  850/975 answered (1.6 s per image)
+  900/975 answered (1.6 s per image)
+  950/975 answered (1.6 s per image)
+  975/975 answered (1.6 s per image)
+{'exact_accuracy': 0.2667, 'exact_macro_f1_true_labels': 0.1008, 'exact_weighted_f1': 0.2464, 'legacy_truncated_accuracy': 0.2933, 'legacy_truncated_macro_f1_true_labels': 0.1372, 'legacy_truncated_weighted_f1': 0.2746}

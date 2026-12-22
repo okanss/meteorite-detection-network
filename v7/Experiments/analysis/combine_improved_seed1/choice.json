@@ -1,0 +1,98 @@
+{
+  "seed": 1,
+  "criterion": "validation macro-F1 per meteorite",
+  "models": [
+    "swin_patch",
+    "swin_whole",
+    "densenet",
+    "swin_improved"
+  ],
+  "systems": {
+    "fine|swin_patch": {
+      "weights": {
+        "swin_patch": 1.0
+      },
+      "method": "mean_prob",
+      "val_macro_f1": 0.3632566827,
+      "val_accuracy": 0.4921259843
+    },
+    "fine|swin_whole": {
+      "weights": {
+        "swin_whole": 1.0
+      },
+      "method": "light_mean",
+      "val_macro_f1": 0.359793815,
+      "val_accuracy": 0.5196850394
+    },
+    "fine|densenet": {
+      "weights": {
+        "densenet": 1.0
+      },
+      "method": "majority",
+      "val_macro_f1": 0.363290817,
+      "val_accuracy": 0.5118110236
+    },
+    "fine|swin_improved": {
+      "weights": {
+        "swin_improved": 1.0
+      },
+      "method": "mean_prob",
+      "val_macro_f1": 0.4122056444,
+      "val_accuracy": 0.5078740157
+    },
+    "fine|combined": {
+      "weights": {
+        "swin_whole": 0.25,
+        "densenet": 0.25,
+        "swin_improved": 0.5
+      },
+      "method": "conf_weight",
+      "val_macro_f1": 0.4494986458,
+      "val_accuracy": 0.5590551181
+    },
+    "coarse|swin_patch": {
+      "weights": {
+        "swin_patch": 1.0
+      },
+      "method": "mean_prob",
+      "val_macro_f1": 0.7707242307,
+      "val_accuracy": 0.874015748
+    },
+    "coarse|swin_whole": {
+      "weights": {
+        "swin_whole": 1.0
+      },
+      "method": "mean_prob",
+      "val_macro_f1": 0.7359465476,
+      "val_accuracy": 0.874015748
+    },
+    "coarse|densenet": {
+      "weights": {
+        "densenet": 1.0
+      },
+      "method": "mean_logp",
+      "val_macro_f1": 0.694041766,
+      "val_accuracy": 0.8307086614
+    },
+    "coarse|swin_improved": {
+      "weights": {
+        "swin_improved": 1.0
+      },
+      "method": "majority",
+      "val_macro_f1": 0.7637181659,
+      "val_accuracy": 0.8897637795
+    },
+    "coarse|combined": {
+      "weights": {
+        "swin_patch": 0.5,
+        "swin_improved": 0.5
+      },
+      "method": "conf_weight",
+      "val_macro_f1": 0.8006758601,
+      "val_accuracy": 0.9015748031
+    }
+  },
+  "best_single_fine": "swin_improved",
+  "best_single_coarse": "swin_patch",
+  "settings_tried": 390
+}

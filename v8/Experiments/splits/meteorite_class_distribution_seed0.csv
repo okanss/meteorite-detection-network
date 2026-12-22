@@ -1,0 +1,174 @@
+fine_label,coarse_label,subset,images,meteorites,groups,train_images,train_meteorites,val_images,val_meteorites,test_images,test_meteorites,test_share,status
+CO3.05 Chondrite,Carbonaceous Chondrites,min50,1092,218,218,762,131,166,44,164,43,0.15,ok
+CM2 Chondrite,Carbonaceous Chondrites,min50,1000,284,283,698,174,151,55,151,55,0.151,ok
+Howardite,Achondrites,min50,273,88,88,190,50,42,20,41,18,0.15,ok
+Diogenite,Achondrites,min50,251,65,65,176,37,37,14,38,14,0.151,ok
+Eucrite (Brecciated),Achondrites,min50,241,88,88,168,47,37,21,36,20,0.149,ok
+CK5 Chondrite,Carbonaceous Chondrites,min50,228,60,60,160,35,33,12,35,13,0.154,ok
+CV 3.7 Chondrite Oxidized A,Carbonaceous Chondrites,min50,207,53,53,144,29,31,12,32,12,0.155,ok
+CV 3.6 Chondrite Reduced,Carbonaceous Chondrites,min50,189,40,40,132,24,29,8,28,8,0.148,ok
+EH3 Chondrite,Enstatite Chondrites,min50,170,54,54,117,28,26,13,27,13,0.159,ok
+Ureilite,Achondrites,min50,169,54,54,119,32,25,11,25,11,0.148,ok
+L3.5 Chondrite,Ordinary Chondrites,min50,160,65,65,112,41,24,12,24,12,0.15,ok
+CR2 Chondrite,Carbonaceous Chondrites,min50,151,47,47,105,27,23,10,23,10,0.152,ok
+L6 Chondrite,Ordinary Chondrites,min50,151,30,30,107,18,22,6,22,6,0.146,ok
+CM1/2 Chondrite,Carbonaceous Chondrites,min50,138,37,37,96,22,20,7,22,8,0.159,ok
+Mesosiderite,Stony Irons,min50,118,35,35,82,23,18,6,18,6,0.153,ok
+Eucrite (Unbrecciated),Achondrites,min50,111,37,37,77,23,17,7,17,7,0.153,ok
+Eucrite (Polymict),Achondrites,min50,110,51,51,78,35,16,8,16,8,0.145,ok
+Aubrite,Achondrites,min50,109,27,27,75,15,17,6,17,6,0.156,ok
+H5 Chondrite,Ordinary Chondrites,min50,108,28,28,75,15,16,6,17,7,0.157,ok
+LL6 Chondrite,Ordinary Chondrites,min50,102,21,21,71,12,15,4,16,5,0.157,ok
+EL6 Chondrite,Enstatite Chondrites,min50,91,19,19,64,10,13,5,14,4,0.154,ok
+CK4 Chondrite,Carbonaceous Chondrites,min50,88,24,24,62,15,14,5,12,4,0.136,ok
+CM1 Chondrite,Carbonaceous Chondrites,min50,84,22,22,59,13,13,5,12,4,0.143,ok
+CO3 Chondrite,Carbonaceous Chondrites,min50,81,16,16,57,10,12,3,12,3,0.148,ok
+L3.6 Chondrite,Ordinary Chondrites,min50,72,23,23,50,13,11,5,11,5,0.153,ok
+L5 Chondrite,Ordinary Chondrites,min50,62,15,15,43,8,9,3,10,4,0.161,ok
+CK6 Chondrite,Carbonaceous Chondrites,min50,61,13,13,42,8,10,3,9,2,0.148,< 3 test meteorites
+L3.4 Chondrite,Ordinary Chondrites,min50,57,25,25,39,16,10,5,8,4,0.14,ok
+Achon. Ungrouped,Achondrites,min50,57,12,12,41,8,8,2,8,2,0.14,< 3 test meteorites
+L Chondrite (Impact Melt),Ordinary Chondrites,min50,56,10,10,40,6,7,2,9,2,0.161,< 3 test meteorites
+L4 Chondrite,Ordinary Chondrites,min50,55,11,11,39,7,8,2,8,2,0.145,< 3 test meteorites
+L3.8 Chondrite,Ordinary Chondrites,min50,52,18,18,36,10,8,4,8,4,0.154,ok
+CO3.15 Chondrite,Carbonaceous Chondrites,rare,48,8,8,36,6,6,1,6,1,0.125,< 3 test meteorites
+H6 Chondrite,Ordinary Chondrites,rare,47,9,9,33,6,8,2,6,1,0.128,< 3 test meteorites
+CV 3.6 Chondrite Oxidized B,Carbonaceous Chondrites,rare,46,13,13,33,8,7,3,6,2,0.13,< 3 test meteorites
+Acapulcoite,Achondrites,rare,45,17,17,31,10,7,3,7,4,0.156,ok
+LL3.8 Chondrite,Ordinary Chondrites,rare,44,11,11,32,6,6,2,6,3,0.136,ok
+Shergottite,Achondrites,rare,42,10,10,30,6,7,2,5,2,0.119,< 3 test meteorites
+LL Chondrite (Impt Melt),Ordinary Chondrites,rare,40,8,8,28,5,6,2,6,1,0.15,< 3 test meteorites
+H4 Chondrite,Ordinary Chondrites,rare,39,7,7,27,5,6,1,6,1,0.154,< 3 test meteorites
+L3.2 Chondrite,Ordinary Chondrites,rare,38,17,17,26,11,6,3,6,3,0.158,ok
+Lunar-Anorth. Breccia,Achondrites,rare,38,7,7,27,3,6,2,5,2,0.132,< 3 test meteorites
+CH Chondrite,Carbonaceous Chondrites,rare,36,6,6,24,4,6,1,6,1,0.167,< 3 test meteorites
+LL5 Chondrite,Ordinary Chondrites,rare,34,9,9,24,4,5,3,5,2,0.147,< 3 test meteorites
+Lunar-Basaltic Breccia,Achondrites,rare,32,12,12,22,7,4,2,6,3,0.188,ok
+CBa Chondrite,Carbonaceous Chondrites,rare,30,7,7,21,4,6,2,3,1,0.1,< 3 test meteorites
+Enstatite Meteorite Ungr,Enstatite Chondrites,rare,30,8,8,21,5,6,2,3,1,0.1,< 3 test meteorites
+CM Chondrite (Anomalous),Carbonaceous Chondrites,rare,30,10,10,21,7,6,2,3,1,0.1,< 3 test meteorites
+Iron-IAB,Irons,rare,27,10,10,19,4,4,3,4,3,0.148,ok
+EL3 Chondrite,Enstatite Chondrites,rare,27,9,9,19,6,5,2,3,1,0.111,< 3 test meteorites
+Lunar-Basalt,Achondrites,rare,26,7,7,19,5,3,1,4,1,0.154,< 3 test meteorites
+Eucrite,Achondrites,rare,26,5,5,18,3,2,1,6,1,0.231,< 3 test meteorites
+H Chondrite (Impact Melt),Ordinary Chondrites,rare,25,6,6,18,3,3,1,4,2,0.16,< 3 test meteorites
+Lodranite,Achondrites,rare,24,5,5,16,2,4,2,4,1,0.167,< 3 test meteorites
+Ureilite (Aug-Bearing),Achondrites,rare,24,11,11,16,7,4,2,4,2,0.167,< 3 test meteorites
+H4 Chondrite (Anomalous),Ordinary Chondrites,rare,23,5,5,17,3,3,1,3,1,0.13,< 3 test meteorites
+H3.7 Chondrite,Ordinary Chondrites,rare,22,9,9,16,6,2,1,4,2,0.182,< 3 test meteorites
+R3 Chondrite,Other Chondrites,rare,22,8,8,15,5,3,1,4,2,0.182,< 3 test meteorites
+R6 Chondrite,Other Chondrites,rare,22,3,3,22,3,0,0,0,0,0.0,absent from test
+H3.5 Chondrite,Ordinary Chondrites,rare,22,8,8,16,5,2,1,4,2,0.182,< 3 test meteorites
+CV3 Chondrite (Reduced),Carbonaceous Chondrites,rare,21,2,2,15,1,6,1,0,0,0.0,absent from test
+LL3.4 Chondrite,Ordinary Chondrites,rare,19,8,8,14,5,2,1,3,2,0.158,< 3 test meteorites
+CBb Chondrite,Carbonaceous Chondrites,rare,19,5,5,13,2,3,1,3,2,0.158,< 3 test meteorites
+H3.6 Chondrite,Ordinary Chondrites,rare,18,9,9,12,5,3,2,3,2,0.167,< 3 test meteorites
+Acapulcoite/Lodranite,Achondrites,rare,17,5,5,13,3,2,1,2,1,0.118,< 3 test meteorites
+H3.8 Chondrite,Ordinary Chondrites,rare,17,11,11,12,7,3,3,2,1,0.118,< 3 test meteorites
+LL3.6 Chondrite,Ordinary Chondrites,rare,17,6,6,13,4,2,1,2,1,0.118,< 3 test meteorites
+EH4 Chondrite,Enstatite Chondrites,rare,17,5,5,12,2,2,1,3,2,0.176,< 3 test meteorites
+L3.7 Chondrite,Ordinary Chondrites,rare,16,8,8,12,6,2,1,2,1,0.125,< 3 test meteorites
+LL4 Chondrite,Ordinary Chondrites,rare,16,2,2,12,1,4,1,0,0,0.0,absent from test
+Winonaite,Achondrites,rare,16,4,4,12,2,2,1,2,1,0.125,< 3 test meteorites
+L3.15 Chondrite,Ordinary Chondrites,rare,15,8,8,11,6,2,1,2,1,0.133,< 3 test meteorites
+R4 Chondrite,Other Chondrites,rare,15,5,5,9,3,3,1,3,1,0.2,< 3 test meteorites
+LL3.7 Chondrite,Ordinary Chondrites,rare,15,6,6,11,4,2,1,2,1,0.133,< 3 test meteorites
+Pallasite,Stony Irons,rare,15,6,6,11,4,2,1,2,1,0.133,< 3 test meteorites
+Nakhlite,Achondrites,rare,14,4,4,8,2,4,1,2,1,0.143,< 3 test meteorites
+H5 Chondrite (Anomalous),Ordinary Chondrites,rare,14,3,3,12,2,2,1,0,0,0.0,absent from test
+LL3.5 Chondrite,Ordinary Chondrites,rare,14,5,5,10,3,2,1,2,1,0.143,< 3 test meteorites
+L3.05 Chondrite,Ordinary Chondrites,rare,12,6,6,8,4,2,1,2,1,0.167,< 3 test meteorites
+E3 Chondrite (Anomalous),Enstatite Chondrites,rare,12,4,4,9,3,3,1,0,0,0.0,absent from test
+E Chondrite (Impact Melt),Enstatite Chondrites,rare,12,2,2,12,2,0,0,0,0,0.0,absent from test
+L3.00 Chondrite,Ordinary Chondrites,rare,12,6,6,8,4,2,1,2,1,0.167,< 3 test meteorites
+CH3 Chondrite,Carbonaceous Chondrites,rare,12,3,3,9,2,0,0,3,1,0.25,< 3 test meteorites
+LL3.2 Chondrite,Ordinary Chondrites,rare,12,2,2,12,2,0,0,0,0,0.0,absent from test
+EL4 Chondrite,Enstatite Chondrites,rare,10,3,3,8,2,0,0,2,1,0.2,< 3 test meteorites
+L3.3 Chondrite,Ordinary Chondrites,rare,10,5,5,6,3,2,1,2,1,0.2,< 3 test meteorites
+CO3.00 Chondrite,Carbonaceous Chondrites,rare,10,2,2,6,1,0,0,4,1,0.4,< 3 test meteorites
+H5-6 Chondrite,Ordinary Chondrites,rare,10,2,2,6,1,4,1,0,0,0.0,absent from test
+Diogenite (Olivine),Achondrites,rare,10,4,4,6,2,3,1,1,1,0.1,< 3 test meteorites
+CO3.6 Chondrite,Carbonaceous Chondrites,rare,10,4,4,6,2,3,1,1,1,0.1,< 3 test meteorites
+Iron-IVA,Irons,rare,9,3,3,8,2,0,0,1,1,0.111,< 3 test meteorites
+CV 3.7 Chondrite Reduced,Carbonaceous Chondrites,rare,9,2,2,6,1,0,0,3,1,0.333,< 3 test meteorites
+Iron-IIIAB,Irons,rare,9,3,3,7,2,0,0,2,1,0.222,< 3 test meteorites
+CV3 Chondrite,Carbonaceous Chondrites,rare,9,2,2,5,1,0,0,4,1,0.444,< 3 test meteorites
+EH4/5 Chondrite,Enstatite Chondrites,rare,9,7,7,6,4,1,1,2,2,0.222,< 3 test meteorites
+LL3.3 Chondrite,Ordinary Chondrites,rare,8,4,4,6,3,2,1,0,0,0.0,absent from test
+SNC Orthopyroxenite,Achondrites,rare,8,1,1,8,1,0,0,0,0,0.0,absent from test
+EL5 Chondrite,Enstatite Chondrites,rare,8,2,2,6,1,0,0,2,1,0.25,< 3 test meteorites
+Lunar Anorthositic Regolith Breccia,Achondrites,rare,8,4,4,6,3,0,0,2,1,0.25,< 3 test meteorites
+Brachinite,Achondrites,rare,8,3,3,6,2,0,0,2,1,0.25,< 3 test meteorites
+L Chondrite,Ordinary Chondrites,rare,7,1,1,7,1,0,0,0,0,0.0,absent from test
+H3.4 Chondrite,Ordinary Chondrites,rare,7,4,4,4,2,1,1,2,1,0.286,< 3 test meteorites
+Ureilite (Anomalous),Achondrites,rare,7,3,3,5,2,2,1,0,0,0.0,absent from test
+CR3 Chondrite,Carbonaceous Chondrites,rare,6,1,1,6,1,0,0,0,0,0.0,absent from test
+Iron-Ungrouped,Irons,rare,6,5,5,4,3,1,1,1,1,0.167,< 3 test meteorites
+CV 3.1-3.6 Chondrite Reduced,Carbonaceous Chondrites,rare,6,1,1,6,1,0,0,0,0,0.0,absent from test
+CK3-6 Chondrite,Carbonaceous Chondrites,rare,6,1,1,6,1,0,0,0,0,0.0,absent from test
+R3.8-6 Chondrite,Other Chondrites,rare,6,2,2,6,2,0,0,0,0,0.0,absent from test
+H3.9 Chondrite,Ordinary Chondrites,rare,6,3,3,4,2,0,0,2,1,0.333,< 3 test meteorites
+Lunar Polymict Regolith Breccia,Achondrites,rare,5,1,1,5,1,0,0,0,0,0.0,absent from test
+Angrite,Achondrites,rare,5,2,2,3,1,0,0,2,1,0.4,< 3 test meteorites
+CV 3.1 Chondrite Oxidized B,Carbonaceous Chondrites,rare,5,2,2,3,1,0,0,2,1,0.4,< 3 test meteorites
+Iron-IAB (Anomalous),Irons,rare,5,2,2,3,1,2,1,0,0,0.0,absent from test
+Chondrite Ungrouped,Other Chondrites,rare,5,1,1,5,1,0,0,0,0,0.0,absent from test
+CO3.2 Chondrite,Carbonaceous Chondrites,rare,5,2,2,3,1,0,0,2,1,0.4,< 3 test meteorites
+L3 Chondrite,Ordinary Chondrites,rare,5,2,2,3,1,0,0,2,1,0.4,< 3 test meteorites
+Lunar Polymict Anorthositic Regolith Breccia,Achondrites,rare,4,1,1,4,1,0,0,0,0,0.0,absent from test
+Eucrite (Cumulate),Achondrites,rare,4,2,2,4,2,0,0,0,0,0.0,absent from test
+L3.9 Chondrite,Ordinary Chondrites,rare,4,2,2,4,2,0,0,0,0,0.0,absent from test
+CO3.5 Chondrite,Carbonaceous Chondrites,rare,4,2,2,4,2,0,0,0,0,0.0,absent from test
+H3 Chondrite,Ordinary Chondrites,rare,4,2,2,4,2,0,0,0,0,0.0,absent from test
+CV 3.5 Chondrite Oxidized A,Carbonaceous Chondrites,rare,4,1,1,4,1,0,0,0,0,0.0,absent from test
+L3.10 Chondrite,Ordinary Chondrites,rare,4,3,3,3,2,0,0,1,1,0.25,< 3 test meteorites
+Ureilite (Polymict),Achondrites,rare,4,1,1,4,1,0,0,0,0,0.0,absent from test
+CK5-6 Chondrite,Carbonaceous Chondrites,rare,4,1,1,4,1,0,0,0,0,0.0,absent from test
+CO3 Chondrite (Anomalous),Carbonaceous Chondrites,rare,3,1,1,3,1,0,0,0,0,0.0,absent from test
+H6 Chondrite (Anomalous),Ordinary Chondrites,rare,3,1,1,3,1,0,0,0,0,0.0,absent from test
+Iron-IIAB,Irons,rare,3,2,2,2,1,1,1,0,0,0.0,absent from test
+CO3.4 Chondrite,Carbonaceous Chondrites,rare,3,2,2,2,1,1,1,0,0,0.0,absent from test
+CK5/6 Chondrite,Carbonaceous Chondrites,rare,3,1,1,3,1,0,0,0,0,0.0,absent from test
+EH6 Chondrite,Enstatite Chondrites,rare,3,1,1,3,1,0,0,0,0,0.0,absent from test
+L Melt Breccia,Ordinary Chondrites,rare,3,1,1,3,1,0,0,0,0,0.0,absent from test
+Diogenite (Unique),Achondrites,rare,3,1,1,3,1,0,0,0,0,0.0,absent from test
+R5 Chondrite,Other Chondrites,rare,3,1,1,3,1,0,0,0,0,0.0,absent from test
+CK3 Chondrite,Carbonaceous Chondrites,rare,3,1,1,3,1,0,0,0,0,0.0,absent from test
+CR1 Chondrite,Carbonaceous Chondrites,rare,3,1,1,3,1,0,0,0,0,0.0,absent from test
+EH5 Chondrite,Enstatite Chondrites,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+CV 3.05 Chondrite Reduced,Carbonaceous Chondrites,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+H3.2-3.7 Chondrite,Ordinary Chondrites,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+R3.6 Chondrite,Other Chondrites,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+Aubrite (Anomalous),Achondrites,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+Ureilite (Polymict ?),Achondrites,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+CV 3.5 Chondrite Oxidized B,Carbonaceous Chondrites,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+CO3.0 Chondrite,Carbonaceous Chondrites,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+H Metal,Other Chondrites,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+Chon. (Kakangari-Like),Other Chondrites,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+CV 3.5 Chondrite Reduced,Carbonaceous Chondrites,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+L3.2-3.5 Chondrite,Ordinary Chondrites,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+H3.3 Chondrite,Ordinary Chondrites,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+L3.7-3.9 Chondrite,Ordinary Chondrites,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+L3.3-3.5 Chondrite,Ordinary Chondrites,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+L3.3-3.6 Chondrite,Ordinary Chondrites,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+L3.3-3.7 Chondrite,Ordinary Chondrites,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+L3.4-3.7 Chondrite,Ordinary Chondrites,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+L3.0-3.9 Chondrite,Ordinary Chondrites,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+L3.5-3.7 Chondrite,Ordinary Chondrites,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+L3.5-3.8 Chondrite,Ordinary Chondrites,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+L3.5-3.9 Chondrite,Ordinary Chondrites,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+L3.6-4 Chondrite,Ordinary Chondrites,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+L3.0-3.7 Chondrite,Ordinary Chondrites,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+L3.7-4 Chondrite,Ordinary Chondrites,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+H3.5-4 Chondrite,Ordinary Chondrites,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+L3-6 Chondrite,Ordinary Chondrites,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+L7 Chondrite,Ordinary Chondrites,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+LL3.1-3.5 Chondrite,Ordinary Chondrites,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+Iron-IVB,Irons,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+LL3.2/3.4 Chondrite,Ordinary Chondrites,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+LL3.2/3.5 Chondrite,Ordinary Chondrites,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+Iron-IIE,Irons,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+L3.2-3.6 Chondrite,Ordinary Chondrites,rare,2,1,1,2,1,0,0,0,0,0.0,absent from test
+L/LL3.2 Chondrite,Ordinary Chondrites,rare,1,1,1,1,1,0,0,0,0,0.0,absent from test
+Iron IAB-IIICD,Irons,rare,1,1,1,1,1,0,0,0,0,0.0,absent from test
+L3.0 Chondrite,Ordinary Chondrites,rare,1,1,1,1,1,0,0,0,0,0.0,absent from test

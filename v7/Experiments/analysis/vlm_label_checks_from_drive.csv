@@ -1,0 +1,4 @@
+run,test_images,n,type_accuracy,type_macro_f1_true_labels,source
+VA_testrandom_test,random areas covered,885,0.7944,0.7298,metrics.json (swin_test_subset) read in the Drive preview on 17 Dec 2026
+VA_testannot_test,labels only,885,0.1458,0.0620,metrics.json (swin_test_subset) read in the Drive preview on 17 Dec 2026
+VA_testid_test,number covered,885,0.4113,0.3364,metrics.json (swin_test_subset) read in the Drive preview on 17 Dec 2026

@@ -1,0 +1,161 @@
+scope                                                 check     value
+  all                                       eligible images 7547.0000
+  all                                       excluded images    8.0000
+  all                                 meteorites (eligible) 2109.0000
+  all                                                groups 1120.0000
+  all                             groups with > 1 meteorite  205.0000
+  all                  meteorites in multi-meteorite groups 1194.0000
+  all                                 largest group: images 1010.0000
+  all                             largest group: meteorites  198.0000
+  all                       groups containing > 1 fine type    9.0000
+  all            same-field-of-view links across meteorites    3.0000
+seed0                        meteorite_id overlap train-val    0.0000
+seed0                       meteorite_id overlap train-test    0.0000
+seed0                         meteorite_id overlap val-test    0.0000
+seed0                            group_id overlap train-val    0.0000
+seed0                           group_id overlap train-test    0.0000
+seed0                             group_id overlap val-test    0.0000
+seed0                            image_id overlap train-val    0.0000
+seed0                           image_id overlap train-test    0.0000
+seed0                             image_id overlap val-test    0.0000
+seed0            same-field-of-view pairs across partitions    0.0000
+seed0                               all types: train images 5585.0000
+seed0                          all types: train image share    0.7400
+seed0                           all types: train meteorites 1483.0000
+seed0                                all types: train types  173.0000
+seed0                        all types: train coarse groups    7.0000
+seed0                                 all types: val images  987.0000
+seed0                            all types: val image share    0.1308
+seed0                             all types: val meteorites  318.0000
+seed0                                  all types: val types   80.0000
+seed0                          all types: val coarse groups    7.0000
+seed0                                all types: test images  975.0000
+seed0                           all types: test image share    0.1292
+seed0                            all types: test meteorites  308.0000
+seed0                                 all types: test types   91.0000
+seed0                         all types: test coarse groups    7.0000
+seed0                       32-type benchmark: train images 4290.0000
+seed0                  32-type benchmark: train image share    0.7279
+seed0                   32-type benchmark: train meteorites 1103.0000
+seed0                        32-type benchmark: train types   32.0000
+seed0                32-type benchmark: train coarse groups    5.0000
+seed0                         32-type benchmark: val images  827.0000
+seed0                    32-type benchmark: val image share    0.1403
+seed0                     32-type benchmark: val meteorites  254.0000
+seed0                          32-type benchmark: val types   32.0000
+seed0                  32-type benchmark: val coarse groups    5.0000
+seed0                        32-type benchmark: test images  777.0000
+seed0                   32-type benchmark: test image share    0.1318
+seed0                    32-type benchmark: test meteorites  233.0000
+seed0                         32-type benchmark: test types   32.0000
+seed0                 32-type benchmark: test coarse groups    5.0000
+seed0                           32-type benchmark: types ok   28.0000
+seed0          32-type benchmark: types < 3 test meteorites    4.0000
+seed0             32-type benchmark: types absent from test    0.0000
+seed0         32-type benchmark: types absent from training    0.0000
+seed0 32-type benchmark: max |test share - 0.15| over types    0.1360
+seed0                                   all types: types ok   31.0000
+seed0                  all types: types < 3 test meteorites   60.0000
+seed0                     all types: types absent from test   82.0000
+seed0                 all types: types absent from training    0.0000
+seed0         all types: max |test share - 0.15| over types    0.2940
+seed1                        meteorite_id overlap train-val    0.0000
+seed1                       meteorite_id overlap train-test    0.0000
+seed1                         meteorite_id overlap val-test    0.0000
+seed1                            group_id overlap train-val    0.0000
+seed1                           group_id overlap train-test    0.0000
+seed1                             group_id overlap val-test    0.0000
+seed1                            image_id overlap train-val    0.0000
+seed1                           image_id overlap train-test    0.0000
+seed1                             image_id overlap val-test    0.0000
+seed1            same-field-of-view pairs across partitions    0.0000
+seed1                               all types: train images 5587.0000
+seed1                          all types: train image share    0.7403
+seed1                           all types: train meteorites 1490.0000
+seed1                                all types: train types  173.0000
+seed1                        all types: train coarse groups    7.0000
+seed1                                 all types: val images  984.0000
+seed1                            all types: val image share    0.1304
+seed1                             all types: val meteorites  319.0000
+seed1                                  all types: val types   78.0000
+seed1                          all types: val coarse groups    7.0000
+seed1                                all types: test images  976.0000
+seed1                           all types: test image share    0.1293
+seed1                            all types: test meteorites  300.0000
+seed1                                 all types: test types   93.0000
+seed1                         all types: test coarse groups    7.0000
+seed1                       32-type benchmark: train images 4291.0000
+seed1                  32-type benchmark: train image share    0.7280
+seed1                   32-type benchmark: train meteorites 1111.0000
+seed1                        32-type benchmark: train types   32.0000
+seed1                32-type benchmark: train coarse groups    5.0000
+seed1                         32-type benchmark: val images  825.0000
+seed1                    32-type benchmark: val image share    0.1400
+seed1                     32-type benchmark: val meteorites  254.0000
+seed1                          32-type benchmark: val types   32.0000
+seed1                  32-type benchmark: val coarse groups    5.0000
+seed1                        32-type benchmark: test images  778.0000
+seed1                   32-type benchmark: test image share    0.1320
+seed1                    32-type benchmark: test meteorites  225.0000
+seed1                         32-type benchmark: test types   32.0000
+seed1                 32-type benchmark: test coarse groups    5.0000
+seed1                           32-type benchmark: types ok   28.0000
+seed1          32-type benchmark: types < 3 test meteorites    4.0000
+seed1             32-type benchmark: types absent from test    0.0000
+seed1         32-type benchmark: types absent from training    0.0000
+seed1 32-type benchmark: max |test share - 0.15| over types    0.1360
+seed1                                   all types: types ok   30.0000
+seed1                  all types: types < 3 test meteorites   63.0000
+seed1                     all types: types absent from test   80.0000
+seed1                 all types: types absent from training    0.0000
+seed1         all types: max |test share - 0.15| over types    0.2940
+seed2                        meteorite_id overlap train-val    0.0000
+seed2                       meteorite_id overlap train-test    0.0000
+seed2                         meteorite_id overlap val-test    0.0000
+seed2                            group_id overlap train-val    0.0000
+seed2                           group_id overlap train-test    0.0000
+seed2                             group_id overlap val-test    0.0000
+seed2                            image_id overlap train-val    0.0000
+seed2                           image_id overlap train-test    0.0000
+seed2                             image_id overlap val-test    0.0000
+seed2            same-field-of-view pairs across partitions    0.0000
+seed2                               all types: train images 5587.0000
+seed2                          all types: train image share    0.7403
+seed2                           all types: train meteorites 1492.0000
+seed2                                all types: train types  173.0000
+seed2                        all types: train coarse groups    7.0000
+seed2                                 all types: val images  989.0000
+seed2                            all types: val image share    0.1310
+seed2                             all types: val meteorites  324.0000
+seed2                                  all types: val types   80.0000
+seed2                          all types: val coarse groups    7.0000
+seed2                                all types: test images  971.0000
+seed2                           all types: test image share    0.1287
+seed2                            all types: test meteorites  293.0000
+seed2                                 all types: test types   91.0000
+seed2                         all types: test coarse groups    7.0000
+seed2                       32-type benchmark: train images 4291.0000
+seed2                  32-type benchmark: train image share    0.7280
+seed2                   32-type benchmark: train meteorites 1112.0000
+seed2                        32-type benchmark: train types   32.0000
+seed2                32-type benchmark: train coarse groups    5.0000
+seed2                         32-type benchmark: val images  824.0000
+seed2                    32-type benchmark: val image share    0.1398
+seed2                     32-type benchmark: val meteorites  258.0000
+seed2                          32-type benchmark: val types   32.0000
+seed2                  32-type benchmark: val coarse groups    5.0000
+seed2                        32-type benchmark: test images  779.0000
+seed2                   32-type benchmark: test image share    0.1322
+seed2                    32-type benchmark: test meteorites  220.0000
+seed2                         32-type benchmark: test types   32.0000
+seed2                 32-type benchmark: test coarse groups    5.0000
+seed2                           32-type benchmark: types ok   27.0000
+seed2          32-type benchmark: types < 3 test meteorites    5.0000
+seed2             32-type benchmark: types absent from test    0.0000
+seed2         32-type benchmark: types absent from training    0.0000
+seed2 32-type benchmark: max |test share - 0.15| over types    0.1360
+seed2                                   all types: types ok   28.0000
+seed2                  all types: types < 3 test meteorites   63.0000
+seed2                     all types: types absent from test   82.0000
+seed2                 all types: types absent from training    0.0000
+seed2         all types: max |test share - 0.15| over types    0.2940

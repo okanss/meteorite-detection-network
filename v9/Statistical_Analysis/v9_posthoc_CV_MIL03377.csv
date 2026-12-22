@@ -1,0 +1,13 @@
+model,test_images_of,level,images,accuracy,low,high
+swin,all falls,type,5894,0.475229,0.428464,0.512998
+swin,all falls,group,5894,0.842212,0.803653,0.872446
+swin,without MIL03377,type,4884,0.464578,0.420245,0.508695
+swin,without MIL03377,group,4884,0.825143,0.797306,0.851409
+swin,MIL03377 only,type,1010,0.526733,,
+swin,MIL03377 only,group,1010,0.924752,,
+bal,all falls,type,5894,0.355786,0.272727,0.43976
+bal,all falls,group,5894,0.831015,0.800628,0.854177
+bal,without MIL03377,type,4884,0.414005,0.381472,0.446823
+bal,without MIL03377,group,4884,0.819001,0.795194,0.841846
+bal,MIL03377 only,type,1010,0.074257,,
+bal,MIL03377 only,group,1010,0.889109,,

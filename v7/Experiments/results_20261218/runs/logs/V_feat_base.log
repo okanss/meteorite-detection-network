@@ -1,0 +1,77 @@
+
+===== 2026-12-18T04:06:19Z /content/venv_mar/bin/python -u vlm/vlm_features.py --adapter none --split-csv /content/v7/splits/pairing_min50_seed0.csv --images-dir /content/variants/mask_all --out-dir /content/drive/MyDrive/meteorite_v7/runs/V_feat_base
+5894 images in 12 shards; 12 shards to do
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+base model without adapter: unsloth/Llama-3.2-11B-Vision-Instruct-bnb-4bit
+==((====))==  Unsloth 2026.3.15: Fast Mllama patching. Transformers: 4.56.2.
+   \\   /|    NVIDIA A100-SXM4-80GB. Num GPUs = 1. Max memory: 79.251 GB. Platform: Linux.
+O^O/ \_/ \    Torch: 2.10.0+cu128. CUDA: 8.0. CUDA Toolkit: 12.8. Triton: 3.6.0
+\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.35. FA2 = False]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.11s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.28s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.40s/it]
+  100/5894 answered (0.58 s per image)
+  200/5894 answered (0.49 s per image)
+  300/5894 answered (0.46 s per image)
+  400/5894 answered (0.46 s per image)
+  500/5894 answered (0.46 s per image)
+  600/5894 answered (0.45 s per image)
+  700/5894 answered (0.44 s per image)
+  800/5894 answered (0.43 s per image)
+  900/5894 answered (0.43 s per image)
+  1000/5894 answered (0.43 s per image)
+  1100/5894 answered (0.43 s per image)
+  1200/5894 answered (0.43 s per image)
+  1300/5894 answered (0.43 s per image)
+  1400/5894 answered (0.43 s per image)
+  1500/5894 answered (0.44 s per image)
+  1600/5894 answered (0.44 s per image)
+  1700/5894 answered (0.44 s per image)
+  1800/5894 answered (0.43 s per image)
+  1900/5894 answered (0.44 s per image)
+  2000/5894 answered (0.44 s per image)
+  2100/5894 answered (0.44 s per image)
+  2200/5894 answered (0.44 s per image)
+  2300/5894 answered (0.44 s per image)
+  2400/5894 answered (0.44 s per image)
+  2500/5894 answered (0.44 s per image)
+  2600/5894 answered (0.44 s per image)
+  2700/5894 answered (0.44 s per image)
+  2800/5894 answered (0.43 s per image)
+  2900/5894 answered (0.43 s per image)
+  3000/5894 answered (0.43 s per image)
+  3100/5894 answered (0.43 s per image)
+  3200/5894 answered (0.43 s per image)
+  3300/5894 answered (0.43 s per image)
+  3400/5894 answered (0.43 s per image)
+  3500/5894 answered (0.43 s per image)
+  3600/5894 answered (0.43 s per image)
+  3700/5894 answered (0.43 s per image)
+  3800/5894 answered (0.43 s per image)
+  3900/5894 answered (0.42 s per image)
+  4000/5894 answered (0.42 s per image)
+  4100/5894 answered (0.42 s per image)
+  4200/5894 answered (0.42 s per image)
+  4300/5894 answered (0.42 s per image)
+  4400/5894 answered (0.42 s per image)
+  4500/5894 answered (0.42 s per image)
+  4600/5894 answered (0.42 s per image)
+  4700/5894 answered (0.42 s per image)
+  4800/5894 answered (0.42 s per image)
+  4900/5894 answered (0.42 s per image)
+  5000/5894 answered (0.42 s per image)
+  5100/5894 answered (0.42 s per image)
+  5200/5894 answered (0.42 s per image)
+  5300/5894 answered (0.43 s per image)
+  5400/5894 answered (0.43 s per image)
+  5500/5894 answered (0.43 s per image)
+  5600/5894 answered (0.43 s per image)
+  5700/5894 answered (0.43 s per image)
+  5800/5894 answered (0.43 s per image)
+  5894/5894 answered (0.43 s per image)
+features saved: ['vision', 'L20', 'L30', 'L40']

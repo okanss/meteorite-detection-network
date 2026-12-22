@@ -1,0 +1,13 @@
+{
+  "rule": "type accuracy on the validation images; ties: the earlier candidate",
+  "candidates": {
+    "logistic|C=0.01": 0.25,
+    "logistic|C=0.1": 0.25,
+    "logistic|C=1.0": 0.25,
+    "logistic|C=10.0": 0.3,
+    "mlp|wd=0.0001": 0.25,
+    "mlp|wd=0.01": 0.25
+  },
+  "chosen": "logistic|C=10.0",
+  "val_accuracy": 0.3
+}

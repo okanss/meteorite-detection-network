@@ -1,0 +1,4 @@
+comparison,measure,T4a,T3,difference,low,high,p_bootstrap
+T4a - T3,trained_partner,0.1743119,0.1636086,0.0107034,-0.0189885,0.0407168,0.4904
+T4a - T3,any_listed_partner,0.324159,0.3073394,0.0168196,-0.0191709,0.0518312,0.3728
+T4a - T3,correct,0.3639144,0.3302752,0.0336391,-0.0053061,0.072441,0.1

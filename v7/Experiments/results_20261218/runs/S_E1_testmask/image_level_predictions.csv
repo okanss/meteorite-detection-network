@@ -1,0 +1,886 @@
+image_id,true_fine_idx,true_fine_label,true_coarse_idx,true_coarse_label,pred_fine_mean_idx,pred_fine_mean_label,pred_fine_conf_idx,pred_fine_conf_label,pred_coarse_mean_idx,pred_coarse_mean_label,fine_mean_correct,fine_conf_correct,coarse_mean_correct
+Thin_Section_RBT_04255_refl_Medium_Resolution.JPG,0,Achon. Ungrouped,0,Achondrites,29,LL6 Chondrite,29,LL6 Chondrite,3,Ordinary Chondrites,False,False,False
+MIL090984_1pt25x_rl.jpg,5,CM1 Chondrite,1,Carbonaceous Chondrites,5,CM1 Chondrite,5,CM1 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL07313_1.25x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LAP04807refl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090591c2_2pt5x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+eeta79002ppl.jpg,13,Diogenite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,True,True,True
+ALH85013refl.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+EET83247xn.jpg,13,Diogenite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,True,True,True
+LAR12247c2_2pt5x_XPL.jpg,10,CR2 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,False,False,True
+MIL15081_5x_ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+alh84043xn.jpg,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,6,CM1/2 Chondrite,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM14003c2_5x_RL.jpg,24,L3.6 Chondrite,3,Ordinary Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,False,False,False
+GRA98171_1_25xn.jpg,25,L3.8 Chondrite,3,Ordinary Chondrites,28,L6 Chondrite,16,Eucrite (Brecciated),3,Ordinary Chondrites,False,False,True
+MIL090177_2pt5x_rpl.jpg,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,True,True,True
+GRA98102_refl.jpg,2,CK4 Chondrite,1,Carbonaceous Chondrites,10,CR2 Chondrite,10,CR2 Chondrite,1,Carbonaceous Chondrites,False,False,True
+LEW_88_011_4_PPL_30X.jpg,13,Diogenite,0,Achondrites,1,Aubrite,1,Aubrite,0,Achondrites,False,False,True
+GRA98005_ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+AMU17290_5x_xn.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+alha78113ppl.jpg,1,Aubrite,0,Achondrites,1,Aubrite,1,Aubrite,0,Achondrites,True,True,True
+MIL090231c2_1pt25x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DNG06004ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MET01075_5_25_xn.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LEW86347xn.jpg,24,L3.6 Chondrite,3,Ordinary Chondrites,8,CO3 Chondrite,14,EH3 Chondrite,3,Ordinary Chondrites,False,False,True
+LEW88263ppl.jpg,22,L3.4 Chondrite,3,Ordinary Chondrites,23,L3.5 Chondrite,23,L3.5 Chondrite,3,Ordinary Chondrites,False,False,True
+DOM10028c2_2pt5_xpl.jpg,28,L6 Chondrite,3,Ordinary Chondrites,27,L5 Chondrite,27,L5 Chondrite,3,Ordinary Chondrites,False,False,True
+MIL090716_1pt25x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL07628_2pt5_rpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL07702_2.5XNCM.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090474c2_1pt25x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM14124c2_1pt25x_XPL.jpg,23,L3.5 Chondrite,3,Ordinary Chondrites,24,L3.6 Chondrite,24,L3.6 Chondrite,3,Ordinary Chondrites,False,False,True
+MIL07368_5pplCO3.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090343_1pt25x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090288c2_1pt25x_rl.jpg,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,14,EH3 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,True
+LEW86009refl.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+QUE94546xn.jpg,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,11,CV 3.6 Chondrite Reduced,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,True,True,True
+ALH_84_007_121_REF_30X.jpg,1,Aubrite,0,Achondrites,1,Aubrite,1,Aubrite,0,Achondrites,True,True,True
+DOM08009_2pt5x_ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+alha78006xn.jpg,20,Howardite,0,Achondrites,20,Howardite,20,Howardite,0,Achondrites,True,True,True
+MIL090644c2_1pt25x_rl.jpg,29,LL6 Chondrite,3,Ordinary Chondrites,19,H5 Chondrite,19,H5 Chondrite,3,Ordinary Chondrites,False,False,True
+alha79017xn.jpg,17,Eucrite (Polymict),0,Achondrites,17,Eucrite (Polymict),17,Eucrite (Polymict),0,Achondrites,True,True,True
+MIL090177_1pt25x_xpl.jpg,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,True,True,True
+QUE93002ppl.jpg,30,Mesosiderite,4,Stony Irons,30,Mesosiderite,30,Mesosiderite,4,Stony Irons,True,True,True
+MET01077_5_25_ppl.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+QUE_97_991_4_XN_30X.jpg,13,Diogenite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,True,True,True
+MIL090105_2_1.25x_ppl_2.jpg,13,Diogenite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,True,True,True
+MIL090179_1pt25x_xpl.jpg,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,True,True,True
+MIL15515-5x-xn.jpg,23,L3.5 Chondrite,3,Ordinary Chondrites,23,L3.5 Chondrite,23,L3.5 Chondrite,3,Ordinary Chondrites,True,True,True
+MIL11041_2ppl.jpg,16,Eucrite (Brecciated),0,Achondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),0,Achondrites,True,True,True
+DOM08250_2pt5x_ppl.jpg,28,L6 Chondrite,3,Ordinary Chondrites,28,L6 Chondrite,28,L6 Chondrite,3,Ordinary Chondrites,True,True,True
+MIL13065c2_2.5x_rl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LEW87001ppl.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090369_1pt25x_rl.jpg,8,CO3 Chondrite,1,Carbonaceous Chondrites,8,CO3 Chondrite,8,CO3 Chondrite,1,Carbonaceous Chondrites,True,True,True
+eet83334xn.jpg,5,CM1 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,True
+ALHA81021ppl.JPG,15,EL6 Chondrite,2,Enstatite Chondrites,15,EL6 Chondrite,15,EL6 Chondrite,2,Enstatite Chondrites,True,True,True
+MIL07306_2.5x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090159_1pt25x_ppl.jpg,13,Diogenite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,True,True,True
+MIL11100c2_2pt5x_rl.jpg,20,Howardite,0,Achondrites,18,Eucrite (Unbrecciated),18,Eucrite (Unbrecciated),0,Achondrites,False,False,True
+LAP_03_630_14_XN_30X.jpg,13,Diogenite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,True,True,True
+MIL11116c2_2pt5x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090170_2pt5x_xpl.jpg,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,True,True,True
+MCY05242_xn.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM10103_1pt25x_rl.jpg,16,Eucrite (Brecciated),0,Achondrites,18,Eucrite (Unbrecciated),18,Eucrite (Unbrecciated),0,Achondrites,False,False,True
+MIL090356_1pt25x_rpl.jpg,0,Achon. Ungrouped,0,Achondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,False,False,False
+MIL13062c2_5x_RL.jpg,3,CK5 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL15479c2_2pt5x_xpl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL07621_1pt25_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL07002_6_2.5x_xpl.jpg,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,True,True,True
+MIL07560CO3_2.5x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+ALH84016_6_PPL_30X.jpg,1,Aubrite,0,Achondrites,1,Aubrite,1,Aubrite,0,Achondrites,True,True,True
+EET90019xn.jpg,31,Ureilite,0,Achondrites,31,Ureilite,31,Ureilite,0,Achondrites,True,True,True
+EET87513ppl.jpg,20,Howardite,0,Achondrites,20,Howardite,20,Howardite,0,Achondrites,True,True,True
+RBT04143xn.jpg,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,False,False,True
+eet90029refl.jpg,18,Eucrite (Unbrecciated),0,Achondrites,18,Eucrite (Unbrecciated),18,Eucrite (Unbrecciated),1,Carbonaceous Chondrites,True,True,False
+DOM10101c2_1pt25x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+QUE93005_refl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM18782c2_5x_rl_Medium_Resolution.JPG,10,CR2 Chondrite,1,Carbonaceous Chondrites,24,L3.6 Chondrite,24,L3.6 Chondrite,3,Ordinary Chondrites,False,False,False
+MIL13241c2_2.5x_xpl.jpg,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,True
+QUE99680_xn.jpg,2,CK4 Chondrite,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,False,False,True
+LEW_87_294_4_XN_30X.jpg,1,Aubrite,0,Achondrites,13,Diogenite,1,Aubrite,0,Achondrites,False,True,True
+MIL11050c2_2pt5x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090986_2pt5x_rl.jpg,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,6,CM1/2 Chondrite,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090076_2_1.25x_xpl.jpg,31,Ureilite,0,Achondrites,31,Ureilite,31,Ureilite,0,Achondrites,True,True,True
+MIL090521_1pt25x_ppl.jpg,4,CK6 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,False,False,True
+GRO95626xn.JPG,15,EL6 Chondrite,2,Enstatite Chondrites,15,EL6 Chondrite,15,EL6 Chondrite,2,Enstatite Chondrites,True,True,True
+QUE99680_refl.jpg,2,CK4 Chondrite,1,Carbonaceous Chondrites,2,CK4 Chondrite,2,CK4 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL11111c2_2pt5x_ppl.jpg,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,5,CM1 Chondrite,5,CM1 Chondrite,1,Carbonaceous Chondrites,False,False,True
+EET16006c2_2pt5x_rl.jpg,3,CK5 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090351_1pt25x_rpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM18396c2_5x_rl.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,False,False,True
+MIL_05_085_8_REF_30X.jpg,16,Eucrite (Brecciated),0,Achondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),0,Achondrites,True,True,True
+MIL090152_2pt5x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090169_1pt25x_ppl.jpg,26,L4 Chondrite,3,Ordinary Chondrites,26,L4 Chondrite,26,L4 Chondrite,3,Ordinary Chondrites,True,True,True
+DOM10837_2pt5x_ppl.jpg,20,Howardite,0,Achondrites,20,Howardite,20,Howardite,0,Achondrites,True,True,True
+MIL13119c2_5x_PPL.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+ALHA77015ppl.jpg,23,L3.5 Chondrite,3,Ordinary Chondrites,23,L3.5 Chondrite,23,L3.5 Chondrite,3,Ordinary Chondrites,True,True,True
+RBT03523_ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MAC02658_ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+EET96259_2_5xn.JPG,10,CR2 Chondrite,1,Carbonaceous Chondrites,24,L3.6 Chondrite,24,L3.6 Chondrite,1,Carbonaceous Chondrites,False,False,True
+LON94102xn.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090206_1pt25x_xpl.jpg,0,Achon. Ungrouped,0,Achondrites,0,Achon. Ungrouped,0,Achon. Ungrouped,0,Achondrites,True,True,True
+MIL07407_1_2.5x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LAP10170c2_1pt25x_ppl.jpg,19,H5 Chondrite,3,Ordinary Chondrites,28,L6 Chondrite,28,L6 Chondrite,3,Ordinary Chondrites,False,False,True
+ALHA81162ppl.jpg,23,L3.5 Chondrite,3,Ordinary Chondrites,24,L3.6 Chondrite,24,L3.6 Chondrite,3,Ordinary Chondrites,False,False,True
+MIL090446_2pt5x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+ALHA78262xn.jpg,31,Ureilite,0,Achondrites,31,Ureilite,31,Ureilite,0,Achondrites,True,True,True
+GRO17022c2_5x_refl.JPG,24,L3.6 Chondrite,3,Ordinary Chondrites,10,CR2 Chondrite,10,CR2 Chondrite,1,Carbonaceous Chondrites,False,False,False
+MIL090283c2_1pt25x_ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,8,CO3 Chondrite,8,CO3 Chondrite,1,Carbonaceous Chondrites,False,False,True
+DOM10028c2_2pt5_rl.jpg,28,L6 Chondrite,3,Ordinary Chondrites,28,L6 Chondrite,28,L6 Chondrite,3,Ordinary Chondrites,True,True,True
+QUE99752_xn.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+lew87005xn.jpg,20,Howardite,0,Achondrites,17,Eucrite (Polymict),17,Eucrite (Polymict),0,Achondrites,False,False,True
+ALH84054ppl.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM08351_1pt25x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+EET92008ppl.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090980_2pt5x_xpl.jpg,31,Ureilite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,False,False,True
+mil11193c2_2pt5x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LEW88632ppl.jpg,24,L3.6 Chondrite,3,Ordinary Chondrites,24,L3.6 Chondrite,24,L3.6 Chondrite,3,Ordinary Chondrites,True,True,True
+MIL11019c2_2pt5x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+ALH85005refl.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090301_1pt25x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+ALH85012refl.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+EET16006c2_2pt5x_ppl.jpg,3,CK5 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL11292c2_1pt25x_xpl.jpg,16,Eucrite (Brecciated),0,Achondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),0,Achondrites,True,True,True
+gro95602ppl.jpg,20,Howardite,0,Achondrites,17,Eucrite (Polymict),17,Eucrite (Polymict),0,Achondrites,False,False,True
+EET90041_3_XN_30X.jpg,3,CK5 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,True,True,True
+ALHA77215xn.jpg,25,L3.8 Chondrite,3,Ordinary Chondrites,26,L4 Chondrite,26,L4 Chondrite,3,Ordinary Chondrites,False,False,True
+MIL090128c2_1pt25x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL15322-2.5x-refl.jpg,14,EH3 Chondrite,2,Enstatite Chondrites,14,EH3 Chondrite,14,EH3 Chondrite,2,Enstatite Chondrites,True,True,True
+LAP02333_refl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL11019c2_2pt5x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+QUE_97_991_4_REF_30X.jpg,13,Diogenite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,True,True,True
+GRO95575xn.jpg,31,Ureilite,0,Achondrites,31,Ureilite,31,Ureilite,0,Achondrites,True,True,True
+LAR12283c2_2pt5x_XPL.jpg,31,Ureilite,0,Achondrites,31,Ureilite,31,Ureilite,0,Achondrites,True,True,True
+RKPA80229refl.jpg,30,Mesosiderite,4,Stony Irons,30,Mesosiderite,30,Mesosiderite,4,Stony Irons,True,True,True
+MIL090980_2pt5x_ppl.jpg,31,Ureilite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,False,False,True
+LAR06512MESO_5x_ppl.jpg,30,Mesosiderite,4,Stony Irons,20,Howardite,20,Howardite,0,Achondrites,False,False,False
+EET90022xn.jpg,3,CK5 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL07336_1.25x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL07675_2.5PPL_CM.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090983_2pt5x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090031c2_1pt25x_xpl.jpg,31,Ureilite,0,Achondrites,31,Ureilite,31,Ureilite,0,Achondrites,True,True,True
+DOM08468_1pt25x_xpl.jpg,23,L3.5 Chondrite,3,Ordinary Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,False,False,False
+EET16129c2_2pt5x_rl.jpg,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,True
+LAR12139c2_2pt5_rl.jpg,20,Howardite,0,Achondrites,20,Howardite,20,Howardite,0,Achondrites,True,True,True
+QUE97053_1_25refl.JPG,18,Eucrite (Unbrecciated),0,Achondrites,18,Eucrite (Unbrecciated),18,Eucrite (Unbrecciated),0,Achondrites,True,True,True
+MIL090995_4_1.25x_ppl.jpg,13,Diogenite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,True,True,True
+ALH99500_refl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL13320_2.5x_rl.jpg,3,CK5 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,3,Ordinary Chondrites,False,False,False
+DOM08095_2pt5x_xpl.jpg,27,L5 Chondrite,3,Ordinary Chondrites,28,L6 Chondrite,28,L6 Chondrite,3,Ordinary Chondrites,False,False,True
+MIL11055c2_2pt5x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090514_2pt5x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL15409c2_2pt5x_ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL13325_1.25_rl.jpg,5,CM1 Chondrite,1,Carbonaceous Chondrites,11,CV 3.6 Chondrite Reduced,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,False,False,True
+LAR06252EH3_5x_ref.jpg,14,EH3 Chondrite,2,Enstatite Chondrites,10,CR2 Chondrite,10,CR2 Chondrite,1,Carbonaceous Chondrites,False,False,False
+QUE94734xn.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MAC02522_1_25ppl.JPG,18,Eucrite (Unbrecciated),0,Achondrites,18,Eucrite (Unbrecciated),18,Eucrite (Unbrecciated),0,Achondrites,True,True,True
+ALH84015xn.jpg,1,Aubrite,0,Achondrites,1,Aubrite,1,Aubrite,0,Achondrites,True,True,True
+EET16050c2_2pt5x_xpl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+EET87507ppl.JPG,3,CK5 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL11291_2ppl.jpg,16,Eucrite (Brecciated),0,Achondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),0,Achondrites,True,True,True
+MIL090294c2_2pt5x_rl.jpg,3,CK5 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,True,True,True
+BUC10939c2_1pt25x_rl.jpg,28,L6 Chondrite,3,Ordinary Chondrites,28,L6 Chondrite,28,L6 Chondrite,3,Ordinary Chondrites,True,True,True
+MIL090919_1pt25x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+GRO17048_2.5_ppl.jpg,17,Eucrite (Polymict),0,Achondrites,17,Eucrite (Polymict),17,Eucrite (Polymict),0,Achondrites,True,True,True
+QUE94220refl.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL07368_5xnCO3.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,True
+LAP10045c2_1pt25x_rl.jpg,19,H5 Chondrite,3,Ordinary Chondrites,19,H5 Chondrite,19,H5 Chondrite,3,Ordinary Chondrites,True,True,True
+Thin_Section_QUE_99_033_18_REF_30X_medium_resolution.jpg,20,Howardite,0,Achondrites,20,Howardite,13,Diogenite,0,Achondrites,True,False,True
+LAR12216c2_5x_XPL.jpg,23,L3.5 Chondrite,3,Ordinary Chondrites,11,CV 3.6 Chondrite Reduced,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,False,False,False
+MAC02755_refl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL15408c2_5x_rl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM19117_2_5x_ppl.JPG,31,Ureilite,0,Achondrites,31,Ureilite,31,Ureilite,0,Achondrites,True,True,True
+MIL13211c2_5x_xpl.jpg,14,EH3 Chondrite,2,Enstatite Chondrites,14,EH3 Chondrite,14,EH3 Chondrite,1,Carbonaceous Chondrites,True,True,False
+MIL090708_2pt5x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+alh84053xn.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+QUE_99_050_4_PPL_30X.jpg,13,Diogenite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,True,True,True
+QUE99658_1_25xn.JPG,18,Eucrite (Unbrecciated),0,Achondrites,18,Eucrite (Unbrecciated),18,Eucrite (Unbrecciated),0,Achondrites,True,True,True
+EET92063ppl.JPG,15,EL6 Chondrite,2,Enstatite Chondrites,15,EL6 Chondrite,15,EL6 Chondrite,2,Enstatite Chondrites,True,True,True
+QUE93584refl.jpg,30,Mesosiderite,4,Stony Irons,30,Mesosiderite,30,Mesosiderite,4,Stony Irons,True,True,True
+PCA_02_018_4_REF_30X.jpg,20,Howardite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,False,False,True
+lew87010xn.jpg,18,Eucrite (Unbrecciated),0,Achondrites,17,Eucrite (Polymict),17,Eucrite (Polymict),0,Achondrites,False,False,True
+Thin_Section_LAP_03_587_9_PPL_30X_medium_resolution.jpg,31,Ureilite,0,Achondrites,31,Ureilite,31,Ureilite,0,Achondrites,True,True,True
+MIL07669_2.5XN_CV.jpg,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,True,True,True
+LAP10009c5_2pt5x_rl.jpg,29,LL6 Chondrite,3,Ordinary Chondrites,29,LL6 Chondrite,29,LL6 Chondrite,3,Ordinary Chondrites,True,True,True
+EET92002xn.JPG,3,CK5 Chondrite,1,Carbonaceous Chondrites,20,Howardite,20,Howardite,0,Achondrites,False,False,False
+MIL090441_1pt25x_xpl.jpg,15,EL6 Chondrite,2,Enstatite Chondrites,5,CM1 Chondrite,5,CM1 Chondrite,2,Enstatite Chondrites,False,False,True
+MIL07678_1.25REF_CV.jpg,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,True,True,True
+GRO95608-xpl.jpg,31,Ureilite,0,Achondrites,31,Ureilite,31,Ureilite,0,Achondrites,True,True,True
+ALH84047xn.JPG,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,6,CM1/2 Chondrite,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LAR12142c2_2pt5x_XPL.jpg,24,L3.6 Chondrite,3,Ordinary Chondrites,27,L5 Chondrite,27,L5 Chondrite,3,Ordinary Chondrites,False,False,True
+EET16172c2_2pt5x_ppl.jpg,3,CK5 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM14082c2_1pt25x_PPL.jpg,24,L3.6 Chondrite,3,Ordinary Chondrites,25,L3.8 Chondrite,25,L3.8 Chondrite,3,Ordinary Chondrites,False,False,True
+ALH85011refl.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+SZA12431c2_2pt5x_xpl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL15558c2_2pt5x_xpl.jpg,8,CO3 Chondrite,1,Carbonaceous Chondrites,8,CO3 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,False,True
+pca91084xn.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LON94101ppl.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL07004_6_2.5x_xpl.jpg,16,Eucrite (Brecciated),0,Achondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),0,Achondrites,True,True,True
+MIL07193_2_1.25x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+GRA98102_1_25xn.jpg,2,CK4 Chondrite,1,Carbonaceous Chondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),0,Achondrites,False,False,False
+MIL090785_2pt5x_rpl.jpg,8,CO3 Chondrite,1,Carbonaceous Chondrites,8,CO3 Chondrite,8,CO3 Chondrite,1,Carbonaceous Chondrites,True,True,True
+lap10014c4_1pt25x_rl2.jpg,15,EL6 Chondrite,2,Enstatite Chondrites,15,EL6 Chondrite,15,EL6 Chondrite,2,Enstatite Chondrites,True,True,True
+DOM18054c2_5x_ppl_Medium_Resolution.JPG,23,L3.5 Chondrite,3,Ordinary Chondrites,23,L3.5 Chondrite,23,L3.5 Chondrite,3,Ordinary Chondrites,True,True,True
+EET83224refl.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM14238c2_5x_XPL.jpg,3,CK5 Chondrite,1,Carbonaceous Chondrites,27,L5 Chondrite,27,L5 Chondrite,1,Carbonaceous Chondrites,False,False,True
+ALH84023ppl.jpg,1,Aubrite,0,Achondrites,1,Aubrite,1,Aubrite,0,Achondrites,True,True,True
+EET92048xn.jpg,10,CR2 Chondrite,1,Carbonaceous Chondrites,10,CR2 Chondrite,10,CR2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+alh78006ppl.jpg,20,Howardite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,False,False,True
+LAP10101c2_2pt5x_ppl.jpg,20,Howardite,0,Achondrites,20,Howardite,20,Howardite,0,Achondrites,True,True,True
+DOM08385_2pt5x_ppl.jpg,25,L3.8 Chondrite,3,Ordinary Chondrites,26,L4 Chondrite,26,L4 Chondrite,3,Ordinary Chondrites,False,False,True
+GRA98049_1_25xn.jpg,28,L6 Chondrite,3,Ordinary Chondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),0,Achondrites,False,False,False
+MIL07629_2pt5x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+PCA02050_ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090907_2pt5x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+eet83227ppl.jpg,17,Eucrite (Polymict),0,Achondrites,17,Eucrite (Polymict),17,Eucrite (Polymict),0,Achondrites,True,True,True
+MIL07628_1pt25_rpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL13056c2_2pt5x_XPL.jpg,14,EH3 Chondrite,2,Enstatite Chondrites,30,Mesosiderite,30,Mesosiderite,4,Stony Irons,False,False,False
+MIL07628_1pt25_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL11078c2_1pt25x_rl.jpg,28,L6 Chondrite,3,Ordinary Chondrites,10,CR2 Chondrite,10,CR2 Chondrite,1,Carbonaceous Chondrites,False,False,False
+MIL090871c2_2pt5x_rl.jpg,28,L6 Chondrite,3,Ordinary Chondrites,28,L6 Chondrite,28,L6 Chondrite,3,Ordinary Chondrites,True,True,True
+MIL090805_1pt25x_ppl.jpg,0,Achon. Ungrouped,0,Achondrites,0,Achon. Ungrouped,0,Achon. Ungrouped,0,Achondrites,True,True,True
+MIL07506_2_1.25x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM18054c2_5x_rl_Medium_Resolution.JPG,23,L3.5 Chondrite,3,Ordinary Chondrites,24,L3.6 Chondrite,24,L3.6 Chondrite,3,Ordinary Chondrites,False,False,True
+MIL15322-2.5x-xn.jpg,14,EH3 Chondrite,2,Enstatite Chondrites,8,CO3 Chondrite,8,CO3 Chondrite,1,Carbonaceous Chondrites,False,False,False
+MIL07403_1_2.5x_xpl.jpg,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,True,True,True
+MET00433_ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+eet83232ppl.jpg,17,Eucrite (Polymict),0,Achondrites,17,Eucrite (Polymict),17,Eucrite (Polymict),0,Achondrites,True,True,True
+MIL090338_2pt5x_ppl.jpg,29,LL6 Chondrite,3,Ordinary Chondrites,29,LL6 Chondrite,29,LL6 Chondrite,3,Ordinary Chondrites,True,True,True
+MIL03377_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,True
+mil11213c2_1pt25x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL07597_2_5PPLCM.jpg,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,False,False,True
+DOM18629c2_1pt25x_xpl.jpg,18,Eucrite (Unbrecciated),0,Achondrites,20,Howardite,20,Howardite,0,Achondrites,False,False,True
+MIL090677_2pt5x_ppl.jpg,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,11,CV 3.6 Chondrite Reduced,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,True,True,True
+GRA95229-xpl.jpg,10,CR2 Chondrite,1,Carbonaceous Chondrites,10,CR2 Chondrite,10,CR2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+lew87002ppl.jpg,20,Howardite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,False,False,True
+MIL090691c2_2pt5x_xpl.jpg,26,L4 Chondrite,3,Ordinary Chondrites,19,H5 Chondrite,25,L3.8 Chondrite,0,Achondrites,False,False,False
+LAR12244c2_5x_xpl.jpg,14,EH3 Chondrite,2,Enstatite Chondrites,14,EH3 Chondrite,14,EH3 Chondrite,2,Enstatite Chondrites,True,True,True
+MAC02606_xn.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL15302c2_2pt5x_rl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090982_1pt25x_ppl.jpg,4,CK6 Chondrite,1,Carbonaceous Chondrites,4,CK6 Chondrite,4,CK6 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090112c2_2pt5x_rl.jpg,13,Diogenite,0,Achondrites,18,Eucrite (Unbrecciated),18,Eucrite (Unbrecciated),0,Achondrites,False,False,True
+LAP031214_xn.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+ALH84054refl.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LAP10009c5_2pt5x_xpl.jpg,29,LL6 Chondrite,3,Ordinary Chondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),0,Achondrites,False,False,False
+MIL090495_2pt5x_ppl.jpg,28,L6 Chondrite,3,Ordinary Chondrites,28,L6 Chondrite,28,L6 Chondrite,3,Ordinary Chondrites,True,True,True
+MIL15472c2_2pt5x_xpl.jpg,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,11,CV 3.6 Chondrite Reduced,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,True,True,True
+ALHA78013ppl.jpg,23,L3.5 Chondrite,3,Ordinary Chondrites,23,L3.5 Chondrite,23,L3.5 Chondrite,3,Ordinary Chondrites,True,True,True
+PCA91451ppl.JPG,14,EH3 Chondrite,2,Enstatite Chondrites,14,EH3 Chondrite,14,EH3 Chondrite,2,Enstatite Chondrites,True,True,True
+MIL11019c2_2pt5x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL07513_1.25x_ppl.jpg,10,CR2 Chondrite,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,False,False,True
+LAP10170c2_1pt25x_rl.jpg,19,H5 Chondrite,3,Ordinary Chondrites,10,CR2 Chondrite,10,CR2 Chondrite,1,Carbonaceous Chondrites,False,False,False
+MIL15254_2.5_refl.jpg,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,11,CV 3.6 Chondrite Reduced,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,True,True,True
+eet87509xn.jpg,20,Howardite,0,Achondrites,20,Howardite,20,Howardite,0,Achondrites,True,True,True
+MIL090440_1pt25x_ppl.jpg,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,6,CM1/2 Chondrite,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+EET83246xn.jpg,13,Diogenite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,True,True,True
+MIL15188c2_2pt5x_rl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MET00639_ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+eeta79004xn.jpg,17,Eucrite (Polymict),0,Achondrites,17,Eucrite (Polymict),17,Eucrite (Polymict),0,Achondrites,True,True,True
+MIL13328c2_5x_XPL.jpg,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,11,CV 3.6 Chondrite Reduced,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,False,False,True
+LAP04588_refl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL15302c2_2pt5x_xpl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+EET16006c2_2pt5x_xpl.jpg,3,CK5 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090464c2_1pt25x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+ALHA81030ppl.jpg,22,L3.4 Chondrite,3,Ordinary Chondrites,24,L3.6 Chondrite,24,L3.6 Chondrite,3,Ordinary Chondrites,False,False,True
+ALH84086ppl.jpg,25,L3.8 Chondrite,3,Ordinary Chondrites,23,L3.5 Chondrite,23,L3.5 Chondrite,3,Ordinary Chondrites,False,False,True
+LAR06875ppl2.jpg,16,Eucrite (Brecciated),0,Achondrites,29,LL6 Chondrite,29,LL6 Chondrite,0,Achondrites,False,False,True
+ALHA81190xn.jpg,23,L3.5 Chondrite,3,Ordinary Chondrites,14,EH3 Chondrite,14,EH3 Chondrite,2,Enstatite Chondrites,False,False,False
+MIL090320_2pt5x_ppl.jpg,15,EL6 Chondrite,2,Enstatite Chondrites,18,Eucrite (Unbrecciated),18,Eucrite (Unbrecciated),0,Achondrites,False,False,False
+LAR06512MESO_2.5x_ppl.jpg,30,Mesosiderite,4,Stony Irons,20,Howardite,20,Howardite,0,Achondrites,False,False,False
+MIL07401_2pt5_rpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090231c2_1pt25x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+eet83250xn.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+PCA_02_008_8_PPL_30X.jpg,13,Diogenite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,True,True,True
+MIL090128c2_1pt25x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL07302_1.25x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090514_1pt25x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL07016xn.jpg,16,Eucrite (Brecciated),0,Achondrites,18,Eucrite (Unbrecciated),18,Eucrite (Unbrecciated),0,Achondrites,False,False,True
+EET16172c2_2pt5x_rl.jpg,3,CK5 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL07306_2.5x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+RKPA80258refl.jpg,30,Mesosiderite,4,Stony Irons,30,Mesosiderite,30,Mesosiderite,4,Stony Irons,True,True,True
+MIL11078c2_2pt5x_rl.jpg,28,L6 Chondrite,3,Ordinary Chondrites,10,CR2 Chondrite,10,CR2 Chondrite,1,Carbonaceous Chondrites,False,False,False
+ALHA81145xn.jpg,23,L3.5 Chondrite,3,Ordinary Chondrites,24,L3.6 Chondrite,24,L3.6 Chondrite,3,Ordinary Chondrites,False,False,True
+MIL090840_2pt5x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+lew87165xn.jpg,31,Ureilite,0,Achondrites,31,Ureilite,31,Ureilite,0,Achondrites,True,True,True
+MIL15516-2.5x-refl.jpg,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,11,CV 3.6 Chondrite Reduced,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,True,True,True
+MIL090532c2_2pt5x_ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+ALHA77164ppl.jpg,23,L3.5 Chondrite,3,Ordinary Chondrites,24,L3.6 Chondrite,24,L3.6 Chondrite,3,Ordinary Chondrites,False,False,True
+DOM10351_1pt25x_rl.jpg,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,False,False,True
+MIL090907_2pt5x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090291c2_2pt5x_ppl.jpg,13,Diogenite,0,Achondrites,13,Diogenite,1,Aubrite,0,Achondrites,True,False,True
+MIL15188c2_2pt5x_ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090535c2_1pt25x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,True
+MIL090219_1pt25x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+TIL82410xn.jpg,13,Diogenite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,True,True,True
+MIL13326_5x_ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL11053c2_2pt5x_xpl.jpg,28,L6 Chondrite,3,Ordinary Chondrites,28,L6 Chondrite,28,L6 Chondrite,3,Ordinary Chondrites,True,True,True
+ALH83014xn.jpg,31,Ureilite,0,Achondrites,31,Ureilite,31,Ureilite,0,Achondrites,True,True,True
+Thin_Section_LAP_02_382_5_REF_30X_medium_resolution.jpg,31,Ureilite,0,Achondrites,31,Ureilite,31,Ureilite,0,Achondrites,True,True,True
+DOM08337_2pt5x_rl.jpg,21,L Chondrite (Impact Melt),3,Ordinary Chondrites,21,L Chondrite (Impact Melt),21,L Chondrite (Impact Melt),3,Ordinary Chondrites,True,True,True
+EET16178-5X-ppl.jpg,3,CK5 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,True,True,True
+BUC10939c2_2pt5x_xpl.jpg,28,L6 Chondrite,3,Ordinary Chondrites,28,L6 Chondrite,28,L6 Chondrite,3,Ordinary Chondrites,True,True,True
+MIL090468c2_2pt5x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+EET96019xn.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+GRO17189_2.5_xn.jpg,17,Eucrite (Polymict),0,Achondrites,17,Eucrite (Polymict),17,Eucrite (Polymict),0,Achondrites,True,True,True
+MIL11231c2_2pt5x_rl.jpg,10,CR2 Chondrite,1,Carbonaceous Chondrites,10,CR2 Chondrite,10,CR2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090588c2_1pt25x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090175_1pt25x_rpl.jpg,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,True,True,True
+MIL11152c2_1pt25x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LEW86246xn.jpg,22,L3.4 Chondrite,3,Ordinary Chondrites,26,L4 Chondrite,26,L4 Chondrite,3,Ordinary Chondrites,False,False,True
+MIL13321_2.5x_rl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL15381c2_5x_PPL.jpg,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,11,CV 3.6 Chondrite Reduced,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,True,True,True
+MIL090478c2_1pt25x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+ALH84220xn.JPG,14,EH3 Chondrite,2,Enstatite Chondrites,14,EH3 Chondrite,14,EH3 Chondrite,2,Enstatite Chondrites,True,True,True
+eeta79011ppl.jpg,17,Eucrite (Polymict),0,Achondrites,17,Eucrite (Polymict),17,Eucrite (Polymict),0,Achondrites,True,True,True
+ALHA81260ppl.JPG,15,EL6 Chondrite,2,Enstatite Chondrites,15,EL6 Chondrite,15,EL6 Chondrite,2,Enstatite Chondrites,True,True,True
+DOM08139_1pt25x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+mac88102xn.jpg,30,Mesosiderite,4,Stony Irons,30,Mesosiderite,30,Mesosiderite,4,Stony Irons,True,True,True
+EET87517xn.jpg,31,Ureilite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,False,False,True
+DOM08250_1pt25x_xpl.jpg,28,L6 Chondrite,3,Ordinary Chondrites,28,L6 Chondrite,28,L6 Chondrite,3,Ordinary Chondrites,True,True,True
+MIL15380c2_5x_XPL.jpg,16,Eucrite (Brecciated),0,Achondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),0,Achondrites,True,True,True
+DOM08385_1pt25x_rl.jpg,25,L3.8 Chondrite,3,Ordinary Chondrites,26,L4 Chondrite,26,L4 Chondrite,3,Ordinary Chondrites,False,False,True
+ALH84017xn.jpg,1,Aubrite,0,Achondrites,1,Aubrite,1,Aubrite,0,Achondrites,True,True,True
+MIL13065c2_2.5x_xpl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+QUE93341ppl.jpg,31,Ureilite,0,Achondrites,31,Ureilite,31,Ureilite,0,Achondrites,True,True,True
+MIL090730_2pt5x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LAP_04_836_5_PPL_30X.jpg,13,Diogenite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,True,True,True
+MIL13174c2_2.5x_rl.jpg,30,Mesosiderite,4,Stony Irons,30,Mesosiderite,30,Mesosiderite,4,Stony Irons,True,True,True
+lar12265c2_1pt25x_rl.jpg,4,CK6 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,False,False,True
+MIL03442_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,True
+LAP10094c2_2pt5x_xpl.jpg,19,H5 Chondrite,3,Ordinary Chondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),0,Achondrites,False,False,False
+QUE94220xn.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+ALH83018ppl2.JPG,15,EL6 Chondrite,2,Enstatite Chondrites,15,EL6 Chondrite,15,EL6 Chondrite,2,Enstatite Chondrites,True,True,True
+DOM10435c2_2pt5x_ppl.jpg,26,L4 Chondrite,3,Ordinary Chondrites,25,L3.8 Chondrite,25,L3.8 Chondrite,3,Ordinary Chondrites,False,False,True
+MIL090462c2_2pt5x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL13269_2.5x_ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+eet83231xn.jpg,17,Eucrite (Polymict),0,Achondrites,17,Eucrite (Polymict),17,Eucrite (Polymict),0,Achondrites,True,True,True
+MIL15192-2.5x-refl.jpg,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,11,CV 3.6 Chondrite Reduced,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,True,True,True
+LAR06870xn.jpg,16,Eucrite (Brecciated),0,Achondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),0,Achondrites,True,True,True
+MIL090173_1pt25x_ppl.jpg,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,True,True,True
+MIL090597c2_2pt5x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,14,EH3 Chondrite,14,EH3 Chondrite,2,Enstatite Chondrites,False,False,False
+DOM18071c2_2pt5x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,True
+LEW87020xn.jpg,1,Aubrite,0,Achondrites,1,Aubrite,1,Aubrite,0,Achondrites,True,True,True
+LAP10060c2_2pt5x_rl.jpg,20,Howardite,0,Achondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),0,Achondrites,False,False,True
+MIL07357_1.25x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+EET16154-5X-xn.jpg,23,L3.5 Chondrite,3,Ordinary Chondrites,23,L3.5 Chondrite,23,L3.5 Chondrite,3,Ordinary Chondrites,True,True,True
+PCA91085_2xn.jpg,14,EH3 Chondrite,2,Enstatite Chondrites,14,EH3 Chondrite,14,EH3 Chondrite,2,Enstatite Chondrites,True,True,True
+alh85007ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+ALH83026xn.jpg,8,CO3 Chondrite,1,Carbonaceous Chondrites,8,CO3 Chondrite,10,CR2 Chondrite,1,Carbonaceous Chondrites,True,False,True
+MIL11050c2_2pt5x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL05013_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,True
+MIL13325_2.5_ppl.jpg,5,CM1 Chondrite,1,Carbonaceous Chondrites,2,CK4 Chondrite,2,CK4 Chondrite,1,Carbonaceous Chondrites,False,False,True
+MIL15053c2_5x_rl.jpg,23,L3.5 Chondrite,3,Ordinary Chondrites,23,L3.5 Chondrite,23,L3.5 Chondrite,3,Ordinary Chondrites,True,True,True
+QUE93520ppl.jpg,23,L3.5 Chondrite,3,Ordinary Chondrites,24,L3.6 Chondrite,24,L3.6 Chondrite,3,Ordinary Chondrites,False,False,True
+MET_01_084_6_PPL_30X.jpg,13,Diogenite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,True,True,True
+MIL05024_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,True
+DOM10103_2pt5x_xpl.jpg,16,Eucrite (Brecciated),0,Achondrites,18,Eucrite (Unbrecciated),18,Eucrite (Unbrecciated),0,Achondrites,False,False,True
+DOM08007_5PPL.jpg,19,H5 Chondrite,3,Ordinary Chondrites,19,H5 Chondrite,19,H5 Chondrite,3,Ordinary Chondrites,True,True,True
+MIL090594c2_2pt5x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LAP10009c5_1pt25x_xpl.jpg,29,LL6 Chondrite,3,Ordinary Chondrites,29,LL6 Chondrite,29,LL6 Chondrite,3,Ordinary Chondrites,True,True,True
+MIL13052c2_2pt5x_XPL.jpg,24,L3.6 Chondrite,3,Ordinary Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,False,False,False
+MIL13324_5x_rl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+lap04721xn.JPG,10,CR2 Chondrite,1,Carbonaceous Chondrites,10,CR2 Chondrite,10,CR2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LAP03786_refl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+eet92004refl.jpg,18,Eucrite (Unbrecciated),0,Achondrites,18,Eucrite (Unbrecciated),18,Eucrite (Unbrecciated),0,Achondrites,True,True,True
+DOM10597c2_2pt5_rl.jpg,25,L3.8 Chondrite,3,Ordinary Chondrites,25,L3.8 Chondrite,25,L3.8 Chondrite,3,Ordinary Chondrites,True,True,True
+MIL090216_2pt5x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+GRO17064_2.5_ppl.jpg,10,CR2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,True
+GRA98102_xn.jpg,2,CK4 Chondrite,1,Carbonaceous Chondrites,10,CR2 Chondrite,10,CR2 Chondrite,1,Carbonaceous Chondrites,False,False,True
+MIL07002_6_2.5x_ppl.jpg,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,True,True,True
+LAR12244c2_2.5x_xpl.jpg,14,EH3 Chondrite,2,Enstatite Chondrites,14,EH3 Chondrite,14,EH3 Chondrite,2,Enstatite Chondrites,True,True,True
+MAC_02_666_5_REF_30X.jpg,20,Howardite,0,Achondrites,16,Eucrite (Brecciated),3,CK5 Chondrite,0,Achondrites,False,False,True
+MIL090128c2_2pt5x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM_18_304_5_REF_30X.jpg,20,Howardite,0,Achondrites,20,Howardite,16,Eucrite (Brecciated),0,Achondrites,True,False,True
+MIL090330_2pt5x_xpl.jpg,21,L Chondrite (Impact Melt),3,Ordinary Chondrites,15,EL6 Chondrite,19,H5 Chondrite,3,Ordinary Chondrites,False,False,True
+QUE99355_ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+EET90004refl.JPG,3,CK5 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MAC02820_ppl.jpg,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,True
+MIL15094_2.5_xn.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090105_5x_xpl.jpg,13,Diogenite,0,Achondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),0,Achondrites,False,False,True
+GRO95574-xpl.jpg,20,Howardite,0,Achondrites,20,Howardite,20,Howardite,0,Achondrites,True,True,True
+LAR06875ppl.jpg,16,Eucrite (Brecciated),0,Achondrites,2,CK4 Chondrite,7,CM2 Chondrite,0,Achondrites,False,False,True
+MIL090919_2pt5x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+CMS_04_049_23_REF_30X.jpg,18,Eucrite (Unbrecciated),0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,False,False,True
+MIL15081_2.5x_ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL15328_5x_rl.jpg,10,CR2 Chondrite,1,Carbonaceous Chondrites,31,Ureilite,31,Ureilite,0,Achondrites,False,False,False
+MIL15300c2_5x_ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LAR06719_6_5x_xpl.jpg,31,Ureilite,0,Achondrites,31,Ureilite,31,Ureilite,0,Achondrites,True,True,True
+LAP031117_xn.jpg,8,CO3 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,True
+MIL090821_2pt5x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL13330c2_2pt5x_RL.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+EET90048_3_REF_30X.jpg,3,CK5 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,True,True,True
+SZA12430c2_1pt25x_xpl.jpg,2,CK4 Chondrite,1,Carbonaceous Chondrites,2,CK4 Chondrite,2,CK4 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL07439_2pt5_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+ALH85106refl.JPG,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,True
+MIL090705_1pt25x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL15450c2_5x_rl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM10900_2pt5x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM10104_2pt5x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+EET16201c2_2pt5x_rl.jpg,3,CK5 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MET00426_xn.jpg,10,CR2 Chondrite,1,Carbonaceous Chondrites,2,CK4 Chondrite,2,CK4 Chondrite,1,Carbonaceous Chondrites,False,False,True
+MIL090138c2_2pt5x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+ALH84054xn.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL15322-2.5x-ppl.jpg,14,EH3 Chondrite,2,Enstatite Chondrites,8,CO3 Chondrite,8,CO3 Chondrite,1,Carbonaceous Chondrites,False,False,False
+EET92105ppl2.jpg,10,CR2 Chondrite,1,Carbonaceous Chondrites,10,CR2 Chondrite,10,CR2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL13325_2.5_rl.jpg,5,CM1 Chondrite,1,Carbonaceous Chondrites,11,CV 3.6 Chondrite Reduced,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,False,False,True
+MIL13019c2_2pt5x_XPL.jpg,18,Eucrite (Unbrecciated),0,Achondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),0,Achondrites,False,False,True
+MIL090867c2_1pt25x_xpl.jpg,28,L6 Chondrite,3,Ordinary Chondrites,29,LL6 Chondrite,29,LL6 Chondrite,3,Ordinary Chondrites,False,False,True
+MIL15302c2_5x_ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090890_2pt5x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL_05_062_6_PPL_30X.jpg,16,Eucrite (Brecciated),0,Achondrites,20,Howardite,20,Howardite,0,Achondrites,False,False,True
+MIL090988_2pt5x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090596c2_2pt5x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+alh83102ppl.jpg,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,6,CM1/2 Chondrite,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090867c2_2pt5x_ppl.jpg,28,L6 Chondrite,3,Ordinary Chondrites,28,L6 Chondrite,28,L6 Chondrite,3,Ordinary Chondrites,True,True,True
+MET00632_xn.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM18795c2_5x_rl_Medium_Resolution.JPG,27,L5 Chondrite,3,Ordinary Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,False
+MIL05024_xn.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,True
+MIL11100c2_2pt5x_xpl.jpg,20,Howardite,0,Achondrites,20,Howardite,20,Howardite,0,Achondrites,True,True,True
+rkpa80246ppl.jpg,30,Mesosiderite,4,Stony Irons,30,Mesosiderite,30,Mesosiderite,4,Stony Irons,True,True,True
+MIL15306c2_5x_ppl.jpg,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,True,True,True
+LAR12010c2_2pt5x_ppl.jpg,13,Diogenite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,True,True,True
+MIL15419c2_5x_ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090153_2pt5x_rl.jpg,16,Eucrite (Brecciated),0,Achondrites,28,L6 Chondrite,28,L6 Chondrite,0,Achondrites,False,False,True
+alh85009xn.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL15322-5x-xn.jpg,14,EH3 Chondrite,2,Enstatite Chondrites,11,CV 3.6 Chondrite Reduced,8,CO3 Chondrite,1,Carbonaceous Chondrites,False,False,False
+MIL13118c1_5x_XPL.jpg,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,True
+MIL13139c2_2pt5x_PPL.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090657c2_1pt25x_xpl.jpg,10,CR2 Chondrite,1,Carbonaceous Chondrites,10,CR2 Chondrite,10,CR2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM18165c2_1pt25x_xpl.jpg,20,Howardite,0,Achondrites,20,Howardite,20,Howardite,0,Achondrites,True,True,True
+MIL090346_2pt5x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LEW88008ppl.jpg,13,Diogenite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,True,True,True
+MIL07660xn.jpg,16,Eucrite (Brecciated),0,Achondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),0,Achondrites,True,True,True
+MIL090805_2pt5x_rl.jpg,0,Achon. Ungrouped,0,Achondrites,21,L Chondrite (Impact Melt),21,L Chondrite (Impact Melt),3,Ordinary Chondrites,False,False,False
+ALH90407refl.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,6,CM1/2 Chondrite,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,False,False,True
+MIL15450c2_5x_ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+mil11132c2_2pt5x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090495_2pt5x_rl.jpg,28,L6 Chondrite,3,Ordinary Chondrites,28,L6 Chondrite,28,L6 Chondrite,3,Ordinary Chondrites,True,True,True
+DOM10807c2_2pt5x_ppl.jpg,26,L4 Chondrite,3,Ordinary Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,False,False,False
+ALH84032ppl.JPG,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,6,CM1/2 Chondrite,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+PCA91238xn.JPG,14,EH3 Chondrite,2,Enstatite Chondrites,14,EH3 Chondrite,14,EH3 Chondrite,2,Enstatite Chondrites,True,True,True
+DOM08372_2pt5x_xpl.jpg,31,Ureilite,0,Achondrites,31,Ureilite,31,Ureilite,0,Achondrites,True,True,True
+EET96010_2_5ppl.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM10121_2pt5x_xpl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,8,CO3 Chondrite,8,CO3 Chondrite,1,Carbonaceous Chondrites,False,False,True
+gro95534ppl.jpg,20,Howardite,0,Achondrites,17,Eucrite (Polymict),17,Eucrite (Polymict),0,Achondrites,False,False,True
+MIL090683c2_2pt5x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090235c2_2pt5x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+pca91193xn.jpg,16,Eucrite (Brecciated),0,Achondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),0,Achondrites,True,True,True
+PCA91114xn.JPG,14,EH3 Chondrite,2,Enstatite Chondrites,14,EH3 Chondrite,14,EH3 Chondrite,2,Enstatite Chondrites,True,True,True
+EET90049_3_REF_30X.jpg,3,CK5 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM10120_1pt25x_ppl.jpg,20,Howardite,0,Achondrites,20,Howardite,20,Howardite,0,Achondrites,True,True,True
+MIL15347c2_5x_xpl.jpg,5,CM1 Chondrite,1,Carbonaceous Chondrites,5,CM1 Chondrite,23,L3.5 Chondrite,1,Carbonaceous Chondrites,True,False,True
+MIL11055c2_2pt5x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM08139_1pt25x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL13214c2_2.5x_ppl.jpg,8,CO3 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,False,False,True
+ALH84040refl.JPG,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,6,CM1/2 Chondrite,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM10440c2_1pt25x_ppl.jpg,21,L Chondrite (Impact Melt),3,Ordinary Chondrites,28,L6 Chondrite,28,L6 Chondrite,3,Ordinary Chondrites,False,False,True
+MIL07695_10pplCO3.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+ALHA81060xn.jpg,23,L3.5 Chondrite,3,Ordinary Chondrites,14,EH3 Chondrite,14,EH3 Chondrite,3,Ordinary Chondrites,False,False,True
+GRA98098_2_5xn3.JPG,18,Eucrite (Unbrecciated),0,Achondrites,18,Eucrite (Unbrecciated),18,Eucrite (Unbrecciated),0,Achondrites,True,True,True
+MIL090982_1pt25x_rl.jpg,4,CK6 Chondrite,1,Carbonaceous Chondrites,8,CO3 Chondrite,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,False,False,True
+DOM08013CM2_5x_xpl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+EET90048_3_XN_30X.jpg,3,CK5 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,True,True,True
+eet90033xn.jpg,1,Aubrite,0,Achondrites,1,Aubrite,1,Aubrite,0,Achondrites,True,True,True
+MIL_05_165_4_XN_30X.jpg,16,Eucrite (Brecciated),0,Achondrites,20,Howardite,16,Eucrite (Brecciated),0,Achondrites,False,True,True
+MIL090988_1pt25x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+ALH85070ppl.jpg,24,L3.6 Chondrite,3,Ordinary Chondrites,25,L3.8 Chondrite,25,L3.8 Chondrite,3,Ordinary Chondrites,False,False,True
+MIL15247-5x-xn.jpg,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,11,CV 3.6 Chondrite Reduced,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,True,True,True
+MIL13118c1_2pt5x_XPL.jpg,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,True
+MIL090983_2pt5x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,26,L4 Chondrite,26,L4 Chondrite,1,Carbonaceous Chondrites,False,False,True
+MIL07004_6_5x_xpl.jpg,16,Eucrite (Brecciated),0,Achondrites,18,Eucrite (Unbrecciated),18,Eucrite (Unbrecciated),0,Achondrites,False,False,True
+ALH83009ppl.jpg,1,Aubrite,0,Achondrites,1,Aubrite,1,Aubrite,0,Achondrites,True,True,True
+ALH83015ppl.jpg,1,Aubrite,0,Achondrites,1,Aubrite,1,Aubrite,0,Achondrites,True,True,True
+MIL090717_2pt5x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+que93001xn.jpg,30,Mesosiderite,4,Stony Irons,30,Mesosiderite,30,Mesosiderite,4,Stony Irons,True,True,True
+MIL090152_2pt5x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090967_2pt5x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LEW86005refl.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL07621_2pt5_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LEW_85_353_5_XN_30X.jpg,18,Eucrite (Unbrecciated),0,Achondrites,20,Howardite,20,Howardite,0,Achondrites,False,False,True
+GRA98054_1_25xn.jpg,16,Eucrite (Brecciated),0,Achondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),0,Achondrites,True,True,True
+eet92092xn.jpg,10,CR2 Chondrite,1,Carbonaceous Chondrites,10,CR2 Chondrite,10,CR2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+EET90021refl.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM10838_1pt25x_rl.jpg,20,Howardite,0,Achondrites,24,L3.6 Chondrite,24,L3.6 Chondrite,0,Achondrites,False,False,True
+MIL07028_2pt5x_rpl.jpg,14,EH3 Chondrite,2,Enstatite Chondrites,14,EH3 Chondrite,14,EH3 Chondrite,2,Enstatite Chondrites,True,True,True
+LAP10030_2pt5x_ppl.jpg,3,CK5 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL07444_2pt5_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090891_1pt25x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090118c2_2pt5x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LAP10115c2_1pt25x_xpl.jpg,28,L6 Chondrite,3,Ordinary Chondrites,28,L6 Chondrite,28,L6 Chondrite,3,Ordinary Chondrites,True,True,True
+MIL15059c2_2pt5x_xpl.jpg,23,L3.5 Chondrite,3,Ordinary Chondrites,23,L3.5 Chondrite,23,L3.5 Chondrite,3,Ordinary Chondrites,True,True,True
+Thin_Section_QUE_99_058_5_REF_30X_medium_resolution.jpg,20,Howardite,0,Achondrites,20,Howardite,20,Howardite,0,Achondrites,True,True,True
+MIL11294c2_1pt25x_ppl.jpg,16,Eucrite (Brecciated),0,Achondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),0,Achondrites,True,True,True
+MIL090593c2_1pt25x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM18782c2_5x_ppl_Medium_Resolution.JPG,10,CR2 Chondrite,1,Carbonaceous Chondrites,10,CR2 Chondrite,10,CR2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL07696_2_5pplCV.jpg,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,True,True,True
+DOM14219c2_5x_PPL.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL07654_2pt5_rpl.jpg,14,EH3 Chondrite,2,Enstatite Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,False,False,False
+MIL07705_6_5x_ref.jpg,29,LL6 Chondrite,3,Ordinary Chondrites,29,LL6 Chondrite,29,LL6 Chondrite,3,Ordinary Chondrites,True,True,True
+PCA91119xn.JPG,14,EH3 Chondrite,2,Enstatite Chondrites,14,EH3 Chondrite,14,EH3 Chondrite,2,Enstatite Chondrites,True,True,True
+GRO17168_5x_ppl.jpg,17,Eucrite (Polymict),0,Achondrites,17,Eucrite (Polymict),17,Eucrite (Polymict),0,Achondrites,True,True,True
+MIL15555c2_5x_rl.jpg,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,11,CV 3.6 Chondrite Reduced,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,True,True,True
+MIL07293_2.5x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL07350_1.25x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+GRO17009-5X-refl.jpg,25,L3.8 Chondrite,3,Ordinary Chondrites,23,L3.5 Chondrite,23,L3.5 Chondrite,3,Ordinary Chondrites,False,False,True
+MAC02779_xn.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL13056c2_5x_RL.jpg,14,EH3 Chondrite,2,Enstatite Chondrites,14,EH3 Chondrite,14,EH3 Chondrite,2,Enstatite Chondrites,True,True,True
+ALH84191refl.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL11057c2_1pt25x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+pca91083ppl.jpg,18,Eucrite (Unbrecciated),0,Achondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),0,Achondrites,False,False,True
+GRO17139c2_5x_ppl.JPG,4,CK6 Chondrite,1,Carbonaceous Chondrites,4,CK6 Chondrite,4,CK6 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090235c2_1pt25x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL15303c2_2pt5x_xpl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+EET90001_ppl.jpg,3,CK5 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,True,True,True
+QUE97430_1_25xn.jpg,16,Eucrite (Brecciated),0,Achondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),0,Achondrites,True,True,True
+lar12265c2_1pt25x_xpl.jpg,4,CK6 Chondrite,1,Carbonaceous Chondrites,4,CK6 Chondrite,4,CK6 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL07418_2pt5_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LAP_031316_8_PPL_30X.jpg,16,Eucrite (Brecciated),0,Achondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),0,Achondrites,True,True,True
+ALH84051xn.JPG,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,6,CM1/2 Chondrite,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+mil11149c2_2pt5x_rl.jpg,19,H5 Chondrite,3,Ordinary Chondrites,19,H5 Chondrite,19,H5 Chondrite,3,Ordinary Chondrites,True,True,True
+MIL090722_1pt25x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL07497_refl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+lew86006ppl.jpg,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,True,True,True
+MET01070_ppl.jpg,5,CM1 Chondrite,1,Carbonaceous Chondrites,2,CK4 Chondrite,2,CK4 Chondrite,1,Carbonaceous Chondrites,False,False,True
+MIL13331c2_5x_XPL.jpg,3,CK5 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MET01073_xn.jpg,5,CM1 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,True
+MIL07665ppl.jpg,13,Diogenite,0,Achondrites,20,Howardite,20,Howardite,0,Achondrites,False,False,True
+lar06869refl.JPG,4,CK6 Chondrite,1,Carbonaceous Chondrites,4,CK6 Chondrite,4,CK6 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090428_1pt25x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090457c2_1pt25x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+alha78261ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MET_001060_6_REF_30X.jpg,13,Diogenite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,True,True,True
+MIL15307-2.5x-refl.jpg,3,CK5 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LAR12247c2_2pt5x_RL.jpg,10,CR2 Chondrite,1,Carbonaceous Chondrites,13,Diogenite,13,Diogenite,2,Enstatite Chondrites,False,False,False
+DOM08018_9_25_ppl.JPG,28,L6 Chondrite,3,Ordinary Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,False
+PCA91254xn.JPG,14,EH3 Chondrite,2,Enstatite Chondrites,14,EH3 Chondrite,14,EH3 Chondrite,2,Enstatite Chondrites,True,True,True
+MIL090644c2_2pt5x_ppl.jpg,29,LL6 Chondrite,3,Ordinary Chondrites,29,LL6 Chondrite,29,LL6 Chondrite,3,Ordinary Chondrites,True,True,True
+MIL07385_2pt5_xpl.jpg,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,True,True,True
+MET00431_refl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090446_1pt25x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090444_1pt25x_ppl.jpg,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,False,False,True
+MIL07065_20x_ppl_spinel_b.jpg,29,LL6 Chondrite,3,Ordinary Chondrites,29,LL6 Chondrite,29,LL6 Chondrite,3,Ordinary Chondrites,True,True,True
+lew85302xn.jpg,17,Eucrite (Polymict),0,Achondrites,17,Eucrite (Polymict),17,Eucrite (Polymict),0,Achondrites,True,True,True
+MAC_02_527_4_XN_30X.jpg,16,Eucrite (Brecciated),0,Achondrites,20,Howardite,20,Howardite,0,Achondrites,False,False,True
+MIL090994_1pt25x_ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LEW85339xn.jpg,22,L3.4 Chondrite,3,Ordinary Chondrites,24,L3.6 Chondrite,24,L3.6 Chondrite,3,Ordinary Chondrites,False,False,True
+Thin_Section_QUE_99_033_18_XN_30X_medium_resolution.jpg,20,Howardite,0,Achondrites,20,Howardite,20,Howardite,0,Achondrites,True,True,True
+MIL090699c2_2pt5x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM14021c2_2pt5x_xpl.jpg,14,EH3 Chondrite,2,Enstatite Chondrites,14,EH3 Chondrite,14,EH3 Chondrite,1,Carbonaceous Chondrites,True,True,False
+PCA91470xn.JPG,2,CK4 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,False,False,True
+QUE94299ppl.jpg,30,Mesosiderite,4,Stony Irons,30,Mesosiderite,30,Mesosiderite,4,Stony Irons,True,True,True
+MIL13211c2_2.5x_ppl.jpg,14,EH3 Chondrite,2,Enstatite Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,False,False,False
+MIL090649c2_1pt25x_xpl.jpg,29,LL6 Chondrite,3,Ordinary Chondrites,29,LL6 Chondrite,29,LL6 Chondrite,3,Ordinary Chondrites,True,True,True
+LEW86258_xn.jpg,2,CK4 Chondrite,1,Carbonaceous Chondrites,2,CK4 Chondrite,2,CK4 Chondrite,1,Carbonaceous Chondrites,True,True,True
+EET96013_ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,19,H5 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,True,True
+MIL13331c2_5x_RL.jpg,3,CK5 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LEW_88_011_4_REF_30X.jpg,13,Diogenite,0,Achondrites,16,Eucrite (Brecciated),13,Diogenite,0,Achondrites,False,True,True
+MIL07699_5XN.jpg,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,True,True,True
+alh84028ppl.jpg,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,True,True,True
+ALHA81243xn.jpg,23,L3.5 Chondrite,3,Ordinary Chondrites,24,L3.6 Chondrite,24,L3.6 Chondrite,3,Ordinary Chondrites,False,False,True
+MIL090589c2_1pt25x_rl.jpg,29,LL6 Chondrite,3,Ordinary Chondrites,29,LL6 Chondrite,29,LL6 Chondrite,3,Ordinary Chondrites,True,True,True
+MIL15031_2.5x_rl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL11231c2_1pt25x_ppl.jpg,10,CR2 Chondrite,1,Carbonaceous Chondrites,10,CR2 Chondrite,10,CR2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL13321_5x_xpl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL07008_6_2.5x_xpl.jpg,1,Aubrite,0,Achondrites,1,Aubrite,1,Aubrite,0,Achondrites,True,True,True
+MIL07696_2_5XNCV.jpg,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,True,True,True
+LAP031079_ppl.jpg,5,CM1 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,True
+mil11135c2_1pt25x_ppl.jpg,19,H5 Chondrite,3,Ordinary Chondrites,19,H5 Chondrite,19,H5 Chondrite,3,Ordinary Chondrites,True,True,True
+que94299xn.jpg,30,Mesosiderite,4,Stony Irons,30,Mesosiderite,30,Mesosiderite,4,Stony Irons,True,True,True
+MIL15555c2_2pt5x_rl.jpg,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,11,CV 3.6 Chondrite Reduced,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,True,True,True
+MIL15099c2_2pt5x_XPL.jpg,16,Eucrite (Brecciated),0,Achondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),0,Achondrites,True,True,True
+MIL15229-5x-xn.jpg,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,11,CV 3.6 Chondrite Reduced,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,True,True,True
+DOM10114c2_2pt5x_rl.jpg,21,L Chondrite (Impact Melt),3,Ordinary Chondrites,21,L Chondrite (Impact Melt),21,L Chondrite (Impact Melt),3,Ordinary Chondrites,True,True,True
+eet87532xn.jpg,20,Howardite,0,Achondrites,17,Eucrite (Polymict),17,Eucrite (Polymict),0,Achondrites,False,False,True
+LAP10030_refl2.jpg,3,CK5 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,True,True,True
+eet87847ppl.jpg,10,CR2 Chondrite,1,Carbonaceous Chondrites,24,L3.6 Chondrite,24,L3.6 Chondrite,3,Ordinary Chondrites,False,False,False
+que97077ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+ALHA80133ppl.jpg,23,L3.5 Chondrite,3,Ordinary Chondrites,24,L3.6 Chondrite,24,L3.6 Chondrite,3,Ordinary Chondrites,False,False,True
+rkp92401xn.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090122c2_1pt25x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM10101c2_2pt5x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LAP04521xn.jpg,19,H5 Chondrite,3,Ordinary Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,False
+sco06014refl.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,True,True
+eet87528ppl.jpg,20,Howardite,0,Achondrites,20,Howardite,20,Howardite,0,Achondrites,True,True,True
+DOM18795c2_5x_ppl_Medium_Resolution.JPG,27,L5 Chondrite,3,Ordinary Chondrites,23,L3.5 Chondrite,23,L3.5 Chondrite,3,Ordinary Chondrites,False,False,True
+alh84012xn.jpg,1,Aubrite,0,Achondrites,1,Aubrite,1,Aubrite,0,Achondrites,True,True,True
+MIL15240-2.5x-ppl.jpg,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,11,CV 3.6 Chondrite Reduced,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,True,True,True
+DOM18130c2_1pt25x_ppl.jpg,31,Ureilite,0,Achondrites,31,Ureilite,31,Ureilite,0,Achondrites,True,True,True
+LAP10109c2_1pt25x_xpl.jpg,23,L3.5 Chondrite,3,Ordinary Chondrites,25,L3.8 Chondrite,25,L3.8 Chondrite,3,Ordinary Chondrites,False,False,True
+QUE97958_refl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+eet87532ppl.jpg,20,Howardite,0,Achondrites,17,Eucrite (Polymict),17,Eucrite (Polymict),0,Achondrites,False,False,True
+MIL15305c2_5x_xpl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM10121_1pt25x_xpl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,8,CO3 Chondrite,8,CO3 Chondrite,1,Carbonaceous Chondrites,False,False,True
+MIL090169_1pt25x_xpl.jpg,26,L4 Chondrite,3,Ordinary Chondrites,26,L4 Chondrite,26,L4 Chondrite,3,Ordinary Chondrites,True,True,True
+LAP10130c2_2pt5x_ppl.jpg,15,EL6 Chondrite,2,Enstatite Chondrites,15,EL6 Chondrite,15,EL6 Chondrite,2,Enstatite Chondrites,True,True,True
+QUE93639xn.jpg,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,True,True,True
+LAP04824refl.jpg,5,CM1 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,True
+DOM08008_2.5PPL_EUC.jpg,16,Eucrite (Brecciated),0,Achondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),0,Achondrites,True,True,True
+LAP031117_refl.jpg,8,CO3 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,True
+eet92015xn.jpg,20,Howardite,0,Achondrites,20,Howardite,20,Howardite,0,Achondrites,True,True,True
+MIL07626_1pt25_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+GRA98097_1_25xn.jpg,16,Eucrite (Brecciated),0,Achondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),0,Achondrites,True,True,True
+RBT03523_refl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM18319c2_5x_xpl_Medium_Resolution.JPG,8,CO3 Chondrite,1,Carbonaceous Chondrites,8,CO3 Chondrite,8,CO3 Chondrite,1,Carbonaceous Chondrites,True,True,True
+pca91079ppl.jpg,16,Eucrite (Brecciated),0,Achondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),0,Achondrites,True,True,True
+DOM10102_1pt25x_xpl.jpg,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,13,Diogenite,13,Diogenite,0,Achondrites,False,False,False
+DOM08009_1pt25x_xpl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,6,CM1/2 Chondrite,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,False,False,True
+MIL07698ppl.jpg,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,True,True,True
+MAC02658_xn.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+EET16127c2_5x_ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090554c2_2pt5x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL11152c2_1pt25x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL15264-2.5x-refl.jpg,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,11,CV 3.6 Chondrite Reduced,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,True,True,True
+QUE97621_refl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL13328c2_2pt5x_PPL.jpg,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,8,CO3 Chondrite,8,CO3 Chondrite,1,Carbonaceous Chondrites,False,False,True
+MIL15524c2_2pt5x_rl.jpg,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,11,CV 3.6 Chondrite Reduced,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,True,True,True
+QUE_02_158_4_REF_30X.jpg,13,Diogenite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,True,True,True
+BUC10948c2_2pt5x_rl.jpg,28,L6 Chondrite,3,Ordinary Chondrites,28,L6 Chondrite,28,L6 Chondrite,3,Ordinary Chondrites,True,True,True
+LAR12142c2_5x_RL.jpg,24,L3.6 Chondrite,3,Ordinary Chondrites,24,L3.6 Chondrite,24,L3.6 Chondrite,3,Ordinary Chondrites,True,True,True
+GRA98042_1_25xn.jpg,16,Eucrite (Brecciated),0,Achondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),0,Achondrites,True,True,True
+MIL07305_1.25x_ppl.jpg,3,CK5 Chondrite,1,Carbonaceous Chondrites,29,LL6 Chondrite,29,LL6 Chondrite,1,Carbonaceous Chondrites,False,False,True
+EET92001ppl.jpg,30,Mesosiderite,4,Stony Irons,30,Mesosiderite,30,Mesosiderite,4,Stony Irons,True,True,True
+alh83026ppl.jpg,8,CO3 Chondrite,1,Carbonaceous Chondrites,14,EH3 Chondrite,14,EH3 Chondrite,2,Enstatite Chondrites,False,False,False
+MIL11120c2_2pt5x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090644c2_2pt5x_xpl.jpg,29,LL6 Chondrite,3,Ordinary Chondrites,29,LL6 Chondrite,29,LL6 Chondrite,3,Ordinary Chondrites,True,True,True
+Thin_Section_QUE_93_723_5_XN_30X_medium_resolution.jpg,20,Howardite,0,Achondrites,20,Howardite,20,Howardite,0,Achondrites,True,True,True
+MIL11197c2_1pt25x_rl.jpg,13,Diogenite,0,Achondrites,18,Eucrite (Unbrecciated),18,Eucrite (Unbrecciated),0,Achondrites,False,False,True
+Thin_Section_RBT_04239_refl_Medium_Resolution.JPG,0,Achon. Ungrouped,0,Achondrites,23,L3.5 Chondrite,23,L3.5 Chondrite,3,Ordinary Chondrites,False,False,False
+MIL090558c2_2pt5x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL13063c2_1.25x_rl.jpg,5,CM1 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,True
+LEW88632xn.jpg,24,L3.6 Chondrite,3,Ordinary Chondrites,24,L3.6 Chondrite,24,L3.6 Chondrite,3,Ordinary Chondrites,True,True,True
+EET96018_2_5ppl.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LAP10045c2_2pt5x_rl.jpg,19,H5 Chondrite,3,Ordinary Chondrites,19,H5 Chondrite,19,H5 Chondrite,3,Ordinary Chondrites,True,True,True
+MIL090463c2_2pt5x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+lew88010ppl.jpg,18,Eucrite (Unbrecciated),0,Achondrites,17,Eucrite (Polymict),17,Eucrite (Polymict),0,Achondrites,False,False,True
+MIL090320_1pt25x_rpl.jpg,15,EL6 Chondrite,2,Enstatite Chondrites,8,CO3 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,False,False,False
+MIL11057c2_1pt25x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090343_1pt25x_rpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL07590_2.5PPL.jpg,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,True,True,True
+PCA_02_019_4_REF_30X.jpg,20,Howardite,0,Achondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),0,Achondrites,False,False,True
+GRO17026-5X-ppl.jpg,22,L3.4 Chondrite,3,Ordinary Chondrites,22,L3.4 Chondrite,23,L3.5 Chondrite,3,Ordinary Chondrites,True,False,True
+MIL090469c2_1pt25x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+EET92010refl.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+AMU17290_2.5_refl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+ALH84040xn.JPG,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,6,CM1/2 Chondrite,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090594c2_1pt25x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LEW87271refl.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL07292_2.5x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MET_00_424_15_REF_30X.jpg,13,Diogenite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,True,True,True
+MIL090175_1pt25x_xpl.jpg,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,True,True,True
+DOM10302c2_20x_rl_6_.jpg,21,L Chondrite (Impact Melt),3,Ordinary Chondrites,21,L Chondrite (Impact Melt),21,L Chondrite (Impact Melt),3,Ordinary Chondrites,True,True,True
+LAP03785_ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+eet90024ppl.jpg,16,Eucrite (Brecciated),0,Achondrites,17,Eucrite (Polymict),17,Eucrite (Polymict),0,Achondrites,False,False,True
+eet83228ppl.jpg,17,Eucrite (Polymict),0,Achondrites,17,Eucrite (Polymict),17,Eucrite (Polymict),0,Achondrites,True,True,True
+MIL07298_1.25x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL11197_2ppl.jpg,13,Diogenite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,True,True,True
+DOM10351_2pt5x_ppl.jpg,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,False,False,True
+MIL07497_xn.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL15247-5x-refl.jpg,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,11,CV 3.6 Chondrite Reduced,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,True,True,True
+MIL090487_1pt25x_xpl.jpg,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,False,False,True
+eet87770ppl.jpg,10,CR2 Chondrite,1,Carbonaceous Chondrites,10,CR2 Chondrite,10,CR2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL13329c2_5x_XPL.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+alha77306xn.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+alha77302xn.jpg,17,Eucrite (Polymict),0,Achondrites,17,Eucrite (Polymict),17,Eucrite (Polymict),0,Achondrites,True,True,True
+MIL090291c2_2pt5x_rl.jpg,13,Diogenite,0,Achondrites,18,Eucrite (Unbrecciated),18,Eucrite (Unbrecciated),0,Achondrites,False,False,True
+MIL090712_2pt5x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+GRO17064_2.5_xn.jpg,10,CR2 Chondrite,1,Carbonaceous Chondrites,13,Diogenite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,True
+PCA82502ppl.jpg,18,Eucrite (Unbrecciated),0,Achondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),0,Achondrites,False,False,True
+lew88010xn.jpg,18,Eucrite (Unbrecciated),0,Achondrites,17,Eucrite (Polymict),17,Eucrite (Polymict),0,Achondrites,False,False,True
+DOM10101c2_2pt5x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090427_1pt25x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+GRA06101ppl.jpg,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,True,True,True
+DOM10299_1pt25x_rl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL13233c2_5x_xpl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090907_2pt5x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LAR12100c2_2pt5_rl.jpg,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,True,True,True
+MIL07421_2.5x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+ALH83102xn.JPG,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,6,CM1/2 Chondrite,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LAR12099c2_2pt5x_rl.jpg,8,CO3 Chondrite,1,Carbonaceous Chondrites,8,CO3 Chondrite,8,CO3 Chondrite,1,Carbonaceous Chondrites,True,True,True
+EET16079c2_5x_ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL13119c2_5x_XPL.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090486_2pt5x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LAP10018c2_1pt25x_ppl.jpg,20,Howardite,0,Achondrites,20,Howardite,20,Howardite,0,Achondrites,True,True,True
+EET96262_1_25xn.JPG,31,Ureilite,0,Achondrites,31,Ureilite,31,Ureilite,0,Achondrites,True,True,True
+ALH82135xn.JPG,2,CK4 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,False,False,True
+LAR12216c2_2pt5x_PPL.jpg,23,L3.5 Chondrite,3,Ordinary Chondrites,10,CR2 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,False,False,False
+DOM18623c2_5x_rl.JPG,21,L Chondrite (Impact Melt),3,Ordinary Chondrites,24,L3.6 Chondrite,24,L3.6 Chondrite,3,Ordinary Chondrites,False,False,True
+MET_00_436_20_PPL_30X.jpg,13,Diogenite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,True,True,True
+mil11193c2_2pt5x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LAP10170c2_2pt5x_ppl.jpg,19,H5 Chondrite,3,Ordinary Chondrites,28,L6 Chondrite,28,L6 Chondrite,3,Ordinary Chondrites,False,False,True
+LAR12279c2_5x_ppl.jpg,15,EL6 Chondrite,2,Enstatite Chondrites,15,EL6 Chondrite,15,EL6 Chondrite,2,Enstatite Chondrites,True,True,True
+MIL07664xn5x.jpg,16,Eucrite (Brecciated),0,Achondrites,20,Howardite,20,Howardite,0,Achondrites,False,False,True
+MIL15565c2_2pt5x_rl.jpg,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,11,CV 3.6 Chondrite Reduced,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,True,True,True
+MIL090117c2_1pt25x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL13137_5x_rl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL15516-2.5x-ppl.jpg,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,11,CV 3.6 Chondrite Reduced,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,True,True,True
+EET_99_443_6_XN_30X.jpg,20,Howardite,0,Achondrites,20,Howardite,20,Howardite,0,Achondrites,True,True,True
+MIL090831_2pt5x_ppl.jpg,19,H5 Chondrite,3,Ordinary Chondrites,28,L6 Chondrite,28,L6 Chondrite,3,Ordinary Chondrites,False,False,True
+MIL090867c2_1pt25x_ppl.jpg,28,L6 Chondrite,3,Ordinary Chondrites,27,L5 Chondrite,27,L5 Chondrite,3,Ordinary Chondrites,False,False,True
+GRA06189xn.jpg,18,Eucrite (Unbrecciated),0,Achondrites,18,Eucrite (Unbrecciated),18,Eucrite (Unbrecciated),0,Achondrites,True,True,True
+eet83251ppl.jpg,17,Eucrite (Polymict),0,Achondrites,17,Eucrite (Polymict),17,Eucrite (Polymict),0,Achondrites,True,True,True
+EET90026xn.JPG,3,CK5 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,True,True,True
+SZA12430c2_2pt5x_rl.jpg,2,CK4 Chondrite,1,Carbonaceous Chondrites,2,CK4 Chondrite,2,CK4 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090521_2pt5x_rl.jpg,4,CK6 Chondrite,1,Carbonaceous Chondrites,4,CK6 Chondrite,4,CK6 Chondrite,3,Ordinary Chondrites,True,True,False
+EET90042_5_PPL_30X.jpg,3,CK5 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090473c2_1pt25x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090453c2_1pt25x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL11063c2_1pt25x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL15480c2_5x_rl.jpg,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,11,CV 3.6 Chondrite Reduced,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,True,True,True
+MIL11051c2_1pt25x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MET01087_refl.jpg,20,Howardite,0,Achondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,False
+MIL090462c2_2pt5x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LAP_04_836_5_XN_30X.jpg,13,Diogenite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,True,True,True
+MIL07401_2pt5_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+alh84044xn.jpg,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,6,CM1/2 Chondrite,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090159_2pt5x_rl.jpg,13,Diogenite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,True,True,True
+MIL090338_2pt5x_xpl.jpg,29,LL6 Chondrite,3,Ordinary Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,False,False,False
+LAR12234c2_5x_PPL.jpg,24,L3.6 Chondrite,3,Ordinary Chondrites,25,L3.8 Chondrite,25,L3.8 Chondrite,3,Ordinary Chondrites,False,False,True
+MIL11199c2_1pt25x_rl.jpg,13,Diogenite,0,Achondrites,18,Eucrite (Unbrecciated),18,Eucrite (Unbrecciated),0,Achondrites,False,False,True
+MCY05229_refl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LEW87003xn__1_.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+ALH84038_refl.jpg,2,CK4 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,False,False,True
+DOM10435c2_2pt5x_rl.jpg,26,L4 Chondrite,3,Ordinary Chondrites,26,L4 Chondrite,26,L4 Chondrite,3,Ordinary Chondrites,True,True,True
+DOM10028c2_1pt25_ppl.jpg,28,L6 Chondrite,3,Ordinary Chondrites,0,Achon. Ungrouped,27,L5 Chondrite,0,Achondrites,False,False,False
+EET92161_7_REF_30X.jpg,10,CR2 Chondrite,1,Carbonaceous Chondrites,10,CR2 Chondrite,10,CR2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL07629_2pt5x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LAP_031316_8_REF_30X.jpg,16,Eucrite (Brecciated),0,Achondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),0,Achondrites,True,True,True
+MIL090169_1pt25x_rl.jpg,26,L4 Chondrite,3,Ordinary Chondrites,26,L4 Chondrite,26,L4 Chondrite,3,Ordinary Chondrites,True,True,True
+MIL07444_2pt5_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+EET92093xn.JPG,15,EL6 Chondrite,2,Enstatite Chondrites,15,EL6 Chondrite,15,EL6 Chondrite,2,Enstatite Chondrites,True,True,True
+DOM03182_ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM10838_2pt5x_rl.jpg,20,Howardite,0,Achondrites,21,L Chondrite (Impact Melt),12,CV 3.7 Chondrite Oxidized A,3,Ordinary Chondrites,False,False,False
+alh85013xn.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+mil11130c2_2pt5x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+GRO17059_2.5_ppl.jpg,3,CK5 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL07709_8_2.5x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LAP10115c2_1pt25x_rl.jpg,28,L6 Chondrite,3,Ordinary Chondrites,28,L6 Chondrite,28,L6 Chondrite,3,Ordinary Chondrites,True,True,True
+MIL_05_041_7_REF_30X.jpg,16,Eucrite (Brecciated),0,Achondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),0,Achondrites,True,True,True
+DOM14124c2_1pt25x_PPL.jpg,23,L3.5 Chondrite,3,Ordinary Chondrites,25,L3.8 Chondrite,25,L3.8 Chondrite,3,Ordinary Chondrites,False,False,True
+LAP_03_781_7_REF_30X.jpg,13,Diogenite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,True,True,True
+DOM10807c2_1pt25x_ppl.jpg,26,L4 Chondrite,3,Ordinary Chondrites,27,L5 Chondrite,27,L5 Chondrite,3,Ordinary Chondrites,False,False,True
+MIL090708_1pt25x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL07485_2pt5_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+QUE94639refl.jpg,30,Mesosiderite,4,Stony Irons,30,Mesosiderite,30,Mesosiderite,4,Stony Irons,True,True,True
+QUE93607ppl.jpg,23,L3.5 Chondrite,3,Ordinary Chondrites,24,L3.6 Chondrite,24,L3.6 Chondrite,1,Carbonaceous Chondrites,False,False,False
+EET92007ppl.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL15450c2_5x_xpl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL05112_xn.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+alh84041ppl.jpg,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,True
+DOM08385_1pt25x_xpl.jpg,25,L3.8 Chondrite,3,Ordinary Chondrites,26,L4 Chondrite,26,L4 Chondrite,3,Ordinary Chondrites,False,False,True
+dom10751c2_2pt5x_xpl.jpg,27,L5 Chondrite,3,Ordinary Chondrites,27,L5 Chondrite,27,L5 Chondrite,1,Carbonaceous Chondrites,True,True,False
+MIL15304c2_2pt5x_xpl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090351_1pt25x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL07065_20x_xpl_spinel_a.jpg,29,LL6 Chondrite,3,Ordinary Chondrites,29,LL6 Chondrite,29,LL6 Chondrite,3,Ordinary Chondrites,True,True,True
+DOM03183_ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090106_2_1.25x_ppl.jpg,13,Diogenite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,True,True,True
+MIL15227-5x-xn.jpg,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,11,CV 3.6 Chondrite Reduced,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,True,True,True
+EET16100c2_2pt5x_xpl.jpg,5,CM1 Chondrite,1,Carbonaceous Chondrites,20,Howardite,20,Howardite,1,Carbonaceous Chondrites,False,False,True
+DOM14125c2_1pt25x_RL.jpg,21,L Chondrite (Impact Melt),3,Ordinary Chondrites,21,L Chondrite (Impact Melt),21,L Chondrite (Impact Melt),3,Ordinary Chondrites,True,True,True
+alh84016ppl.jpg,1,Aubrite,0,Achondrites,1,Aubrite,1,Aubrite,0,Achondrites,True,True,True
+DOM10351_2pt5x_xpl.jpg,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,11,CV 3.6 Chondrite Reduced,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,True,True,True
+MIL11101c2_2pt5x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+ALH82135refl.JPG,2,CK4 Chondrite,1,Carbonaceous Chondrites,2,CK4 Chondrite,2,CK4 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL13180c2_2.5x_ppl.jpg,31,Ureilite,0,Achondrites,30,Mesosiderite,30,Mesosiderite,4,Stony Irons,False,False,False
+LAP03786_xn.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+GRA06129ppl.jpg,0,Achon. Ungrouped,0,Achondrites,20,Howardite,30,Mesosiderite,0,Achondrites,False,False,True
+MIL090486_1pt25x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+sza12427c2_1pt25x_xpl.jpg,27,L5 Chondrite,3,Ordinary Chondrites,19,H5 Chondrite,19,H5 Chondrite,3,Ordinary Chondrites,False,False,True
+MIL090025c2_2pt5x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LAP02308_xn.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090992_1pt25x_xpl.jpg,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,28,L6 Chondrite,28,L6 Chondrite,3,Ordinary Chondrites,False,False,False
+sza12427c2_1pt25x_rl.jpg,27,L5 Chondrite,3,Ordinary Chondrites,19,H5 Chondrite,19,H5 Chondrite,3,Ordinary Chondrites,False,False,True
+MIL090340_1pt25x_xpl.jpg,0,Achon. Ungrouped,0,Achondrites,0,Achon. Ungrouped,0,Achon. Ungrouped,0,Achondrites,True,True,True
+LAP10115c2_2pt5x_ppl.jpg,28,L6 Chondrite,3,Ordinary Chondrites,28,L6 Chondrite,28,L6 Chondrite,3,Ordinary Chondrites,True,True,True
+LAP031158_ppl.jpg,3,CK5 Chondrite,1,Carbonaceous Chondrites,2,CK4 Chondrite,2,CK4 Chondrite,1,Carbonaceous Chondrites,False,False,True
+GRO17039_2.5_xn.jpg,17,Eucrite (Polymict),0,Achondrites,17,Eucrite (Polymict),17,Eucrite (Polymict),0,Achondrites,True,True,True
+DOM10595c2_2pt5_ppl.jpg,27,L5 Chondrite,3,Ordinary Chondrites,28,L6 Chondrite,28,L6 Chondrite,3,Ordinary Chondrites,False,False,True
+MIL15307-2.5x-ppl.jpg,3,CK5 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL13137_2.5x_xpl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM08005Euc_2_5x_xpl.jpg,16,Eucrite (Brecciated),0,Achondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),1,Carbonaceous Chondrites,True,True,False
+EET96012xn.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+GRA95229-ppl.jpg,10,CR2 Chondrite,1,Carbonaceous Chondrites,10,CR2 Chondrite,10,CR2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+GRO17099_2.5_xn.jpg,17,Eucrite (Polymict),0,Achondrites,18,Eucrite (Unbrecciated),18,Eucrite (Unbrecciated),0,Achondrites,False,False,True
+MIL15301c2_5x_xpl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LAP031268_refl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL07315_2pt5x_rpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM10302c2_20x_rl_2_.jpg,21,L Chondrite (Impact Melt),3,Ordinary Chondrites,21,L Chondrite (Impact Melt),21,L Chondrite (Impact Melt),3,Ordinary Chondrites,True,True,True
+alha78040ppl.jpg,17,Eucrite (Polymict),0,Achondrites,17,Eucrite (Polymict),17,Eucrite (Polymict),0,Achondrites,True,True,True
+PCA_02_066_5_REF_30X.jpg,20,Howardite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,False,False,True
+MIL07293_1.25x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+gro95534xn.jpg,20,Howardite,0,Achondrites,17,Eucrite (Polymict),20,Howardite,0,Achondrites,False,True,True
+MIL090439_2pt5x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+GRA98032_1_25xn.jpg,31,Ureilite,0,Achondrites,28,L6 Chondrite,28,L6 Chondrite,3,Ordinary Chondrites,False,False,False
+ALHA81260xn2.JPG,15,EL6 Chondrite,2,Enstatite Chondrites,15,EL6 Chondrite,15,EL6 Chondrite,2,Enstatite Chondrites,True,True,True
+MIL11275c2_1pt25x_ppl.jpg,29,LL6 Chondrite,3,Ordinary Chondrites,29,LL6 Chondrite,29,LL6 Chondrite,3,Ordinary Chondrites,True,True,True
+MIL090172_1pt25x_xpl.jpg,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,True,True,True
+DOM10103_1pt25x_ppl.jpg,16,Eucrite (Brecciated),0,Achondrites,18,Eucrite (Unbrecciated),18,Eucrite (Unbrecciated),0,Achondrites,False,False,True
+MIL15148-2.5x-ppl.jpg,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,11,CV 3.6 Chondrite Reduced,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,True,True,True
+EET96226_2_5xn.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM10838_1pt25x_ppl.jpg,20,Howardite,0,Achondrites,20,Howardite,20,Howardite,0,Achondrites,True,True,True
+MIL07688_5pplCO3.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+PCA91203refl.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM18787c2_1pt25x_ppl.jpg,20,Howardite,0,Achondrites,20,Howardite,20,Howardite,0,Achondrites,True,True,True
+LAP04689refl.jpg,19,H5 Chondrite,3,Ordinary Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,False
+que93517ppl.jpg,30,Mesosiderite,4,Stony Irons,30,Mesosiderite,30,Mesosiderite,4,Stony Irons,True,True,True
+MIL15381c2_2pt5x_PPL.jpg,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,11,CV 3.6 Chondrite Reduced,11,CV 3.6 Chondrite Reduced,1,Carbonaceous Chondrites,True,True,True
+MIL07408_2pt5_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LAP03784_refl.jpg,3,CK5 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL13214c2_2.5x_xpl.jpg,8,CO3 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,False,False,True
+LAP02333_xn.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL11140c2_2pt5x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL15029_5x_ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+mil11149c2_1pt25x_rl.jpg,19,H5 Chondrite,3,Ordinary Chondrites,19,H5 Chondrite,19,H5 Chondrite,3,Ordinary Chondrites,True,True,True
+MIL090955_2pt5x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+RKP80224_1_25ppl.JPG,18,Eucrite (Unbrecciated),0,Achondrites,18,Eucrite (Unbrecciated),18,Eucrite (Unbrecciated),0,Achondrites,True,True,True
+MAC041219_refl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL07616_2pt5_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+PCA02012_ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+EET16039c2_2pt5x_ppl.jpg,20,Howardite,0,Achondrites,20,Howardite,20,Howardite,0,Achondrites,True,True,True
+DOM18789c2_5x_xpl_Medium_Resolution.JPG,16,Eucrite (Brecciated),0,Achondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),0,Achondrites,True,True,True
+LAR12010c2_1pt25x_ppl.jpg,13,Diogenite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,True,True,True
+LAP04521refl.jpg,19,H5 Chondrite,3,Ordinary Chondrites,19,H5 Chondrite,19,H5 Chondrite,1,Carbonaceous Chondrites,True,True,False
+MIL090105_2_1.25x_xpl_2.jpg,13,Diogenite,0,Achondrites,13,Diogenite,13,Diogenite,3,Ordinary Chondrites,True,True,False
+MAC02552_refl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM08095_1pt25x_ppl.jpg,27,L5 Chondrite,3,Ordinary Chondrites,28,L6 Chondrite,28,L6 Chondrite,3,Ordinary Chondrites,False,False,True
+MIL090392_1pt25x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+eet92025xn.jpg,16,Eucrite (Brecciated),0,Achondrites,16,Eucrite (Brecciated),16,Eucrite (Brecciated),0,Achondrites,True,True,True
+LAR12249c2_1pt25_xpl.jpg,20,Howardite,0,Achondrites,20,Howardite,20,Howardite,0,Achondrites,True,True,True
+MIL090483_1pt25x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090915_2pt5x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090840_2pt5x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,4,CK6 Chondrite,4,CK6 Chondrite,1,Carbonaceous Chondrites,False,False,True
+MIL07028_2pt5x_ppl.jpg,14,EH3 Chondrite,2,Enstatite Chondrites,14,EH3 Chondrite,14,EH3 Chondrite,0,Achondrites,True,True,False
+LAP02422_ppl.jpg,5,CM1 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,True
+GRO17177-5X-refl.jpg,22,L3.4 Chondrite,3,Ordinary Chondrites,22,L3.4 Chondrite,22,L3.4 Chondrite,3,Ordinary Chondrites,True,True,True
+MIL090206_2pt5x_ppl.jpg,0,Achon. Ungrouped,0,Achondrites,0,Achon. Ungrouped,0,Achon. Ungrouped,0,Achondrites,True,True,True
+gro95608xn.jpg,31,Ureilite,0,Achondrites,31,Ureilite,31,Ureilite,0,Achondrites,True,True,True
+EET96004_2_5xn.JPG,20,Howardite,0,Achondrites,20,Howardite,20,Howardite,0,Achondrites,True,True,True
+MIL15081_2.5x_xpl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090172_1pt25x_ppl.jpg,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,12,CV 3.7 Chondrite Oxidized A,12,CV 3.7 Chondrite Oxidized A,1,Carbonaceous Chondrites,True,True,True
+LEW86213xn.jpg,22,L3.4 Chondrite,3,Ordinary Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,3,Ordinary Chondrites,False,False,True
+MIL11111c2_2pt5x_xpl.jpg,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,True
+MIL090780_1pt25x_rl.jpg,15,EL6 Chondrite,2,Enstatite Chondrites,19,H5 Chondrite,15,EL6 Chondrite,3,Ordinary Chondrites,False,True,False
+MET00435_refl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM03238_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+ALH84021_3_XN_30X.jpg,1,Aubrite,0,Achondrites,1,Aubrite,1,Aubrite,0,Achondrites,True,True,True
+MIL07065_20x_ppl_spinel_a.jpg,29,LL6 Chondrite,3,Ordinary Chondrites,29,LL6 Chondrite,29,LL6 Chondrite,3,Ordinary Chondrites,True,True,True
+EET96014_refl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+GRO17154-5X-refl.jpg,28,L6 Chondrite,3,Ordinary Chondrites,22,L3.4 Chondrite,22,L3.4 Chondrite,3,Ordinary Chondrites,False,False,True
+MIL07099_1.25x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL13214c2_5x_xpl.jpg,8,CO3 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,False,False,True
+LAP_04_837_4_REF_30X.jpg,13,Diogenite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,True,True,True
+LAR06636ck6_5x_xpl.jpg,4,CK6 Chondrite,1,Carbonaceous Chondrites,29,LL6 Chondrite,29,LL6 Chondrite,1,Carbonaceous Chondrites,False,False,True
+alh84039ppl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LAR12128c2_2pt5x_PPL.jpg,14,EH3 Chondrite,2,Enstatite Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,False,False,False
+PCA91238ppl.JPG,14,EH3 Chondrite,2,Enstatite Chondrites,14,EH3 Chondrite,14,EH3 Chondrite,2,Enstatite Chondrites,True,True,True
+LAP10094c2_1pt25x_xpl.jpg,19,H5 Chondrite,3,Ordinary Chondrites,19,H5 Chondrite,19,H5 Chondrite,3,Ordinary Chondrites,True,True,True
+LEW88452xn.jpg,22,L3.4 Chondrite,3,Ordinary Chondrites,14,EH3 Chondrite,14,EH3 Chondrite,3,Ordinary Chondrites,False,False,True
+QUE_99_231_6_XN_30X.jpg,13,Diogenite,0,Achondrites,13,Diogenite,13,Diogenite,0,Achondrites,True,True,True
+DOM08009_2pt5x_xpl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MAC02820_refl.jpg,6,CM1/2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,False,False,True
+MIL15188c2_5x_xpl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+EET92107_3_REF_30X.jpg,10,CR2 Chondrite,1,Carbonaceous Chondrites,10,CR2 Chondrite,10,CR2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL11057c2_2pt5x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LAP10030_1pt25x_rl.jpg,3,CK5 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,True,True,True
+QUE99678_ppl.jpg,2,CK4 Chondrite,1,Carbonaceous Chondrites,2,CK4 Chondrite,2,CK4 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LAR12001c2_2pt5x_RL.jpg,14,EH3 Chondrite,2,Enstatite Chondrites,14,EH3 Chondrite,14,EH3 Chondrite,2,Enstatite Chondrites,True,True,True
+MIL15468c2_2pt5x_xpl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL15408c2_5x_xpl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL090139c2_2pt5x_xpl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+MIL07570_2.5XN.jpg,29,LL6 Chondrite,3,Ordinary Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,3,Ordinary Chondrites,False,False,True
+ALH94007ppl.jpg,22,L3.4 Chondrite,3,Ordinary Chondrites,23,L3.5 Chondrite,23,L3.5 Chondrite,3,Ordinary Chondrites,False,False,True
+MIL090597c2_1pt25x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+DOM18255c2_1pt25x_xpl.jpg,31,Ureilite,0,Achondrites,31,Ureilite,31,Ureilite,0,Achondrites,True,True,True
+MIL15479c2_5x_rl.jpg,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+LAP10030_2pt5x_xpl.jpg,3,CK5 Chondrite,1,Carbonaceous Chondrites,3,CK5 Chondrite,3,CK5 Chondrite,1,Carbonaceous Chondrites,True,True,True
+ALH84012ppl.jpg,1,Aubrite,0,Achondrites,1,Aubrite,1,Aubrite,0,Achondrites,True,True,True
+sza12427c2_2pt5x_xpl.jpg,27,L5 Chondrite,3,Ordinary Chondrites,19,H5 Chondrite,19,H5 Chondrite,3,Ordinary Chondrites,False,False,True
+MIL090465c2_2pt5x_rl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+rkpa80263xn.jpg,30,Mesosiderite,4,Stony Irons,30,Mesosiderite,30,Mesosiderite,4,Stony Irons,True,True,True
+lar12269c2_1pt25x_ppl.jpg,19,H5 Chondrite,3,Ordinary Chondrites,19,H5 Chondrite,19,H5 Chondrite,3,Ordinary Chondrites,True,True,True
+gra95205xn.jpg,31,Ureilite,0,Achondrites,31,Ureilite,31,Ureilite,0,Achondrites,True,True,True
+MIL090427_2pt5x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True
+rkpa80229ppl.jpg,30,Mesosiderite,4,Stony Irons,30,Mesosiderite,30,Mesosiderite,4,Stony Irons,True,True,True
+ALH85005ppl.JPG,7,CM2 Chondrite,1,Carbonaceous Chondrites,7,CM2 Chondrite,7,CM2 Chondrite,1,Carbonaceous Chondrites,True,True,True
+rkpa80246xn.jpg,30,Mesosiderite,4,Stony Irons,30,Mesosiderite,30,Mesosiderite,4,Stony Irons,True,True,True
+LEW88286xn.jpg,23,L3.5 Chondrite,3,Ordinary Chondrites,14,EH3 Chondrite,14,EH3 Chondrite,3,Ordinary Chondrites,False,False,True
+MIL090890_2pt5x_ppl.jpg,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,9,CO3.05 Chondrite,9,CO3.05 Chondrite,1,Carbonaceous Chondrites,True,True,True

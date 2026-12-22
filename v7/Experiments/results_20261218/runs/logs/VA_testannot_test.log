@@ -1,0 +1,38 @@
+
+===== 2026-12-17T15:11:02Z /content/venv_mar/bin/python -u vlm/vlm_single_stage.py eval --level fine --adapter /content/v2_adapter --split-csv /content/v7/splits/swin_all.csv --eval-split test --images-dir /content/variants/annot_only --out-dir /content/drive/MyDrive/meteorite_v7/runs/VA_testannot_test
+/content/v7/code/vlm/vlm_single_stage.py:202: UserWarning: WARNING: Unsloth should be imported before [transformers, peft] to ensure all optimizations are applied. Your code may run slower or encounter memory issues without these optimizations.
+
+Please restructure your imports with 'import unsloth' at the top of your file.
+  from unsloth import FastVisionModel
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+scoring split: test
+test images: 1133; already answered: 600; to do: 533
+base model: unsloth/llama-3.2-11b-vision-instruct-bnb-4bit | adapter: /content/v2_adapter
+==((====))==  Unsloth 2026.3.15: Fast Mllama patching. Transformers: 4.56.2.
+   \\   /|    NVIDIA A100-SXM4-80GB. Num GPUs = 1. Max memory: 79.251 GB. Platform: Linux.
+O^O/ \_/ \    Torch: 2.10.0+cu128. CUDA: 8.0. CUDA Toolkit: 12.8. Triton: 3.6.0
+\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.35. FA2 = False]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+Fetching 2 files:  50%|█████     | 1/2 [00:16<00:16, 16.20s/it]
+Fetching 2 files: 100%|██████████| 2/2 [00:16<00:00,  8.10s/it]
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.30s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.39s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.53s/it]
+  50/533 answered (2.1 s per image)
+  100/533 answered (1.8 s per image)
+  150/533 answered (1.7 s per image)
+  200/533 answered (1.6 s per image)
+  250/533 answered (1.6 s per image)
+  300/533 answered (1.6 s per image)
+  350/533 answered (1.6 s per image)
+  400/533 answered (1.5 s per image)
+  450/533 answered (1.5 s per image)
+  500/533 answered (1.5 s per image)
+  533/533 answered (1.5 s per image)
+{'exact_accuracy': 0.12, 'exact_macro_f1_true_labels': 0.0186, 'exact_weighted_f1': 0.0734, 'legacy_truncated_accuracy': 0.12, 'legacy_truncated_macro_f1_true_labels': 0.0209, 'legacy_truncated_weighted_f1': 0.0735}

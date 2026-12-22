@@ -1,0 +1,13 @@
+measure,head,condition,mean,low,high
+deletion,Group,SHAP order,0.6,0.5504,0.6483
+deletion,Group,Random order,0.7274,0.6942,0.7591
+deletion,Type,SHAP order,0.2462,0.2056,0.2875
+deletion,Type,Random order,0.4016,0.3567,0.4464
+insertion,Group,SHAP order,0.8257,0.8022,0.847
+insertion,Group,Random order,0.7255,0.6902,0.7592
+insertion,Type,SHAP order,0.568,0.5253,0.6099
+insertion,Type,Random order,0.4002,0.3576,0.443
+label_share,Group,Labels visible,4.312,3.3623,5.4211
+label_share,Group,Labels covered,3.173,2.523,3.8581
+label_share,Type,Labels visible,2.9683,2.3963,3.584
+label_share,Type,Labels covered,2.3925,1.8905,2.9372

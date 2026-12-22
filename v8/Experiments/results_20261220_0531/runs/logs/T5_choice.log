@@ -1,0 +1,7 @@
+
+===== 2026-12-18T22:08:15Z /content/venv_mar/bin/python -u vlm/v8_choose.py choose --cand c1=/content/drive/MyDrive/meteorite_v8/runs/T5_val_c1=/content/drive/MyDrive/meteorite_v8/runs/T5/adapter_c1 --cand c2=/content/drive/MyDrive/meteorite_v8/runs/T5_val_c2=/content/drive/MyDrive/meteorite_v8/runs/T5/adapter_c2 --cand c3=/content/drive/MyDrive/meteorite_v8/runs/T5_val_c3=/content/drive/MyDrive/meteorite_v8/runs/T5/adapter_c3 --splits-dir /content/v8/splits --out /content/drive/MyDrive/meteorite_v8/runs/T5_choice
+name  type_f1_meteorite  type_accuracy_meteorite  type_accuracy_image
+  c1              0.346                    0.520                0.470
+  c2              0.341                    0.531                0.459
+  c3              0.344                    0.504                0.461
+chosen on validation: c1 /content/drive/MyDrive/meteorite_v8/runs/T5/adapter_c1

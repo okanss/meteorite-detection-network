@@ -1,0 +1,10 @@
+
+===== 2026-12-15T15:25:14Z /content/venv_mar/bin/python -u densenet/train_densenet.py --recipe flat --task fine --split-csv /content/v7/splits/pairing_min50_seed0.csv --images-dir /content/variants/mask_all --out-dir /content/drive/MyDrive/meteorite_v7/runs/smoke_densenet --seed 42 --num-workers 8 --epochs 1 --limit-per-split 16
+split pairing_min50_seed0.csv: {'train': 16, 'val': 16, 'test': 16}; recipe flat; device cuda
+Downloading: "https://download.pytorch.org/models/densenet121-a639ec97.pth" to /root/.cache/torch/hub/checkpoints/densenet121-a639ec97.pth
+
+  0%|          | 0.00/30.8M [00:00<?, ?B/s]
+ 56%|█████▌    | 17.2M/30.8M [00:00<00:00, 181MB/s]
+100%|██████████| 30.8M/30.8M [00:00<00:00, 200MB/s]
+epoch 1/1  train_acc 0.000  val_acc 0.125
+{'test_fine_accuracy': 0.1875, 'test_fine_macro_f1': 0.1349, 'test_fine_weighted_f1': 0.1493}

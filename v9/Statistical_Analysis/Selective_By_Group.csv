@@ -1,0 +1,541 @@
+model,level,split,by,class,meteorites,rejected_share,accuracy_before,accuracy_after,kept
+"Swin, patches",group,split 1,true_broad_group,Achondrites,73,0.1506849,0.9315068,0.983871,62
+"Swin, patches",group,split 1,true_broad_group,Carbonaceous Chondrites,101,0.1188119,0.980198,1.0,89
+"Swin, patches",group,split 1,true_broad_group,Enstatite Chondrites,11,0.3636364,0.6363636,0.8571429,7
+"Swin, patches",group,split 1,true_broad_group,Ordinary Chondrites,43,0.4651163,0.6511628,0.6521739,23
+"Swin, patches",group,split 1,true_broad_group,Stony Irons,5,0.0,0.4,0.4,5
+"Swin, patches",group,split 2,true_broad_group,Achondrites,69,0.3333333,0.942029,1.0,46
+"Swin, patches",group,split 2,true_broad_group,Carbonaceous Chondrites,98,0.2346939,0.9693878,1.0,75
+"Swin, patches",group,split 2,true_broad_group,Enstatite Chondrites,11,0.8181818,0.6363636,1.0,2
+"Swin, patches",group,split 2,true_broad_group,Ordinary Chondrites,42,0.6428571,0.6190476,0.6666667,15
+"Swin, patches",group,split 2,true_broad_group,Stony Irons,5,0.8,0.4,1.0,1
+"Swin, patches",group,split 3,true_broad_group,Achondrites,70,0.2571429,0.9428571,1.0,52
+"Swin, patches",group,split 3,true_broad_group,Carbonaceous Chondrites,95,0.2526316,0.9578947,1.0,71
+"Swin, patches",group,split 3,true_broad_group,Enstatite Chondrites,10,0.7,0.5,1.0,3
+"Swin, patches",group,split 3,true_broad_group,Ordinary Chondrites,40,0.75,0.6,0.8,10
+"Swin, patches",group,split 3,true_broad_group,Stony Irons,5,1.0,0.4,,0
+"Swin, patches",type,split 1,true_broad_group,Achondrites,73,0.7945205,0.5753425,0.8666667,15
+"Swin, patches",type,split 1,true_broad_group,Carbonaceous Chondrites,101,0.6435644,0.6039604,0.9444444,36
+"Swin, patches",type,split 1,true_broad_group,Enstatite Chondrites,11,0.5454545,0.8181818,0.8,5
+"Swin, patches",type,split 1,true_broad_group,Ordinary Chondrites,43,0.8604651,0.1627907,0.1666667,6
+"Swin, patches",type,split 1,true_broad_group,Stony Irons,5,0.6,0.4,1.0,2
+"Swin, patches",type,split 1,true_type,Achon. Ungrouped,2,1.0,0.0,,0
+"Swin, patches",type,split 1,true_type,Aubrite,3,1.0,1.0,,0
+"Swin, patches",type,split 1,true_type,CK4 Chondrite,3,1.0,0.6666667,,0
+"Swin, patches",type,split 1,true_type,CK5 Chondrite,7,1.0,0.1428571,,0
+"Swin, patches",type,split 1,true_type,CK6 Chondrite,2,1.0,1.0,,0
+"Swin, patches",type,split 1,true_type,CM1 Chondrite,4,0.75,0.0,0.0,1
+"Swin, patches",type,split 1,true_type,CM1/2 Chondrite,5,0.8,0.0,0.0,1
+"Swin, patches",type,split 1,true_type,CM2 Chondrite,51,0.3529412,0.9215686,1.0,33
+"Swin, patches",type,split 1,true_type,CO3 Chondrite,3,1.0,0.0,,0
+"Swin, patches",type,split 1,true_type,CO3.05 Chondrite,4,0.75,0.25,1.0,1
+"Swin, patches",type,split 1,true_type,CR2 Chondrite,7,1.0,0.5714286,,0
+"Swin, patches",type,split 1,true_type,CV 3.6 Chondrite Reduced,7,1.0,0.0,,0
+"Swin, patches",type,split 1,true_type,CV 3.7 Chondrite Oxidized A,8,1.0,0.5,,0
+"Swin, patches",type,split 1,true_type,Diogenite,12,0.9166667,0.75,1.0,1
+"Swin, patches",type,split 1,true_type,EH3 Chondrite,8,0.5,0.75,0.75,4
+"Swin, patches",type,split 1,true_type,EL6 Chondrite,3,0.6666667,1.0,1.0,1
+"Swin, patches",type,split 1,true_type,Eucrite (Brecciated),15,0.9333333,0.2666667,1.0,1
+"Swin, patches",type,split 1,true_type,Eucrite (Polymict),7,0.5714286,0.7142857,1.0,3
+"Swin, patches",type,split 1,true_type,Eucrite (Unbrecciated),6,1.0,0.5,,0
+"Swin, patches",type,split 1,true_type,H5 Chondrite,7,0.8571429,0.2857143,1.0,1
+"Swin, patches",type,split 1,true_type,Howardite,17,0.8823529,0.5294118,0.0,2
+"Swin, patches",type,split 1,true_type,L Chondrite (Impact Melt),2,1.0,0.0,,0
+"Swin, patches",type,split 1,true_type,L3.4 Chondrite,3,1.0,0.0,,0
+"Swin, patches",type,split 1,true_type,L3.5 Chondrite,7,0.8571429,0.0,0.0,1
+"Swin, patches",type,split 1,true_type,L3.6 Chondrite,4,1.0,0.0,,0
+"Swin, patches",type,split 1,true_type,L3.8 Chondrite,3,1.0,0.3333333,,0
+"Swin, patches",type,split 1,true_type,L4 Chondrite,2,0.5,0.5,0.0,1
+"Swin, patches",type,split 1,true_type,L5 Chondrite,4,1.0,0.0,,0
+"Swin, patches",type,split 1,true_type,L6 Chondrite,6,0.6666667,0.3333333,0.0,2
+"Swin, patches",type,split 1,true_type,LL6 Chondrite,5,0.8,0.2,0.0,1
+"Swin, patches",type,split 1,true_type,Mesosiderite,5,0.6,0.4,1.0,2
+"Swin, patches",type,split 1,true_type,Ureilite,11,0.2727273,0.8181818,1.0,8
+"Swin, patches",type,split 1,training_falls_of_type,10-29 falls,105,0.8,0.4666667,0.6666667,21
+"Swin, patches",type,split 1,training_falls_of_type,<10 falls,77,0.8701299,0.3246753,0.7,10
+"Swin, patches",type,split 1,training_falls_of_type,>=30 falls,51,0.3529412,0.9215686,1.0,33
+"Swin, patches",type,split 2,true_broad_group,Achondrites,69,0.6956522,0.6086957,0.7619048,21
+"Swin, patches",type,split 2,true_broad_group,Carbonaceous Chondrites,98,0.5408163,0.5714286,0.8444444,45
+"Swin, patches",type,split 2,true_broad_group,Enstatite Chondrites,11,0.8181818,0.5454545,1.0,2
+"Swin, patches",type,split 2,true_broad_group,Ordinary Chondrites,42,0.8809524,0.1428571,0.2,5
+"Swin, patches",type,split 2,true_broad_group,Stony Irons,5,0.6,0.4,1.0,2
+"Swin, patches",type,split 2,true_type,Achon. Ungrouped,2,1.0,0.0,,0
+"Swin, patches",type,split 2,true_type,Aubrite,3,1.0,1.0,,0
+"Swin, patches",type,split 2,true_type,CK4 Chondrite,3,1.0,0.3333333,,0
+"Swin, patches",type,split 2,true_type,CK5 Chondrite,7,0.5714286,0.1428571,0.3333333,3
+"Swin, patches",type,split 2,true_type,CK6 Chondrite,2,1.0,0.0,,0
+"Swin, patches",type,split 2,true_type,CM1 Chondrite,4,0.75,0.0,0.0,1
+"Swin, patches",type,split 2,true_type,CM1/2 Chondrite,5,0.6,0.2,0.0,2
+"Swin, patches",type,split 2,true_type,CM2 Chondrite,48,0.2291667,0.9583333,0.972973,37
+"Swin, patches",type,split 2,true_type,CO3 Chondrite,3,1.0,0.6666667,,0
+"Swin, patches",type,split 2,true_type,CO3.05 Chondrite,4,0.5,0.25,0.5,2
+"Swin, patches",type,split 2,true_type,CR2 Chondrite,7,1.0,0.2857143,,0
+"Swin, patches",type,split 2,true_type,CV 3.6 Chondrite Reduced,7,1.0,0.0,,0
+"Swin, patches",type,split 2,true_type,CV 3.7 Chondrite Oxidized A,8,1.0,0.25,,0
+"Swin, patches",type,split 2,true_type,Diogenite,12,0.9166667,0.4166667,1.0,1
+"Swin, patches",type,split 2,true_type,EH3 Chondrite,8,0.75,0.625,1.0,2
+"Swin, patches",type,split 2,true_type,EL6 Chondrite,3,1.0,0.3333333,,0
+"Swin, patches",type,split 2,true_type,Eucrite (Brecciated),14,0.8571429,0.4285714,1.0,2
+"Swin, patches",type,split 2,true_type,Eucrite (Polymict),6,0.6666667,0.5,0.5,2
+"Swin, patches",type,split 2,true_type,Eucrite (Unbrecciated),6,0.6666667,0.5,0.5,2
+"Swin, patches",type,split 2,true_type,H5 Chondrite,7,0.7142857,0.0,0.0,2
+"Swin, patches",type,split 2,true_type,Howardite,16,0.625,0.75,0.5,6
+"Swin, patches",type,split 2,true_type,L Chondrite (Impact Melt),2,1.0,0.0,,0
+"Swin, patches",type,split 2,true_type,L3.4 Chondrite,3,1.0,0.0,,0
+"Swin, patches",type,split 2,true_type,L3.5 Chondrite,7,0.7142857,0.0,0.0,2
+"Swin, patches",type,split 2,true_type,L3.6 Chondrite,5,1.0,0.2,,0
+"Swin, patches",type,split 2,true_type,L3.8 Chondrite,3,1.0,0.0,,0
+"Swin, patches",type,split 2,true_type,L4 Chondrite,2,1.0,0.5,,0
+"Swin, patches",type,split 2,true_type,L5 Chondrite,4,1.0,0.25,,0
+"Swin, patches",type,split 2,true_type,L6 Chondrite,5,0.8,0.6,1.0,1
+"Swin, patches",type,split 2,true_type,LL6 Chondrite,4,1.0,0.0,,0
+"Swin, patches",type,split 2,true_type,Mesosiderite,5,0.6,0.4,1.0,2
+"Swin, patches",type,split 2,true_type,Ureilite,10,0.2,1.0,1.0,8
+"Swin, patches",type,split 2,training_falls_of_type,10-29 falls,101,0.7524752,0.4851485,0.72,25
+"Swin, patches",type,split 2,training_falls_of_type,<10 falls,76,0.8289474,0.2236842,0.3846154,13
+"Swin, patches",type,split 2,training_falls_of_type,>=30 falls,48,0.2291667,0.9583333,0.972973,37
+"Swin, patches",type,split 3,true_broad_group,Achondrites,70,0.8142857,0.5857143,0.9230769,13
+"Swin, patches",type,split 3,true_broad_group,Carbonaceous Chondrites,95,0.7157895,0.5789474,0.962963,27
+"Swin, patches",type,split 3,true_broad_group,Enstatite Chondrites,10,1.0,0.5,,0
+"Swin, patches",type,split 3,true_broad_group,Ordinary Chondrites,40,1.0,0.25,,0
+"Swin, patches",type,split 3,true_broad_group,Stony Irons,5,1.0,0.4,,0
+"Swin, patches",type,split 3,true_type,Achon. Ungrouped,2,1.0,0.0,,0
+"Swin, patches",type,split 3,true_type,Aubrite,3,1.0,1.0,,0
+"Swin, patches",type,split 3,true_type,CK4 Chondrite,3,1.0,0.3333333,,0
+"Swin, patches",type,split 3,true_type,CK5 Chondrite,7,1.0,0.1428571,,0
+"Swin, patches",type,split 3,true_type,CK6 Chondrite,2,1.0,1.0,,0
+"Swin, patches",type,split 3,true_type,CM1 Chondrite,4,0.75,0.0,0.0,1
+"Swin, patches",type,split 3,true_type,CM1/2 Chondrite,5,1.0,0.4,,0
+"Swin, patches",type,split 3,true_type,CM2 Chondrite,45,0.4666667,0.9555556,1.0,24
+"Swin, patches",type,split 3,true_type,CO3 Chondrite,3,1.0,0.0,,0
+"Swin, patches",type,split 3,true_type,CO3.05 Chondrite,4,0.75,0.25,1.0,1
+"Swin, patches",type,split 3,true_type,CR2 Chondrite,7,0.8571429,0.1428571,1.0,1
+"Swin, patches",type,split 3,true_type,CV 3.6 Chondrite Reduced,7,1.0,0.0,,0
+"Swin, patches",type,split 3,true_type,CV 3.7 Chondrite Oxidized A,8,1.0,0.5,,0
+"Swin, patches",type,split 3,true_type,Diogenite,13,0.9230769,0.9230769,1.0,1
+"Swin, patches",type,split 3,true_type,EH3 Chondrite,7,1.0,0.5714286,,0
+"Swin, patches",type,split 3,true_type,EL6 Chondrite,3,1.0,0.3333333,,0
+"Swin, patches",type,split 3,true_type,Eucrite (Brecciated),15,0.9333333,0.2,1.0,1
+"Swin, patches",type,split 3,true_type,Eucrite (Polymict),7,0.7142857,0.7142857,1.0,2
+"Swin, patches",type,split 3,true_type,Eucrite (Unbrecciated),7,1.0,0.2857143,,0
+"Swin, patches",type,split 3,true_type,H5 Chondrite,7,1.0,0.2857143,,0
+"Swin, patches",type,split 3,true_type,Howardite,13,0.6923077,0.6153846,0.75,4
+"Swin, patches",type,split 3,true_type,L Chondrite (Impact Melt),2,1.0,0.0,,0
+"Swin, patches",type,split 3,true_type,L3.4 Chondrite,3,1.0,0.0,,0
+"Swin, patches",type,split 3,true_type,L3.5 Chondrite,7,1.0,0.0,,0
+"Swin, patches",type,split 3,true_type,L3.6 Chondrite,4,1.0,0.0,,0
+"Swin, patches",type,split 3,true_type,L3.8 Chondrite,3,1.0,0.3333333,,0
+"Swin, patches",type,split 3,true_type,L4 Chondrite,2,1.0,0.5,,0
+"Swin, patches",type,split 3,true_type,L5 Chondrite,2,1.0,0.5,,0
+"Swin, patches",type,split 3,true_type,L6 Chondrite,5,1.0,0.4,,0
+"Swin, patches",type,split 3,true_type,LL6 Chondrite,5,1.0,0.6,,0
+"Swin, patches",type,split 3,true_type,Mesosiderite,5,1.0,0.4,,0
+"Swin, patches",type,split 3,true_type,Ureilite,10,0.5,0.8,1.0,5
+"Swin, patches",type,split 3,training_falls_of_type,10-29 falls,100,0.87,0.45,0.8461538,13
+"Swin, patches",type,split 3,training_falls_of_type,<10 falls,75,0.96,0.3333333,1.0,3
+"Swin, patches",type,split 3,training_falls_of_type,>=30 falls,45,0.4666667,0.9555556,1.0,24
+"Swin, whole image",group,split 1,true_broad_group,Achondrites,73,0.1232877,0.9315068,0.984375,64
+"Swin, whole image",group,split 1,true_broad_group,Carbonaceous Chondrites,101,0.0594059,0.990099,1.0,95
+"Swin, whole image",group,split 1,true_broad_group,Enstatite Chondrites,11,0.2727273,0.8181818,1.0,8
+"Swin, whole image",group,split 1,true_broad_group,Ordinary Chondrites,43,0.372093,0.627907,0.7037037,27
+"Swin, whole image",group,split 1,true_broad_group,Stony Irons,5,0.6,0.8,1.0,2
+"Swin, whole image",group,split 2,true_broad_group,Achondrites,69,0.115942,0.8985507,0.9508197,61
+"Swin, whole image",group,split 2,true_broad_group,Carbonaceous Chondrites,98,0.0714286,0.9591837,1.0,91
+"Swin, whole image",group,split 2,true_broad_group,Enstatite Chondrites,11,0.3636364,0.4545455,0.5714286,7
+"Swin, whole image",group,split 2,true_broad_group,Ordinary Chondrites,42,0.6190476,0.6428571,0.875,16
+"Swin, whole image",group,split 2,true_broad_group,Stony Irons,5,0.8,0.8,1.0,1
+"Swin, whole image",group,split 3,true_broad_group,Achondrites,70,0.1857143,0.9,1.0,57
+"Swin, whole image",group,split 3,true_broad_group,Carbonaceous Chondrites,95,0.0526316,0.9684211,0.9888889,90
+"Swin, whole image",group,split 3,true_broad_group,Enstatite Chondrites,10,0.3,0.4,0.4285714,7
+"Swin, whole image",group,split 3,true_broad_group,Ordinary Chondrites,40,0.525,0.675,0.8947368,19
+"Swin, whole image",group,split 3,true_broad_group,Stony Irons,5,1.0,0.4,,0
+"Swin, whole image",type,split 1,true_broad_group,Achondrites,73,0.5616438,0.5616438,0.71875,32
+"Swin, whole image",type,split 1,true_broad_group,Carbonaceous Chondrites,101,0.3960396,0.5742574,0.7540984,61
+"Swin, whole image",type,split 1,true_broad_group,Enstatite Chondrites,11,0.5454545,0.7272727,1.0,5
+"Swin, whole image",type,split 1,true_broad_group,Ordinary Chondrites,43,0.9069767,0.2325581,0.25,4
+"Swin, whole image",type,split 1,true_broad_group,Stony Irons,5,0.6,0.8,1.0,2
+"Swin, whole image",type,split 1,true_type,Achon. Ungrouped,2,1.0,0.0,,0
+"Swin, whole image",type,split 1,true_type,Aubrite,3,1.0,0.6666667,,0
+"Swin, whole image",type,split 1,true_type,CK4 Chondrite,3,1.0,0.0,,0
+"Swin, whole image",type,split 1,true_type,CK5 Chondrite,7,0.8571429,0.1428571,0.0,1
+"Swin, whole image",type,split 1,true_type,CK6 Chondrite,2,1.0,0.5,,0
+"Swin, whole image",type,split 1,true_type,CM1 Chondrite,4,0.5,0.0,0.0,2
+"Swin, whole image",type,split 1,true_type,CM1/2 Chondrite,5,0.2,0.0,0.0,4
+"Swin, whole image",type,split 1,true_type,CM2 Chondrite,51,0.1176471,0.9411765,0.9555556,45
+"Swin, whole image",type,split 1,true_type,CO3 Chondrite,3,0.3333333,0.0,0.0,2
+"Swin, whole image",type,split 1,true_type,CO3.05 Chondrite,4,0.5,0.25,0.5,2
+"Swin, whole image",type,split 1,true_type,CR2 Chondrite,7,0.7142857,0.4285714,0.5,2
+"Swin, whole image",type,split 1,true_type,CV 3.6 Chondrite Reduced,7,1.0,0.1428571,,0
+"Swin, whole image",type,split 1,true_type,CV 3.7 Chondrite Oxidized A,8,0.625,0.375,0.3333333,3
+"Swin, whole image",type,split 1,true_type,Diogenite,12,0.4166667,0.5,0.7142857,7
+"Swin, whole image",type,split 1,true_type,EH3 Chondrite,8,0.5,0.875,1.0,4
+"Swin, whole image",type,split 1,true_type,EL6 Chondrite,3,0.6666667,0.3333333,1.0,1
+"Swin, whole image",type,split 1,true_type,Eucrite (Brecciated),15,0.6,0.4,0.5,6
+"Swin, whole image",type,split 1,true_type,Eucrite (Polymict),7,0.8571429,0.7142857,0.0,1
+"Swin, whole image",type,split 1,true_type,Eucrite (Unbrecciated),6,0.8333333,0.5,1.0,1
+"Swin, whole image",type,split 1,true_type,H5 Chondrite,7,0.5714286,0.1428571,0.0,3
+"Swin, whole image",type,split 1,true_type,Howardite,17,0.5882353,0.5294118,0.5714286,7
+"Swin, whole image",type,split 1,true_type,L Chondrite (Impact Melt),2,1.0,0.0,,0
+"Swin, whole image",type,split 1,true_type,L3.4 Chondrite,3,1.0,0.0,,0
+"Swin, whole image",type,split 1,true_type,L3.5 Chondrite,7,1.0,0.1428571,,0
+"Swin, whole image",type,split 1,true_type,L3.6 Chondrite,4,0.75,0.5,1.0,1
+"Swin, whole image",type,split 1,true_type,L3.8 Chondrite,3,1.0,0.0,,0
+"Swin, whole image",type,split 1,true_type,L4 Chondrite,2,1.0,0.0,,0
+"Swin, whole image",type,split 1,true_type,L5 Chondrite,4,1.0,0.0,,0
+"Swin, whole image",type,split 1,true_type,L6 Chondrite,6,1.0,0.6666667,,0
+"Swin, whole image",type,split 1,true_type,LL6 Chondrite,5,1.0,0.4,,0
+"Swin, whole image",type,split 1,true_type,Mesosiderite,5,0.6,0.8,1.0,2
+"Swin, whole image",type,split 1,true_type,Ureilite,11,0.0909091,0.9090909,1.0,10
+"Swin, whole image",type,split 1,training_falls_of_type,10-29 falls,105,0.5714286,0.5047619,0.6444444,45
+"Swin, whole image",type,split 1,training_falls_of_type,<10 falls,77,0.8181818,0.2597403,0.3571429,14
+"Swin, whole image",type,split 1,training_falls_of_type,>=30 falls,51,0.1176471,0.9411765,0.9555556,45
+"Swin, whole image",type,split 2,true_broad_group,Achondrites,69,0.6086957,0.5362319,0.8888889,27
+"Swin, whole image",type,split 2,true_broad_group,Carbonaceous Chondrites,98,0.5306122,0.5612245,0.8695652,46
+"Swin, whole image",type,split 2,true_broad_group,Enstatite Chondrites,11,0.8181818,0.5454545,1.0,2
+"Swin, whole image",type,split 2,true_broad_group,Ordinary Chondrites,42,0.952381,0.1904762,0.0,2
+"Swin, whole image",type,split 2,true_broad_group,Stony Irons,5,0.6,1.0,1.0,2
+"Swin, whole image",type,split 2,true_type,Achon. Ungrouped,2,1.0,0.0,,0
+"Swin, whole image",type,split 2,true_type,Aubrite,3,1.0,0.6666667,,0
+"Swin, whole image",type,split 2,true_type,CK4 Chondrite,3,1.0,0.3333333,,0
+"Swin, whole image",type,split 2,true_type,CK5 Chondrite,7,1.0,0.1428571,,0
+"Swin, whole image",type,split 2,true_type,CK6 Chondrite,2,1.0,0.0,,0
+"Swin, whole image",type,split 2,true_type,CM1 Chondrite,4,0.75,0.0,0.0,1
+"Swin, whole image",type,split 2,true_type,CM1/2 Chondrite,5,0.6,0.0,0.0,2
+"Swin, whole image",type,split 2,true_type,CM2 Chondrite,48,0.1875,0.9791667,1.0,39
+"Swin, whole image",type,split 2,true_type,CO3 Chondrite,3,1.0,0.0,,0
+"Swin, whole image",type,split 2,true_type,CO3.05 Chondrite,4,0.25,0.25,0.3333333,3
+"Swin, whole image",type,split 2,true_type,CR2 Chondrite,7,1.0,0.2857143,,0
+"Swin, whole image",type,split 2,true_type,CV 3.6 Chondrite Reduced,7,1.0,0.1428571,,0
+"Swin, whole image",type,split 2,true_type,CV 3.7 Chondrite Oxidized A,8,0.875,0.25,0.0,1
+"Swin, whole image",type,split 2,true_type,Diogenite,12,0.5833333,0.5,0.8,5
+"Swin, whole image",type,split 2,true_type,EH3 Chondrite,8,0.75,0.5,1.0,2
+"Swin, whole image",type,split 2,true_type,EL6 Chondrite,3,1.0,0.6666667,,0
+"Swin, whole image",type,split 2,true_type,Eucrite (Brecciated),14,0.7142857,0.4285714,0.75,4
+"Swin, whole image",type,split 2,true_type,Eucrite (Polymict),6,0.8333333,0.3333333,1.0,1
+"Swin, whole image",type,split 2,true_type,Eucrite (Unbrecciated),6,0.6666667,0.5,1.0,2
+"Swin, whole image",type,split 2,true_type,H5 Chondrite,7,0.8571429,0.1428571,0.0,1
+"Swin, whole image",type,split 2,true_type,Howardite,16,0.6875,0.5,0.8,5
+"Swin, whole image",type,split 2,true_type,L Chondrite (Impact Melt),2,1.0,0.0,,0
+"Swin, whole image",type,split 2,true_type,L3.4 Chondrite,3,1.0,0.0,,0
+"Swin, whole image",type,split 2,true_type,L3.5 Chondrite,7,1.0,0.1428571,,0
+"Swin, whole image",type,split 2,true_type,L3.6 Chondrite,5,0.8,0.4,0.0,1
+"Swin, whole image",type,split 2,true_type,L3.8 Chondrite,3,1.0,0.0,,0
+"Swin, whole image",type,split 2,true_type,L4 Chondrite,2,1.0,0.0,,0
+"Swin, whole image",type,split 2,true_type,L5 Chondrite,4,1.0,0.0,,0
+"Swin, whole image",type,split 2,true_type,L6 Chondrite,5,1.0,0.8,,0
+"Swin, whole image",type,split 2,true_type,LL6 Chondrite,4,1.0,0.0,,0
+"Swin, whole image",type,split 2,true_type,Mesosiderite,5,0.6,1.0,1.0,2
+"Swin, whole image",type,split 2,true_type,Ureilite,10,0.0,1.0,1.0,10
+"Swin, whole image",type,split 2,training_falls_of_type,10-29 falls,101,0.6930693,0.4554455,0.8064516,31
+"Swin, whole image",type,split 2,training_falls_of_type,<10 falls,76,0.8815789,0.2368421,0.4444444,9
+"Swin, whole image",type,split 2,training_falls_of_type,>=30 falls,48,0.1875,0.9791667,1.0,39
+"Swin, whole image",type,split 3,true_broad_group,Achondrites,70,0.6714286,0.6142857,0.826087,23
+"Swin, whole image",type,split 3,true_broad_group,Carbonaceous Chondrites,95,0.4947368,0.5684211,0.875,48
+"Swin, whole image",type,split 3,true_broad_group,Enstatite Chondrites,10,0.9,0.5,1.0,1
+"Swin, whole image",type,split 3,true_broad_group,Ordinary Chondrites,40,0.95,0.225,0.5,2
+"Swin, whole image",type,split 3,true_broad_group,Stony Irons,5,1.0,0.6,,0
+"Swin, whole image",type,split 3,true_type,Achon. Ungrouped,2,1.0,0.0,,0
+"Swin, whole image",type,split 3,true_type,Aubrite,3,1.0,0.6666667,,0
+"Swin, whole image",type,split 3,true_type,CK4 Chondrite,3,1.0,0.3333333,,0
+"Swin, whole image",type,split 3,true_type,CK5 Chondrite,7,1.0,0.1428571,,0
+"Swin, whole image",type,split 3,true_type,CK6 Chondrite,2,1.0,0.5,,0
+"Swin, whole image",type,split 3,true_type,CM1 Chondrite,4,0.5,0.0,0.0,2
+"Swin, whole image",type,split 3,true_type,CM1/2 Chondrite,5,0.8,0.0,0.0,1
+"Swin, whole image",type,split 3,true_type,CM2 Chondrite,45,0.1555556,0.9555556,1.0,38
+"Swin, whole image",type,split 3,true_type,CO3 Chondrite,3,0.3333333,0.0,0.0,2
+"Swin, whole image",type,split 3,true_type,CO3.05 Chondrite,4,0.75,0.25,1.0,1
+"Swin, whole image",type,split 3,true_type,CR2 Chondrite,7,0.7142857,0.4285714,1.0,2
+"Swin, whole image",type,split 3,true_type,CV 3.6 Chondrite Reduced,7,1.0,0.1428571,,0
+"Swin, whole image",type,split 3,true_type,CV 3.7 Chondrite Oxidized A,8,0.75,0.375,0.5,2
+"Swin, whole image",type,split 3,true_type,Diogenite,13,0.6153846,0.7692308,1.0,5
+"Swin, whole image",type,split 3,true_type,EH3 Chondrite,7,0.8571429,0.7142857,1.0,1
+"Swin, whole image",type,split 3,true_type,EL6 Chondrite,3,1.0,0.0,,0
+"Swin, whole image",type,split 3,true_type,Eucrite (Brecciated),15,0.8666667,0.4666667,0.5,2
+"Swin, whole image",type,split 3,true_type,Eucrite (Polymict),7,0.8571429,0.4285714,0.0,1
+"Swin, whole image",type,split 3,true_type,Eucrite (Unbrecciated),7,0.8571429,0.5714286,1.0,1
+"Swin, whole image",type,split 3,true_type,H5 Chondrite,7,0.8571429,0.1428571,0.0,1
+"Swin, whole image",type,split 3,true_type,Howardite,13,0.6153846,0.6153846,0.6,5
+"Swin, whole image",type,split 3,true_type,L Chondrite (Impact Melt),2,1.0,0.0,,0
+"Swin, whole image",type,split 3,true_type,L3.4 Chondrite,3,1.0,0.0,,0
+"Swin, whole image",type,split 3,true_type,L3.5 Chondrite,7,0.8571429,0.2857143,1.0,1
+"Swin, whole image",type,split 3,true_type,L3.6 Chondrite,4,1.0,0.5,,0
+"Swin, whole image",type,split 3,true_type,L3.8 Chondrite,3,1.0,0.0,,0
+"Swin, whole image",type,split 3,true_type,L4 Chondrite,2,1.0,0.5,,0
+"Swin, whole image",type,split 3,true_type,L5 Chondrite,2,1.0,0.0,,0
+"Swin, whole image",type,split 3,true_type,L6 Chondrite,5,1.0,0.6,,0
+"Swin, whole image",type,split 3,true_type,LL6 Chondrite,5,1.0,0.0,,0
+"Swin, whole image",type,split 3,true_type,Mesosiderite,5,1.0,0.6,,0
+"Swin, whole image",type,split 3,true_type,Ureilite,10,0.1,0.9,1.0,9
+"Swin, whole image",type,split 3,training_falls_of_type,10-29 falls,100,0.7,0.52,0.7333333,30
+"Swin, whole image",type,split 3,training_falls_of_type,<10 falls,75,0.92,0.2533333,0.5,6
+"Swin, whole image",type,split 3,training_falls_of_type,>=30 falls,45,0.1555556,0.9555556,1.0,38
+"Swin, balanced",group,split 1,true_broad_group,Achondrites,73,0.1232877,0.9178082,0.984375,64
+"Swin, balanced",group,split 1,true_broad_group,Carbonaceous Chondrites,101,0.0594059,0.970297,0.9894737,95
+"Swin, balanced",group,split 1,true_broad_group,Enstatite Chondrites,11,0.1818182,0.8181818,0.8888889,9
+"Swin, balanced",group,split 1,true_broad_group,Ordinary Chondrites,43,0.3953488,0.6976744,0.8461538,26
+"Swin, balanced",group,split 1,true_broad_group,Stony Irons,5,0.4,0.8,0.6666667,3
+"Swin, balanced",group,split 2,true_broad_group,Achondrites,69,0.1304348,0.8985507,0.9333333,60
+"Swin, balanced",group,split 2,true_broad_group,Carbonaceous Chondrites,98,0.0510204,0.9591837,0.9892473,93
+"Swin, balanced",group,split 2,true_broad_group,Enstatite Chondrites,11,0.4545455,0.4545455,0.5,6
+"Swin, balanced",group,split 2,true_broad_group,Ordinary Chondrites,42,0.4761905,0.7619048,1.0,22
+"Swin, balanced",group,split 2,true_broad_group,Stony Irons,5,0.6,0.8,1.0,2
+"Swin, balanced",group,split 3,true_broad_group,Achondrites,70,0.1142857,0.9428571,0.983871,62
+"Swin, balanced",group,split 3,true_broad_group,Carbonaceous Chondrites,95,0.0526316,0.9368421,0.9666667,90
+"Swin, balanced",group,split 3,true_broad_group,Enstatite Chondrites,10,0.7,0.5,0.6666667,3
+"Swin, balanced",group,split 3,true_broad_group,Ordinary Chondrites,40,0.325,0.8,0.9259259,27
+"Swin, balanced",group,split 3,true_broad_group,Stony Irons,5,0.6,0.4,0.5,2
+"Swin, balanced",type,split 1,true_broad_group,Achondrites,73,0.7671233,0.5890411,0.8235294,17
+"Swin, balanced",type,split 1,true_broad_group,Carbonaceous Chondrites,101,0.8514851,0.5742574,1.0,15
+"Swin, balanced",type,split 1,true_broad_group,Enstatite Chondrites,11,0.5454545,0.7272727,1.0,5
+"Swin, balanced",type,split 1,true_broad_group,Ordinary Chondrites,43,0.9534884,0.255814,0.5,2
+"Swin, balanced",type,split 1,true_broad_group,Stony Irons,5,0.6,0.8,1.0,2
+"Swin, balanced",type,split 1,true_type,Achon. Ungrouped,2,1.0,0.0,,0
+"Swin, balanced",type,split 1,true_type,Aubrite,3,0.6666667,0.6666667,1.0,1
+"Swin, balanced",type,split 1,true_type,CK4 Chondrite,3,1.0,1.0,,0
+"Swin, balanced",type,split 1,true_type,CK5 Chondrite,7,1.0,0.1428571,,0
+"Swin, balanced",type,split 1,true_type,CK6 Chondrite,2,1.0,1.0,,0
+"Swin, balanced",type,split 1,true_type,CM1 Chondrite,4,1.0,0.0,,0
+"Swin, balanced",type,split 1,true_type,CM1/2 Chondrite,5,1.0,0.0,,0
+"Swin, balanced",type,split 1,true_type,CM2 Chondrite,51,0.745098,0.8431373,1.0,13
+"Swin, balanced",type,split 1,true_type,CO3 Chondrite,3,1.0,0.3333333,,0
+"Swin, balanced",type,split 1,true_type,CO3.05 Chondrite,4,0.75,0.25,1.0,1
+"Swin, balanced",type,split 1,true_type,CR2 Chondrite,7,0.8571429,0.5714286,1.0,1
+"Swin, balanced",type,split 1,true_type,CV 3.6 Chondrite Reduced,7,1.0,0.0,,0
+"Swin, balanced",type,split 1,true_type,CV 3.7 Chondrite Oxidized A,8,1.0,0.375,,0
+"Swin, balanced",type,split 1,true_type,Diogenite,12,0.6666667,0.5833333,0.5,4
+"Swin, balanced",type,split 1,true_type,EH3 Chondrite,8,0.5,0.75,1.0,4
+"Swin, balanced",type,split 1,true_type,EL6 Chondrite,3,0.6666667,0.6666667,1.0,1
+"Swin, balanced",type,split 1,true_type,Eucrite (Brecciated),15,1.0,0.3333333,,0
+"Swin, balanced",type,split 1,true_type,Eucrite (Polymict),7,1.0,1.0,,0
+"Swin, balanced",type,split 1,true_type,Eucrite (Unbrecciated),6,0.8333333,0.3333333,1.0,1
+"Swin, balanced",type,split 1,true_type,H5 Chondrite,7,0.7142857,0.1428571,0.5,2
+"Swin, balanced",type,split 1,true_type,Howardite,17,0.8235294,0.5882353,0.6666667,3
+"Swin, balanced",type,split 1,true_type,L Chondrite (Impact Melt),2,1.0,0.0,,0
+"Swin, balanced",type,split 1,true_type,L3.4 Chondrite,3,1.0,0.0,,0
+"Swin, balanced",type,split 1,true_type,L3.5 Chondrite,7,1.0,0.1428571,,0
+"Swin, balanced",type,split 1,true_type,L3.6 Chondrite,4,1.0,0.5,,0
+"Swin, balanced",type,split 1,true_type,L3.8 Chondrite,3,1.0,0.3333333,,0
+"Swin, balanced",type,split 1,true_type,L4 Chondrite,2,1.0,1.0,,0
+"Swin, balanced",type,split 1,true_type,L5 Chondrite,4,1.0,0.0,,0
+"Swin, balanced",type,split 1,true_type,L6 Chondrite,6,1.0,0.5,,0
+"Swin, balanced",type,split 1,true_type,LL6 Chondrite,5,1.0,0.2,,0
+"Swin, balanced",type,split 1,true_type,Mesosiderite,5,0.6,0.8,1.0,2
+"Swin, balanced",type,split 1,true_type,Ureilite,11,0.2727273,0.9090909,1.0,8
+"Swin, balanced",type,split 1,training_falls_of_type,10-29 falls,105,0.7809524,0.4952381,0.826087,23
+"Swin, balanced",type,split 1,training_falls_of_type,<10 falls,77,0.9350649,0.3766234,1.0,5
+"Swin, balanced",type,split 1,training_falls_of_type,>=30 falls,51,0.745098,0.8431373,1.0,13
+"Swin, balanced",type,split 2,true_broad_group,Achondrites,69,0.7536232,0.5652174,1.0,17
+"Swin, balanced",type,split 2,true_broad_group,Carbonaceous Chondrites,98,0.9081633,0.4897959,0.8888889,9
+"Swin, balanced",type,split 2,true_broad_group,Enstatite Chondrites,11,0.8181818,0.5454545,0.5,2
+"Swin, balanced",type,split 2,true_broad_group,Ordinary Chondrites,42,1.0,0.2380952,,0
+"Swin, balanced",type,split 2,true_broad_group,Stony Irons,5,0.6,0.8,1.0,2
+"Swin, balanced",type,split 2,true_type,Achon. Ungrouped,2,1.0,0.0,,0
+"Swin, balanced",type,split 2,true_type,Aubrite,3,1.0,0.6666667,,0
+"Swin, balanced",type,split 2,true_type,CK4 Chondrite,3,1.0,0.3333333,,0
+"Swin, balanced",type,split 2,true_type,CK5 Chondrite,7,1.0,0.1428571,,0
+"Swin, balanced",type,split 2,true_type,CK6 Chondrite,2,1.0,0.0,,0
+"Swin, balanced",type,split 2,true_type,CM1 Chondrite,4,1.0,0.5,,0
+"Swin, balanced",type,split 2,true_type,CM1/2 Chondrite,5,1.0,0.0,,0
+"Swin, balanced",type,split 2,true_type,CM2 Chondrite,48,0.875,0.7083333,1.0,6
+"Swin, balanced",type,split 2,true_type,CO3 Chondrite,3,1.0,0.3333333,,0
+"Swin, balanced",type,split 2,true_type,CO3.05 Chondrite,4,0.75,0.25,1.0,1
+"Swin, balanced",type,split 2,true_type,CR2 Chondrite,7,0.8571429,0.5714286,1.0,1
+"Swin, balanced",type,split 2,true_type,CV 3.6 Chondrite Reduced,7,1.0,0.1428571,,0
+"Swin, balanced",type,split 2,true_type,CV 3.7 Chondrite Oxidized A,8,0.875,0.375,0.0,1
+"Swin, balanced",type,split 2,true_type,Diogenite,12,0.8333333,0.5,1.0,2
+"Swin, balanced",type,split 2,true_type,EH3 Chondrite,8,0.75,0.375,0.5,2
+"Swin, balanced",type,split 2,true_type,EL6 Chondrite,3,1.0,1.0,,0
+"Swin, balanced",type,split 2,true_type,Eucrite (Brecciated),14,0.7857143,0.5,1.0,3
+"Swin, balanced",type,split 2,true_type,Eucrite (Polymict),6,0.8333333,0.1666667,1.0,1
+"Swin, balanced",type,split 2,true_type,Eucrite (Unbrecciated),6,0.6666667,0.6666667,1.0,2
+"Swin, balanced",type,split 2,true_type,H5 Chondrite,7,1.0,0.1428571,,0
+"Swin, balanced",type,split 2,true_type,Howardite,16,0.875,0.5625,1.0,2
+"Swin, balanced",type,split 2,true_type,L Chondrite (Impact Melt),2,1.0,0.0,,0
+"Swin, balanced",type,split 2,true_type,L3.4 Chondrite,3,1.0,0.0,,0
+"Swin, balanced",type,split 2,true_type,L3.5 Chondrite,7,1.0,0.2857143,,0
+"Swin, balanced",type,split 2,true_type,L3.6 Chondrite,5,1.0,0.2,,0
+"Swin, balanced",type,split 2,true_type,L3.8 Chondrite,3,1.0,0.3333333,,0
+"Swin, balanced",type,split 2,true_type,L4 Chondrite,2,1.0,0.0,,0
+"Swin, balanced",type,split 2,true_type,L5 Chondrite,4,1.0,0.0,,0
+"Swin, balanced",type,split 2,true_type,L6 Chondrite,5,1.0,0.8,,0
+"Swin, balanced",type,split 2,true_type,LL6 Chondrite,4,1.0,0.25,,0
+"Swin, balanced",type,split 2,true_type,Mesosiderite,5,0.6,0.8,1.0,2
+"Swin, balanced",type,split 2,true_type,Ureilite,10,0.3,1.0,1.0,7
+"Swin, balanced",type,split 2,training_falls_of_type,10-29 falls,101,0.8118812,0.5247525,0.9473684,19
+"Swin, balanced",type,split 2,training_falls_of_type,<10 falls,76,0.9342105,0.2631579,0.8,5
+"Swin, balanced",type,split 2,training_falls_of_type,>=30 falls,48,0.875,0.7083333,1.0,6
+"Swin, balanced",type,split 3,true_broad_group,Achondrites,70,0.8285714,0.6142857,0.9166667,12
+"Swin, balanced",type,split 3,true_broad_group,Carbonaceous Chondrites,95,0.9263158,0.5473684,0.7142857,7
+"Swin, balanced",type,split 3,true_broad_group,Enstatite Chondrites,10,1.0,0.6,,0
+"Swin, balanced",type,split 3,true_broad_group,Ordinary Chondrites,40,1.0,0.3,,0
+"Swin, balanced",type,split 3,true_broad_group,Stony Irons,5,1.0,0.6,,0
+"Swin, balanced",type,split 3,true_type,Achon. Ungrouped,2,1.0,0.0,,0
+"Swin, balanced",type,split 3,true_type,Aubrite,3,1.0,0.6666667,,0
+"Swin, balanced",type,split 3,true_type,CK4 Chondrite,3,1.0,0.3333333,,0
+"Swin, balanced",type,split 3,true_type,CK5 Chondrite,7,1.0,0.2857143,,0
+"Swin, balanced",type,split 3,true_type,CK6 Chondrite,2,1.0,0.5,,0
+"Swin, balanced",type,split 3,true_type,CM1 Chondrite,4,1.0,0.75,,0
+"Swin, balanced",type,split 3,true_type,CM1/2 Chondrite,5,0.8,0.0,0.0,1
+"Swin, balanced",type,split 3,true_type,CM2 Chondrite,45,0.9111111,0.8,1.0,4
+"Swin, balanced",type,split 3,true_type,CO3 Chondrite,3,1.0,0.0,,0
+"Swin, balanced",type,split 3,true_type,CO3.05 Chondrite,4,1.0,0.25,,0
+"Swin, balanced",type,split 3,true_type,CR2 Chondrite,7,0.8571429,0.7142857,1.0,1
+"Swin, balanced",type,split 3,true_type,CV 3.6 Chondrite Reduced,7,0.8571429,0.1428571,0.0,1
+"Swin, balanced",type,split 3,true_type,CV 3.7 Chondrite Oxidized A,8,1.0,0.25,,0
+"Swin, balanced",type,split 3,true_type,Diogenite,13,0.8461538,0.8461538,1.0,2
+"Swin, balanced",type,split 3,true_type,EH3 Chondrite,7,1.0,0.5714286,,0
+"Swin, balanced",type,split 3,true_type,EL6 Chondrite,3,1.0,0.6666667,,0
+"Swin, balanced",type,split 3,true_type,Eucrite (Brecciated),15,0.9333333,0.4,0.0,1
+"Swin, balanced",type,split 3,true_type,Eucrite (Polymict),7,1.0,0.7142857,,0
+"Swin, balanced",type,split 3,true_type,Eucrite (Unbrecciated),7,0.8571429,0.5714286,1.0,1
+"Swin, balanced",type,split 3,true_type,H5 Chondrite,7,1.0,0.1428571,,0
+"Swin, balanced",type,split 3,true_type,Howardite,13,0.8461538,0.4615385,1.0,2
+"Swin, balanced",type,split 3,true_type,L Chondrite (Impact Melt),2,1.0,0.5,,0
+"Swin, balanced",type,split 3,true_type,L3.4 Chondrite,3,1.0,0.0,,0
+"Swin, balanced",type,split 3,true_type,L3.5 Chondrite,7,1.0,0.1428571,,0
+"Swin, balanced",type,split 3,true_type,L3.6 Chondrite,4,1.0,0.5,,0
+"Swin, balanced",type,split 3,true_type,L3.8 Chondrite,3,1.0,0.3333333,,0
+"Swin, balanced",type,split 3,true_type,L4 Chondrite,2,1.0,1.0,,0
+"Swin, balanced",type,split 3,true_type,L5 Chondrite,2,1.0,1.0,,0
+"Swin, balanced",type,split 3,true_type,L6 Chondrite,5,1.0,0.2,,0
+"Swin, balanced",type,split 3,true_type,LL6 Chondrite,5,1.0,0.2,,0
+"Swin, balanced",type,split 3,true_type,Mesosiderite,5,1.0,0.6,,0
+"Swin, balanced",type,split 3,true_type,Ureilite,10,0.4,0.9,1.0,6
+"Swin, balanced",type,split 3,training_falls_of_type,10-29 falls,100,0.87,0.53,0.9230769,13
+"Swin, balanced",type,split 3,training_falls_of_type,<10 falls,75,0.9733333,0.36,0.0,2
+"Swin, balanced",type,split 3,training_falls_of_type,>=30 falls,45,0.9111111,0.8,1.0,4
+VLM features + Swin (v8),group,split 1,true_broad_group,Achondrites,73,0.0547945,0.9452055,1.0,69
+VLM features + Swin (v8),group,split 1,true_broad_group,Carbonaceous Chondrites,101,0.049505,0.960396,0.9895833,96
+VLM features + Swin (v8),group,split 1,true_broad_group,Enstatite Chondrites,11,0.2727273,0.9090909,0.875,8
+VLM features + Swin (v8),group,split 1,true_broad_group,Ordinary Chondrites,43,0.4883721,0.5581395,0.8181818,22
+VLM features + Swin (v8),group,split 1,true_broad_group,Stony Irons,5,0.4,0.8,0.6666667,3
+VLM features + Swin (v8),group,split 2,true_broad_group,Achondrites,69,0.173913,0.9275362,1.0,57
+VLM features + Swin (v8),group,split 2,true_broad_group,Carbonaceous Chondrites,98,0.0714286,0.9591837,1.0,91
+VLM features + Swin (v8),group,split 2,true_broad_group,Enstatite Chondrites,11,0.5454545,0.6363636,0.8,5
+VLM features + Swin (v8),group,split 2,true_broad_group,Ordinary Chondrites,42,0.6190476,0.5952381,0.875,16
+VLM features + Swin (v8),group,split 2,true_broad_group,Stony Irons,5,0.4,1.0,1.0,3
+VLM features + Swin (v8),group,split 3,true_broad_group,Achondrites,70,0.0571429,0.9571429,0.969697,66
+VLM features + Swin (v8),group,split 3,true_broad_group,Carbonaceous Chondrites,95,0.0526316,0.9473684,0.9888889,90
+VLM features + Swin (v8),group,split 3,true_broad_group,Enstatite Chondrites,10,0.7,0.7,0.3333333,3
+VLM features + Swin (v8),group,split 3,true_broad_group,Ordinary Chondrites,40,0.325,0.675,0.962963,27
+VLM features + Swin (v8),group,split 3,true_broad_group,Stony Irons,5,0.6,0.8,0.5,2
+VLM features + Swin (v8),type,split 1,true_broad_group,Achondrites,73,0.5753425,0.5890411,0.8387097,31
+VLM features + Swin (v8),type,split 1,true_broad_group,Carbonaceous Chondrites,101,0.4554455,0.6633663,0.8363636,55
+VLM features + Swin (v8),type,split 1,true_broad_group,Enstatite Chondrites,11,0.5454545,0.8181818,1.0,5
+VLM features + Swin (v8),type,split 1,true_broad_group,Ordinary Chondrites,43,0.9069767,0.2325581,0.5,4
+VLM features + Swin (v8),type,split 1,true_broad_group,Stony Irons,5,0.4,0.8,0.6666667,3
+VLM features + Swin (v8),type,split 1,true_type,Achon. Ungrouped,2,1.0,0.0,,0
+VLM features + Swin (v8),type,split 1,true_type,Aubrite,3,0.6666667,0.6666667,0.0,1
+VLM features + Swin (v8),type,split 1,true_type,CK4 Chondrite,3,1.0,0.6666667,,0
+VLM features + Swin (v8),type,split 1,true_type,CK5 Chondrite,7,0.5714286,0.4285714,0.3333333,3
+VLM features + Swin (v8),type,split 1,true_type,CK6 Chondrite,2,1.0,0.0,,0
+VLM features + Swin (v8),type,split 1,true_type,CM1 Chondrite,4,0.75,0.0,0.0,1
+VLM features + Swin (v8),type,split 1,true_type,CM1/2 Chondrite,5,0.4,0.0,0.0,3
+VLM features + Swin (v8),type,split 1,true_type,CM2 Chondrite,51,0.1960784,0.9803922,1.0,41
+VLM features + Swin (v8),type,split 1,true_type,CO3 Chondrite,3,0.6666667,0.3333333,0.0,1
+VLM features + Swin (v8),type,split 1,true_type,CO3.05 Chondrite,4,0.75,0.25,1.0,1
+VLM features + Swin (v8),type,split 1,true_type,CR2 Chondrite,7,0.8571429,0.8571429,1.0,1
+VLM features + Swin (v8),type,split 1,true_type,CV 3.6 Chondrite Reduced,7,0.8571429,0.1428571,0.0,1
+VLM features + Swin (v8),type,split 1,true_type,CV 3.7 Chondrite Oxidized A,8,0.625,0.375,0.6666667,3
+VLM features + Swin (v8),type,split 1,true_type,Diogenite,12,0.4166667,0.75,1.0,7
+VLM features + Swin (v8),type,split 1,true_type,EH3 Chondrite,8,0.5,0.75,1.0,4
+VLM features + Swin (v8),type,split 1,true_type,EL6 Chondrite,3,0.6666667,1.0,1.0,1
+VLM features + Swin (v8),type,split 1,true_type,Eucrite (Brecciated),15,0.8,0.4,0.3333333,3
+VLM features + Swin (v8),type,split 1,true_type,Eucrite (Polymict),7,0.7142857,0.7142857,1.0,2
+VLM features + Swin (v8),type,split 1,true_type,Eucrite (Unbrecciated),6,0.8333333,0.5,1.0,1
+VLM features + Swin (v8),type,split 1,true_type,H5 Chondrite,7,0.5714286,0.1428571,0.3333333,3
+VLM features + Swin (v8),type,split 1,true_type,Howardite,17,0.5294118,0.5294118,0.75,8
+VLM features + Swin (v8),type,split 1,true_type,L Chondrite (Impact Melt),2,1.0,0.0,,0
+VLM features + Swin (v8),type,split 1,true_type,L3.4 Chondrite,3,1.0,0.0,,0
+VLM features + Swin (v8),type,split 1,true_type,L3.5 Chondrite,7,1.0,0.2857143,,0
+VLM features + Swin (v8),type,split 1,true_type,L3.6 Chondrite,4,0.75,0.25,1.0,1
+VLM features + Swin (v8),type,split 1,true_type,L3.8 Chondrite,3,1.0,0.0,,0
+VLM features + Swin (v8),type,split 1,true_type,L4 Chondrite,2,1.0,0.5,,0
+VLM features + Swin (v8),type,split 1,true_type,L5 Chondrite,4,1.0,0.0,,0
+VLM features + Swin (v8),type,split 1,true_type,L6 Chondrite,6,1.0,0.3333333,,0
+VLM features + Swin (v8),type,split 1,true_type,LL6 Chondrite,5,1.0,0.6,,0
+VLM features + Swin (v8),type,split 1,true_type,Mesosiderite,5,0.4,0.8,0.6666667,3
+VLM features + Swin (v8),type,split 1,true_type,Ureilite,11,0.1818182,0.8181818,1.0,9
+VLM features + Swin (v8),type,split 1,training_falls_of_type,10-29 falls,105,0.6285714,0.5333333,0.7948718,39
+VLM features + Swin (v8),type,split 1,training_falls_of_type,<10 falls,77,0.7662338,0.3506494,0.5,18
+VLM features + Swin (v8),type,split 1,training_falls_of_type,>=30 falls,51,0.1960784,0.9803922,1.0,41
+VLM features + Swin (v8),type,split 2,true_broad_group,Achondrites,69,0.6376812,0.6231884,0.92,25
+VLM features + Swin (v8),type,split 2,true_broad_group,Carbonaceous Chondrites,98,0.5408163,0.6428571,0.8666667,45
+VLM features + Swin (v8),type,split 2,true_broad_group,Enstatite Chondrites,11,0.7272727,0.5454545,1.0,3
+VLM features + Swin (v8),type,split 2,true_broad_group,Ordinary Chondrites,42,0.9285714,0.1904762,0.6666667,3
+VLM features + Swin (v8),type,split 2,true_broad_group,Stony Irons,5,0.6,1.0,1.0,2
+VLM features + Swin (v8),type,split 2,true_type,Achon. Ungrouped,2,1.0,0.0,,0
+VLM features + Swin (v8),type,split 2,true_type,Aubrite,3,1.0,0.6666667,,0
+VLM features + Swin (v8),type,split 2,true_type,CK4 Chondrite,3,1.0,0.6666667,,0
+VLM features + Swin (v8),type,split 2,true_type,CK5 Chondrite,7,0.8571429,0.2857143,0.0,1
+VLM features + Swin (v8),type,split 2,true_type,CK6 Chondrite,2,0.5,0.0,0.0,1
+VLM features + Swin (v8),type,split 2,true_type,CM1 Chondrite,4,0.75,0.25,0.0,1
+VLM features + Swin (v8),type,split 2,true_type,CM1/2 Chondrite,5,1.0,0.0,,0
+VLM features + Swin (v8),type,split 2,true_type,CM2 Chondrite,48,0.25,1.0,1.0,36
+VLM features + Swin (v8),type,split 2,true_type,CO3 Chondrite,3,0.3333333,0.0,0.0,2
+VLM features + Swin (v8),type,split 2,true_type,CO3.05 Chondrite,4,0.5,0.25,0.5,2
+VLM features + Swin (v8),type,split 2,true_type,CR2 Chondrite,7,0.8571429,0.7142857,1.0,1
+VLM features + Swin (v8),type,split 2,true_type,CV 3.6 Chondrite Reduced,7,1.0,0.0,,0
+VLM features + Swin (v8),type,split 2,true_type,CV 3.7 Chondrite Oxidized A,8,0.875,0.5,1.0,1
+VLM features + Swin (v8),type,split 2,true_type,Diogenite,12,0.6666667,0.4166667,0.5,4
+VLM features + Swin (v8),type,split 2,true_type,EH3 Chondrite,8,0.75,0.5,1.0,2
+VLM features + Swin (v8),type,split 2,true_type,EL6 Chondrite,3,0.6666667,0.6666667,1.0,1
+VLM features + Swin (v8),type,split 2,true_type,Eucrite (Brecciated),14,0.7857143,0.5,1.0,3
+VLM features + Swin (v8),type,split 2,true_type,Eucrite (Polymict),6,0.8333333,0.3333333,1.0,1
+VLM features + Swin (v8),type,split 2,true_type,Eucrite (Unbrecciated),6,0.6666667,1.0,1.0,2
+VLM features + Swin (v8),type,split 2,true_type,H5 Chondrite,7,1.0,0.0,,0
+VLM features + Swin (v8),type,split 2,true_type,Howardite,16,0.5625,0.6875,1.0,7
+VLM features + Swin (v8),type,split 2,true_type,L Chondrite (Impact Melt),2,1.0,0.0,,0
+VLM features + Swin (v8),type,split 2,true_type,L3.4 Chondrite,3,1.0,0.0,,0
+VLM features + Swin (v8),type,split 2,true_type,L3.5 Chondrite,7,0.8571429,0.2857143,1.0,1
+VLM features + Swin (v8),type,split 2,true_type,L3.6 Chondrite,5,0.8,0.2,0.0,1
+VLM features + Swin (v8),type,split 2,true_type,L3.8 Chondrite,3,1.0,0.3333333,,0
+VLM features + Swin (v8),type,split 2,true_type,L4 Chondrite,2,1.0,0.0,,0
+VLM features + Swin (v8),type,split 2,true_type,L5 Chondrite,4,1.0,0.0,,0
+VLM features + Swin (v8),type,split 2,true_type,L6 Chondrite,5,1.0,0.6,,0
+VLM features + Swin (v8),type,split 2,true_type,LL6 Chondrite,4,0.75,0.25,1.0,1
+VLM features + Swin (v8),type,split 2,true_type,Mesosiderite,5,0.6,1.0,1.0,2
+VLM features + Swin (v8),type,split 2,true_type,Ureilite,10,0.2,1.0,1.0,8
+VLM features + Swin (v8),type,split 2,training_falls_of_type,10-29 falls,101,0.6831683,0.5346535,0.8125,32
+VLM features + Swin (v8),type,split 2,training_falls_of_type,<10 falls,76,0.8684211,0.3026316,0.7,10
+VLM features + Swin (v8),type,split 2,training_falls_of_type,>=30 falls,48,0.25,1.0,1.0,36
+VLM features + Swin (v8),type,split 3,true_broad_group,Achondrites,70,0.4,0.6142857,0.7619048,42
+VLM features + Swin (v8),type,split 3,true_broad_group,Carbonaceous Chondrites,95,0.7052632,0.5684211,0.8571429,28
+VLM features + Swin (v8),type,split 3,true_broad_group,Enstatite Chondrites,10,0.9,0.6,1.0,1
+VLM features + Swin (v8),type,split 3,true_broad_group,Ordinary Chondrites,40,0.925,0.225,0.6666667,3
+VLM features + Swin (v8),type,split 3,true_broad_group,Stony Irons,5,0.8,0.8,1.0,1
+VLM features + Swin (v8),type,split 3,true_type,Achon. Ungrouped,2,1.0,0.0,,0
+VLM features + Swin (v8),type,split 3,true_type,Aubrite,3,0.6666667,0.6666667,1.0,1
+VLM features + Swin (v8),type,split 3,true_type,CK4 Chondrite,3,1.0,0.3333333,,0
+VLM features + Swin (v8),type,split 3,true_type,CK5 Chondrite,7,1.0,0.1428571,,0
+VLM features + Swin (v8),type,split 3,true_type,CK6 Chondrite,2,1.0,0.0,,0
+VLM features + Swin (v8),type,split 3,true_type,CM1 Chondrite,4,1.0,0.25,,0
+VLM features + Swin (v8),type,split 3,true_type,CM1/2 Chondrite,5,0.6,0.2,0.5,2
+VLM features + Swin (v8),type,split 3,true_type,CM2 Chondrite,45,0.5333333,0.9111111,1.0,21
+VLM features + Swin (v8),type,split 3,true_type,CO3 Chondrite,3,0.6666667,0.0,0.0,1
+VLM features + Swin (v8),type,split 3,true_type,CO3.05 Chondrite,4,0.75,0.25,1.0,1
+VLM features + Swin (v8),type,split 3,true_type,CR2 Chondrite,7,1.0,0.8571429,,0
+VLM features + Swin (v8),type,split 3,true_type,CV 3.6 Chondrite Reduced,7,0.8571429,0.1428571,0.0,1
+VLM features + Swin (v8),type,split 3,true_type,CV 3.7 Chondrite Oxidized A,8,0.75,0.125,0.5,2
+VLM features + Swin (v8),type,split 3,true_type,Diogenite,13,0.3076923,0.8461538,1.0,9
+VLM features + Swin (v8),type,split 3,true_type,EH3 Chondrite,7,1.0,0.5714286,,0
+VLM features + Swin (v8),type,split 3,true_type,EL6 Chondrite,3,0.6666667,0.6666667,1.0,1
+VLM features + Swin (v8),type,split 3,true_type,Eucrite (Brecciated),15,0.6,0.3333333,0.3333333,6
+VLM features + Swin (v8),type,split 3,true_type,Eucrite (Polymict),7,0.4285714,0.7142857,0.75,4
+VLM features + Swin (v8),type,split 3,true_type,Eucrite (Unbrecciated),7,0.5714286,0.5714286,1.0,3
+VLM features + Swin (v8),type,split 3,true_type,H5 Chondrite,7,0.8571429,0.4285714,1.0,1
+VLM features + Swin (v8),type,split 3,true_type,Howardite,13,0.3076923,0.5384615,0.5555556,9
+VLM features + Swin (v8),type,split 3,true_type,L Chondrite (Impact Melt),2,1.0,0.0,,0
+VLM features + Swin (v8),type,split 3,true_type,L3.4 Chondrite,3,1.0,0.0,,0
+VLM features + Swin (v8),type,split 3,true_type,L3.5 Chondrite,7,0.8571429,0.1428571,1.0,1
+VLM features + Swin (v8),type,split 3,true_type,L3.6 Chondrite,4,1.0,0.5,,0
+VLM features + Swin (v8),type,split 3,true_type,L3.8 Chondrite,3,1.0,0.0,,0
+VLM features + Swin (v8),type,split 3,true_type,L4 Chondrite,2,1.0,0.0,,0
+VLM features + Swin (v8),type,split 3,true_type,L5 Chondrite,2,0.5,0.5,0.0,1
+VLM features + Swin (v8),type,split 3,true_type,L6 Chondrite,5,1.0,0.0,,0
+VLM features + Swin (v8),type,split 3,true_type,LL6 Chondrite,5,1.0,0.4,,0
+VLM features + Swin (v8),type,split 3,true_type,Mesosiderite,5,0.8,0.8,1.0,1
+VLM features + Swin (v8),type,split 3,true_type,Ureilite,10,0.0,0.9,0.9,10
+VLM features + Swin (v8),type,split 3,training_falls_of_type,10-29 falls,100,0.61,0.54,0.7435897,39
+VLM features + Swin (v8),type,split 3,training_falls_of_type,<10 falls,75,0.8,0.28,0.6666667,15
+VLM features + Swin (v8),type,split 3,training_falls_of_type,>=30 falls,45,0.5333333,0.9111111,1.0,21

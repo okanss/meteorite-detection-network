@@ -1,0 +1,32 @@
+step,images,meteorites,recorded_falls
+NASA database records (snapshot 10 Mar 2026),23175,,
+records with a thin-section ('ts') listing,2111,,
+thin-section listings,7560,,
+distinct image files (5 listings duplicated),7555,2110,1120
+thin-section images (minus 1 slice photograph),7554,,
+files of the 32 types with >= 50 images,5899,1591,767
+benchmark files in the new splits (5 contradictory assignments excluded),5894,1590,766
+"image-level split (v6 Protocol A, 32 types): train",4129,1519,748
+"image-level split (v6 Protocol A, 32 types): val",885,691,371
+"image-level split (v6 Protocol A, 32 types): test",885,688,383
+meteorite-disjoint split 1: train,4116,942,511
+meteorite-disjoint split 1: val,888,326,197
+meteorite-disjoint split 1: test,890,322,195
+meteorite-disjoint split 2: train,4115,940,515
+meteorite-disjoint split 2: val,893,326,195
+meteorite-disjoint split 2: test,886,324,193
+meteorite-disjoint split 3: train,4117,942,501
+meteorite-disjoint split 3: val,893,326,204
+meteorite-disjoint split 3: test,884,322,207
+fall-disjoint split 1: train,4290,1103,358
+fall-disjoint split 1: val,827,254,209
+fall-disjoint split 1: test,777,233,199
+fall-disjoint split 2: train,4291,1111,360
+fall-disjoint split 2: val,825,254,208
+fall-disjoint split 2: test,778,225,198
+fall-disjoint split 3: train,4291,1112,359
+fall-disjoint split 3: val,824,258,211
+fall-disjoint split 3: test,779,220,196
+"fall-disjoint split 1, all types: train (VLM training set)",5585,1483,580
+"fall-disjoint split 2, all types: train (VLM training set)",5587,1490,582
+"fall-disjoint split 3, all types: train (VLM training set)",5587,1492,581

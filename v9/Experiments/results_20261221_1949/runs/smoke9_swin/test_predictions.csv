@@ -1,0 +1,9 @@
+image_id,true_coarse_label,pred_coarse_label,true_fine_label,pred_fine_label
+ALHA77256xn.jpg,Achondrites,Ordinary Chondrites,Diogenite,Eucrite (Polymict)
+ALHA77256xn1.jpg,Achondrites,Ordinary Chondrites,Diogenite,L3.4 Chondrite
+ALHA77256ppl.jpg,Achondrites,Ordinary Chondrites,Diogenite,EH3 Chondrite
+ALHA77256ppl1.jpg,Achondrites,Achondrites,Diogenite,Ureilite
+ALHA77256refl1.jpg,Achondrites,Ordinary Chondrites,Diogenite,L3.4 Chondrite
+alha77257xn.jpg,Achondrites,Ordinary Chondrites,Ureilite,L3.4 Chondrite
+alha77257ppl.jpg,Achondrites,Ordinary Chondrites,Ureilite,EH3 Chondrite
+ALH78019xn.jpg,Achondrites,Ordinary Chondrites,Ureilite,Howardite

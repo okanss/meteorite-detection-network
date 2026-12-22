@@ -1,0 +1,18 @@
+{
+  "allowed_types": 32,
+  "images": 777,
+  "test_fine_n": 777,
+  "test_fine_accuracy": 0.4595,
+  "test_fine_macro_precision": 0.3157,
+  "test_fine_macro_recall": 0.3124,
+  "test_fine_macro_f1": 0.3031,
+  "test_fine_macro_precision_true_labels": 0.3157,
+  "test_fine_macro_recall_true_labels": 0.3124,
+  "test_fine_macro_f1_true_labels": 0.3031,
+  "test_fine_weighted_f1": 0.4344,
+  "mean_probability_of_the_allowed_types": 0.8735660055815406,
+  "check_largest_difference": 0.18431758880615234,
+  "free_answers_compared": 777,
+  "free_answers_outside_the_types": 92,
+  "same_answer_when_free_answer_is_allowed": 0.9897810218978103
+}

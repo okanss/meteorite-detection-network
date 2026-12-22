@@ -1,0 +1,2 @@
+split,images,type_f1_meteorite,type_accuracy_meteorite,type_accuracy_image,type_f1_image,group_accuracy_meteorite,group_accuracy_image
+0,777,0.36525,0.5279,0.44144,0.30378,0.87124,0.83655

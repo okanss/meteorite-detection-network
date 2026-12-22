@@ -1,0 +1,226 @@
+meteorite_id,group_id,fine_label,coarse_label,fine_swin_patch,fine_swin_whole,fine_densenet,fine_combined,coarse_swin_patch,coarse_swin_whole,coarse_densenet,coarse_combined
+ALH77156,ALH77156,EH3 Chondrite,Enstatite Chondrites,EH3 Chondrite,L3.5 Chondrite,EH3 Chondrite,EH3 Chondrite,Enstatite Chondrites,Ordinary Chondrites,Enstatite Chondrites,Enstatite Chondrites
+ALH77295,ALH77156,EH3 Chondrite,Enstatite Chondrites,EH3 Chondrite,EH3 Chondrite,EH3 Chondrite,EH3 Chondrite,Enstatite Chondrites,Enstatite Chondrites,Enstatite Chondrites,Enstatite Chondrites
+ALH81001,ALH81001,Eucrite (Unbrecciated),Achondrites,Eucrite (Unbrecciated),Eucrite (Brecciated),Eucrite (Unbrecciated),Eucrite (Unbrecciated),Achondrites,Achondrites,Achondrites,Achondrites
+ALH81208,ALH81208,Mesosiderite,Stony Irons,Mesosiderite,Mesosiderite,Mesosiderite,Mesosiderite,Stony Irons,Stony Irons,Stony Irons,Stony Irons
+ALH84086,ALH84086,L3.8 Chondrite,Ordinary Chondrites,L3.4 Chondrite,L3.4 Chondrite,Aubrite,L3.4 Chondrite,Ordinary Chondrites,Ordinary Chondrites,Achondrites,Ordinary Chondrites
+ALH85070,ALH85070,L3.6 Chondrite,Ordinary Chondrites,L3.8 Chondrite,L3.5 Chondrite,L3.8 Chondrite,L3.5 Chondrite,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites
+AMU17290,AMU17290,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+DNG06004,DNG06004,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM03182,DOM03182,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM08001,DOM08001,Eucrite (Brecciated),Achondrites,Eucrite (Brecciated),Eucrite (Brecciated),Eucrite (Brecciated),Eucrite (Brecciated),Achondrites,Achondrites,Achondrites,Achondrites
+DOM08008,DOM08008,Eucrite (Brecciated),Achondrites,Eucrite (Brecciated),Eucrite (Brecciated),Eucrite (Brecciated),Eucrite (Brecciated),Achondrites,Achondrites,Achondrites,Achondrites
+DOM08009,DOM08009,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM08011,DOM08011,Eucrite (Brecciated),Achondrites,CV 3.7 Chondrite Oxidized A,CK5 Chondrite,CV 3.7 Chondrite Oxidized A,CV 3.7 Chondrite Oxidized A,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM08012,DOM08012,Ureilite,Achondrites,Ureilite,Ureilite,Mesosiderite,Ureilite,Achondrites,Achondrites,Stony Irons,Achondrites
+DOM08014,DOM08014,Eucrite (Brecciated),Achondrites,Eucrite (Brecciated),Eucrite (Brecciated),Eucrite (Brecciated),Eucrite (Brecciated),Achondrites,Achondrites,Achondrites,Achondrites
+DOM08099,DOM08099,L6 Chondrite,Ordinary Chondrites,L6 Chondrite,L6 Chondrite,L6 Chondrite,L6 Chondrite,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites
+DOM08468,DOM08468,L3.5 Chondrite,Ordinary Chondrites,L4 Chondrite,CO3.05 Chondrite,CO3.05 Chondrite,CO3.05 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM10102,DOM10102,CV 3.6 Chondrite Reduced,Carbonaceous Chondrites,LL6 Chondrite,CK5 Chondrite,CV 3.7 Chondrite Oxidized A,LL6 Chondrite,Ordinary Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM10122,DOM10122,Mesosiderite,Stony Irons,H5 Chondrite,Mesosiderite,Eucrite (Brecciated),Mesosiderite,Ordinary Chondrites,Stony Irons,Carbonaceous Chondrites,Ordinary Chondrites
+DOM10257,DOM10102,CV 3.6 Chondrite Reduced,Carbonaceous Chondrites,CR2 Chondrite,CR2 Chondrite,CR2 Chondrite,CR2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM10350,DOM10350,Diogenite,Achondrites,Ureilite,Ureilite,Eucrite (Unbrecciated),Ureilite,Achondrites,Achondrites,Achondrites,Achondrites
+DOM10351,DOM10102,CV 3.6 Chondrite Reduced,Carbonaceous Chondrites,CV 3.7 Chondrite Oxidized A,CV 3.7 Chondrite Oxidized A,CV 3.7 Chondrite Oxidized A,CV 3.7 Chondrite Oxidized A,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM10900,DOM10900,CO3.05 Chondrite,Carbonaceous Chondrites,CO3.05 Chondrite,CO3.05 Chondrite,CO3.05 Chondrite,CO3.05 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM14201,DOM14201,L3.6 Chondrite,Ordinary Chondrites,L3.6 Chondrite,CO3 Chondrite,CM2 Chondrite,L3.6 Chondrite,Ordinary Chondrites,Ordinary Chondrites,Carbonaceous Chondrites,Ordinary Chondrites
+DOM14225,DOM14225,L3.8 Chondrite,Ordinary Chondrites,L3.6 Chondrite,H5 Chondrite,H5 Chondrite,H5 Chondrite,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites
+DOM14289,DOM14289,Achon. Ungrouped,Achondrites,Ureilite,Ureilite,Ureilite,Ureilite,Carbonaceous Chondrites,Carbonaceous Chondrites,Achondrites,Achondrites
+DOM14359,DOM14359,CO3.05 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM18070,DOM18070,CO3.05 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CV 3.6 Chondrite Reduced,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM18071,DOM18071,CO3.05 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM18160,DOM18160,L5 Chondrite,Ordinary Chondrites,CK6 Chondrite,CK5 Chondrite,CV 3.6 Chondrite Reduced,CV 3.6 Chondrite Reduced,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM18166,DOM18166,L5 Chondrite,Ordinary Chondrites,EH3 Chondrite,L3.6 Chondrite,CK5 Chondrite,CK5 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM18293,DOM18293,Eucrite (Brecciated),Achondrites,Howardite,Eucrite (Polymict),Eucrite (Polymict),Eucrite (Polymict),Achondrites,Achondrites,Achondrites,Achondrites
+DOM18420,DOM18420,L3.6 Chondrite,Ordinary Chondrites,L3.6 Chondrite,L3.6 Chondrite,L3.6 Chondrite,L3.6 Chondrite,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites
+DOM18447,DOM18447,L3.5 Chondrite,Ordinary Chondrites,L5 Chondrite,L3.6 Chondrite,CK5 Chondrite,L5 Chondrite,Ordinary Chondrites,Ordinary Chondrites,Carbonaceous Chondrites,Ordinary Chondrites
+DOM18506,DOM18506,H5 Chondrite,Ordinary Chondrites,L5 Chondrite,Eucrite (Unbrecciated),L5 Chondrite,L5 Chondrite,Ordinary Chondrites,Achondrites,Ordinary Chondrites,Ordinary Chondrites
+DOM18623,DOM18623,L Chondrite (Impact Melt),Ordinary Chondrites,CV 3.6 Chondrite Reduced,CK5 Chondrite,CV 3.6 Chondrite Reduced,CK5 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM18787,DOM18787,Howardite,Achondrites,Eucrite (Brecciated),Eucrite (Brecciated),Howardite,Eucrite (Brecciated),Achondrites,Achondrites,Achondrites,Achondrites
+DOM19035,DOM19035,CK6 Chondrite,Carbonaceous Chondrites,CK5 Chondrite,CK5 Chondrite,CK5 Chondrite,CK5 Chondrite,Carbonaceous Chondrites,Achondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM19120,DOM19120,CR2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CV 3.6 Chondrite Reduced,CV 3.6 Chondrite Reduced,CV 3.6 Chondrite Reduced,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM19346,DOM19346,Eucrite (Brecciated),Achondrites,Eucrite (Polymict),Eucrite (Polymict),Eucrite (Polymict),Eucrite (Polymict),Achondrites,Achondrites,Achondrites,Achondrites
+EET16100,EET16100,CM1 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM1 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+EET16154,EET16154,L3.5 Chondrite,Ordinary Chondrites,L6 Chondrite,CR2 Chondrite,Ureilite,Ureilite,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites
+EET83212,EET83212,Eucrite (Polymict),Achondrites,Howardite,Eucrite (Polymict),Eucrite (Polymict),Eucrite (Polymict),Achondrites,Achondrites,Achondrites,Achondrites
+EET83250,EET83250,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM1/2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+EET83334,EET83334,CM1 Chondrite,Carbonaceous Chondrites,CM1/2 Chondrite,CM1/2 Chondrite,CM2 Chondrite,CM1/2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+EET83389,EET83389,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+EET87528,EET87528,Howardite,Achondrites,Howardite,Diogenite,Diogenite,Howardite,Achondrites,Achondrites,Achondrites,Achondrites
+EET90029,EET90029,Eucrite (Unbrecciated),Achondrites,Eucrite (Brecciated),Eucrite (Brecciated),Eucrite (Brecciated),Eucrite (Brecciated),Achondrites,Achondrites,Achondrites,Achondrites
+EET90083,EET90083,L3.5 Chondrite,Ordinary Chondrites,L3.8 Chondrite,L3.5 Chondrite,L3.8 Chondrite,L3.8 Chondrite,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites
+EET90248,EET90248,CO3 Chondrite,Carbonaceous Chondrites,CO3 Chondrite,Mesosiderite,CO3.05 Chondrite,CO3.05 Chondrite,Carbonaceous Chondrites,Stony Irons,Carbonaceous Chondrites,Carbonaceous Chondrites
+EET92003,EET92003,Eucrite (Brecciated),Achondrites,Howardite,Howardite,Howardite,Howardite,Achondrites,Achondrites,Achondrites,Achondrites
+EET96003,EET96003,Howardite,Achondrites,Howardite,Diogenite,Diogenite,Diogenite,Achondrites,Achondrites,Achondrites,Achondrites
+EET96004,EET96003,Howardite,Achondrites,Howardite,Diogenite,CK5 Chondrite,Howardite,Achondrites,Achondrites,Carbonaceous Chondrites,Achondrites
+EET96160,EET96160,L3.6 Chondrite,Ordinary Chondrites,L3.8 Chondrite,L3.6 Chondrite,L3.6 Chondrite,L3.6 Chondrite,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites
+EET99430,EET99430,CK4 Chondrite,Carbonaceous Chondrites,CK4 Chondrite,CK4 Chondrite,CK4 Chondrite,CK4 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+EET99437,EET99437,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+EET99443,EET99443,Howardite,Achondrites,Howardite,Howardite,Eucrite (Brecciated),Howardite,Achondrites,Achondrites,Achondrites,Achondrites
+GRA06131,GRA06131,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM1/2 Chondrite,CM1/2 Chondrite,CM1/2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+GRA06172,GRA06172,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+GRA95205,GRA95205,Ureilite,Achondrites,Ureilite,Ureilite,Ureilite,Ureilite,Achondrites,Achondrites,Achondrites,Achondrites
+GRA98030,GRA98030,Howardite,Achondrites,Eucrite (Brecciated),Eucrite (Brecciated),Howardite,Eucrite (Brecciated),Achondrites,Achondrites,Achondrites,Achondrites
+GRA98032,GRA98032,Ureilite,Achondrites,Ureilite,Ureilite,Ureilite,Ureilite,Achondrites,Achondrites,Achondrites,Achondrites
+GRO17009,GRO17009,L3.8 Chondrite,Ordinary Chondrites,CK6 Chondrite,L3.6 Chondrite,CV 3.6 Chondrite Reduced,L3.6 Chondrite,Carbonaceous Chondrites,Ordinary Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+GRO17026,GRO17026,L3.4 Chondrite,Ordinary Chondrites,L6 Chondrite,L3.6 Chondrite,L3.6 Chondrite,L3.6 Chondrite,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites
+GRO17039,GRO17039,Eucrite (Polymict),Achondrites,Eucrite (Polymict),Eucrite (Brecciated),Eucrite (Polymict),Eucrite (Polymict),Achondrites,Achondrites,Achondrites,Achondrites
+GRO17060,GRO17060,EH3 Chondrite,Enstatite Chondrites,CK6 Chondrite,CR2 Chondrite,L3.6 Chondrite,L3.6 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Ordinary Chondrites,Carbonaceous Chondrites
+GRO17119,GRO17119,Achon. Ungrouped,Achondrites,L6 Chondrite,Ureilite,H5 Chondrite,Ureilite,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites
+GRO17167,GRO17026,L3.4 Chondrite,Ordinary Chondrites,CV 3.7 Chondrite Oxidized A,L3.6 Chondrite,L3.6 Chondrite,L3.6 Chondrite,Carbonaceous Chondrites,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites
+GRO17168,GRO17168,Eucrite (Polymict),Achondrites,CK5 Chondrite,CK5 Chondrite,CK5 Chondrite,CK5 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+GRO17169,GRO17169,CK4 Chondrite,Carbonaceous Chondrites,CK5 Chondrite,CK5 Chondrite,CK5 Chondrite,CK5 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+GRO17177,GRO17026,L3.4 Chondrite,Ordinary Chondrites,L5 Chondrite,L3.6 Chondrite,CO3 Chondrite,L3.6 Chondrite,Ordinary Chondrites,Carbonaceous Chondrites,Ordinary Chondrites,Ordinary Chondrites
+GRO17189,GRO17189,Eucrite (Polymict),Achondrites,CK5 Chondrite,CK5 Chondrite,CK5 Chondrite,CK5 Chondrite,Achondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+GRO17211,GRO17039,Eucrite (Polymict),Achondrites,Eucrite (Unbrecciated),Eucrite (Brecciated),Eucrite (Unbrecciated),Eucrite (Unbrecciated),Achondrites,Achondrites,Achondrites,Achondrites
+GRO95517,GRO95517,EH3 Chondrite,Enstatite Chondrites,EH3 Chondrite,CM2 Chondrite,CM1/2 Chondrite,CM1/2 Chondrite,Enstatite Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+GRO95645,GRO95645,CM1 Chondrite,Carbonaceous Chondrites,Howardite,CK5 Chondrite,CM2 Chondrite,CM2 Chondrite,Achondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+HOW88401,HOW88401,Eucrite (Brecciated),Achondrites,Diogenite,Eucrite (Polymict),Eucrite (Brecciated),Eucrite (Brecciated),Achondrites,Achondrites,Achondrites,Achondrites
+LAP02336,LAP02336,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP02342,LAP02342,CR2 Chondrite,Carbonaceous Chondrites,CR2 Chondrite,CM2 Chondrite,CR2 Chondrite,CR2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP02349,LAP02336,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP031158,LAP031158,CK5 Chondrite,Carbonaceous Chondrites,CK4 Chondrite,CK4 Chondrite,CO3.05 Chondrite,CK4 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP031214,LAP031214,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM1 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP03569,LAP03569,Diogenite,Achondrites,Diogenite,Diogenite,Diogenite,Diogenite,Achondrites,Achondrites,Achondrites,Achondrites
+LAP03587,LAP03587,Ureilite,Achondrites,Ureilite,Ureilite,Ureilite,Ureilite,Achondrites,Achondrites,Achondrites,Achondrites
+LAP03784,LAP03784,CK5 Chondrite,Carbonaceous Chondrites,CK4 Chondrite,CK4 Chondrite,CK4 Chondrite,CK4 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP04514,LAP04514,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP04572,LAP04572,CK5 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP04672,LAP04672,H5 Chondrite,Ordinary Chondrites,CM2 Chondrite,L6 Chondrite,L3.5 Chondrite,L6 Chondrite,Carbonaceous Chondrites,Ordinary Chondrites,Ordinary Chondrites,Carbonaceous Chondrites
+LAP04689,LAP04672,H5 Chondrite,Ordinary Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP04720,LAP04720,CR2 Chondrite,Carbonaceous Chondrites,CR2 Chondrite,L3.5 Chondrite,L3.5 Chondrite,L3.5 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Ordinary Chondrites,Carbonaceous Chondrites
+LAP04721,LAP04720,CR2 Chondrite,Carbonaceous Chondrites,CK6 Chondrite,CR2 Chondrite,CR2 Chondrite,CR2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP04741,LAP04741,H5 Chondrite,Ordinary Chondrites,L5 Chondrite,L6 Chondrite,CM2 Chondrite,L6 Chondrite,Ordinary Chondrites,Ordinary Chondrites,Carbonaceous Chondrites,Ordinary Chondrites
+LAP04754,LAP04754,CM2 Chondrite,Carbonaceous Chondrites,CK4 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP04838,LAP04838,Howardite,Achondrites,Howardite,Eucrite (Brecciated),Howardite,Howardite,Achondrites,Achondrites,Achondrites,Achondrites
+LAP10030,LAP10030,CK5 Chondrite,Carbonaceous Chondrites,CK4 Chondrite,CK4 Chondrite,CK4 Chondrite,CK4 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP10101,LAP10101,Howardite,Achondrites,Howardite,Howardite,Howardite,Howardite,Achondrites,Achondrites,Achondrites,Achondrites
+LAP10130,LAP10130,EL6 Chondrite,Enstatite Chondrites,L5 Chondrite,EL6 Chondrite,EL6 Chondrite,EL6 Chondrite,Ordinary Chondrites,Ordinary Chondrites,Carbonaceous Chondrites,Ordinary Chondrites
+LAR04319,LAR04319,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAR06502,LAR06502,H5 Chondrite,Ordinary Chondrites,EH3 Chondrite,EH3 Chondrite,EH3 Chondrite,EH3 Chondrite,Enstatite Chondrites,Enstatite Chondrites,Enstatite Chondrites,Enstatite Chondrites
+LAR06618,LAR06618,Ureilite,Achondrites,Ureilite,Ureilite,Ureilite,Ureilite,Achondrites,Achondrites,Achondrites,Achondrites
+LAR06621,LAR06621,Howardite,Achondrites,Eucrite (Brecciated),Eucrite (Brecciated),CM2 Chondrite,Eucrite (Brecciated),Achondrites,Achondrites,Carbonaceous Chondrites,Achondrites
+LAR06654,LAR06654,L5 Chondrite,Ordinary Chondrites,L5 Chondrite,EH3 Chondrite,Aubrite,Eucrite (Brecciated),Ordinary Chondrites,Achondrites,Achondrites,Ordinary Chondrites
+LAR06691,LAR06691,Mesosiderite,Stony Irons,Howardite,Mesosiderite,CR2 Chondrite,Howardite,Ordinary Chondrites,Achondrites,Achondrites,Achondrites
+LAR06719,LAR06719,Ureilite,Achondrites,Ureilite,Ureilite,Ureilite,Ureilite,Achondrites,Achondrites,Achondrites,Achondrites
+LAR12128,LAR12128,EH3 Chondrite,Enstatite Chondrites,L3.6 Chondrite,EH3 Chondrite,EH3 Chondrite,EH3 Chondrite,Ordinary Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Ordinary Chondrites
+LAR12244,LAR12244,EH3 Chondrite,Enstatite Chondrites,EH3 Chondrite,EH3 Chondrite,EH3 Chondrite,EH3 Chondrite,Enstatite Chondrites,Enstatite Chondrites,Enstatite Chondrites,Enstatite Chondrites
+LAR12246,LAR12246,CO3 Chondrite,Carbonaceous Chondrites,CO3 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAR12279,LAR12279,EL6 Chondrite,Enstatite Chondrites,EH3 Chondrite,EH3 Chondrite,CV 3.6 Chondrite Reduced,EH3 Chondrite,Enstatite Chondrites,Enstatite Chondrites,Carbonaceous Chondrites,Enstatite Chondrites
+LEW85305,LEW85305,Eucrite (Unbrecciated),Achondrites,Eucrite (Unbrecciated),Eucrite (Unbrecciated),Eucrite (Unbrecciated),Eucrite (Unbrecciated),Achondrites,Achondrites,Achondrites,Achondrites
+LEW85313,LEW85313,Howardite,Achondrites,Howardite,Howardite,Howardite,Howardite,Achondrites,Achondrites,Achondrites,Achondrites
+LEW85441,LEW85313,Howardite,Achondrites,Howardite,Howardite,Eucrite (Polymict),Howardite,Achondrites,Achondrites,Achondrites,Achondrites
+LEW86001,LEW86001,Eucrite (Polymict),Achondrites,Eucrite (Polymict),Eucrite (Polymict),Eucrite (Brecciated),Eucrite (Brecciated),Achondrites,Achondrites,Achondrites,Achondrites
+LEW86002,LEW86002,Eucrite (Brecciated),Achondrites,Eucrite (Polymict),Eucrite (Unbrecciated),Eucrite (Polymict),Eucrite (Polymict),Achondrites,Achondrites,Achondrites,Achondrites
+LEW87006,LEW87006,Mesosiderite,Stony Irons,Mesosiderite,Mesosiderite,Mesosiderite,Mesosiderite,Stony Irons,Stony Irons,Stony Irons,Stony Irons
+LEW87007,LEW87007,Aubrite,Achondrites,Aubrite,Aubrite,Aubrite,Aubrite,Achondrites,Achondrites,Achondrites,Achondrites
+LEW87010,LEW87010,Eucrite (Unbrecciated),Achondrites,Eucrite (Polymict),Eucrite (Unbrecciated),Eucrite (Unbrecciated),Eucrite (Unbrecciated),Achondrites,Achondrites,Achondrites,Achondrites
+LEW87020,LEW87007,Aubrite,Achondrites,Aubrite,Aubrite,Aubrite,Aubrite,Achondrites,Achondrites,Achondrites,Achondrites
+LEW87271,LEW87271,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+LEW87294,LEW87007,Aubrite,Achondrites,Aubrite,Howardite,Howardite,Howardite,Achondrites,Achondrites,Achondrites,Achondrites
+LEW88008,LEW88008,Diogenite,Achondrites,Eucrite (Unbrecciated),Howardite,Eucrite (Brecciated),Howardite,Achondrites,Achondrites,Achondrites,Achondrites
+LEW88011,LEW88011,Diogenite,Achondrites,Aubrite,Eucrite (Brecciated),Eucrite (Brecciated),Eucrite (Brecciated),Achondrites,Achondrites,Achondrites,Achondrites
+LEW88220,LEW88220,L6 Chondrite,Ordinary Chondrites,CR2 Chondrite,CV 3.6 Chondrite Reduced,Eucrite (Unbrecciated),CV 3.6 Chondrite Reduced,Achondrites,Carbonaceous Chondrites,Achondrites,Achondrites
+LEW88772,LEW88772,Ureilite,Achondrites,Ureilite,Ureilite,Ureilite,Ureilite,Achondrites,Achondrites,Achondrites,Achondrites
+LEW90500,LEW90500,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+LON94100,LON94100,EL6 Chondrite,Enstatite Chondrites,EL6 Chondrite,EL6 Chondrite,EL6 Chondrite,EL6 Chondrite,Enstatite Chondrites,Enstatite Chondrites,Enstatite Chondrites,Enstatite Chondrites
+MAC02658,MAC02658,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MAC02666,MAC02666,Howardite,Achondrites,Howardite,Howardite,Howardite,Howardite,Achondrites,Achondrites,Achondrites,Achondrites
+MAC02701,MAC02701,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MAC02820,MAC02820,CM1/2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MAC02869,MAC02869,CM1 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MAC041169,MAC041169,Eucrite (Unbrecciated),Achondrites,Eucrite (Unbrecciated),Diogenite,Eucrite (Unbrecciated),Eucrite (Unbrecciated),Achondrites,Achondrites,Achondrites,Achondrites
+MAC041219,MAC041219,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MAC87302,MAC87302,L4 Chondrite,Ordinary Chondrites,L3.8 Chondrite,L3.6 Chondrite,CK5 Chondrite,CK5 Chondrite,Ordinary Chondrites,Ordinary Chondrites,Carbonaceous Chondrites,Ordinary Chondrites
+MAC88100,MAC88100,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MAC88101,MAC88101,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MAC88176,MAC88176,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MCY05231,MCY05231,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MET00424,MET00424,Diogenite,Achondrites,Diogenite,Diogenite,Diogenite,Diogenite,Achondrites,Achondrites,Achondrites,Achondrites
+MET00425,MET00425,Diogenite,Achondrites,Diogenite,Diogenite,Diogenite,Diogenite,Achondrites,Achondrites,Achondrites,Achondrites
+MET00426,MET00426,CR2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CR2 Chondrite,CK4 Chondrite,CK4 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL05069,MIL05069,EH3 Chondrite,Enstatite Chondrites,CM2 Chondrite,EH3 Chondrite,L3.5 Chondrite,L3.5 Chondrite,Carbonaceous Chondrites,Ordinary Chondrites,Ordinary Chondrites,Carbonaceous Chondrites
+MIL05119,MIL05119,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL05152,MIL05152,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL07268,MIL07268,LL6 Chondrite,Ordinary Chondrites,L5 Chondrite,Aubrite,L4 Chondrite,L4 Chondrite,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites
+MIL07310,MIL07310,CM1/2 Chondrite,Carbonaceous Chondrites,CM1 Chondrite,CM1 Chondrite,CM2 Chondrite,CM1 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL07447,MIL07447,Ureilite,Achondrites,Ureilite,Ureilite,Ureilite,Ureilite,Achondrites,Achondrites,Achondrites,Achondrites
+MIL07513,MIL07513,CR2 Chondrite,Carbonaceous Chondrites,CV 3.7 Chondrite Oxidized A,CV 3.7 Chondrite Oxidized A,CV 3.7 Chondrite Oxidized A,CV 3.7 Chondrite Oxidized A,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL07570,MIL07570,LL6 Chondrite,Ordinary Chondrites,CK5 Chondrite,CK5 Chondrite,L5 Chondrite,CK5 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Ordinary Chondrites,Carbonaceous Chondrites
+MIL07662,MIL07662,Eucrite (Brecciated),Achondrites,Eucrite (Brecciated),Eucrite (Brecciated),Eucrite (Brecciated),Eucrite (Brecciated),Achondrites,Achondrites,Achondrites,Achondrites
+MIL07672,MIL07672,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL07702,MIL07672,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL090073,MIL090073,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL090076,MIL090076,Ureilite,Achondrites,Ureilite,Ureilite,Ureilite,Ureilite,Achondrites,Achondrites,Achondrites,Achondrites
+MIL090169,MIL090169,L4 Chondrite,Ordinary Chondrites,L3.8 Chondrite,L3.8 Chondrite,H5 Chondrite,L3.8 Chondrite,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites
+MIL090180,MIL090180,L Chondrite (Impact Melt),Ordinary Chondrites,EH3 Chondrite,EH3 Chondrite,EH3 Chondrite,EH3 Chondrite,Carbonaceous Chondrites,Ordinary Chondrites,Enstatite Chondrites,Carbonaceous Chondrites
+MIL090440,MIL090440,CM1/2 Chondrite,Carbonaceous Chondrites,CM1/2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL090443,MIL090443,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL090495,MIL090495,L6 Chondrite,Ordinary Chondrites,H5 Chondrite,L6 Chondrite,CV 3.7 Chondrite Oxidized A,CV 3.7 Chondrite Oxidized A,Ordinary Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Ordinary Chondrites
+MIL090660,MIL090660,LL6 Chondrite,Ordinary Chondrites,CK6 Chondrite,CK6 Chondrite,H5 Chondrite,CK6 Chondrite,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites
+MIL090871,MIL090871,L6 Chondrite,Ordinary Chondrites,L6 Chondrite,L6 Chondrite,L6 Chondrite,L6 Chondrite,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites
+MIL090948,MIL090948,LL6 Chondrite,Ordinary Chondrites,L6 Chondrite,L6 Chondrite,L6 Chondrite,L6 Chondrite,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites
+MIL090995,MIL090995,Diogenite,Achondrites,Howardite,Howardite,CO3.05 Chondrite,Howardite,Achondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Achondrites
+MIL11053,MIL11053,L6 Chondrite,Ordinary Chondrites,L6 Chondrite,L6 Chondrite,L6 Chondrite,L6 Chondrite,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites
+MIL11100,MIL11100,Howardite,Achondrites,Howardite,Howardite,Howardite,Howardite,Achondrites,Achondrites,Achondrites,Achondrites
+MIL11272,MIL11272,CM1/2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13005,MIL13005,CM1/2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13032,MIL13032,CV 3.7 Chondrite Oxidized A,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13062,MIL13062,CK5 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13065,MIL13065,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13067,MIL13032,CV 3.7 Chondrite Oxidized A,Carbonaceous Chondrites,CV 3.7 Chondrite Oxidized A,CV 3.7 Chondrite Oxidized A,CV 3.7 Chondrite Oxidized A,CV 3.7 Chondrite Oxidized A,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13118,MIL13032,CV 3.7 Chondrite Oxidized A,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13137,MIL13137,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13211,MIL13211,EH3 Chondrite,Enstatite Chondrites,EH3 Chondrite,EH3 Chondrite,EH3 Chondrite,EH3 Chondrite,Enstatite Chondrites,Enstatite Chondrites,Carbonaceous Chondrites,Enstatite Chondrites
+MIL13233,MIL13233,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13241,MIL13032,CV 3.7 Chondrite Oxidized A,Carbonaceous Chondrites,CM1 Chondrite,CM1 Chondrite,CM1 Chondrite,CM1 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13247,MIL13247,CK6 Chondrite,Carbonaceous Chondrites,CK5 Chondrite,L6 Chondrite,CK5 Chondrite,CK5 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13269,MIL13269,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13322,MIL13322,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13326,MIL13326,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13328,MIL13032,CV 3.7 Chondrite Oxidized A,Carbonaceous Chondrites,CV 3.7 Chondrite Oxidized A,CV 3.6 Chondrite Reduced,CV 3.6 Chondrite Reduced,CV 3.6 Chondrite Reduced,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13329,MIL13329,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13330,MIL13330,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL15031,MIL15031,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL15053,MIL15053,L3.5 Chondrite,Ordinary Chondrites,CV 3.6 Chondrite Reduced,L3.6 Chondrite,CV 3.6 Chondrite Reduced,CV 3.6 Chondrite Reduced,Carbonaceous Chondrites,Achondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL15181,MIL15181,Mesosiderite,Stony Irons,CV 3.6 Chondrite Reduced,Mesosiderite,Mesosiderite,Mesosiderite,Carbonaceous Chondrites,Stony Irons,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL15230,MIL13032,CV 3.7 Chondrite Oxidized A,Carbonaceous Chondrites,CM2 Chondrite,CV 3.6 Chondrite Reduced,CV 3.6 Chondrite Reduced,CV 3.6 Chondrite Reduced,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL15307,MIL15307,CK5 Chondrite,Carbonaceous Chondrites,CV 3.6 Chondrite Reduced,EH3 Chondrite,CK5 Chondrite,CV 3.6 Chondrite Reduced,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL15328,MIL15328,CR2 Chondrite,Carbonaceous Chondrites,Ureilite,Ureilite,Ureilite,Ureilite,Carbonaceous Chondrites,Achondrites,Achondrites,Achondrites
+MIL15381,MIL15381,CV 3.6 Chondrite Reduced,Carbonaceous Chondrites,CR2 Chondrite,CV 3.6 Chondrite Reduced,CV 3.6 Chondrite Reduced,CV 3.6 Chondrite Reduced,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL15550,MIL15550,H5 Chondrite,Ordinary Chondrites,CV 3.6 Chondrite Reduced,L3.6 Chondrite,L5 Chondrite,CV 3.6 Chondrite Reduced,Carbonaceous Chondrites,Ordinary Chondrites,Ordinary Chondrites,Carbonaceous Chondrites
+PAT10308,PAT10308,H5 Chondrite,Ordinary Chondrites,Mesosiderite,H5 Chondrite,CV 3.7 Chondrite Oxidized A,CV 3.7 Chondrite Oxidized A,Stony Irons,Ordinary Chondrites,Carbonaceous Chondrites,Ordinary Chondrites
+PCA02008,PCA02008,Diogenite,Achondrites,Howardite,Howardite,Aubrite,Howardite,Achondrites,Achondrites,Achondrites,Achondrites
+PCA02017,PCA02008,Diogenite,Achondrites,Howardite,Diogenite,CK5 Chondrite,Diogenite,Achondrites,Achondrites,Carbonaceous Chondrites,Achondrites
+PCA82501,PCA82501,Eucrite (Unbrecciated),Achondrites,Eucrite (Polymict),Eucrite (Unbrecciated),Eucrite (Unbrecciated),Eucrite (Unbrecciated),Achondrites,Achondrites,Achondrites,Achondrites
+PCA82506,PCA82506,Ureilite,Achondrites,Ureilite,Ureilite,Ureilite,Ureilite,Achondrites,Achondrites,Achondrites,Achondrites
+PCA91077,PCA91077,Diogenite,Achondrites,Diogenite,Howardite,Diogenite,Diogenite,Achondrites,Achondrites,Achondrites,Achondrites
+QUE93005,QUE93005,CM2 Chondrite,Carbonaceous Chondrites,CM1 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE93007,QUE93007,CK5 Chondrite,Carbonaceous Chondrites,CK5 Chondrite,CK5 Chondrite,CK5 Chondrite,CK5 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE93009,QUE93009,Diogenite,Achondrites,Howardite,Diogenite,Diogenite,Diogenite,Achondrites,Achondrites,Achondrites,Achondrites
+QUE93018,QUE93005,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM1/2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE93520,QUE93520,L3.5 Chondrite,Ordinary Chondrites,L3.4 Chondrite,CR2 Chondrite,L3.5 Chondrite,L3.5 Chondrite,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites,Ordinary Chondrites
+QUE93607,QUE93607,L3.5 Chondrite,Ordinary Chondrites,L3.4 Chondrite,CO3.05 Chondrite,L3.5 Chondrite,CO3.05 Chondrite,Ordinary Chondrites,Carbonaceous Chondrites,Ordinary Chondrites,Ordinary Chondrites
+QUE93639,QUE93639,CV 3.7 Chondrite Oxidized A,Carbonaceous Chondrites,CO3 Chondrite,CV 3.7 Chondrite Oxidized A,CV 3.7 Chondrite Oxidized A,CV 3.7 Chondrite Oxidized A,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE93723,QUE93723,Howardite,Achondrites,Howardite,Howardite,Howardite,Howardite,Achondrites,Achondrites,Achondrites,Achondrites
+QUE94537,QUE94537,L3.6 Chondrite,Ordinary Chondrites,L3.5 Chondrite,CO3.05 Chondrite,L3.4 Chondrite,CO3.05 Chondrite,Ordinary Chondrites,Carbonaceous Chondrites,Ordinary Chondrites,Ordinary Chondrites
+QUE94616,QUE94616,Howardite,Achondrites,Eucrite (Polymict),Howardite,Howardite,Howardite,Achondrites,Achondrites,Achondrites,Achondrites
+QUE94688,QUE93639,CV 3.7 Chondrite Oxidized A,Carbonaceous Chondrites,CO3 Chondrite,CR2 Chondrite,CV 3.7 Chondrite Oxidized A,CV 3.7 Chondrite Oxidized A,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE97002,QUE97002,Howardite,Achondrites,Howardite,Eucrite (Brecciated),Eucrite (Polymict),Eucrite (Polymict),Achondrites,Achondrites,Achondrites,Achondrites
+QUE97416,QUE97416,CO3 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CO3.05 Chondrite,CO3.05 Chondrite,CO3.05 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE97430,QUE97430,Eucrite (Brecciated),Achondrites,Eucrite (Brecciated),Eucrite (Brecciated),Eucrite (Brecciated),Eucrite (Brecciated),Achondrites,Achondrites,Achondrites,Achondrites
+QUE97613,QUE97613,L5 Chondrite,Ordinary Chondrites,Eucrite (Brecciated),L3.6 Chondrite,Eucrite (Brecciated),Eucrite (Brecciated),Achondrites,Ordinary Chondrites,Achondrites,Achondrites
+QUE97676,QUE97676,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE99005,QUE99005,Eucrite (Brecciated),Achondrites,Eucrite (Brecciated),Eucrite (Brecciated),CK5 Chondrite,Eucrite (Brecciated),Achondrites,Achondrites,Achondrites,Achondrites
+QUE99342,QUE99342,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE99355,QUE99342,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+RBT03523,RBT03523,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+RBT04133,RBT04133,CV 3.6 Chondrite Reduced,Carbonaceous Chondrites,CR2 Chondrite,CR2 Chondrite,CR2 Chondrite,CR2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+RBT04143,RBT04133,CV 3.6 Chondrite Reduced,Carbonaceous Chondrites,CV 3.7 Chondrite Oxidized A,CR2 Chondrite,L3.5 Chondrite,L3.5 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Ordinary Chondrites,Carbonaceous Chondrites
+RBT04302,RBT04133,CV 3.6 Chondrite Reduced,Carbonaceous Chondrites,CK4 Chondrite,CV 3.7 Chondrite Oxidized A,CK4 Chondrite,CK4 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+RKP92403,RKP92403,Eucrite (Brecciated),Achondrites,Eucrite (Polymict),Howardite,Eucrite (Brecciated),Eucrite (Brecciated),Achondrites,Achondrites,Achondrites,Achondrites
+SAN03473,SAN03473,Diogenite,Achondrites,Diogenite,Diogenite,Diogenite,Diogenite,Achondrites,Achondrites,Achondrites,Achondrites
+SCO06013,SCO06012,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+SCO06014,SCO06012,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+SCO06041,SCO06041,Eucrite (Brecciated),Achondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Achondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+SCO06042,SCO06012,CM2 Chondrite,Carbonaceous Chondrites,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites,Carbonaceous Chondrites
+SZA12430,SZA12430,CK4 Chondrite,Carbonaceous Chondrites,L5 Chondrite,L6 Chondrite,CO3 Chondrite,L5 Chondrite,Ordinary Chondrites,Ordinary Chondrites,Carbonaceous Chondrites,Ordinary Chondrites

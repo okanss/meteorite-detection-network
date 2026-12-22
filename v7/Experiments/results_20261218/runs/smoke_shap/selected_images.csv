@@ -1,0 +1,3 @@
+image_id,pred_fine,conf,fine_label,coarse_label,illumination,meteorite_id,correct,conf_bin,stratum
+alha81011xn.jpg,Eucrite (Polymict),0.18463534,Eucrite (Polymict),Achondrites,XPL,ALH81011,True,low,Achondrites|True|low|XPL
+ALH81312xn2.jpg,L3.5 Chondrite,0.3926015,CM2 Chondrite,Carbonaceous Chondrites,XPL,ALH81312,False,high,Carbonaceous Chondrites|False|high|XPL

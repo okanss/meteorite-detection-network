@@ -1,0 +1,778 @@
+image_id,true_coarse_label,pred_coarse_label
+ALHA77256xn.jpg,Achondrites,Achondrites
+ALHA77256xn1.jpg,Achondrites,Achondrites
+ALHA77256ppl.jpg,Achondrites,Achondrites
+ALHA77256ppl1.jpg,Achondrites,Achondrites
+ALHA77256refl1.jpg,Achondrites,Carbonaceous Chondrites
+alha77257xn.jpg,Achondrites,Achondrites
+alha77257ppl.jpg,Achondrites,Achondrites
+ALH78019xn.jpg,Achondrites,Achondrites
+ALH78019ppl.jpg,Achondrites,Achondrites
+ALHA78262xn.jpg,Achondrites,Achondrites
+ALHA78262ppl.jpg,Achondrites,Achondrites
+alha81011xn.jpg,Achondrites,Achondrites
+alha81011ppl.jpg,Achondrites,Achondrites
+ALH81312_xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+ALH81312xn2.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+ALH81312ppl2.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+ALH81312_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+ALH81312_refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+ALH81312refl2.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+ALH83014xn.jpg,Achondrites,Achondrites
+ALH83014ppl.jpg,Achondrites,Achondrites
+ALH83035_ppl.jpg,Ordinary Chondrites,Carbonaceous Chondrites
+DNG06004xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DNG06004ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM08003_12_25_xn.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM08003_12_25_ppl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM08003_12_25_refl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM08010CM2_5x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM08010CM2_5x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM08011Euc_5x_xpl.jpg,Achondrites,Ordinary Chondrites
+DOM08011Euc_5x_ppl.jpg,Achondrites,Ordinary Chondrites
+DOM08011Euc_2_5x_ppl.jpg,Achondrites,Carbonaceous Chondrites
+DOM08013CM2_5x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM08013CM2_5x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM08015CM2_5x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM08015CM2_5x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM08016_2.5XNCM.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM08016_2.5PPLCM.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM08016_2.5REFCM.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM08027_1pt25x_xpl.jpg,Ordinary Chondrites,Ordinary Chondrites
+DOM08027_1pt25x_ppl.jpg,Ordinary Chondrites,Carbonaceous Chondrites
+DOM08027_1pt25x_rl.jpg,Ordinary Chondrites,Carbonaceous Chondrites
+DOM08027_2pt5x_xpl.jpg,Ordinary Chondrites,Ordinary Chondrites
+DOM08027_2pt5x_ppl.jpg,Ordinary Chondrites,Carbonaceous Chondrites
+DOM08027_2pt5x_rl.jpg,Ordinary Chondrites,Carbonaceous Chondrites
+DOM10102_1pt25x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM10102_1pt25x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM10102_1pt25x_rl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM10102_2pt5x_xpl.jpg,Carbonaceous Chondrites,Ordinary Chondrites
+DOM10102_2pt5x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM10102_2pt5x_rl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+dom10122c2_1pt25x_rl.jpg,Stony Irons,Enstatite Chondrites
+dom10122c2_2pt5x_rl.jpg,Stony Irons,Ordinary Chondrites
+DOM10257c2_1pt25x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM10257c2_2pt5x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM10257c2_1pt25x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM10257c2_2pt5x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM10257c2_1pt25x_rl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM10257c2_2pt5x_rl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM10350_1pt25x_xpl.jpg,Achondrites,Achondrites
+DOM10350_1pt25x_ppl.jpg,Achondrites,Achondrites
+DOM10350_1pt25x_rl.jpg,Achondrites,Achondrites
+DOM10350_2pt5x_xpl.jpg,Achondrites,Achondrites
+DOM10350_2pt5x_ppl.jpg,Achondrites,Achondrites
+DOM10350_2pt5x_rl.jpg,Achondrites,Achondrites
+DOM10351_1pt25x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM10351_1pt25x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM10351_1pt25x_rl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM10351_2pt5x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM10351_2pt5x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM10351_2pt5x_rl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM10900_1pt25x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM10900_1pt25x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM10900_2pt5x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM10900_2pt5x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM10900_2pt5x_rl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM14169c2_2pt5x_XPL.jpg,Achondrites,Achondrites
+DOM14169c2_5x_XPL.jpg,Achondrites,Achondrites
+DOM14169c2_2pt5x_PPL.jpg,Achondrites,Achondrites
+DOM14169c2_5x_PPL.jpg,Achondrites,Achondrites
+DOM14169c2_2pt5x_RL.jpg,Achondrites,Achondrites
+DOM14169c2_5x_RL.jpg,Achondrites,Achondrites
+DOM14225c2_1pt25x_XPL.jpg,Ordinary Chondrites,Ordinary Chondrites
+DOM14225c2_1pt25x_PPL.jpg,Ordinary Chondrites,Ordinary Chondrites
+DOM14225c2_1pt25x_RL.jpg,Ordinary Chondrites,Ordinary Chondrites
+DOM14289c2_1pt25x_XPL.jpg,Achondrites,Carbonaceous Chondrites
+DOM14289c2_2pt5x_XPL.jpg,Achondrites,Carbonaceous Chondrites
+DOM14289c2_5x_XPL.jpg,Achondrites,Carbonaceous Chondrites
+DOM14289c2_1pt25x_PPL.jpg,Achondrites,Achondrites
+DOM14289c2_1pt25x_RL.jpg,Achondrites,Carbonaceous Chondrites
+DOM14289c4_2pt5x_RL.jpg,Achondrites,Carbonaceous Chondrites
+DOM14359c2_2pt5x_XPL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM14359c2_5x_XPL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM14359c2_2pt5x_PPL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM14359c2_5x_PPL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM14359c2_2pt5x_RL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM14359c2_5x_RL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM18070-5X-xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM18070-5X-ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM18071c2_2pt5x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM18071c2_2pt5x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM18166c2_2pt5x_xpl.jpg,Ordinary Chondrites,Ordinary Chondrites
+DOM18166c2_2pt5x_ppl.jpg,Ordinary Chondrites,Achondrites
+DOM18293-5X-xn.jpg,Achondrites,Achondrites
+DOM18293-5X-ppl.jpg,Achondrites,Achondrites
+DOM18420c2_5x_xpl_Medium_Resolution.JPG,Ordinary Chondrites,Ordinary Chondrites
+DOM18420c2_5x_ppl_Medium_Resolution.JPG,Ordinary Chondrites,Ordinary Chondrites
+DOM18420c2_5x_rl_Medium_Resolution.JPG,Ordinary Chondrites,Ordinary Chondrites
+DOM18441c2_5x_xpl_Medium_Resolution.JPG,Ordinary Chondrites,Ordinary Chondrites
+DOM18441c2_5x_ppl_Medium_Resolution.JPG,Ordinary Chondrites,Achondrites
+DOM18441c2_5x_rl_Medium_Resolution.JPG,Ordinary Chondrites,Ordinary Chondrites
+DOM18447c2_5x_xpl_Medium_Resolution.JPG,Ordinary Chondrites,Ordinary Chondrites
+DOM18447c2_5x_ppl_Medium_Resolution.JPG,Ordinary Chondrites,Ordinary Chondrites
+DOM18447c2_5x_rl_Medium_Resolution.JPG,Ordinary Chondrites,Carbonaceous Chondrites
+DOM18506c2_5x_xpl_Medium_Resolution.JPG,Ordinary Chondrites,Ordinary Chondrites
+DOM18506c2_5x_ppl_Medium_Resolution.JPG,Ordinary Chondrites,Achondrites
+DOM18506c2_5x_rl_Medium_Resolution.JPG,Ordinary Chondrites,Achondrites
+DOM18530c2_5x_xpl_Medium_Resolution.JPG,Ordinary Chondrites,Carbonaceous Chondrites
+DOM18530c2_5x_ppl_Medium_Resolution.JPG,Ordinary Chondrites,Ordinary Chondrites
+DOM18530c2_5x_rl_Medium_Resolution.JPG,Ordinary Chondrites,Ordinary Chondrites
+DOM18629c2_1pt25x_xpl.jpg,Achondrites,Achondrites
+DOM18629c2_1pt25x_ppl.jpg,Achondrites,Achondrites
+DOM18789c2_5x_xpl_Medium_Resolution.JPG,Achondrites,Achondrites
+DOM18789c2_5x_ppl_Medium_Resolution.JPG,Achondrites,Achondrites
+Thin_Section_DOM_19_011_2_PPL_30X_medium_resolution.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+Thin_Section_DOM_19_011_2_REF_30X_medium_resolution.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+Thin_Section_DOM_19_011_2_XN_30X_medium_resolution.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM19019_2_5x_xpl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM19019_2_5x_ppl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM19019_2_5x_rl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM19069_2_5x_xpl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM19069_2_5x_ppl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM19069_2_5x_rl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+DOM19346_2_5x_xpl.JPG,Achondrites,Achondrites
+DOM19346_2_5x_ppl.JPG,Achondrites,Achondrites
+DOM19346_2_5x_rl.JPG,Achondrites,Ordinary Chondrites
+EET16129c2_2pt5x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+EET16129c2_2pt5x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+EET16129c2_2pt5x_rl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+EET16154-5X-xn.jpg,Ordinary Chondrites,Ordinary Chondrites
+EET16154-5X-ppl.jpg,Ordinary Chondrites,Ordinary Chondrites
+EET16154-5X-refl.jpg,Ordinary Chondrites,Ordinary Chondrites
+eeta79006xn.jpg,Achondrites,Achondrites
+eeta79006ppl.jpg,Achondrites,Achondrites
+eet82600xn.jpg,Achondrites,Carbonaceous Chondrites
+eet82600ppl.jpg,Achondrites,Achondrites
+EET83225xn.jpg,Achondrites,Achondrites
+EET83225ppl.jpg,Achondrites,Achondrites
+EET83246xn.jpg,Achondrites,Achondrites
+EET83246ppl.jpg,Achondrites,Achondrites
+EET83254ppl.JPG,Enstatite Chondrites,Enstatite Chondrites
+EET83254xn.JPG,Enstatite Chondrites,Enstatite Chondrites
+EET83307xn.JPG,Enstatite Chondrites,Enstatite Chondrites
+EET83307ppl.JPG,Enstatite Chondrites,Enstatite Chondrites
+EET83322xn.JPG,Enstatite Chondrites,Enstatite Chondrites
+EET83322ppl.JPG,Enstatite Chondrites,Enstatite Chondrites
+eet83334xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+eet83334ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+EET83334refl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+eet87512xn.jpg,Achondrites,Achondrites
+EET87512ppl.jpg,Achondrites,Achondrites
+eet87528xn.jpg,Achondrites,Achondrites
+eet87528ppl.jpg,Achondrites,Achondrites
+EET87530xn.jpg,Achondrites,Achondrites
+EET87530ppl.jpg,Achondrites,Achondrites
+EET87530refl.jpg,Achondrites,Achondrites
+eet87542xn.jpg,Achondrites,Achondrites
+eet87542ppl.jpg,Achondrites,Achondrites
+EET90021xn.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+EET90021ppl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+EET90021refl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+eet90029xn.jpg,Achondrites,Achondrites
+eet90029ppl.jpg,Achondrites,Achondrites
+eet90029refl.jpg,Achondrites,Carbonaceous Chondrites
+EET90542xn.jpg,Ordinary Chondrites,Carbonaceous Chondrites
+EET90542ppl.jpg,Ordinary Chondrites,Ordinary Chondrites
+eet92004xn.jpg,Achondrites,Achondrites
+eet92004ppl.jpg,Achondrites,Achondrites
+eet92004refl.jpg,Achondrites,Achondrites
+eet92014xn.jpg,Achondrites,Achondrites
+eet92014ppl.jpg,Achondrites,Achondrites
+eet92015xn.jpg,Achondrites,Achondrites
+eet92015ppl.jpg,Achondrites,Achondrites
+eet92023xn.jpg,Achondrites,Achondrites
+eet92023ppl.jpg,Achondrites,Achondrites
+eet92023refl.jpg,Achondrites,Achondrites
+eet92126xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+EET92126ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+EET96003-xpl.jpg,Achondrites,Achondrites
+EET96003_2_5xn.JPG,Achondrites,Achondrites
+EET96004-xpl.jpg,Achondrites,Achondrites
+EET96004_2_5xn.JPG,Achondrites,Ordinary Chondrites
+EET96018-xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+EET96018_2_5xn.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+EET96018-ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+EET96018_2_5ppl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+EET96077_2_5xn.JPG,Enstatite Chondrites,Achondrites
+EET96263_2_5xn.JPG,Ordinary Chondrites,Achondrites
+EET_99_443_6_PPL_30X.jpg,Achondrites,Achondrites
+EET_99_443_6_REF_30X.jpg,Achondrites,Achondrites
+EET_99_443_6_XN_30X.jpg,Achondrites,Achondrites
+GRA06100xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+GRA06100ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+GRA06131refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+gra06158xn.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+gra06158ppl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+GRA06178L3_5_2.5x_xpl.jpg,Ordinary Chondrites,Ordinary Chondrites
+GRA06178L3_5_2.5x_ppl.jpg,Ordinary Chondrites,Carbonaceous Chondrites
+GRA95229-xpl.jpg,Carbonaceous Chondrites,Ordinary Chondrites
+GRA95229_2_5xn.JPG,Carbonaceous Chondrites,Enstatite Chondrites
+GRA95229-ppl.jpg,Carbonaceous Chondrites,Ordinary Chondrites
+GRA95229_2_5ppl.JPG,Carbonaceous Chondrites,Ordinary Chondrites
+GRA98033_2_5xn.JPG,Achondrites,Achondrites
+GRA98046_1_25xn.jpg,Ordinary Chondrites,Achondrites
+GRA98049_1_25xn.jpg,Ordinary Chondrites,Carbonaceous Chondrites
+GRA98109_1_25xn.jpg,Ordinary Chondrites,Carbonaceous Chondrites
+gro06059xn.JPG,Achondrites,Achondrites
+gro06059ppl.JPG,Achondrites,Achondrites
+GRO17009-5X-xn.jpg,Ordinary Chondrites,Ordinary Chondrites
+GRO17009-5X-ppl.jpg,Ordinary Chondrites,Ordinary Chondrites
+GRO17009-5X-refl.jpg,Ordinary Chondrites,Ordinary Chondrites
+GRO17026-5X-xn.jpg,Ordinary Chondrites,Ordinary Chondrites
+GRO17026-5X-ppl.jpg,Ordinary Chondrites,Ordinary Chondrites
+GRO17026-5X-refl.jpg,Ordinary Chondrites,Carbonaceous Chondrites
+GRO17039_2.5_xn.jpg,Achondrites,Achondrites
+GRO17039_2.5_ppl.jpg,Achondrites,Achondrites
+GRO17059_2.5_xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+GRO17059_2.5_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+GRO17059_2.5_refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+GRO17060c2_5x_xn.JPG,Enstatite Chondrites,Ordinary Chondrites
+GRO17060c2_5x_ppl.JPG,Enstatite Chondrites,Ordinary Chondrites
+GRO17060c2_5x_refl.JPG,Enstatite Chondrites,Ordinary Chondrites
+GRO17119c2_5x_xpl.JPG,Achondrites,Ordinary Chondrites
+GRO17119c2_5x_ppl.JPG,Achondrites,Ordinary Chondrites
+GRO17119c2_5x_rl.JPG,Achondrites,Ordinary Chondrites
+GRO17167-5X-xn.jpg,Ordinary Chondrites,Carbonaceous Chondrites
+GRO17167-5X-ppl.jpg,Ordinary Chondrites,Carbonaceous Chondrites
+GRO17167-5X-refl.jpg,Ordinary Chondrites,Ordinary Chondrites
+GRO17168_2.5_xn.jpg,Achondrites,Carbonaceous Chondrites
+GRO17168_2.5_ppl.jpg,Achondrites,Carbonaceous Chondrites
+GRO17168_5x_ppl.jpg,Achondrites,Carbonaceous Chondrites
+GRO17169_2.5_xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+GRO17169_2.5_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+GRO17169_2.5_refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+GRO17169_5x_refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+GRO17177-5X-xn.jpg,Ordinary Chondrites,Carbonaceous Chondrites
+GRO17177-5X-ppl.jpg,Ordinary Chondrites,Carbonaceous Chondrites
+GRO17177-5X-refl.jpg,Ordinary Chondrites,Ordinary Chondrites
+GRO17211_2.5_xn.jpg,Achondrites,Achondrites
+GRO17211_5x_xn.jpg,Achondrites,Carbonaceous Chondrites
+GRO17211_2.5_ppl.jpg,Achondrites,Achondrites
+GRO95575-xpl.jpg,Achondrites,Achondrites
+GRO95575_2_5xn.JPG,Achondrites,Achondrites
+GRO95575xn.jpg,Achondrites,Ordinary Chondrites
+gro95575ppl.jpg,Achondrites,Achondrites
+GRO95626-xpl.jpg,Enstatite Chondrites,Ordinary Chondrites
+GRO95626xn.JPG,Enstatite Chondrites,Enstatite Chondrites
+GRO95626_2_5xn.JPG,Enstatite Chondrites,Ordinary Chondrites
+GRO95626ppl.JPG,Enstatite Chondrites,Enstatite Chondrites
+GRO95645-xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+GRO95645_2_5xn.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+GRO95645-ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+GRO95645_2_5ppl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP02239_xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP02239_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP02239_refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP02333_xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP02333_ppl_.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP02333_refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP02336_xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP02336_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP02336_refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP02349_xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP02349_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP02349_refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP_031009_4_PPL_30X.jpg,Ordinary Chondrites,Achondrites
+LAP_031009_4_REF_30X.jpg,Ordinary Chondrites,Achondrites
+LAP_031009_4_XN_30X.jpg,Ordinary Chondrites,Achondrites
+LAP031022_xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP031022_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP031022_refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP_031316_8_PPL_30X.jpg,Achondrites,Achondrites
+LAP_031316_8_REF_30X.jpg,Achondrites,Achondrites
+LAP_031316_8_XN_30X.jpg,Achondrites,Achondrites
+LAP031371_xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP031371_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP031371_refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+Thin_Section_LAP_03_587_9_PPL_30X_medium_resolution.jpg,Achondrites,Achondrites
+Thin_Section_LAP_03_587_9_REF_30X_medium_resolution.jpg,Achondrites,Achondrites
+Thin_Section_LAP_03_587_9_XN_30X_medium_resolution.jpg,Achondrites,Achondrites
+LAP03784_xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP03784_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP03784_refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP03786_xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP03786_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP03786_refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP04521xn.jpg,Ordinary Chondrites,Carbonaceous Chondrites
+LAP04521ppl.jpg,Ordinary Chondrites,Carbonaceous Chondrites
+LAP04521refl.jpg,Ordinary Chondrites,Carbonaceous Chondrites
+LAP04572xn2.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP04572xn1.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP04572ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP04572ppl2.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP04572refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+lap04720xn.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+lap04720ppl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+lap04720refl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+lap04721xn.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+lap04721ppl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP04741refl.jpg,Ordinary Chondrites,Ordinary Chondrites
+lap04754xn.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+lap04754ppl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP10030_1pt25x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP10030_1pt25x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP10030_1pt25x_rl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP10030_2pt5x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP10030_2pt5x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP10030_2pt5x_rl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP10030_xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP10030_xn2.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP10030_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP10030_ppl2.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP10030_refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP10030_refl2.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAP10115c2_2pt5x_xpl.jpg,Ordinary Chondrites,Ordinary Chondrites
+LAP10115c2_1pt25x_xpl.jpg,Ordinary Chondrites,Ordinary Chondrites
+LAP10115c2_2pt5x_ppl.jpg,Ordinary Chondrites,Ordinary Chondrites
+LAP10115c2_1pt25x_ppl.jpg,Ordinary Chondrites,Ordinary Chondrites
+LAP10115c2_2pt5x_rl.jpg,Ordinary Chondrites,Ordinary Chondrites
+LAP10115c2_1pt25x_rl.jpg,Ordinary Chondrites,Ordinary Chondrites
+LAR06401_2.5XN.jpg,Ordinary Chondrites,Ordinary Chondrites
+LAR06401_2.5PPL.jpg,Ordinary Chondrites,Enstatite Chondrites
+LAR06401_1.25PPL.jpg,Ordinary Chondrites,Carbonaceous Chondrites
+LAR06507_2.5XN_LLIM.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAR06507_2.5PPL.jpg,Carbonaceous Chondrites,Ordinary Chondrites
+LAR06507_2.5PPL_LLIM.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LAR06512MESO_2.5x_xpl.jpg,Stony Irons,Stony Irons
+LAR06512MESO_2.5x_ppl.jpg,Stony Irons,Achondrites
+LAR06512MESO_5x_xpl.jpg,Stony Irons,Stony Irons
+LAR06512MESO_5x_ppl.jpg,Stony Irons,Achondrites
+LAR06654LIM_2.5x_xpl.jpg,Ordinary Chondrites,Achondrites
+LAR06654LIM_2.5x_ppl.jpg,Ordinary Chondrites,Achondrites
+LAR06654LIM_5x_xpl.jpg,Ordinary Chondrites,Enstatite Chondrites
+LAR06654LIM_5x_ppl.jpg,Ordinary Chondrites,Achondrites
+LAR12001c2_2pt5x_XPL.jpg,Enstatite Chondrites,Carbonaceous Chondrites
+LAR12001c2_5x_XPL.jpg,Enstatite Chondrites,Carbonaceous Chondrites
+LAR12001c2_2pt5x_PPL.jpg,Enstatite Chondrites,Carbonaceous Chondrites
+LAR12001c2_5x_PPL.jpg,Enstatite Chondrites,Carbonaceous Chondrites
+LAR12001c2_2pt5x_RL.jpg,Enstatite Chondrites,Enstatite Chondrites
+LAR12001c2_5x_RL.jpg,Enstatite Chondrites,Enstatite Chondrites
+LAR12216c2_2pt5x_XPL.jpg,Ordinary Chondrites,Ordinary Chondrites
+LAR12216c2_5x_XPL.jpg,Ordinary Chondrites,Ordinary Chondrites
+LAR12216c2_2pt5x_PPL.jpg,Ordinary Chondrites,Ordinary Chondrites
+LAR12216c2_5x_PPL.jpg,Ordinary Chondrites,Ordinary Chondrites
+LAR12216c2_2pt5x_RL.jpg,Ordinary Chondrites,Ordinary Chondrites
+LAR12216c2_5x_RL.jpg,Ordinary Chondrites,Ordinary Chondrites
+LAR12244c2_2.5x_xpl.jpg,Enstatite Chondrites,Enstatite Chondrites
+LAR12244c2_5x_xpl.jpg,Enstatite Chondrites,Enstatite Chondrites
+LAR12244c2_2.5x_ppl.jpg,Enstatite Chondrites,Enstatite Chondrites
+LAR12244c2_5x_ppl.jpg,Enstatite Chondrites,Enstatite Chondrites
+LAR12244c2_2.5x_rl.jpg,Enstatite Chondrites,Enstatite Chondrites
+LAR12244c2_5x_rl.jpg,Enstatite Chondrites,Enstatite Chondrites
+LEW85320xn.JPG,Ordinary Chondrites,Achondrites
+LEW85320ppl.JPG,Ordinary Chondrites,Carbonaceous Chondrites
+lew86001xn.jpg,Achondrites,Achondrites
+lew86001ppl.jpg,Achondrites,Achondrites
+lew86216xn.jpg,Achondrites,Carbonaceous Chondrites
+lew86216ppl.jpg,Achondrites,Stony Irons
+LEW86258xn.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+LEW86258_xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LEW86258ppl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+LEW86258_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LEW86258refl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+LEW86258_refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+lew87005xn.jpg,Achondrites,Achondrites
+lew87005ppl.jpg,Achondrites,Achondrites
+lew87006xn.jpg,Stony Irons,Stony Irons
+LEW87006ppl.jpg,Stony Irons,Stony Irons
+LEW87006refl.jpg,Stony Irons,Stony Irons
+LEW_87_007_10_PPL_30X.jpg,Achondrites,Achondrites
+LEW_87_007_10_REF_30X.jpg,Achondrites,Achondrites
+LEW_87_007_10_XN_30X.jpg,Achondrites,Achondrites
+lew87007xn.jpg,Achondrites,Achondrites
+LEW87007ppl.jpg,Achondrites,Achondrites
+LEW87009xn.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+LEW87009refl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+lew87009xn2.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LEW87009ppl2.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+LEW87009ppl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+LEW87009refl2.jpg,Carbonaceous Chondrites,Enstatite Chondrites
+lew87015xn.jpg,Achondrites,Achondrites
+lew87015ppl.jpg,Achondrites,Achondrites
+LEW87016xn.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+LEW87016ppl__1_.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+LEW87016refl__1_.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+LEW_87_020_7_PPL_30X.jpg,Achondrites,Achondrites
+LEW_87_020_7_REF_30X.jpg,Achondrites,Achondrites
+LEW_87_020_7_XN_30X.jpg,Achondrites,Achondrites
+LEW87020xn.jpg,Achondrites,Achondrites
+lew87020ppl.jpg,Achondrites,Achondrites
+lew87053xn.jpg,Achondrites,Achondrites
+lew87053ppl.jpg,Achondrites,Achondrites
+LEW87119xn.JPG,Enstatite Chondrites,Enstatite Chondrites
+LEW87119xn2.JPG,Enstatite Chondrites,Enstatite Chondrites
+LEW87119ppl2.JPG,Enstatite Chondrites,Enstatite Chondrites
+LEW87119ppl.JPG,Enstatite Chondrites,Enstatite Chondrites
+LEW87148xn.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+LEW87148ppl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+LEW87148refl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+LEW_87_294_4_PPL_30X.jpg,Achondrites,Achondrites
+LEW_87_294_4_REF_30X.jpg,Achondrites,Achondrites
+LEW_87_294_4_XN_30X.jpg,Achondrites,Achondrites
+lew87294xn.jpg,Achondrites,Carbonaceous Chondrites
+LEW87294ppl.jpg,Achondrites,Achondrites
+lew88006xn.jpg,Achondrites,Achondrites
+lew88006ppl.jpg,Achondrites,Achondrites
+LEW88008xn.jpg,Achondrites,Achondrites
+LEW88008ppl.jpg,Achondrites,Achondrites
+lew88010xn.jpg,Achondrites,Achondrites
+lew88010ppl.jpg,Achondrites,Achondrites
+lew88010refl.jpg,Achondrites,Achondrites
+lew97225xn.jpg,Achondrites,Ordinary Chondrites
+lew97225ppl.jpg,Achondrites,Achondrites
+LON94101ppl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+LON94101refl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+LON94101xn.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+LON94102xn.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+LON94102refl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+LON94102ppl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+MAC02606_xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MAC02606_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MAC02658_xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MAC02658_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MAC02658_refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MAC_02_666_5_PPL_30X.jpg,Achondrites,Achondrites
+MAC_02_666_5_REF_30X.jpg,Achondrites,Achondrites
+MAC_02_666_5_XN_30X.jpg,Achondrites,Achondrites
+MAC02701_xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MAC02701_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MAC02701_refl.jpg,Carbonaceous Chondrites,Achondrites
+MAC041219_xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MAC041219_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MAC041219_refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MAC88101xn.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+MAC88101ppl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+MAC88101refl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+MCY05232_xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MCY05232_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MCY05232_refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MET_001060_6_PPL_30X.jpg,Achondrites,Achondrites
+MET_001060_6_REF_30X.jpg,Achondrites,Achondrites
+MET_001060_6_XN_30X.jpg,Achondrites,Achondrites
+MET_00_423_10_PPL_30X.jpg,Achondrites,Achondrites
+MET_00_423_10_REF_30X.jpg,Achondrites,Achondrites
+MET_00_423_10_XN_30X.jpg,Achondrites,Achondrites
+MET_00_424_15_PPL_30X.jpg,Achondrites,Achondrites
+MET_00_424_15_REF_30X.jpg,Achondrites,Achondrites
+MET_00_424_15_XN_30X.jpg,Achondrites,Achondrites
+MET00426_xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MET00426_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MET00426_refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL05112_xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL05112_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL05112_refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL05119_xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL05119_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL05119_refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL05124_xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL05124_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL05124_refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL05137_xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL05137_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL05137_refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL07004_6_5x_xpl.jpg,Achondrites,Enstatite Chondrites
+MIL07004_6_2.5x_xpl.jpg,Achondrites,Enstatite Chondrites
+MIL07004_6_5x_ppl.jpg,Achondrites,Achondrites
+MIL07004_6_2.5x_ppl.jpg,Achondrites,Achondrites
+MIL07009_4_2.5x_xpl.jpg,Achondrites,Achondrites
+MIL07009_4_5x_xpl.jpg,Achondrites,Achondrites
+MIL07009_4_5x_ppl.jpg,Achondrites,Achondrites
+MIL07009_4_2.5x_ppl.jpg,Achondrites,Achondrites
+MIL07016xn.jpg,Achondrites,Achondrites
+MIL07016ppl.jpg,Achondrites,Achondrites
+MIL07218_2pt5_xpl.jpg,Ordinary Chondrites,Carbonaceous Chondrites
+MIL07218_2pt5_ppl.jpg,Ordinary Chondrites,Enstatite Chondrites
+MIL07218_2pt5_rpl.jpg,Ordinary Chondrites,Achondrites
+MIL07663xn.jpg,Achondrites,Achondrites
+MIL07663ppl.jpg,Achondrites,Achondrites
+MIL07677CM1_5x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL07677CM1_5x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL07710_2_1.25x_xpl.jpg,Ordinary Chondrites,Ordinary Chondrites
+MIL07710_2_1.25x_ppl.jpg,Ordinary Chondrites,Ordinary Chondrites
+MIL090073_2_1.25x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL090073_2_1.25x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL090074_4_1.25x_xpl_1.jpg,Ordinary Chondrites,Ordinary Chondrites
+MIL090074_4_1.25x_xpl_2.jpg,Ordinary Chondrites,Ordinary Chondrites
+MIL090074_4_1.25x_ppl_2.jpg,Ordinary Chondrites,Ordinary Chondrites
+MIL090074_4_1.25x_ppl_1.jpg,Ordinary Chondrites,Ordinary Chondrites
+MIL090180_1pt25x_xpl.jpg,Ordinary Chondrites,Carbonaceous Chondrites
+MIL090180_1pt25x_ppl.jpg,Ordinary Chondrites,Enstatite Chondrites
+MIL090180_1pt25x_rpl.jpg,Ordinary Chondrites,Achondrites
+MIL090180_2pt5x_xpl.jpg,Ordinary Chondrites,Carbonaceous Chondrites
+MIL090180_2pt5x_ppl.jpg,Ordinary Chondrites,Ordinary Chondrites
+MIL090180_2pt5x_rpl.jpg,Ordinary Chondrites,Ordinary Chondrites
+MIL090294c2_1pt25x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL090294c2_2pt5x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL090294c2_1pt25x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL090294c2_2pt5x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL090294c2_1pt25x_rl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL090294c2_2pt5x_rl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL090441_1pt25x_xpl.jpg,Enstatite Chondrites,Carbonaceous Chondrites
+MIL090441_2pt5x_xpl.jpg,Enstatite Chondrites,Carbonaceous Chondrites
+MIL090441_1pt25x_ppl.jpg,Enstatite Chondrites,Carbonaceous Chondrites
+MIL090441_2pt5x_ppl.jpg,Enstatite Chondrites,Carbonaceous Chondrites
+MIL090441_1pt25x_rl.jpg,Enstatite Chondrites,Ordinary Chondrites
+MIL090441_2pt5x_rl.jpg,Enstatite Chondrites,Enstatite Chondrites
+MIL090489_1pt25x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL090489_1pt25x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL090489_1pt25x_rpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL090489_2pt5x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL090489_2pt5x_ppl.jpg,Carbonaceous Chondrites,Achondrites
+MIL090489_2pt5x_rpl.jpg,Carbonaceous Chondrites,Achondrites
+MIL090495_2pt5x_xpl.jpg,Ordinary Chondrites,Ordinary Chondrites
+MIL090495_2pt5x_ppl.jpg,Ordinary Chondrites,Ordinary Chondrites
+MIL090495_2pt5x_rl.jpg,Ordinary Chondrites,Ordinary Chondrites
+MIL090785_1pt25x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL090785_1pt25x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL090785_1pt25x_rpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL090785_2pt5x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL090785_2pt5x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL090785_2pt5x_rpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL090867c2_1pt25x_xpl.jpg,Ordinary Chondrites,Carbonaceous Chondrites
+MIL090867c2_2pt5x_xpl.jpg,Ordinary Chondrites,Ordinary Chondrites
+MIL090867c2_1pt25x_ppl.jpg,Ordinary Chondrites,Ordinary Chondrites
+MIL090867c2_2pt5x_ppl.jpg,Ordinary Chondrites,Ordinary Chondrites
+MIL090867c2_1pt25x_rl.jpg,Ordinary Chondrites,Ordinary Chondrites
+MIL090867c2_2pt5x_rl.jpg,Ordinary Chondrites,Ordinary Chondrites
+MIL090995_4_1.25x_xpl.jpg,Achondrites,Carbonaceous Chondrites
+MIL090995_4_2.5x_xpl.jpg,Achondrites,Carbonaceous Chondrites
+MIL090995_4_1.25x_ppl.jpg,Achondrites,Carbonaceous Chondrites
+MIL090995_4_2.5x_ppl.jpg,Achondrites,Carbonaceous Chondrites
+MIL11078c2_1pt25x_xpl.jpg,Ordinary Chondrites,Ordinary Chondrites
+MIL11078c2_2pt5x_xpl.jpg,Ordinary Chondrites,Ordinary Chondrites
+MIL11078c2_1pt25x_ppl.jpg,Ordinary Chondrites,Ordinary Chondrites
+MIL11078c2_2pt5x_ppl.jpg,Ordinary Chondrites,Ordinary Chondrites
+MIL11078c2_1pt25x_rl.jpg,Ordinary Chondrites,Ordinary Chondrites
+MIL11078c2_2pt5x_rl.jpg,Ordinary Chondrites,Ordinary Chondrites
+mil11149c2_1pt25x_xpl.jpg,Ordinary Chondrites,Ordinary Chondrites
+mil11149c2_2pt5x_xpl.jpg,Ordinary Chondrites,Ordinary Chondrites
+mil11149c2_1pt25x_ppl.jpg,Ordinary Chondrites,Enstatite Chondrites
+mil11149c2_2pt5x_ppl.jpg,Ordinary Chondrites,Enstatite Chondrites
+mil11149c2_1pt25x_rl.jpg,Ordinary Chondrites,Ordinary Chondrites
+mil11149c2_2pt5x_rl.jpg,Ordinary Chondrites,Ordinary Chondrites
+MIL11231c2_1pt25x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL11231c2_2pt5x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL11231c2_1pt25x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL11231c2_2pt5x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL11231c2_1pt25x_rl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL11231c2_2pt5x_rl.jpg,Carbonaceous Chondrites,Ordinary Chondrites
+MIL11272c2_1pt25x_xpl2.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL11272c2_2pt5x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL11272c2_1pt25x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL11272c2_2pt5x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL11272c2_1pt25x_rl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL11272c2_2pt5x_rl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13005c2_2pt5x_XPL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13005c2_5x_XPL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13005c2_2pt5x_PPL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13005c2_5x_PPL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13005c2_2pt5x_RL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13005c2_5x_RL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13032c2_2.5x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13032c2_5x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13032c2_2.5x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13032c2_5x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13032c2_2.5x_rl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13032c2_5x_rl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13065c2_2.5x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13065c2_5x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13065c2_2.5x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13065c2_5x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13065c2_2.5x_rl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13065c2_5x_rl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13067c2_1pt25x_XPL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13067c2_1pt25x_PPL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13077c2_1pt25x_XPL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13077c2_1pt25x_PPL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13118c1_2pt5x_XPL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13118c1_5x_XPL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13118c1_2pt5x_PPL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13118c1_5x_PPL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13118c1_2pt5x_RL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13118c1_5x_RL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13137_2.5x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13137_5x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13137_2.5x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13137_5x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13137_2.5x_rl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13137_5x_rl.jpg,Carbonaceous Chondrites,Achondrites
+MIL13226c2_2.5x_xpl.jpg,Enstatite Chondrites,Enstatite Chondrites
+MIL13226c2_5x_xpl.jpg,Enstatite Chondrites,Enstatite Chondrites
+MIL13226c2_2.5x_ppl.jpg,Enstatite Chondrites,Ordinary Chondrites
+MIL13226c2_5x_ppl.jpg,Enstatite Chondrites,Enstatite Chondrites
+MIL13226c2_2.5x_rl.jpg,Enstatite Chondrites,Enstatite Chondrites
+MIL13226c2_5x_rl.jpg,Enstatite Chondrites,Enstatite Chondrites
+MIL13233c2_2.5x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13233c2_5x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13233c2_2.5x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13233c2_5x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13233c2_2.5x_rl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13233c2_5x_rl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13241c2_2.5x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13241c2_5x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13241c2_2.5x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13241c2_5x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13241c2_2.5x_rl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13241c2_5x_rl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13316_2.5x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13316_5x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13316_2.5x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13316_5x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13316_2.5x_rl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13316_5x_rl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13322_2.5x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13322_5x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13322_2.5x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13322_5x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13322_2.5x_rl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13322_5x_rl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13328c2_2pt5x_XPL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13328c2_5x_XPL.jpg,Carbonaceous Chondrites,Ordinary Chondrites
+MIL13328c2_2pt5x_PPL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13328c2_5x_PPL.jpg,Carbonaceous Chondrites,Enstatite Chondrites
+MIL13329c2_2pt5x_XPL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13329c2_5x_XPL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13329c2_2pt5x_PPL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13329c2_5x_PPL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13329c2_2pt5x_RL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL13329c2_5x_RL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL15181c2_2pt5x_xpl.jpg,Stony Irons,Achondrites
+MIL15181c2_5x_xpl.jpg,Stony Irons,Carbonaceous Chondrites
+MIL15181c2_2pt5x_ppl.jpg,Stony Irons,Stony Irons
+MIL15181c2_5x_ppl.jpg,Stony Irons,Achondrites
+MIL15181c2_2pt5x_rl.jpg,Stony Irons,Stony Irons
+MIL15181c2_5x_rl.jpg,Stony Irons,Carbonaceous Chondrites
+MIL15230c2_2pt5x_XPL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL15230c2_5x_XPL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL15230c2_2pt5x_PPL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL15230c2_5x_PPL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL15230c2_2pt5x_RL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL15230c2_5x_RL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL15231_2.5x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL15231_5x_xpl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL15231_2.5x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL15231_5x_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL15231_2.5x_rl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL15231_5x_rl.jpg,Carbonaceous Chondrites,Achondrites
+MIL15307-2.5x-xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL15307-5x-xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL15307-2.5x-ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL15307-5x-ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL15307-2.5x-refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL15307-5x-refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL15381c2_2pt5x_XPL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL15381c2_5x_XPL.jpg,Carbonaceous Chondrites,Achondrites
+MIL15381c2_2pt5x_PPL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL15381c2_5x_PPL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL15381c2_2pt5x_RL.jpg,Carbonaceous Chondrites,Achondrites
+MIL15381c2_5x_RL.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+MIL15515-2.5x-xn.jpg,Ordinary Chondrites,Ordinary Chondrites
+MIL15515-5x-xn.jpg,Ordinary Chondrites,Carbonaceous Chondrites
+MIL15515-2.5x-ppl.jpg,Ordinary Chondrites,Ordinary Chondrites
+MIL15515-5x-ppl.jpg,Ordinary Chondrites,Ordinary Chondrites
+MIL15515-2.5x-refl.jpg,Ordinary Chondrites,Ordinary Chondrites
+MIL15515-5x-refl.jpg,Ordinary Chondrites,Ordinary Chondrites
+MIL99301xn.JPG,Ordinary Chondrites,Ordinary Chondrites
+MIL99301ppl.JPG,Ordinary Chondrites,Carbonaceous Chondrites
+pca91007xn.jpg,Achondrites,Enstatite Chondrites
+pca91007ppl.jpg,Achondrites,Achondrites
+PCA91077xn.jpg,Achondrites,Achondrites
+PCA91077ppl.jpg,Achondrites,Achondrites
+QUE_93_009_9_PPL_30X.jpg,Achondrites,Achondrites
+QUE_93_009_9_REF_30X.jpg,Achondrites,Achondrites
+QUE_93_009_9_XN_30X.jpg,Achondrites,Achondrites
+QUE93520xn.jpg,Ordinary Chondrites,Ordinary Chondrites
+QUE93520ppl.jpg,Ordinary Chondrites,Ordinary Chondrites
+QUE93607xn.jpg,Ordinary Chondrites,Carbonaceous Chondrites
+QUE93607ppl.jpg,Ordinary Chondrites,Stony Irons
+QUE93639xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+que93639ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+que94299xn.jpg,Stony Irons,Stony Irons
+QUE94299ppl.jpg,Stony Irons,Carbonaceous Chondrites
+QUE94299refl.jpg,Stony Irons,Stony Irons
+QUE94484_0_5xn.JPG,Achondrites,Carbonaceous Chondrites
+QUE94484_0_5ppl.JPG,Achondrites,Carbonaceous Chondrites
+QUE94537xn.jpg,Ordinary Chondrites,Carbonaceous Chondrites
+QUE94537ppl.jpg,Ordinary Chondrites,Ordinary Chondrites
+que94582xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+que94582ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE94582refl.JPG,Carbonaceous Chondrites,Ordinary Chondrites
+que94616xn.jpg,Achondrites,Achondrites
+QUE94616ppl.jpg,Achondrites,Achondrites
+QUE94688ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+que94688xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE94734xn.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE94734ppl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE94734refl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+que97077xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE97077_1_25xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+que97077ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE97077refl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE97080_2_5xn.JPG,Ordinary Chondrites,Achondrites
+QUE97416_xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE97416_1_25xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE97416_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE97416_refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE97430_1_25xn.jpg,Achondrites,Achondrites
+QUE97621_xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE97621_1_25xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE97621_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE97621_refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE97676_xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE97676_1_25xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE97676_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE97676_1_25ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE97676_refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE_97_991_4_PPL_30X.jpg,Achondrites,Achondrites
+QUE_97_991_4_REF_30X.jpg,Achondrites,Achondrites
+QUE_97_991_4_XN_30X.jpg,Achondrites,Achondrites
+QUE_99_005_8_PPL_30X.jpg,Achondrites,Achondrites
+QUE_99_005_8_REF_30X.jpg,Achondrites,Achondrites
+QUE_99_005_8_XN_30X.jpg,Achondrites,Carbonaceous Chondrites
+QUE_99_006_6_PPL_30X.jpg,Achondrites,Achondrites
+QUE_99_006_6_REF_30X.jpg,Achondrites,Achondrites
+QUE_99_006_6_XN_30X.jpg,Achondrites,Achondrites
+QUE99113_xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE99113_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE99113_refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE_99_231_6_PPL_30X.jpg,Achondrites,Achondrites
+QUE_99_231_6_REF_30X.jpg,Achondrites,Achondrites
+QUE_99_231_6_XN_30X.jpg,Achondrites,Achondrites
+QUE99752_xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE99752_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+QUE99752_refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+RBT03523_xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+RBT03523_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+RBT03523_refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+RBT04133xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+RBT04133ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+RBT04133refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+RBT04143xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+RBT04143ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+RBT04302_xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+RBT04302_ppl.jpg,Carbonaceous Chondrites,Ordinary Chondrites
+RBT04302_refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+RBT04309_xn.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+RBT04309_ppl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+RBT04309_refl.jpg,Carbonaceous Chondrites,Carbonaceous Chondrites
+rkpa80239xn.jpg,Achondrites,Achondrites
+rkpa80239ppl.jpg,Achondrites,Achondrites
+Thin_Section_SAN_03_472_7_PPL_30X_medium_resolution.jpg,Achondrites,Achondrites
+Thin_Section_SAN_03_472_7_REF_30X_medium_resolution.jpg,Achondrites,Achondrites
+Thin_Section_SAN_03_472_7_XN_30X_medium_resolution.jpg,Achondrites,Achondrites
+SCO06040xn.jpg,Achondrites,Achondrites
+SCO06040ppl.jpg,Achondrites,Achondrites
+sco06043ppl2.JPG,Carbonaceous Chondrites,Ordinary Chondrites
+sco06043ppl.JPG,Carbonaceous Chondrites,Achondrites
+sco06043refl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+sza12437c2_1pt25x_xpl.jpg,Ordinary Chondrites,Ordinary Chondrites
+sza12437c2_2pt5x_xpl.jpg,Ordinary Chondrites,Ordinary Chondrites
+sza12437c2_1pt25x_ppl.jpg,Ordinary Chondrites,Ordinary Chondrites
+sza12437c2_2pt5x_ppl.jpg,Ordinary Chondrites,Ordinary Chondrites
+sza12437c2_1pt25x_rl.jpg,Ordinary Chondrites,Ordinary Chondrites
+sza12437c2_2pt5x_rl.jpg,Ordinary Chondrites,Ordinary Chondrites
+TIL91722xn.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+TIL91722ppl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites
+TIL91722refl.JPG,Carbonaceous Chondrites,Carbonaceous Chondrites

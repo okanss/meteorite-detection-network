@@ -1,0 +1,9 @@
+image_id,true_fine_label,pred_fine_label
+ALH09010c2_1pt25x_xpl.jpg,L3.4 Chondrite,Aubrite
+ALH09010c2_2pt5x_xpl.jpg,L3.4 Chondrite,Mesosiderite
+ALH09010c2_1pt25x_ppl.jpg,L3.4 Chondrite,Aubrite
+ALH09010c2_2pt5x_ppl.jpg,L3.4 Chondrite,Mesosiderite
+ALH09010c2_1pt25x_rl.jpg,L3.4 Chondrite,Aubrite
+ALH09010c2_2pt5x_rl.jpg,L3.4 Chondrite,Diogenite
+ALHA77156xn.JPG,EH3 Chondrite,Aubrite
+ALHA77156ppl.JPG,EH3 Chondrite,Aubrite

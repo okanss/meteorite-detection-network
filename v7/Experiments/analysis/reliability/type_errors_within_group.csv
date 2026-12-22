@@ -1,0 +1,4 @@
+model,type_errors,share_within_right_group
+"Swin, patches",1285,0.6607004
+"Swin, whole image",1255,0.689243
+"Swin, whole image, balanced",1385,0.7039711

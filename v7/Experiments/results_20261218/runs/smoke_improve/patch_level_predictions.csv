@@ -1,0 +1,17 @@
+image_id,patch_pred_coarse,patch_pred_fine,true_coarse,true_fine
+ALH09010c2_1pt25x_xpl.jpg,0,6,3,6
+ALH09010c2_2pt5x_xpl.jpg,0,6,3,6
+ALH09010c2_1pt25x_ppl.jpg,0,7,3,6
+ALH09010c2_2pt5x_ppl.jpg,3,3,3,6
+ALH09010c2_1pt25x_rl.jpg,0,5,3,6
+ALH09010c2_2pt5x_rl.jpg,0,3,3,6
+ALHA77156xn.JPG,0,1,2,3
+ALHA77156ppl.JPG,3,5,2,3
+ALHA77295xn.JPG,3,1,2,3
+ALHA77295ppl.JPG,3,3,2,3
+alha78006xn.jpg,1,3,0,5
+alh78006ppl.jpg,1,4,0,5
+alha78113xn.jpg,0,5,0,0
+alha78113ppl.jpg,1,3,0,0
+ALHA78133xn.jpg,3,6,3,7
+ALHA78133ppl.jpg,0,6,3,7

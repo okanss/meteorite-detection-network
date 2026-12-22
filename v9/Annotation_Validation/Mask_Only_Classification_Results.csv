@@ -1,0 +1,111 @@
+split,level,unit,masks,features,model_chosen_on_validation,val_macro_f1,accuracy,accuracy_low,accuracy_high,macro_f1,macro_f1_low,macro_f1_high,n,source
+1,type,image,,majority of training falls,always 'CO3.05 Chondrite',,0.0193,0.0025,0.0431,0.0012,0.0002,0.0026,777.0,v9_07 (this script)
+1,type,meteorite,,majority of training falls,always 'CO3.05 Chondrite',,0.0172,0.0041,0.0359,0.0011,0.0003,0.0022,233.0,v9_07 (this script)
+1,type,image,v7,mask,hgb lr=0.1 leaves=31 iter=100,0.112,0.2046,0.1549,0.2549,0.1052,0.0684,0.1253,777.0,v9_07 (this script)
+1,type,meteorite,v7,mask,hgb lr=0.1 leaves=31 iter=100,0.112,0.2403,0.1786,0.2983,0.1304,0.0707,0.1615,233.0,v9_07 (this script)
+1,type,image,v7,mask+file,hgb lr=0.1 leaves=31 iter=100,0.1122,0.2471,0.1915,0.302,0.1372,0.089,0.1589,777.0,v9_07 (this script)
+1,type,meteorite,v7,mask+file,hgb lr=0.1 leaves=31 iter=100,0.1122,0.3176,0.248,0.3863,0.1624,0.0974,0.1935,233.0,v9_07 (this script)
+1,type,image,v9_corrected,mask,hgb lr=0.1 leaves=15 iter=100,0.1127,0.1918,0.1461,0.2404,0.0891,0.0586,0.1064,777.0,v9_07 (this script)
+1,type,meteorite,v9_corrected,mask,hgb lr=0.1 leaves=15 iter=100,0.1127,0.2275,0.1714,0.2857,0.0946,0.0524,0.1172,233.0,v9_07 (this script)
+1,type,image,v9_corrected,mask+file,hgb lr=0.1 leaves=31 iter=100,0.1265,0.2432,0.1893,0.2981,0.1333,0.0862,0.1571,777.0,v9_07 (this script)
+1,type,meteorite,v9_corrected,mask+file,hgb lr=0.1 leaves=31 iter=100,0.1265,0.2876,0.2197,0.3547,0.1314,0.0777,0.1612,233.0,v9_07 (this script)
+1,type,image,,file,hgb lr=0.1 leaves=15 iter=100,0.1056,0.2329,0.1751,0.2919,0.1367,0.0878,0.1652,777.0,v9_07 (this script)
+1,type,meteorite,,file,hgb lr=0.1 leaves=15 iter=100,0.1056,0.3004,0.2308,0.368,0.1744,0.1097,0.2084,233.0,v9_07 (this script)
+1,group,image,,majority of training falls,always 'Carbonaceous Chondrites',,0.4929,0.405,0.5743,0.1321,0.1153,0.1459,777.0,v9_07 (this script)
+1,group,meteorite,,majority of training falls,always 'Carbonaceous Chondrites',,0.4335,0.3545,0.5101,0.121,0.1047,0.1351,233.0,v9_07 (this script)
+1,group,image,v7,mask,hgb lr=0.1 leaves=15 iter=100,0.4269,0.6242,0.563,0.68,0.5058,0.3853,0.6007,777.0,v9_07 (this script)
+1,group,meteorite,v7,mask,hgb lr=0.1 leaves=15 iter=100,0.4269,0.6609,0.5895,0.7253,0.5653,0.3763,0.6731,233.0,v9_07 (this script)
+1,group,image,v7,mask+file,hgb lr=0.1 leaves=31 iter=100,0.4412,0.6409,0.583,0.6938,0.5314,0.4031,0.6307,777.0,v9_07 (this script)
+1,group,meteorite,v7,mask+file,hgb lr=0.1 leaves=31 iter=100,0.4412,0.6824,0.6143,0.7439,0.5945,0.3984,0.7011,233.0,v9_07 (this script)
+1,group,image,v9_corrected,mask,hgb lr=0.1 leaves=15 iter=100,0.4012,0.6499,0.5892,0.7053,0.4817,0.3789,0.5786,777.0,v9_07 (this script)
+1,group,meteorite,v9_corrected,mask,hgb lr=0.1 leaves=15 iter=100,0.4012,0.7039,0.6345,0.7637,0.5463,0.3769,0.6679,233.0,v9_07 (this script)
+1,group,image,v9_corrected,mask+file,hgb lr=0.1 leaves=15 iter=100,0.4443,0.6551,0.597,0.7074,0.5279,0.4088,0.6342,777.0,v9_07 (this script)
+1,group,meteorite,v9_corrected,mask+file,hgb lr=0.1 leaves=15 iter=100,0.4443,0.691,0.625,0.75,0.5561,0.3805,0.6716,233.0,v9_07 (this script)
+1,group,image,,file,hgb lr=0.1 leaves=15 iter=100,0.4236,0.6538,0.5925,0.712,0.5135,0.3664,0.6316,777.0,v9_07 (this script)
+1,group,meteorite,,file,hgb lr=0.1 leaves=15 iter=100,0.4236,0.6953,0.6309,0.7555,0.5759,0.3937,0.6837,233.0,v9_07 (this script)
+2,type,image,,majority of training falls,always 'CO3.05 Chondrite',,0.0193,0.0025,0.0432,0.0012,0.0002,0.0026,778.0,v9_07 (this script)
+2,type,meteorite,,majority of training falls,always 'CO3.05 Chondrite',,0.0178,0.0043,0.0374,0.0011,0.0003,0.0023,225.0,v9_07 (this script)
+2,type,image,v7,mask,hgb lr=0.1 leaves=31 iter=100,0.1095,0.1517,0.1123,0.1927,0.0675,0.0427,0.0827,778.0,v9_07 (this script)
+2,type,meteorite,v7,mask,hgb lr=0.1 leaves=31 iter=100,0.1095,0.1911,0.1378,0.2455,0.0732,0.0429,0.0941,225.0,v9_07 (this script)
+2,type,image,v7,mask+file,hgb lr=0.1 leaves=15 iter=100,0.1364,0.171,0.1305,0.215,0.0824,0.0538,0.0997,778.0,v9_07 (this script)
+2,type,meteorite,v7,mask+file,hgb lr=0.1 leaves=15 iter=100,0.1364,0.2133,0.1574,0.2731,0.0851,0.0497,0.1096,225.0,v9_07 (this script)
+2,type,image,v9_corrected,mask,hgb lr=0.1 leaves=15 iter=100,0.1097,0.1568,0.1178,0.2,0.0643,0.0437,0.0793,778.0,v9_07 (this script)
+2,type,meteorite,v9_corrected,mask,hgb lr=0.1 leaves=15 iter=100,0.1097,0.1956,0.1429,0.25,0.0783,0.0475,0.0999,225.0,v9_07 (this script)
+2,type,image,v9_corrected,mask+file,hgb lr=0.1 leaves=15 iter=100,0.1392,0.1787,0.137,0.2237,0.0744,0.0509,0.0912,778.0,v9_07 (this script)
+2,type,meteorite,v9_corrected,mask+file,hgb lr=0.1 leaves=15 iter=100,0.1392,0.2222,0.1638,0.2802,0.0768,0.049,0.0978,225.0,v9_07 (this script)
+2,type,image,,file,hgb lr=0.1 leaves=31 iter=100,0.1378,0.1671,0.121,0.2149,0.0856,0.0541,0.1076,778.0,v9_07 (this script)
+2,type,meteorite,,file,hgb lr=0.1 leaves=31 iter=100,0.1378,0.2133,0.1538,0.2723,0.1081,0.0633,0.1347,225.0,v9_07 (this script)
+2,group,image,,majority of training falls,always 'Carbonaceous Chondrites',,0.4923,0.4091,0.5741,0.132,0.1161,0.1459,778.0,v9_07 (this script)
+2,group,meteorite,,majority of training falls,always 'Carbonaceous Chondrites',,0.4356,0.3612,0.5112,0.1214,0.1061,0.1353,225.0,v9_07 (this script)
+2,group,image,v7,mask,hgb lr=0.1 leaves=15 iter=100,0.4848,0.599,0.5399,0.6602,0.3835,0.3202,0.4536,778.0,v9_07 (this script)
+2,group,meteorite,v7,mask,hgb lr=0.1 leaves=15 iter=100,0.4848,0.6311,0.5668,0.6987,0.4351,0.3517,0.507,225.0,v9_07 (this script)
+2,group,image,v7,mask+file,hgb lr=0.1 leaves=15 iter=100,0.5038,0.6324,0.5725,0.692,0.4597,0.3658,0.5428,778.0,v9_07 (this script)
+2,group,meteorite,v7,mask+file,hgb lr=0.1 leaves=15 iter=100,0.5038,0.6578,0.5921,0.7249,0.5006,0.3526,0.6224,225.0,v9_07 (this script)
+2,group,image,v9_corrected,mask,hgb lr=0.1 leaves=15 iter=100,0.4748,0.6105,0.5507,0.6702,0.3965,0.3302,0.4758,778.0,v9_07 (this script)
+2,group,meteorite,v9_corrected,mask,hgb lr=0.1 leaves=15 iter=100,0.4748,0.6756,0.6092,0.738,0.4862,0.3781,0.5616,225.0,v9_07 (this script)
+2,group,image,v9_corrected,mask+file,hgb lr=0.1 leaves=15 iter=100,0.5037,0.608,0.5501,0.6667,0.3888,0.3194,0.4656,778.0,v9_07 (this script)
+2,group,meteorite,v9_corrected,mask+file,hgb lr=0.1 leaves=15 iter=100,0.5037,0.6622,0.5947,0.7281,0.4376,0.3437,0.5211,225.0,v9_07 (this script)
+2,group,image,,file,hgb lr=0.1 leaves=15 iter=100,0.5122,0.6003,0.5331,0.6592,0.4479,0.3267,0.5514,778.0,v9_07 (this script)
+2,group,meteorite,,file,hgb lr=0.1 leaves=15 iter=100,0.5122,0.6222,0.5535,0.6861,0.5078,0.3371,0.6145,225.0,v9_07 (this script)
+3,type,image,,majority of training falls,always 'CO3.05 Chondrite',,0.0193,0.0024,0.0448,0.0012,0.0001,0.0027,779.0,v9_07 (this script)
+3,type,meteorite,,majority of training falls,always 'CO3.05 Chondrite',,0.0182,0.0043,0.0404,0.0011,0.0003,0.0024,220.0,v9_07 (this script)
+3,type,image,v7,mask,logreg C=10.0,0.0966,0.2015,0.1549,0.2507,0.0819,0.0578,0.0987,779.0,v9_07 (this script)
+3,type,meteorite,v7,mask,logreg C=10.0,0.0966,0.2455,0.1869,0.3046,0.0859,0.0568,0.1096,220.0,v9_07 (this script)
+3,type,image,v7,mask+file,logreg C=10.0,0.1223,0.2054,0.1595,0.2528,0.1068,0.0723,0.1267,779.0,v9_07 (this script)
+3,type,meteorite,v7,mask+file,logreg C=10.0,0.1223,0.2455,0.1881,0.3037,0.1074,0.0694,0.1344,220.0,v9_07 (this script)
+3,type,image,v9_corrected,mask,hgb lr=0.1 leaves=15 iter=100,0.0842,0.1977,0.1513,0.2461,0.1181,0.0776,0.1428,779.0,v9_07 (this script)
+3,type,meteorite,v9_corrected,mask,hgb lr=0.1 leaves=15 iter=100,0.0842,0.25,0.1909,0.3139,0.1394,0.0853,0.1718,220.0,v9_07 (this script)
+3,type,image,v9_corrected,mask+file,hgb lr=0.1 leaves=31 iter=100,0.1057,0.2157,0.1675,0.2641,0.1216,0.0789,0.1442,779.0,v9_07 (this script)
+3,type,meteorite,v9_corrected,mask+file,hgb lr=0.1 leaves=31 iter=100,0.1057,0.2455,0.184,0.3053,0.1159,0.0714,0.1438,220.0,v9_07 (this script)
+3,type,image,,file,hgb lr=0.1 leaves=15 iter=100,0.1209,0.1861,0.1405,0.2371,0.111,0.0692,0.1382,779.0,v9_07 (this script)
+3,type,meteorite,,file,hgb lr=0.1 leaves=15 iter=100,0.1209,0.2318,0.1745,0.2955,0.1334,0.0799,0.1662,220.0,v9_07 (this script)
+3,group,image,,majority of training falls,always 'Carbonaceous Chondrites',,0.4917,0.4026,0.576,0.1318,0.1148,0.1462,779.0,v9_07 (this script)
+3,group,meteorite,,majority of training falls,always 'Carbonaceous Chondrites',,0.4318,0.3543,0.509,0.1206,0.1046,0.1349,220.0,v9_07 (this script)
+3,group,image,v7,mask,hgb lr=0.1 leaves=15 iter=100,0.3574,0.5828,0.5205,0.639,0.4075,0.3222,0.4824,779.0,v9_07 (this script)
+3,group,meteorite,v7,mask,hgb lr=0.1 leaves=15 iter=100,0.3574,0.6091,0.5391,0.6725,0.4493,0.3303,0.554,220.0,v9_07 (this script)
+3,group,image,v7,mask+file,hgb lr=0.1 leaves=31 iter=100,0.3983,0.5905,0.5293,0.6457,0.4312,0.3313,0.5327,779.0,v9_07 (this script)
+3,group,meteorite,v7,mask+file,hgb lr=0.1 leaves=31 iter=100,0.3983,0.6273,0.56,0.6906,0.4915,0.3408,0.6062,220.0,v9_07 (this script)
+3,group,image,v9_corrected,mask,hgb lr=0.1 leaves=15 iter=100,0.3629,0.5674,0.5013,0.6261,0.3762,0.2947,0.4629,779.0,v9_07 (this script)
+3,group,meteorite,v9_corrected,mask,hgb lr=0.1 leaves=15 iter=100,0.3629,0.6136,0.5446,0.681,0.4617,0.3298,0.5693,220.0,v9_07 (this script)
+3,group,image,v9_corrected,mask+file,logreg C=1.0,0.3915,0.5674,0.5057,0.6281,0.3721,0.2911,0.46,779.0,v9_07 (this script)
+3,group,meteorite,v9_corrected,mask+file,logreg C=1.0,0.3915,0.6364,0.5708,0.697,0.4781,0.3488,0.5829,220.0,v9_07 (this script)
+3,group,image,,file,hgb lr=0.1 leaves=31 iter=100,0.4401,0.6239,0.5623,0.6792,0.4127,0.3348,0.4977,779.0,v9_07 (this script)
+3,group,meteorite,,file,hgb lr=0.1 leaves=31 iter=100,0.4401,0.6818,0.6109,0.7443,0.4849,0.3573,0.5941,220.0,v9_07 (this script)
+1,type,image,,v7 metadata-only: majority baseline,"logreg C=1 (v7, no validation choice)",,0.0193,,,0.0012,,,777.0,Revision_v7/Experiments/shortcut_metadata.csv
+1,type,image,,v7 metadata-only: id_prefix,"logreg C=1 (v7, no validation choice)",,0.1712,,,0.0453,,,777.0,Revision_v7/Experiments/shortcut_metadata.csv
+1,type,image,,v7 metadata-only: image_size,"logreg C=1 (v7, no validation choice)",,0.2033,,,0.0801,,,777.0,Revision_v7/Experiments/shortcut_metadata.csv
+1,type,image,,v7 metadata-only: file_style,"logreg C=1 (v7, no validation choice)",,0.2381,,,0.0883,,,777.0,Revision_v7/Experiments/shortcut_metadata.csv
+1,type,image,,v7 metadata-only: all,"logreg C=1 (v7, no validation choice)",,0.2239,,,0.0765,,,777.0,Revision_v7/Experiments/shortcut_metadata.csv
+1,group,image,,v7 metadata-only: majority baseline,"logreg C=1 (v7, no validation choice)",,0.4929,,,0.1321,,,777.0,Revision_v7/Experiments/shortcut_metadata.csv
+1,group,image,,v7 metadata-only: id_prefix,"logreg C=1 (v7, no validation choice)",,0.3784,,,0.2092,,,777.0,Revision_v7/Experiments/shortcut_metadata.csv
+1,group,image,,v7 metadata-only: image_size,"logreg C=1 (v7, no validation choice)",,0.556,,,0.3565,,,777.0,Revision_v7/Experiments/shortcut_metadata.csv
+1,group,image,,v7 metadata-only: file_style,"logreg C=1 (v7, no validation choice)",,0.6268,,,0.3297,,,777.0,Revision_v7/Experiments/shortcut_metadata.csv
+1,group,image,,v7 metadata-only: all,"logreg C=1 (v7, no validation choice)",,0.6203,,,0.4603,,,777.0,Revision_v7/Experiments/shortcut_metadata.csv
+1,type,image,v7,labels-only Swin (S_E7_annot_B0; image pixels inside the v7 mask only),v7 recipe,,0.2136,0.1656,0.2658,0.0681,0.052,0.0896,777.0,Revision_v7/Experiment_Results.csv
+1,type,meteorite,v7,labels-only Swin (S_E7_annot_B0; image pixels inside the v7 mask only),v7 recipe,,0.2961,0.2325,0.3609,0.1033,0.0662,0.135,233.0,Revision_v7/Experiment_Results.csv
+1,group,image,v7,labels-only Swin (S_E7_annot_B0; image pixels inside the v7 mask only),v7 recipe,,0.5972,0.5338,0.6581,0.3118,0.2718,0.3572,777.0,Revision_v7/Experiment_Results.csv
+1,group,meteorite,v7,labels-only Swin (S_E7_annot_B0; image pixels inside the v7 mask only),v7 recipe,,0.6223,0.5492,0.6907,0.2938,0.2618,0.3277,233.0,Revision_v7/Experiment_Results.csv
+mean of 3,group,image,,file,,,0.626,,,0.458,,,,"v9_07 (this script), mean of splits 1-3"
+mean of 3,group,image,,majority of training falls,,,0.4923,,,0.132,,,,"v9_07 (this script), mean of splits 1-3"
+mean of 3,group,image,v7,mask,,,0.602,,,0.4323,,,,"v9_07 (this script), mean of splits 1-3"
+mean of 3,group,image,v7,mask+file,,,0.6213,,,0.4741,,,,"v9_07 (this script), mean of splits 1-3"
+mean of 3,group,image,v9_corrected,mask,,,0.6093,,,0.4181,,,,"v9_07 (this script), mean of splits 1-3"
+mean of 3,group,image,v9_corrected,mask+file,,,0.6102,,,0.4296,,,,"v9_07 (this script), mean of splits 1-3"
+mean of 3,group,meteorite,,file,,,0.6664,,,0.5229,,,,"v9_07 (this script), mean of splits 1-3"
+mean of 3,group,meteorite,,majority of training falls,,,0.4336,,,0.121,,,,"v9_07 (this script), mean of splits 1-3"
+mean of 3,group,meteorite,v7,mask,,,0.6337,,,0.4832,,,,"v9_07 (this script), mean of splits 1-3"
+mean of 3,group,meteorite,v7,mask+file,,,0.6558,,,0.5289,,,,"v9_07 (this script), mean of splits 1-3"
+mean of 3,group,meteorite,v9_corrected,mask,,,0.6644,,,0.4981,,,,"v9_07 (this script), mean of splits 1-3"
+mean of 3,group,meteorite,v9_corrected,mask+file,,,0.6632,,,0.4906,,,,"v9_07 (this script), mean of splits 1-3"
+mean of 3,type,image,,file,,,0.1954,,,0.1111,,,,"v9_07 (this script), mean of splits 1-3"
+mean of 3,type,image,,majority of training falls,,,0.0193,,,0.0012,,,,"v9_07 (this script), mean of splits 1-3"
+mean of 3,type,image,v7,mask,,,0.1859,,,0.0849,,,,"v9_07 (this script), mean of splits 1-3"
+mean of 3,type,image,v7,mask+file,,,0.2078,,,0.1088,,,,"v9_07 (this script), mean of splits 1-3"
+mean of 3,type,image,v9_corrected,mask,,,0.1821,,,0.0905,,,,"v9_07 (this script), mean of splits 1-3"
+mean of 3,type,image,v9_corrected,mask+file,,,0.2125,,,0.1098,,,,"v9_07 (this script), mean of splits 1-3"
+mean of 3,type,meteorite,,file,,,0.2485,,,0.1386,,,,"v9_07 (this script), mean of splits 1-3"
+mean of 3,type,meteorite,,majority of training falls,,,0.0177,,,0.0011,,,,"v9_07 (this script), mean of splits 1-3"
+mean of 3,type,meteorite,v7,mask,,,0.2256,,,0.0965,,,,"v9_07 (this script), mean of splits 1-3"
+mean of 3,type,meteorite,v7,mask+file,,,0.2588,,,0.1183,,,,"v9_07 (this script), mean of splits 1-3"
+mean of 3,type,meteorite,v9_corrected,mask,,,0.2244,,,0.1041,,,,"v9_07 (this script), mean of splits 1-3"
+mean of 3,type,meteorite,v9_corrected,mask+file,,,0.2518,,,0.108,,,,"v9_07 (this script), mean of splits 1-3"

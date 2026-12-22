@@ -1,0 +1,15 @@
+{
+  "allowed_types": 32,
+  "images": 827,
+  "val_fine_n": 827,
+  "val_fine_accuracy": 0.3398,
+  "val_fine_macro_precision": 0.2489,
+  "val_fine_macro_recall": 0.252,
+  "val_fine_macro_f1": 0.2308,
+  "val_fine_macro_precision_true_labels": 0.2489,
+  "val_fine_macro_recall_true_labels": 0.252,
+  "val_fine_macro_f1_true_labels": 0.2308,
+  "val_fine_weighted_f1": 0.3503,
+  "mean_probability_of_the_allowed_types": 0.9941206138395751,
+  "check_largest_difference": 0.22712373733520508
+}

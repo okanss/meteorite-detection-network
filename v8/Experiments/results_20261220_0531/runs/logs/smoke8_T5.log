@@ -1,0 +1,32 @@
+
+===== 2026-12-18T09:17:50Z /content/venv_mar/bin/python -u vlm/vlm_rl.py --adapter /content/drive/MyDrive/meteorite_v8/runs/smoke8_T3_choice/choice.json --split-csv /content/v8/splits/pairing_min50_seed0.csv --images-dir /content/variants/mask_all --out-dir /content/drive/MyDrive/meteorite_v8/runs/smoke8_T5 --limit 16 --checkpoints 2 --resume
+adapter chosen on validation: /content/drive/MyDrive/meteorite_v8/runs/smoke8_T3/adapter_e1
+/content/v8/code/vlm/vlm_rl.py:62: UserWarning: WARNING: Unsloth should be imported before [transformers, peft] to ensure all optimizations are applied. Your code may run slower or encounter memory issues without these optimizations.
+
+Please restructure your imports with 'import unsloth' at the top of your file.
+  from unsloth import FastVisionModel
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+base model: unsloth/llama-3.2-11b-vision-instruct-bnb-4bit | starting adapter: /content/drive/MyDrive/meteorite_v8/runs/smoke8_T3/adapter_e1
+==((====))==  Unsloth 2026.3.15: Fast Mllama patching. Transformers: 4.56.2.
+   \\   /|    NVIDIA A100-SXM4-40GB. Num GPUs = 1. Max memory: 39.494 GB. Platform: Linux.
+O^O/ \_/ \    Torch: 2.10.0+cu128. CUDA: 8.0. CUDA Toolkit: 12.8. Triton: 3.6.0
+\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.35. FA2 = False]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.02s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.22s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.34s/it]
+4290 training images, 16 used, 2 steps of 8; adapters after steps [1, 2]; trainable parameters 134,348,800
+Unsloth: Will smartly offload gradients to save VRAM!
+/content/v8/code/vlm/vlm_rl.py:129: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  stats.append((float(er), float(p[y]), float(p.sum())))
+  step 1/2: expected reward 0.0002, P(true type) 0.0000, P(any of the 32) 0.001
+saved adapter_c1 after step 1
+  step 2/2: expected reward 0.0003, P(true type) 0.0000, P(any of the 32) 0.002
+saved adapter_c2 after step 2
+adapter chosen on validation: /content/drive/MyDrive/meteorite_v8/runs/smoke8_T3/adapter_e1
+training finished

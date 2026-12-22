@@ -1,0 +1,6 @@
+{
+ "checkpoint": "/content/drive/MyDrive/meteorite_v9/runs/B1_bal_s2_seed42/best_model.pth",
+ "checkpoint_epoch": 12,
+ "images": 33,
+ "device": "cuda"
+}

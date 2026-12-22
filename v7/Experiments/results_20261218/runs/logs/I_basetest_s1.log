@@ -1,0 +1,8 @@
+
+===== 2026-12-17T09:25:51Z /content/venv_mar/bin/python -u swin/run_swin.py --eval-only --checkpoint /content/drive/MyDrive/meteorite_v7/runs/I_base_s1/best_model.pth --split-csv /content/v7/splits/pairing_min50_seed1.csv --images-dir /content/variants/mask_all --out-dir /content/drive/MyDrive/meteorite_v7/runs/I_basetest_s1 --amp --num-workers 8 --input resize
+split pairing_min50_seed1.csv: train 4291, val 825, test 778; device cuda
+evaluating checkpoint from epoch 13 (val fine acc 0.48363636363636364)
+  Resize dataset: 825 images
+scoring split: test (778 images)
+  Resize dataset: 778 images
+notebook metrics: {'fine_mean_accuracy': 0.4512, 'fine_mean_macro_f1': 0.2721, 'fine_mean_macro_pre': 0.289, 'fine_mean_macro_rec': 0.284, 'fine_conf_accuracy': 0.4512, 'fine_conf_macro_f1': 0.2721, 'fine_conf_macro_pre': 0.289, 'fine_conf_macro_rec': 0.284, 'coarse_mean_accuracy': 0.8213, 'coarse_mean_macro_f1': 0.714, 'coarse_mean_macro_pre': 0.7484, 'coarse_mean_macro_rec': 0.6947}

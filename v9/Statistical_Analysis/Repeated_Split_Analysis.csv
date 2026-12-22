@@ -1,0 +1,4 @@
+unit,test_set_sizes,pooled_predictions,unique_units,units_tested_once,units_tested_twice,units_tested_three_times,share_of_pooled_predictions_on_repeated_units,all_units_of_this_kind
+image,777 / 778 / 779,2334,1477,846,405,226,0.6375,5894
+meteorite,233 / 225 / 220,678,442,262,124,56,0.6136,1590
+recorded fall,199 / 198 / 196,593,397,241,116,40,0.5936,766

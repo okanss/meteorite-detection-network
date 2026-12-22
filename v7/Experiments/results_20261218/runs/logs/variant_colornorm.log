@@ -1,0 +1,10 @@
+collection mean (OpenCV 8-bit Lab) [130.2 128.3 130.4]
+       changed_fraction_colornorm
+count                   7555.0000
+mean                       0.9997
+std                        0.0073
+min                        0.4787
+25%                        1.0000
+50%                        1.0000
+75%                        1.0000
+max                        1.0000

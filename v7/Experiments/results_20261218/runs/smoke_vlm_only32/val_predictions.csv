@@ -1,0 +1,17 @@
+image_id,true_fine_label,pred_fine_label
+ALH09010c2_1pt25x_xpl.jpg,L3.4 Chondrite,Diogenite
+ALH09010c2_2pt5x_xpl.jpg,L3.4 Chondrite,L4 Chondrite
+ALH09010c2_1pt25x_ppl.jpg,L3.4 Chondrite,L3.8 Chondrite
+ALH09010c2_2pt5x_ppl.jpg,L3.4 Chondrite,L3.8 Chondrite
+ALH09010c2_1pt25x_rl.jpg,L3.4 Chondrite,CM2 Chondrite
+ALH09010c2_2pt5x_rl.jpg,L3.4 Chondrite,L Chondrite (Impact Melt)
+ALHA77156xn.JPG,EH3 Chondrite,Howardite
+ALHA77156ppl.JPG,EH3 Chondrite,Mesosiderite
+ALHA77295xn.JPG,EH3 Chondrite,L3.5 Chondrite
+ALHA77295ppl.JPG,EH3 Chondrite,EL6 Chondrite
+alha78006xn.jpg,Howardite,Eucrite (Brecciated)
+alh78006ppl.jpg,Howardite,Howardite
+alha78113xn.jpg,Aubrite,Aubrite
+alha78113ppl.jpg,Aubrite,Diogenite
+ALHA78133xn.jpg,L3.5 Chondrite,L3.4 Chondrite
+ALHA78133ppl.jpg,L3.5 Chondrite,L3.5 Chondrite

@@ -20,6 +20,9 @@ parameter-efficient (LoRA) vision–language model, compared against a DenseNet1
 | [`paper/`](paper/) | LaTeX source of the manuscript |
 | [`requirements/`](requirements/) | One requirements file per component |
 | [`reruns/`](reruns/) | Rerun setup for the revision: DenseNet121 on the Swin split, Swin ablations, single-stage VLM with exact-label scoring (Colab notebook and fixed split files) |
+| [`v7/`](v7/) | v7 revision (December 2026): fall-disjoint splits, label masks, predictions of every GPU run, result tables and the code that produces them. See [`v7/README.md`](v7/README.md). |
+| [`v8/`](v8/) | v8 revision (December 2026): five adaptations of the vision–language model, the repetition of the best one on three splits, the protocol, predictions, result tables and the code. See [`v8/README.md`](v8/README.md). |
+| [`v9/`](v9/) | v9 revision (December 2026): evaluation on unseen recorded falls with revised label masks and one image encoding, controlled exposure, learning curves, the frozen protocol, splits, masks, predictions, result tables and the code. See [`v9/README.md`](v9/README.md). |
 
 ## Quick start (Patch-Swin)
 

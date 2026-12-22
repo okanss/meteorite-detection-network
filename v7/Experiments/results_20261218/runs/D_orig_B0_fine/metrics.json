@@ -1,0 +1,13 @@
+{
+  "best_epoch": 50,
+  "best_val_acc": 0.4208,
+  "test_fine_n": 777,
+  "test_fine_accuracy": 0.4144,
+  "test_fine_macro_precision": 0.2633,
+  "test_fine_macro_recall": 0.2717,
+  "test_fine_macro_f1": 0.2543,
+  "test_fine_macro_precision_true_labels": 0.2633,
+  "test_fine_macro_recall_true_labels": 0.2717,
+  "test_fine_macro_f1_true_labels": 0.2543,
+  "test_fine_weighted_f1": 0.3809
+}
