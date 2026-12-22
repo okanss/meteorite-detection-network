@@ -1,0 +1,33 @@
+
+===== 2026-12-20T20:07:33Z /content/venv_mar/bin/python -u swin/run_swin.py --split-csv /content/v9/splits/pairing_min50_seed0.csv --images-dir /content/variants/mask444 --out-dir /content/drive/MyDrive/meteorite_v9/runs/B1_bal_s1_seed44 --input resize --epochs 20 --batch-size 32 --lr 1e-4 --weight-decay 0.01 --alpha 0.3 --amp --cache-images --resume --seed 44 --num-workers 8 --balance-type 0 --balance-fall 0
+split pairing_min50_seed0.csv: train 4290, val 827, test 777; device cuda
+cached 5894 images (22.1 GB)
+  Resize dataset: 4290 images
+  Resize dataset: 827 images
+balanced sampling: type power 0.0, fall power 0.0; effective images 1216 of 4290; most-drawn image 22.3 x the mean
+2680 steps (134 per epoch), 268 warm-up steps
+epoch 1/20  val fine 0.089  val coarse 0.502  (18.1 s)
+epoch 2/20  val fine 0.230  val coarse 0.671  (16.6 s)
+epoch 3/20  val fine 0.282  val coarse 0.727  (15.9 s)
+epoch 4/20  val fine 0.330  val coarse 0.758  (16.4 s)
+epoch 5/20  val fine 0.349  val coarse 0.762  (15.9 s)
+epoch 6/20  val fine 0.339  val coarse 0.776  (16.7 s)
+epoch 7/20  val fine 0.388  val coarse 0.786  (15.9 s)
+epoch 8/20  val fine 0.385  val coarse 0.787  (15.8 s)
+epoch 9/20  val fine 0.403  val coarse 0.794  (16.1 s)
+epoch 10/20  val fine 0.386  val coarse 0.802  (16.1 s)
+epoch 11/20  val fine 0.413  val coarse 0.800  (15.8 s)
+epoch 12/20  val fine 0.423  val coarse 0.806  (15.9 s)
+epoch 13/20  val fine 0.421  val coarse 0.809  (16.7 s)
+epoch 14/20  val fine 0.423  val coarse 0.806  (16.0 s)
+epoch 15/20  val fine 0.428  val coarse 0.808  (15.8 s)
+epoch 16/20  val fine 0.429  val coarse 0.798  (15.9 s)
+epoch 17/20  val fine 0.429  val coarse 0.805  (16.2 s)
+epoch 18/20  val fine 0.438  val coarse 0.803  (15.9 s)
+epoch 19/20  val fine 0.430  val coarse 0.804  (15.6 s)
+epoch 20/20  val fine 0.432  val coarse 0.804  (15.7 s)
+evaluating checkpoint from epoch 18 (val fine acc 0.437726723095526)
+  Resize dataset: 827 images
+scoring split: test (777 images)
+  Resize dataset: 777 images
+notebook metrics: {'fine_mean_accuracy': 0.4311, 'fine_mean_macro_f1': 0.3299, 'fine_mean_macro_pre': 0.3661, 'fine_mean_macro_rec': 0.3383, 'fine_conf_accuracy': 0.4311, 'fine_conf_macro_f1': 0.3299, 'fine_conf_macro_pre': 0.3661, 'fine_conf_macro_rec': 0.3383, 'coarse_mean_accuracy': 0.8456, 'coarse_mean_macro_f1': 0.7429, 'coarse_mean_macro_pre': 0.781, 'coarse_mean_macro_rec': 0.7195}

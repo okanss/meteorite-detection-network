@@ -1,0 +1,13 @@
+
+===== 2026-12-20T19:10:01Z /content/venv_mar/bin/python -u swin/run_swin.py --split-csv /content/v9/splits/pairing_min50_seed0.csv --images-dir /content/variants/mask444 --out-dir /content/drive/MyDrive/meteorite_v9/runs/smoke9_swin --input resize --epochs 1 --batch-size 32 --lr 1e-4 --weight-decay 0.01 --alpha 0.3 --amp --cache-images --resume --seed 42 --num-workers 8 --limit-per-split 8
+split pairing_min50_seed0.csv: train 8, val 8, test 8; device cuda
+cached 24 images (0.0 GB)
+  Resize dataset: 8 images
+  Resize dataset: 8 images
+1 steps (1 per epoch), 0 warm-up steps
+epoch 1/1  val fine 0.125  val coarse 0.375  (1.3 s)
+evaluating checkpoint from epoch 1 (val fine acc 0.125)
+  Resize dataset: 8 images
+scoring split: test (8 images)
+  Resize dataset: 8 images
+notebook metrics: {'fine_mean_accuracy': 0.0, 'fine_mean_macro_f1': 0.0, 'fine_mean_macro_pre': 0.0, 'fine_mean_macro_rec': 0.0, 'fine_conf_accuracy': 0.0, 'fine_conf_macro_f1': 0.0, 'fine_conf_macro_pre': 0.0, 'fine_conf_macro_rec': 0.0, 'coarse_mean_accuracy': 0.125, 'coarse_mean_macro_f1': 0.1111, 'coarse_mean_macro_pre': 0.5, 'coarse_mean_macro_rec': 0.0625}

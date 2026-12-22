@@ -1,0 +1,61 @@
+
+===== 2026-12-20T19:11:46Z /content/venv_mar/bin/python -u v9/v9_timing.py --swin-checkpoint /content/drive/MyDrive/meteorite_v9/runs/smoke9_swin/best_model.pth --adapter /content/drive/MyDrive/meteorite_v7/runs/V_masked_B0/adapter --split-csv /content/v9/splits/pairing_min50_seed0.csv --images-dir /content/variants/mask444 --out /content/drive/MyDrive/meteorite_v9/runs/smoke9_timing --n 3 --warmup 1
+/content/v9/code/vlm/vlm_label_scores.py:112: UserWarning: WARNING: Unsloth should be imported before [transformers, peft] to ensure all optimizations are applied. Your code may run slower or encounter memory issues without these optimizations.
+
+Please restructure your imports with 'import unsloth' at the top of your file.
+  from unsloth import FastVisionModel
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+base model: unsloth/llama-3.2-11b-vision-instruct-bnb-4bit | adapter: /content/drive/MyDrive/meteorite_v7/runs/V_masked_B0/adapter
+==((====))==  Unsloth 2026.3.15: Fast Mllama patching. Transformers: 4.56.2.
+   \\   /|    NVIDIA A100-SXM4-40GB. Num GPUs = 1. Max memory: 39.494 GB. Platform: Linux.
+O^O/ \_/ \    Torch: 2.10.0+cu128. CUDA: 8.0. CUDA Toolkit: 12.8. Triton: 3.6.0
+\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.35. FA2 = False]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+Fetching 2 files:  50%|█████     | 1/2 [00:19<00:19, 19.20s/it]
+Fetching 2 files: 100%|██████████| 2/2 [00:19<00:00,  9.60s/it]
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.10s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.27s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.40s/it]
+{
+ "gpu": "NVIDIA A100-SXM4-40GB",
+ "gpu_memory_gb": 42.4,
+ "torch": "2.10.0+cu128",
+ "images": 3,
+ "warmup": 1,
+ "batch": 1,
+ "swin": {
+  "timed_images": 3,
+  "ms_mean": 27.7,
+  "ms_median": 28.0,
+  "ms_p95": 28.0,
+  "images_per_second": 36.068,
+  "parameters_total": 27528580,
+  "peak_gpu_mem_gb": 0.18,
+  "precision": "bfloat16 autocast",
+  "images_per_second_batch32": 61.18
+ },
+ "vlm_features_only": {
+  "timed_images": 3,
+  "ms_mean": 519.2,
+  "ms_median": 511.4,
+  "ms_p95": 511.4,
+  "images_per_second": 1.926
+ },
+ "vlm_features_plus_swin": {
+  "timed_images": 3,
+  "ms_mean": 552.0,
+  "ms_median": 545.9,
+  "ms_p95": 545.9,
+  "images_per_second": 1.812,
+  "peak_gpu_mem_gb": 8.77,
+  "parameters_total_vlm": 6033548835,
+  "precision": "VLM 4-bit with bfloat16 compute; Swin bfloat16 autocast",
+  "note": "probe = linear layer of the probe's size; Swin weight in the average as split 1 (0.2)"
+ }
+}

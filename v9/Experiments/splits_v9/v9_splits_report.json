@@ -1,0 +1,124 @@
+{
+ "exposure": {
+  "test_falls": 118,
+  "test_meteorites": 116,
+  "test_images": 169,
+  "test_images_dropped_type_absent": 4,
+  "training_images_per_condition": 1757,
+  "types_in_training": 31,
+  "C1_same_meteorite_images_kept": 221,
+  "C1_same_fall_images_kept": 822,
+  "C2_same_fall_images_kept": 977,
+  "test_types": 27,
+  "test_meteorites_per_type": {
+   "Achon. Ungrouped": 1,
+   "CK4 Chondrite": 4,
+   "CK5 Chondrite": 1,
+   "CK6 Chondrite": 2,
+   "CM1 Chondrite": 1,
+   "CM1/2 Chondrite": 2,
+   "CM2 Chondrite": 38,
+   "CO3.05 Chondrite": 1,
+   "CR2 Chondrite": 4,
+   "CV 3.6 Chondrite Reduced": 3,
+   "CV 3.7 Chondrite Oxidized A": 3,
+   "Diogenite": 4,
+   "EH3 Chondrite": 4,
+   "EL6 Chondrite": 3,
+   "Eucrite (Brecciated)": 5,
+   "Eucrite (Polymict)": 6,
+   "Eucrite (Unbrecciated)": 3,
+   "Howardite": 9,
+   "L Chondrite (Impact Melt)": 1,
+   "L3.4 Chondrite": 2,
+   "L3.5 Chondrite": 2,
+   "L3.6 Chondrite": 1,
+   "L3.8 Chondrite": 2,
+   "L5 Chondrite": 1,
+   "L6 Chondrite": 1,
+   "Mesosiderite": 5,
+   "Ureilite": 7
+  }
+ },
+ "cv5": {
+  "images_per_fold": [
+   1804,
+   1022,
+   1027,
+   1027,
+   1014
+  ],
+  "falls_per_fold": [
+   178,
+   147,
+   148,
+   149,
+   144
+  ],
+  "every_fall_tested_once": true
+ },
+ "learning_curves": {
+  "training_falls": {
+   "0.1": 43.0,
+   "0.25": 93.4,
+   "0.5": 181.4,
+   "0.75": 269.2
+  },
+  "training_images": {
+   "0.1": 1747.2,
+   "0.25": 2136.8,
+   "0.5": 2897.8,
+   "0.75": 3504.0
+  },
+  "types_represented": {
+   "0.1": 32.0,
+   "0.25": 32.0,
+   "0.5": 32.0,
+   "0.75": 32.0
+  }
+ },
+ "diversity": [
+  {
+   "strategy": "A_fewer_falls",
+   "draw": 0,
+   "training_images": 2665,
+   "training_falls": 210,
+   "types": 32
+  },
+  {
+   "strategy": "B_more_falls",
+   "draw": 0,
+   "training_images": 2665,
+   "training_falls": 358,
+   "types": 32
+  },
+  {
+   "strategy": "A_fewer_falls",
+   "draw": 1,
+   "training_images": 2661,
+   "training_falls": 205,
+   "types": 32
+  },
+  {
+   "strategy": "B_more_falls",
+   "draw": 1,
+   "training_images": 2661,
+   "training_falls": 358,
+   "types": 32
+  },
+  {
+   "strategy": "A_fewer_falls",
+   "draw": 2,
+   "training_images": 2738,
+   "training_falls": 163,
+   "types": 32
+  },
+  {
+   "strategy": "B_more_falls",
+   "draw": 2,
+   "training_images": 2738,
+   "training_falls": 358,
+   "types": 32
+  }
+ ]
+}

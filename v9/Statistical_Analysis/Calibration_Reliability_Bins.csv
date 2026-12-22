@@ -1,0 +1,316 @@
+model,level,split,temperature,bin,images,mean_confidence,accuracy
+"Swin, patches",group,split 1,before,0.3-0.4,9,0.3507879,0.3333333
+"Swin, patches",group,split 1,before,0.4-0.5,27,0.4506476,0.3703704
+"Swin, patches",group,split 1,before,0.5-0.6,41,0.5506749,0.6341463
+"Swin, patches",group,split 1,before,0.6-0.7,52,0.6456867,0.6153846
+"Swin, patches",group,split 1,before,0.7-0.8,81,0.7570459,0.7777778
+"Swin, patches",group,split 1,before,0.8-0.9,138,0.8619547,0.826087
+"Swin, patches",group,split 1,before,0.9-1.0,429,0.9339,0.969697
+"Swin, patches",group,split 1,after,0.2-0.3,1,0.2996943,0.0
+"Swin, patches",group,split 1,after,0.3-0.4,9,0.35951,0.4444444
+"Swin, patches",group,split 1,after,0.4-0.5,27,0.4513956,0.3703704
+"Swin, patches",group,split 1,after,0.5-0.6,40,0.5473468,0.625
+"Swin, patches",group,split 1,after,0.6-0.7,55,0.6432508,0.6181818
+"Swin, patches",group,split 1,after,0.7-0.8,86,0.7569644,0.8023256
+"Swin, patches",group,split 1,after,0.8-0.9,141,0.8630818,0.822695
+"Swin, patches",group,split 1,after,0.9-1.0,418,0.9310131,0.9712919
+"Swin, patches",group,split 2,before,0.2-0.3,1,0.2373822,0.0
+"Swin, patches",group,split 2,before,0.3-0.4,11,0.3586017,0.4545455
+"Swin, patches",group,split 2,before,0.4-0.5,36,0.4542659,0.2222222
+"Swin, patches",group,split 2,before,0.5-0.6,53,0.5562946,0.5849057
+"Swin, patches",group,split 2,before,0.6-0.7,38,0.6450473,0.5789474
+"Swin, patches",group,split 2,before,0.7-0.8,81,0.7509993,0.654321
+"Swin, patches",group,split 2,before,0.8-0.9,140,0.8587822,0.8785714
+"Swin, patches",group,split 2,before,0.9-1.0,418,0.9323923,0.9545455
+"Swin, patches",group,split 2,after,0.2-0.3,1,0.2362728,0.0
+"Swin, patches",group,split 2,after,0.3-0.4,11,0.3546879,0.4545455
+"Swin, patches",group,split 2,after,0.4-0.5,38,0.4508924,0.2631579
+"Swin, patches",group,split 2,after,0.5-0.6,59,0.5556082,0.5762712
+"Swin, patches",group,split 2,after,0.6-0.7,41,0.6573238,0.5609756
+"Swin, patches",group,split 2,after,0.7-0.8,86,0.7549118,0.6744186
+"Swin, patches",group,split 2,after,0.8-0.9,160,0.8641591,0.9
+"Swin, patches",group,split 2,after,0.9-1.0,382,0.9277073,0.960733
+"Swin, patches",group,split 3,before,0.3-0.4,14,0.3602959,0.2857143
+"Swin, patches",group,split 3,before,0.4-0.5,37,0.4534701,0.3243243
+"Swin, patches",group,split 3,before,0.5-0.6,50,0.5478169,0.7
+"Swin, patches",group,split 3,before,0.6-0.7,61,0.6450268,0.6557377
+"Swin, patches",group,split 3,before,0.7-0.8,63,0.7530221,0.5238095
+"Swin, patches",group,split 3,before,0.8-0.9,148,0.8626632,0.8108108
+"Swin, patches",group,split 3,before,0.9-1.0,406,0.932444,0.9655172
+"Swin, patches",group,split 3,after,0.3-0.4,22,0.3641541,0.1818182
+"Swin, patches",group,split 3,after,0.4-0.5,45,0.4586595,0.5333333
+"Swin, patches",group,split 3,after,0.5-0.6,60,0.5551264,0.6833333
+"Swin, patches",group,split 3,after,0.6-0.7,60,0.6472919,0.5833333
+"Swin, patches",group,split 3,after,0.7-0.8,77,0.7561351,0.6493506
+"Swin, patches",group,split 3,after,0.8-0.9,282,0.8692287,0.8971631
+"Swin, patches",group,split 3,after,0.9-1.0,233,0.9179601,0.9828326
+"Swin, patches",type,split 1,before,0.0-0.1,1,0.0906517,0.0
+"Swin, patches",type,split 1,before,0.1-0.2,47,0.1706649,0.1489362
+"Swin, patches",type,split 1,before,0.2-0.3,83,0.2468973,0.1927711
+"Swin, patches",type,split 1,before,0.3-0.4,103,0.345492,0.3203883
+"Swin, patches",type,split 1,before,0.4-0.5,76,0.4458018,0.3421053
+"Swin, patches",type,split 1,before,0.5-0.6,66,0.545275,0.3333333
+"Swin, patches",type,split 1,before,0.6-0.7,63,0.6512901,0.3015873
+"Swin, patches",type,split 1,before,0.7-0.8,72,0.7475823,0.4027778
+"Swin, patches",type,split 1,before,0.8-0.9,144,0.8580123,0.6805556
+"Swin, patches",type,split 1,before,0.9-1.0,122,0.9187526,0.8688525
+"Swin, patches",type,split 1,after,0.0-0.1,3,0.0858109,0.0
+"Swin, patches",type,split 1,after,0.1-0.2,98,0.1612664,0.1734694
+"Swin, patches",type,split 1,after,0.2-0.3,127,0.2500994,0.2992126
+"Swin, patches",type,split 1,after,0.3-0.4,103,0.346171,0.3398058
+"Swin, patches",type,split 1,after,0.4-0.5,79,0.4496734,0.2911392
+"Swin, patches",type,split 1,after,0.5-0.6,74,0.5541299,0.3513514
+"Swin, patches",type,split 1,after,0.6-0.7,74,0.6550818,0.5675676
+"Swin, patches",type,split 1,after,0.7-0.8,143,0.7555917,0.7762238
+"Swin, patches",type,split 1,after,0.8-0.9,76,0.8179191,0.8421053
+"Swin, patches",type,split 2,before,0.0-0.1,1,0.0929107,0.0
+"Swin, patches",type,split 2,before,0.1-0.2,53,0.1635378,0.0754717
+"Swin, patches",type,split 2,before,0.2-0.3,87,0.2483912,0.1724138
+"Swin, patches",type,split 2,before,0.3-0.4,86,0.3506656,0.2325581
+"Swin, patches",type,split 2,before,0.4-0.5,60,0.4423205,0.3333333
+"Swin, patches",type,split 2,before,0.5-0.6,80,0.5515723,0.2625
+"Swin, patches",type,split 2,before,0.6-0.7,81,0.6512576,0.4567901
+"Swin, patches",type,split 2,before,0.7-0.8,92,0.749244,0.5
+"Swin, patches",type,split 2,before,0.8-0.9,136,0.8609399,0.6323529
+"Swin, patches",type,split 2,before,0.9-1.0,102,0.918129,0.872549
+"Swin, patches",type,split 2,after,0.0-0.1,6,0.0905746,0.0
+"Swin, patches",type,split 2,after,0.1-0.2,104,0.1556158,0.1346154
+"Swin, patches",type,split 2,after,0.2-0.3,121,0.2508865,0.2396694
+"Swin, patches",type,split 2,after,0.3-0.4,89,0.3488236,0.3146067
+"Swin, patches",type,split 2,after,0.4-0.5,96,0.4497331,0.3333333
+"Swin, patches",type,split 2,after,0.5-0.6,96,0.5503407,0.5208333
+"Swin, patches",type,split 2,after,0.6-0.7,84,0.6520903,0.4404762
+"Swin, patches",type,split 2,after,0.7-0.8,157,0.7591725,0.7898089
+"Swin, patches",type,split 2,after,0.8-0.9,25,0.8242316,0.96
+"Swin, patches",type,split 3,before,0.0-0.1,2,0.0871021,0.0
+"Swin, patches",type,split 3,before,0.1-0.2,56,0.156307,0.1428571
+"Swin, patches",type,split 3,before,0.2-0.3,102,0.2537974,0.1470588
+"Swin, patches",type,split 3,before,0.3-0.4,83,0.3487779,0.313253
+"Swin, patches",type,split 3,before,0.4-0.5,105,0.451107,0.3809524
+"Swin, patches",type,split 3,before,0.5-0.6,63,0.5534273,0.4761905
+"Swin, patches",type,split 3,before,0.6-0.7,55,0.6397701,0.4545455
+"Swin, patches",type,split 3,before,0.7-0.8,88,0.7566831,0.4545455
+"Swin, patches",type,split 3,before,0.8-0.9,135,0.8597398,0.7259259
+"Swin, patches",type,split 3,before,0.9-1.0,90,0.9160217,0.8111111
+"Swin, patches",type,split 3,after,0.0-0.1,9,0.0904622,0.0
+"Swin, patches",type,split 3,after,0.1-0.2,118,0.1591995,0.1186441
+"Swin, patches",type,split 3,after,0.2-0.3,123,0.2477903,0.2926829
+"Swin, patches",type,split 3,after,0.3-0.4,122,0.3458347,0.4344262
+"Swin, patches",type,split 3,after,0.4-0.5,83,0.4459889,0.4578313
+"Swin, patches",type,split 3,after,0.5-0.6,64,0.5538842,0.40625
+"Swin, patches",type,split 3,after,0.6-0.7,93,0.6479863,0.6344086
+"Swin, patches",type,split 3,after,0.7-0.8,142,0.7554679,0.7676056
+"Swin, patches",type,split 3,after,0.8-0.9,25,0.8101141,0.8
+"Swin, whole image",group,split 1,before,0.2-0.3,2,0.2781884,0.5
+"Swin, whole image",group,split 1,before,0.3-0.4,29,0.3566176,0.3793103
+"Swin, whole image",group,split 1,before,0.4-0.5,51,0.4620065,0.5686275
+"Swin, whole image",group,split 1,before,0.5-0.6,64,0.5555608,0.609375
+"Swin, whole image",group,split 1,before,0.6-0.7,75,0.6498027,0.6933333
+"Swin, whole image",group,split 1,before,0.7-0.8,83,0.7493936,0.8433735
+"Swin, whole image",group,split 1,before,0.8-0.9,166,0.8605114,0.9457831
+"Swin, whole image",group,split 1,before,0.9-1.0,307,0.9431043,0.9934853
+"Swin, whole image",group,split 1,after,0.2-0.3,2,0.2846845,0.5
+"Swin, whole image",group,split 1,after,0.3-0.4,23,0.3588367,0.3478261
+"Swin, whole image",group,split 1,after,0.4-0.5,37,0.4550753,0.5405405
+"Swin, whole image",group,split 1,after,0.5-0.6,59,0.5458183,0.6101695
+"Swin, whole image",group,split 1,after,0.6-0.7,70,0.6516547,0.6714286
+"Swin, whole image",group,split 1,after,0.7-0.8,81,0.7475076,0.7901235
+"Swin, whole image",group,split 1,after,0.8-0.9,125,0.862444,0.888
+"Swin, whole image",group,split 1,after,0.9-1.0,380,0.9526582,0.9921053
+"Swin, whole image",group,split 2,before,0.2-0.3,3,0.2730034,0.0
+"Swin, whole image",group,split 2,before,0.3-0.4,33,0.3621702,0.3636364
+"Swin, whole image",group,split 2,before,0.4-0.5,58,0.4588873,0.5
+"Swin, whole image",group,split 2,before,0.5-0.6,77,0.5447816,0.6363636
+"Swin, whole image",group,split 2,before,0.6-0.7,87,0.6534314,0.6666667
+"Swin, whole image",group,split 2,before,0.7-0.8,76,0.7552254,0.7894737
+"Swin, whole image",group,split 2,before,0.8-0.9,156,0.8610132,0.9423077
+"Swin, whole image",group,split 2,before,0.9-1.0,288,0.941286,0.9861111
+"Swin, whole image",group,split 2,after,0.2-0.3,3,0.2854672,0.0
+"Swin, whole image",group,split 2,after,0.3-0.4,21,0.3685997,0.3809524
+"Swin, whole image",group,split 2,after,0.4-0.5,41,0.4546791,0.3902439
+"Swin, whole image",group,split 2,after,0.5-0.6,73,0.5520692,0.5890411
+"Swin, whole image",group,split 2,after,0.6-0.7,66,0.6538477,0.6515152
+"Swin, whole image",group,split 2,after,0.7-0.8,71,0.7501011,0.7042254
+"Swin, whole image",group,split 2,after,0.8-0.9,99,0.8547939,0.8585859
+"Swin, whole image",group,split 2,after,0.9-1.0,404,0.9577609,0.9752475
+"Swin, whole image",group,split 3,before,0.2-0.3,3,0.2799507,0.6666667
+"Swin, whole image",group,split 3,before,0.3-0.4,29,0.3719381,0.2758621
+"Swin, whole image",group,split 3,before,0.4-0.5,59,0.4581184,0.440678
+"Swin, whole image",group,split 3,before,0.5-0.6,75,0.5446413,0.56
+"Swin, whole image",group,split 3,before,0.6-0.7,71,0.6525331,0.6901408
+"Swin, whole image",group,split 3,before,0.7-0.8,91,0.7562345,0.7802198
+"Swin, whole image",group,split 3,before,0.8-0.9,128,0.8601362,0.9375
+"Swin, whole image",group,split 3,before,0.9-1.0,323,0.9458897,0.9907121
+"Swin, whole image",group,split 3,after,0.2-0.3,2,0.2771569,1.0
+"Swin, whole image",group,split 3,after,0.3-0.4,22,0.3717582,0.2727273
+"Swin, whole image",group,split 3,after,0.4-0.5,54,0.4554454,0.4444444
+"Swin, whole image",group,split 3,after,0.5-0.6,74,0.5477052,0.472973
+"Swin, whole image",group,split 3,after,0.6-0.7,64,0.6551437,0.734375
+"Swin, whole image",group,split 3,after,0.7-0.8,79,0.7584419,0.721519
+"Swin, whole image",group,split 3,after,0.8-0.9,103,0.8488342,0.8737864
+"Swin, whole image",group,split 3,after,0.9-1.0,381,0.9529207,0.9895013
+"Swin, whole image",type,split 1,before,0.1-0.2,56,0.1642436,0.1607143
+"Swin, whole image",type,split 1,before,0.2-0.3,107,0.25257,0.2897196
+"Swin, whole image",type,split 1,before,0.3-0.4,119,0.3494715,0.3445378
+"Swin, whole image",type,split 1,before,0.4-0.5,95,0.4538684,0.3052632
+"Swin, whole image",type,split 1,before,0.5-0.6,93,0.5449981,0.3978495
+"Swin, whole image",type,split 1,before,0.6-0.7,76,0.6458324,0.5526316
+"Swin, whole image",type,split 1,before,0.7-0.8,66,0.7479242,0.5757576
+"Swin, whole image",type,split 1,before,0.8-0.9,98,0.8540854,0.8265306
+"Swin, whole image",type,split 1,before,0.9-1.0,67,0.9323014,0.9104478
+"Swin, whole image",type,split 1,after,0.0-0.1,1,0.0974875,0.0
+"Swin, whole image",type,split 1,after,0.1-0.2,75,0.1604579,0.2
+"Swin, whole image",type,split 1,after,0.2-0.3,123,0.2474237,0.2764228
+"Swin, whole image",type,split 1,after,0.3-0.4,124,0.3436027,0.3467742
+"Swin, whole image",type,split 1,after,0.4-0.5,114,0.4500044,0.3947368
+"Swin, whole image",type,split 1,after,0.5-0.6,85,0.5483172,0.4235294
+"Swin, whole image",type,split 1,after,0.6-0.7,65,0.6452267,0.5538462
+"Swin, whole image",type,split 1,after,0.7-0.8,76,0.7519157,0.8026316
+"Swin, whole image",type,split 1,after,0.8-0.9,85,0.8482439,0.8235294
+"Swin, whole image",type,split 1,after,0.9-1.0,29,0.9199734,1.0
+"Swin, whole image",type,split 2,before,0.0-0.1,1,0.097979,0.0
+"Swin, whole image",type,split 2,before,0.1-0.2,59,0.1660435,0.2033898
+"Swin, whole image",type,split 2,before,0.2-0.3,108,0.2523303,0.1759259
+"Swin, whole image",type,split 2,before,0.3-0.4,118,0.3485416,0.3050847
+"Swin, whole image",type,split 2,before,0.4-0.5,101,0.4492713,0.2970297
+"Swin, whole image",type,split 2,before,0.5-0.6,99,0.5495841,0.4242424
+"Swin, whole image",type,split 2,before,0.6-0.7,80,0.647246,0.5375
+"Swin, whole image",type,split 2,before,0.7-0.8,75,0.7488564,0.6266667
+"Swin, whole image",type,split 2,before,0.8-0.9,75,0.8552903,0.8533333
+"Swin, whole image",type,split 2,before,0.9-1.0,62,0.9326447,0.9354839
+"Swin, whole image",type,split 2,after,0.0-0.1,2,0.0940513,0.5
+"Swin, whole image",type,split 2,after,0.1-0.2,73,0.1633117,0.1780822
+"Swin, whole image",type,split 2,after,0.2-0.3,119,0.2503058,0.2268908
+"Swin, whole image",type,split 2,after,0.3-0.4,130,0.3477711,0.2769231
+"Swin, whole image",type,split 2,after,0.4-0.5,106,0.4530145,0.3396226
+"Swin, whole image",type,split 2,after,0.5-0.6,90,0.5486359,0.4666667
+"Swin, whole image",type,split 2,after,0.6-0.7,84,0.6480443,0.6071429
+"Swin, whole image",type,split 2,after,0.7-0.8,59,0.7450025,0.6779661
+"Swin, whole image",type,split 2,after,0.8-0.9,80,0.8519716,0.9
+"Swin, whole image",type,split 2,after,0.9-1.0,35,0.9236461,0.9428571
+"Swin, whole image",type,split 3,before,0.0-0.1,1,0.0896482,0.0
+"Swin, whole image",type,split 3,before,0.1-0.2,63,0.1687759,0.1269841
+"Swin, whole image",type,split 3,before,0.2-0.3,119,0.2455811,0.2689076
+"Swin, whole image",type,split 3,before,0.3-0.4,117,0.3530698,0.2991453
+"Swin, whole image",type,split 3,before,0.4-0.5,105,0.4487366,0.3809524
+"Swin, whole image",type,split 3,before,0.5-0.6,90,0.5485319,0.4333333
+"Swin, whole image",type,split 3,before,0.6-0.7,62,0.6435931,0.5
+"Swin, whole image",type,split 3,before,0.7-0.8,73,0.7518404,0.5205479
+"Swin, whole image",type,split 3,before,0.8-0.9,80,0.8611556,0.9
+"Swin, whole image",type,split 3,before,0.9-1.0,69,0.9380718,0.9275362
+"Swin, whole image",type,split 3,after,0.0-0.1,3,0.0905694,0.0
+"Swin, whole image",type,split 3,after,0.1-0.2,100,0.1674389,0.2
+"Swin, whole image",type,split 3,after,0.2-0.3,124,0.2503297,0.2741935
+"Swin, whole image",type,split 3,after,0.3-0.4,131,0.3476032,0.3358779
+"Swin, whole image",type,split 3,after,0.4-0.5,111,0.453561,0.4054054
+"Swin, whole image",type,split 3,after,0.5-0.6,81,0.5517473,0.4814815
+"Swin, whole image",type,split 3,after,0.6-0.7,54,0.6539167,0.5185185
+"Swin, whole image",type,split 3,after,0.7-0.8,64,0.7453085,0.703125
+"Swin, whole image",type,split 3,after,0.8-0.9,78,0.8477208,0.9102564
+"Swin, whole image",type,split 3,after,0.9-1.0,33,0.9252229,1.0
+"Swin, balanced",group,split 1,before,0.2-0.3,3,0.2685728,0.0
+"Swin, balanced",group,split 1,before,0.3-0.4,23,0.3569773,0.5652174
+"Swin, balanced",group,split 1,before,0.4-0.5,42,0.4531079,0.3571429
+"Swin, balanced",group,split 1,before,0.5-0.6,60,0.5498367,0.4833333
+"Swin, balanced",group,split 1,before,0.6-0.7,56,0.6463757,0.6071429
+"Swin, balanced",group,split 1,before,0.7-0.8,93,0.7508293,0.8817204
+"Swin, balanced",group,split 1,before,0.8-0.9,171,0.8605267,0.9122807
+"Swin, balanced",group,split 1,before,0.9-1.0,329,0.9513946,0.9756839
+"Swin, balanced",group,split 1,after,0.2-0.3,3,0.2701584,0.0
+"Swin, balanced",group,split 1,after,0.3-0.4,23,0.3602835,0.5652174
+"Swin, balanced",group,split 1,after,0.4-0.5,38,0.4532539,0.3421053
+"Swin, balanced",group,split 1,after,0.5-0.6,62,0.5516523,0.5
+"Swin, balanced",group,split 1,after,0.6-0.7,53,0.6486803,0.5849057
+"Swin, balanced",group,split 1,after,0.7-0.8,84,0.7500807,0.8571429
+"Swin, balanced",group,split 1,after,0.8-0.9,164,0.8591317,0.902439
+"Swin, balanced",group,split 1,after,0.9-1.0,350,0.9526997,0.9771429
+"Swin, balanced",group,split 2,before,0.2-0.3,3,0.275906,0.6666667
+"Swin, balanced",group,split 2,before,0.3-0.4,14,0.3542874,0.5714286
+"Swin, balanced",group,split 2,before,0.4-0.5,63,0.4494657,0.4920635
+"Swin, balanced",group,split 2,before,0.5-0.6,48,0.5457995,0.625
+"Swin, balanced",group,split 2,before,0.6-0.7,67,0.652736,0.6567164
+"Swin, balanced",group,split 2,before,0.7-0.8,100,0.756068,0.74
+"Swin, balanced",group,split 2,before,0.8-0.9,162,0.8562838,0.8888889
+"Swin, balanced",group,split 2,before,0.9-1.0,321,0.9508175,0.9844237
+"Swin, balanced",group,split 2,after,0.2-0.3,3,0.2842189,0.6666667
+"Swin, balanced",group,split 2,after,0.3-0.4,12,0.3654642,0.5833333
+"Swin, balanced",group,split 2,after,0.4-0.5,49,0.4591498,0.4897959
+"Swin, balanced",group,split 2,after,0.5-0.6,49,0.5435968,0.5510204
+"Swin, balanced",group,split 2,after,0.6-0.7,51,0.6612118,0.6862745
+"Swin, balanced",group,split 2,after,0.7-0.8,72,0.7533111,0.7083333
+"Swin, balanced",group,split 2,after,0.8-0.9,142,0.8529201,0.8098592
+"Swin, balanced",group,split 2,after,0.9-1.0,400,0.9599865,0.97
+"Swin, balanced",group,split 3,before,0.2-0.3,1,0.2942676,1.0
+"Swin, balanced",group,split 3,before,0.3-0.4,20,0.358797,0.3
+"Swin, balanced",group,split 3,before,0.4-0.5,61,0.4588903,0.6393443
+"Swin, balanced",group,split 3,before,0.5-0.6,66,0.550248,0.6060606
+"Swin, balanced",group,split 3,before,0.6-0.7,74,0.6528242,0.6621622
+"Swin, balanced",group,split 3,before,0.7-0.8,89,0.7497086,0.7977528
+"Swin, balanced",group,split 3,before,0.8-0.9,144,0.8547854,0.8888889
+"Swin, balanced",group,split 3,before,0.9-1.0,324,0.9546148,0.9783951
+"Swin, balanced",group,split 3,after,0.2-0.3,1,0.298569,1.0
+"Swin, balanced",group,split 3,after,0.3-0.4,18,0.3626602,0.2777778
+"Swin, balanced",group,split 3,after,0.4-0.5,54,0.4616573,0.6296296
+"Swin, balanced",group,split 3,after,0.5-0.6,65,0.5511012,0.5692308
+"Swin, balanced",group,split 3,after,0.6-0.7,68,0.6562904,0.7205882
+"Swin, balanced",group,split 3,after,0.7-0.8,86,0.751746,0.7209302
+"Swin, balanced",group,split 3,after,0.8-0.9,128,0.8552239,0.890625
+"Swin, balanced",group,split 3,after,0.9-1.0,359,0.9584922,0.9721448
+"Swin, balanced",type,split 1,before,0.1-0.2,47,0.1652359,0.1702128
+"Swin, balanced",type,split 1,before,0.2-0.3,108,0.2522366,0.2222222
+"Swin, balanced",type,split 1,before,0.3-0.4,142,0.3463367,0.2605634
+"Swin, balanced",type,split 1,before,0.4-0.5,99,0.4434521,0.3636364
+"Swin, balanced",type,split 1,before,0.5-0.6,101,0.5467084,0.5148515
+"Swin, balanced",type,split 1,before,0.6-0.7,100,0.6441062,0.47
+"Swin, balanced",type,split 1,before,0.7-0.8,73,0.7467999,0.5753425
+"Swin, balanced",type,split 1,before,0.8-0.9,69,0.8519639,0.8550725
+"Swin, balanced",type,split 1,before,0.9-1.0,38,0.9343292,0.8684211
+"Swin, balanced",type,split 1,after,0.0-0.1,1,0.0888734,0.0
+"Swin, balanced",type,split 1,after,0.1-0.2,90,0.1624978,0.1777778
+"Swin, balanced",type,split 1,after,0.2-0.3,154,0.2529866,0.2337662
+"Swin, balanced",type,split 1,after,0.3-0.4,133,0.3424078,0.3308271
+"Swin, balanced",type,split 1,after,0.4-0.5,120,0.4506192,0.5
+"Swin, balanced",type,split 1,after,0.5-0.6,107,0.5468253,0.4672897
+"Swin, balanced",type,split 1,after,0.6-0.7,69,0.6462699,0.6231884
+"Swin, balanced",type,split 1,after,0.7-0.8,56,0.7494563,0.8571429
+"Swin, balanced",type,split 1,after,0.8-0.9,40,0.8455963,0.875
+"Swin, balanced",type,split 1,after,0.9-1.0,7,0.9203046,0.8571429
+"Swin, balanced",type,split 2,before,0.0-0.1,1,0.0987849,0.0
+"Swin, balanced",type,split 2,before,0.1-0.2,42,0.1635364,0.0238095
+"Swin, balanced",type,split 2,before,0.2-0.3,118,0.2554477,0.2118644
+"Swin, balanced",type,split 2,before,0.3-0.4,146,0.3489538,0.3013699
+"Swin, balanced",type,split 2,before,0.4-0.5,136,0.4462014,0.2941176
+"Swin, balanced",type,split 2,before,0.5-0.6,102,0.544996,0.4705882
+"Swin, balanced",type,split 2,before,0.6-0.7,86,0.6508375,0.4651163
+"Swin, balanced",type,split 2,before,0.7-0.8,71,0.7480226,0.6478873
+"Swin, balanced",type,split 2,before,0.8-0.9,50,0.8483653,0.72
+"Swin, balanced",type,split 2,before,0.9-1.0,26,0.9322047,0.8461538
+"Swin, balanced",type,split 2,after,0.0-0.1,3,0.0927921,0.0
+"Swin, balanced",type,split 2,after,0.1-0.2,61,0.1632669,0.0491803
+"Swin, balanced",type,split 2,after,0.2-0.3,150,0.2506672,0.26
+"Swin, balanced",type,split 2,after,0.3-0.4,168,0.3483765,0.2857143
+"Swin, balanced",type,split 2,after,0.4-0.5,133,0.4462215,0.3834586
+"Swin, balanced",type,split 2,after,0.5-0.6,84,0.5466942,0.4642857
+"Swin, balanced",type,split 2,after,0.6-0.7,83,0.6450178,0.6024096
+"Swin, balanced",type,split 2,after,0.7-0.8,51,0.743598,0.627451
+"Swin, balanced",type,split 2,after,0.8-0.9,36,0.84615,0.8888889
+"Swin, balanced",type,split 2,after,0.9-1.0,9,0.933244,0.8888889
+"Swin, balanced",type,split 3,before,0.1-0.2,51,0.1640055,0.1176471
+"Swin, balanced",type,split 3,before,0.2-0.3,124,0.2557273,0.1612903
+"Swin, balanced",type,split 3,before,0.3-0.4,139,0.3482569,0.2374101
+"Swin, balanced",type,split 3,before,0.4-0.5,119,0.452457,0.4453782
+"Swin, balanced",type,split 3,before,0.5-0.6,103,0.5453527,0.368932
+"Swin, balanced",type,split 3,before,0.6-0.7,79,0.6463236,0.5822785
+"Swin, balanced",type,split 3,before,0.7-0.8,78,0.752089,0.6282051
+"Swin, balanced",type,split 3,before,0.8-0.9,54,0.8582105,0.7037037
+"Swin, balanced",type,split 3,before,0.9-1.0,32,0.9335084,0.8125
+"Swin, balanced",type,split 3,after,0.0-0.1,3,0.0937368,0.0
+"Swin, balanced",type,split 3,after,0.1-0.2,85,0.15954,0.1058824
+"Swin, balanced",type,split 3,after,0.2-0.3,170,0.2489391,0.2352941
+"Swin, balanced",type,split 3,after,0.3-0.4,146,0.3456238,0.3082192
+"Swin, balanced",type,split 3,after,0.4-0.5,136,0.4449575,0.4411765
+"Swin, balanced",type,split 3,after,0.5-0.6,78,0.5444368,0.5641026
+"Swin, balanced",type,split 3,after,0.6-0.7,79,0.6466154,0.6202532
+"Swin, balanced",type,split 3,after,0.7-0.8,39,0.7535681,0.7179487
+"Swin, balanced",type,split 3,after,0.8-0.9,36,0.8380565,0.7777778
+"Swin, balanced",type,split 3,after,0.9-1.0,7,0.9212644,0.8571429

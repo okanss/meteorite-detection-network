@@ -1,0 +1,6 @@
+label,precision,recall,f1,support
+Carbonaceous Chondrites,0.8827,0.8345,0.8579,550
+Achondrites,0.8156,0.8223,0.8189,242
+Ordinary Chondrites,0.6158,0.7862,0.6906,159
+Enstatite Chondrites,0.5143,0.3273,0.4,55
+Stony Irons,0.6,0.7143,0.6522,21

@@ -1,0 +1,73 @@
+model,level,temperature,bin,predictions,mean_confidence,accuracy
+Swin,group,before,0.2-0.3,19,0.27817,0.263158
+Swin,group,before,0.3-0.4,225,0.36322,0.355556
+Swin,group,before,0.4-0.5,495,0.455025,0.482828
+Swin,group,before,0.5-0.6,584,0.545712,0.554795
+Swin,group,before,0.6-0.7,621,0.651704,0.68277
+Swin,group,before,0.7-0.8,715,0.750102,0.779021
+Swin,group,before,0.8-0.9,1316,0.857363,0.906535
+Swin,group,before,0.9-1.0,3027,0.94469,0.988437
+Swin,group,after,0.2-0.3,16,0.280181,0.3125
+Swin,group,after,0.3-0.4,188,0.363197,0.340426
+Swin,group,after,0.4-0.5,464,0.455889,0.461207
+Swin,group,after,0.5-0.6,556,0.54742,0.546763
+Swin,group,after,0.6-0.7,578,0.652273,0.655709
+Swin,group,after,0.7-0.8,703,0.75166,0.768137
+Swin,group,after,0.8-0.9,1112,0.857936,0.876799
+Swin,group,after,0.9-1.0,3385,0.950397,0.984638
+Swin,type,before,0.0-0.1,4,0.090129,0.0
+Swin,type,before,0.1-0.2,477,0.163721,0.146751
+Swin,type,before,0.2-0.3,953,0.251142,0.198321
+Swin,type,before,0.3-0.4,1035,0.34902,0.286957
+Swin,type,before,0.4-0.5,992,0.448877,0.361895
+Swin,type,before,0.5-0.6,756,0.549512,0.419312
+Swin,type,before,0.6-0.7,634,0.649929,0.496845
+Swin,type,before,0.7-0.8,671,0.750272,0.622951
+Swin,type,before,0.8-0.9,794,0.853724,0.811083
+Swin,type,before,0.9-1.0,686,0.934231,0.918367
+Swin,type,after,0.0-0.1,11,0.091908,0.181818
+Swin,type,after,0.1-0.2,684,0.160738,0.152047
+Swin,type,after,0.2-0.3,1156,0.249485,0.230104
+Swin,type,after,0.3-0.4,1152,0.348548,0.319444
+Swin,type,after,0.4-0.5,948,0.448089,0.389241
+Swin,type,after,0.5-0.6,725,0.548231,0.464828
+Swin,type,after,0.6-0.7,665,0.651128,0.593985
+Swin,type,after,0.7-0.8,640,0.750986,0.734375
+Swin,type,after,0.8-0.9,764,0.851095,0.899215
+Swin,type,after,0.9-1.0,257,0.921804,0.937743
+balanced Swin,group,before,0.2-0.3,17,0.281313,0.176471
+balanced Swin,group,before,0.3-0.4,201,0.361133,0.467662
+balanced Swin,group,before,0.4-0.5,429,0.454315,0.461538
+balanced Swin,group,before,0.5-0.6,553,0.550738,0.584087
+balanced Swin,group,before,0.6-0.7,634,0.652567,0.70347
+balanced Swin,group,before,0.7-0.8,771,0.755472,0.784695
+balanced Swin,group,before,0.8-0.9,1449,0.857283,0.903382
+balanced Swin,group,before,0.9-1.0,2948,0.950249,0.980665
+balanced Swin,group,after,0.2-0.3,16,0.281934,0.125
+balanced Swin,group,after,0.3-0.4,177,0.35989,0.480226
+balanced Swin,group,after,0.4-0.5,418,0.453752,0.452153
+balanced Swin,group,after,0.5-0.6,534,0.551451,0.588015
+balanced Swin,group,after,0.6-0.7,589,0.652532,0.667233
+balanced Swin,group,after,0.7-0.8,741,0.753398,0.769231
+balanced Swin,group,after,0.8-0.9,1366,0.855884,0.897511
+balanced Swin,group,after,0.9-1.0,3161,0.952288,0.977539
+balanced Swin,type,before,0.0-0.1,4,0.091892,0.0
+balanced Swin,type,before,0.1-0.2,440,0.166597,0.125
+balanced Swin,type,before,0.2-0.3,1106,0.25277,0.191682
+balanced Swin,type,before,0.3-0.4,1195,0.349485,0.288703
+balanced Swin,type,before,0.4-0.5,1104,0.448211,0.361413
+balanced Swin,type,before,0.5-0.6,853,0.54931,0.452521
+balanced Swin,type,before,0.6-0.7,777,0.650179,0.518662
+balanced Swin,type,before,0.7-0.8,623,0.751456,0.65008
+balanced Swin,type,before,0.8-0.9,593,0.850452,0.757167
+balanced Swin,type,before,0.9-1.0,307,0.934565,0.885993
+balanced Swin,type,after,0.0-0.1,11,0.090456,0.0
+balanced Swin,type,after,0.1-0.2,767,0.16346,0.119948
+balanced Swin,type,after,0.2-0.3,1408,0.251388,0.235795
+balanced Swin,type,after,0.3-0.4,1339,0.348854,0.334578
+balanced Swin,type,after,0.4-0.5,1045,0.448155,0.437321
+balanced Swin,type,after,0.5-0.6,846,0.54814,0.521277
+balanced Swin,type,after,0.6-0.7,614,0.647991,0.635179
+balanced Swin,type,after,0.7-0.8,537,0.748297,0.728119
+balanced Swin,type,after,0.8-0.9,356,0.844782,0.839888
+balanced Swin,type,after,0.9-1.0,79,0.92913,0.962025

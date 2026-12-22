@@ -1,0 +1,1121 @@
+recorded_fall_id,meteorites,images,images_32_types,fine_types,broad_groups,n_fine_types,members,in_benchmark,share_of_type_images
+ALH09004,1,4,4,Howardite,Achondrites,1,ALH09004,True,Howardite: 0.015
+ALH09010,1,6,6,L3.4 Chondrite,Ordinary Chondrites,1,ALH09010,True,L3.4 Chondrite: 0.102
+ALH76004,2,4,0,LL3.2/3.4 Chondrite; LL3.3 Chondrite,Ordinary Chondrites,2,ALH76004 ALH81251,False,
+ALH76005,14,28,28,Eucrite (Polymict),Achondrites,1,ALH76005 ALH77302 ALH78040 ALH78132 ALH78158 ALH78165 ALH79017 ALH80102 ALH81006 ALH81007 ALH81008 ALH81009 ALH81010 ALH81012,True,Eucrite (Polymict): 0.255
+ALH77003,3,8,5,CO3 Chondrite; CO3.5 Chondrite; CO3.6 Chondrite,Carbonaceous Chondrites,3,ALH77003 ALH83026 ALH83108,True,CO3 Chondrite: 0.062
+ALH77005,1,5,0,Shergottite,Achondrites,1,ALH77005,False,
+ALH77011,50,100,96,L3.3 Chondrite; L3.4 Chondrite; L3.5 Chondrite; L3.6 Chondrite; L3.7 Chondrite; L3.8 Chondrite,Ordinary Chondrites,6,ALH77011 ALH77015 ALH77033 ALH77140 ALH77160 ALH77164 ALH77165 ALH77167 ALH77214 ALH77249 ALH77260 ALH78013 ALH78015 ALH78038 ALH78186 ALH78188 ALH78236 ALH78238 ALH78243 ALH79001 ALH79045 ALH80133 ALH81025 ALH81030 ALH81031 ALH81032 ALH81053 ALH81060 ALH81061 ALH81065 ALH81066 ALH81069 ALH81085 ALH81087 ALH81121 ALH81145 ALH81156 ALH81162 ALH81190 ALH81191 ALH81214 ALH81229 ALH81243 ALH81259 ALH81272 ALH81280 ALH81292 ALH81299 ALH83038 ALH85155,True,L3.5 Chondrite: 0.487; L3.4 Chondrite: 0.237; L3.6 Chondrite: 0.028; L3.8 Chondrite: 0.038
+ALH77029,1,1,0,CO3.4 Chondrite,Carbonaceous Chondrites,1,ALH77029,False,
+ALH77081,3,6,0,Acapulcoite,Achondrites,1,ALH77081 ALH81261 ALH81315,False,
+ALH77156,2,4,4,EH3 Chondrite,Enstatite Chondrites,1,ALH77156 ALH77295,True,EH3 Chondrite: 0.024
+ALH77215,2,4,4,L3.8 Chondrite,Ordinary Chondrites,1,ALH77215 ALH77217,True,L3.8 Chondrite: 0.077
+ALH77216,1,2,0,L3.7-3.9 Chondrite,Ordinary Chondrites,1,ALH77216,False,
+ALH77219,3,9,9,Mesosiderite,Stony Irons,1,ALH77219 ALH81059 ALH81098,True,Mesosiderite: 0.076
+ALH77252,1,2,0,L3-6 Chondrite,Ordinary Chondrites,1,ALH77252,False,
+ALH77256,1,5,5,Diogenite,Achondrites,1,ALH77256,True,Diogenite: 0.020
+ALH77257,1,2,2,Ureilite,Achondrites,1,ALH77257,True,Ureilite: 0.012
+ALH77278,1,4,0,LL3.7 Chondrite,Ordinary Chondrites,1,ALH77278,False,
+ALH77299,1,2,0,H3.7 Chondrite,Ordinary Chondrites,1,ALH77299,False,
+ALH77306,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,ALH77306,True,CM2 Chondrite: 0.003
+ALH77307,1,2,0,CO3.0 Chondrite,Carbonaceous Chondrites,1,ALH77307,False,
+ALH78006,1,2,2,Howardite,Achondrites,1,ALH78006,True,Howardite: 0.007
+ALH78019,2,4,4,Ureilite,Achondrites,1,ALH78019 ALH78262,True,Ureilite: 0.024
+ALH78113,1,2,2,Aubrite,Achondrites,1,ALH78113,True,Aubrite: 0.018
+ALH78133,1,2,2,L3.5 Chondrite,Ordinary Chondrites,1,ALH78133,True,L3.5 Chondrite: 0.013
+ALH78261,4,12,12,CM2 Chondrite,Carbonaceous Chondrites,1,ALH78261 ALH81002 ALH84033 ALH84054,True,CM2 Chondrite: 0.012
+ALH79003,2,4,0,LL3.2/3.5 Chondrite; LL3.4 Chondrite,Ordinary Chondrites,2,ALH79003 ALH83007,False,
+ALH79022,1,2,0,L3.7-4 Chondrite,Ordinary Chondrites,1,ALH79022,False,
+ALH81001,1,2,2,Eucrite (Unbrecciated),Achondrites,1,ALH81001,True,Eucrite (Unbrecciated): 0.018
+ALH81003,3,9,9,CV 3.7 Chondrite Oxidized A,Carbonaceous Chondrites,1,ALH81003 ALH81258 ALH84028,True,CV 3.7 Chondrite Oxidized A: 0.043
+ALH81004,3,9,9,CM2 Chondrite,Carbonaceous Chondrites,1,ALH81004 ALH83016 ALH84191,True,CM2 Chondrite: 0.009
+ALH81005,1,17,0,Lunar-Anorth. Breccia,Achondrites,1,ALH81005,False,
+ALH81011,1,2,2,Eucrite (Polymict),Achondrites,1,ALH81011,True,Eucrite (Polymict): 0.018
+ALH81021,3,16,16,EL6 Chondrite,Enstatite Chondrites,1,ALH81021 ALH81260 ALH83018,True,EL6 Chondrite: 0.176
+ALH81024,1,2,0,H3.6 Chondrite,Ordinary Chondrites,1,ALH81024,False,
+ALH81101,1,2,2,Ureilite,Achondrites,1,ALH81101,True,Ureilite: 0.012
+ALH81187,2,4,0,Acapulcoite,Achondrites,1,ALH81187 ALH84190,False,
+ALH81189,9,18,18,EH3 Chondrite,Enstatite Chondrites,1,ALH81189 ALH84188 ALH84200 ALH84206 ALH84220 ALH84235 ALH84250 ALH84254 ALH85159,True,EH3 Chondrite: 0.106
+ALH81208,1,3,3,Mesosiderite,Stony Irons,1,ALH81208,True,Mesosiderite: 0.025
+ALH81312,1,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,ALH81312,True,CM2 Chondrite: 0.006
+ALH81313,1,3,3,Eucrite (Polymict),Achondrites,1,ALH81313,True,Eucrite (Polymict): 0.027
+ALH82100,9,27,27,CM2 Chondrite,Carbonaceous Chondrites,1,ALH82100 ALH82131 ALH84036 ALH84039 ALH84046 ALH84050 ALH84053 ALH90407 ALH99500,True,CM2 Chondrite: 0.027
+ALH82101,1,2,0,CO3.4 Chondrite,Carbonaceous Chondrites,1,ALH82101,False,
+ALH82106,3,6,0,Ureilite (Aug-Bearing),Achondrites,1,ALH82106 ALH82130 ALH84136,False,
+ALH82110,1,4,0,H3.6 Chondrite,Ordinary Chondrites,1,ALH82110,False,
+ALH82132,1,2,0,EH4 Chondrite,Enstatite Chondrites,1,ALH82132,False,
+ALH82135,3,12,12,CK4 Chondrite,Carbonaceous Chondrites,1,ALH82135 ALH84038 ALH85002,True,CK4 Chondrite: 0.136
+ALH83008,1,2,0,L3.4-3.7 Chondrite,Ordinary Chondrites,1,ALH83008,False,
+ALH83009,19,78,78,Aubrite,Achondrites,1,ALH83009 ALH83015 ALH84007 ALH84008 ALH84009 ALH84010 ALH84011 ALH84012 ALH84013 ALH84014 ALH84015 ALH84016 ALH84017 ALH84018 ALH84019 ALH84020 ALH84021 ALH84023 ALH84024,True,Aubrite: 0.716
+ALH83010,1,2,0,LL3.3 Chondrite,Ordinary Chondrites,1,ALH83010,False,
+ALH83012,1,1,1,H5 Chondrite,Ordinary Chondrites,1,ALH83012,True,H5 Chondrite: 0.009
+ALH83014,1,2,2,Ureilite,Achondrites,1,ALH83014,True,Ureilite: 0.012
+ALH83017,1,2,2,L3.5 Chondrite,Ordinary Chondrites,1,ALH83017,True,L3.5 Chondrite: 0.013
+ALH83035,1,1,1,H5 Chondrite,Ordinary Chondrites,1,ALH83035,True,H5 Chondrite: 0.009
+ALH83042,1,2,0,H3.6 Chondrite,Ordinary Chondrites,1,ALH83042,False,
+ALH83100,21,62,62,CM1/2 Chondrite,Carbonaceous Chondrites,1,ALH83100 ALH83102 ALH83106 ALH84029 ALH84030 ALH84031 ALH84032 ALH84034 ALH84035 ALH84040 ALH84041 ALH84042 ALH84043 ALH84044 ALH84045 ALH84047 ALH84048 ALH84049 ALH84051 ALH85004 ALH85106,True,CM1/2 Chondrite: 0.449
+ALH84001,1,8,0,SNC Orthopyroxenite,Achondrites,1,ALH84001,False,
+ALH84025,1,3,0,Brachinite,Achondrites,1,ALH84025,False,
+ALH84037,1,2,0,CV 3.5 Chondrite Reduced,Carbonaceous Chondrites,1,ALH84037,False,
+ALH84086,1,2,2,L3.8 Chondrite,Ordinary Chondrites,1,ALH84086,True,L3.8 Chondrite: 0.038
+ALH84120,1,2,2,L3.8 Chondrite,Ordinary Chondrites,1,ALH84120,True,L3.8 Chondrite: 0.038
+ALH84126,1,2,0,LL3.4 Chondrite,Ordinary Chondrites,1,ALH84126,False,
+ALH84205,1,2,0,L3.9 Chondrite,Ordinary Chondrites,1,ALH84205,False,
+ALH85001,1,2,0,Eucrite (Cumulate),Achondrites,1,ALH85001,False,
+ALH85003,1,2,0,CO3.5 Chondrite,Carbonaceous Chondrites,1,ALH85003,False,
+ALH85005,8,24,24,CM2 Chondrite,Carbonaceous Chondrites,1,ALH85005 ALH85007 ALH85008 ALH85009 ALH85010 ALH85011 ALH85012 ALH85013,True,CM2 Chondrite: 0.024
+ALH85006,1,2,0,CV 3.5 Chondrite Oxidized B,Carbonaceous Chondrites,1,ALH85006,False,
+ALH85015,1,2,2,Diogenite,Achondrites,1,ALH85015,True,Diogenite: 0.008
+ALH85017,1,2,2,L6 Chondrite,Ordinary Chondrites,1,ALH85017,True,L6 Chondrite: 0.013
+ALH85045,1,2,2,L3.8 Chondrite,Ordinary Chondrites,1,ALH85045,True,L3.8 Chondrite: 0.038
+ALH85062,1,2,0,H3.5-4 Chondrite,Ordinary Chondrites,1,ALH85062,False,
+ALH85070,1,2,2,L3.6 Chondrite,Ordinary Chondrites,1,ALH85070,True,L3.6 Chondrite: 0.028
+ALH85085,1,3,0,CH3 Chondrite,Carbonaceous Chondrites,1,ALH85085,False,
+ALH85121,1,2,0,H3.7 Chondrite,Ordinary Chondrites,1,ALH85121,False,
+ALH85151,1,2,0,R3.6 Chondrite,Other Chondrites,1,ALH85151,False,
+ALH90411,1,2,0,L3.7 Chondrite,Ordinary Chondrites,1,ALH90411,False,
+ALH94007,1,2,2,L3.4 Chondrite,Ordinary Chondrites,1,ALH94007,True,L3.4 Chondrite: 0.034
+AMU17290,1,4,4,CM2 Chondrite,Carbonaceous Chondrites,1,AMU17290,True,CM2 Chondrite: 0.004
+BTN00300,1,2,2,Eucrite (Unbrecciated),Achondrites,1,BTN00300,True,Eucrite (Unbrecciated): 0.018
+BUC10933,1,6,0,CV3 Chondrite (Reduced),Carbonaceous Chondrites,1,BUC10933,False,
+BUC10934,6,36,36,L6 Chondrite,Ordinary Chondrites,1,BUC10934 BUC10935 BUC10937 BUC10939 BUC10948 BUC10951,True,L6 Chondrite: 0.238
+BUC10942,1,6,6,L6 Chondrite,Ordinary Chondrites,1,BUC10942,True,L6 Chondrite: 0.040
+BUC10943,1,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,BUC10943,True,CM2 Chondrite: 0.006
+BUC10944,1,6,6,CK4 Chondrite,Carbonaceous Chondrites,1,BUC10944,True,CK4 Chondrite: 0.068
+BUC10953,1,6,0,H4 Chondrite,Ordinary Chondrites,1,BUC10953,False,
+CMS04032,1,3,3,Mesosiderite,Stony Irons,1,CMS04032,True,Mesosiderite: 0.025
+CMS04044,2,6,6,Ureilite,Achondrites,1,CMS04044 CMS04048,True,Ureilite: 0.036
+CMS04049,1,3,3,Eucrite (Unbrecciated),Achondrites,1,CMS04049,True,Eucrite (Unbrecciated): 0.027
+CMS04061,1,1,0,Pallasite,Stony Irons,1,CMS04071,False,
+CRE01400,1,3,3,Howardite,Achondrites,1,CRE01400,True,Howardite: 0.011
+DAV92300,1,3,3,CK4 Chondrite,Carbonaceous Chondrites,1,DAV92300,True,CK4 Chondrite: 0.034
+DAV92302,1,2,0,LL3.6 Chondrite,Ordinary Chondrites,1,DAV92302,False,
+DEW96601,1,1,0,H3.8 Chondrite,Ordinary Chondrites,1,DEW96601,False,
+DNG06004,1,2,2,CM2 Chondrite,Carbonaceous Chondrites,1,DNG06004,True,CM2 Chondrite: 0.002
+DOM03182,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,DOM03182,True,CM2 Chondrite: 0.003
+DOM03183,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,DOM03183,True,CM2 Chondrite: 0.003
+DOM03238,16,67,67,CO3.05 Chondrite,Carbonaceous Chondrites,1,DOM03238 DOM08004 DOM08139 DOM08351 DOM10101 DOM10104 DOM14019 DOM14127 DOM14305 DOM18019 DOM18069 DOM19049 DOM19068 DOM19099 DOM19170 DOM19179,True,CO3.05 Chondrite: 0.061
+DOM08001,1,2,2,Eucrite (Brecciated),Achondrites,1,DOM08001,True,Eucrite (Brecciated): 0.008
+DOM08002,1,2,0,LL Chondrite (Impt Melt),Ordinary Chondrites,1,DOM08002,False,
+DOM08003,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,DOM08003,True,CM2 Chondrite: 0.003
+DOM08005,1,4,4,Eucrite (Brecciated),Achondrites,1,DOM08005,True,Eucrite (Brecciated): 0.017
+DOM08006,2,10,0,CO3.00 Chondrite,Carbonaceous Chondrites,1,DOM08006 DOM10847,False,
+DOM08007,1,2,2,H5 Chondrite,Ordinary Chondrites,1,DOM08007,True,H5 Chondrite: 0.019
+DOM08008,1,2,2,Eucrite (Brecciated),Achondrites,1,DOM08008,True,Eucrite (Brecciated): 0.008
+DOM08009,1,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,DOM08009,True,CM2 Chondrite: 0.006
+DOM08010,3,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,DOM08010 DOM08013 DOM08015,True,CM2 Chondrite: 0.006
+DOM08011,1,3,3,Eucrite (Brecciated),Achondrites,1,DOM08011,True,Eucrite (Brecciated): 0.012
+DOM08012,1,2,2,Ureilite,Achondrites,1,DOM08012,True,Ureilite: 0.012
+DOM08014,1,4,4,Eucrite (Brecciated),Achondrites,1,DOM08014,True,Eucrite (Brecciated): 0.017
+DOM08016,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,DOM08016,True,CM2 Chondrite: 0.003
+DOM08018,1,3,3,L6 Chondrite,Ordinary Chondrites,1,DOM08018,True,L6 Chondrite: 0.020
+DOM08027,1,6,6,LL6 Chondrite,Ordinary Chondrites,1,DOM08027,True,LL6 Chondrite: 0.057
+DOM08071,1,6,6,L6 Chondrite,Ordinary Chondrites,1,DOM08071,True,L6 Chondrite: 0.040
+DOM08095,1,6,6,L5 Chondrite,Ordinary Chondrites,1,DOM08095,True,L5 Chondrite: 0.097
+DOM08099,1,6,6,L6 Chondrite,Ordinary Chondrites,1,DOM08099,True,L6 Chondrite: 0.040
+DOM08158,1,6,6,L6 Chondrite,Ordinary Chondrites,1,DOM08158,True,L6 Chondrite: 0.040
+DOM08162,1,6,6,L4 Chondrite,Ordinary Chondrites,1,DOM08162,True,L4 Chondrite: 0.109
+DOM08250,1,6,6,L6 Chondrite,Ordinary Chondrites,1,DOM08250,True,L6 Chondrite: 0.040
+DOM08302,1,6,6,L6 Chondrite,Ordinary Chondrites,1,DOM08302,True,L6 Chondrite: 0.040
+DOM08337,2,12,6,L Chondrite (Impact Melt); LL Chondrite (Impt Melt),Ordinary Chondrites,2,DOM08337 DOM08397,True,L Chondrite (Impact Melt): 0.107
+DOM08342,1,6,6,L6 Chondrite,Ordinary Chondrites,1,DOM08342,True,L6 Chondrite: 0.040
+DOM08372,1,6,6,Ureilite,Achondrites,1,DOM08372,True,Ureilite: 0.036
+DOM08385,1,6,6,L3.8 Chondrite,Ordinary Chondrites,1,DOM08385,True,L3.8 Chondrite: 0.115
+DOM08468,1,6,6,L3.5 Chondrite,Ordinary Chondrites,1,DOM08468,True,L3.5 Chondrite: 0.037
+DOM08476,1,6,6,CV 3.7 Chondrite Oxidized A,Carbonaceous Chondrites,1,DOM08476,True,CV 3.7 Chondrite Oxidized A: 0.029
+DOM10028,1,6,6,L6 Chondrite,Ordinary Chondrites,1,DOM10028,True,L6 Chondrite: 0.040
+DOM10077,2,12,12,CR2 Chondrite,Carbonaceous Chondrites,1,DOM10077 DOM10467,True,CR2 Chondrite: 0.079
+DOM10085,1,15,0,CV3 Chondrite (Reduced),Carbonaceous Chondrites,1,DOM10085,False,
+DOM10088,1,6,6,EL6 Chondrite,Enstatite Chondrites,1,DOM10088,True,EL6 Chondrite: 0.066
+DOM10092,1,6,0,LL Chondrite (Impt Melt),Ordinary Chondrites,1,DOM10092,False,
+DOM10100,6,36,36,Howardite,Achondrites,1,DOM10100 DOM10105 DOM10120 DOM10837 DOM10838 DOM10839,True,Howardite: 0.132
+DOM10102,3,18,18,CV 3.6 Chondrite Reduced,Carbonaceous Chondrites,1,DOM10102 DOM10257 DOM10351,True,CV 3.6 Chondrite Reduced: 0.095
+DOM10103,1,6,6,Eucrite (Brecciated),Achondrites,1,DOM10103,True,Eucrite (Brecciated): 0.025
+DOM10114,3,24,24,L Chondrite (Impact Melt),Ordinary Chondrites,1,DOM10114 DOM10302 DOM10440,True,L Chondrite (Impact Melt): 0.429
+DOM10121,2,12,12,CM2 Chondrite,Carbonaceous Chondrites,1,DOM10121 DOM10299,True,CM2 Chondrite: 0.012
+DOM10122,1,2,2,Mesosiderite,Stony Irons,1,DOM10122,True,Mesosiderite: 0.017
+DOM10132,1,6,0,H4 Chondrite,Ordinary Chondrites,1,DOM10132,False,
+DOM10147,1,6,6,H5 Chondrite,Ordinary Chondrites,1,DOM10147,True,H5 Chondrite: 0.056
+DOM10283,1,6,0,LL5 Chondrite,Ordinary Chondrites,1,DOM10283,False,
+DOM10344,1,6,0,LL3.4 Chondrite,Ordinary Chondrites,1,DOM10344,False,
+DOM10350,1,6,6,Diogenite,Achondrites,1,DOM10350,True,Diogenite: 0.024
+DOM10404,1,6,6,L5 Chondrite,Ordinary Chondrites,1,DOM10404,True,L5 Chondrite: 0.097
+DOM10405,1,6,0,H5-6 Chondrite,Ordinary Chondrites,1,DOM10405,False,
+DOM10410,1,6,6,CR2 Chondrite,Carbonaceous Chondrites,1,DOM10410,True,CR2 Chondrite: 0.040
+DOM10435,1,6,6,L4 Chondrite,Ordinary Chondrites,1,DOM10435,True,L4 Chondrite: 0.109
+DOM10490,1,6,0,LL3.2 Chondrite,Ordinary Chondrites,1,DOM10490,False,
+DOM10534,1,6,6,L6 Chondrite,Ordinary Chondrites,1,DOM10534,True,L6 Chondrite: 0.040
+DOM10556,1,6,6,L3.6 Chondrite,Ordinary Chondrites,1,DOM10556,True,L3.6 Chondrite: 0.083
+DOM10566,2,12,12,L5 Chondrite,Ordinary Chondrites,1,DOM10566 DOM10595,True,L5 Chondrite: 0.194
+DOM10597,1,6,6,L3.8 Chondrite,Ordinary Chondrites,1,DOM10597,True,L3.8 Chondrite: 0.115
+DOM10621,1,6,0,LL3.6 Chondrite,Ordinary Chondrites,1,DOM10621,False,
+DOM10660,1,2,0,Iron-IAB (Anomalous),Irons,1,DOM10660,False,
+DOM10662,1,6,6,Ureilite,Achondrites,1,DOM10662,True,Ureilite: 0.036
+DOM10741,1,6,6,L6 Chondrite,Ordinary Chondrites,1,DOM10741,True,L6 Chondrite: 0.040
+DOM10751,1,6,6,L5 Chondrite,Ordinary Chondrites,1,DOM10751,True,L5 Chondrite: 0.097
+DOM10807,1,6,6,L4 Chondrite,Ordinary Chondrites,1,DOM10807,True,L4 Chondrite: 0.109
+DOM10848,1,6,0,H Chondrite (Impact Melt),Ordinary Chondrites,1,DOM10848,False,
+DOM10849,1,6,0,H6 Chondrite,Ordinary Chondrites,1,DOM10849,False,
+DOM10900,1,5,5,CO3.05 Chondrite,Carbonaceous Chondrites,1,DOM10900,True,CO3.05 Chondrite: 0.005
+DOM14003,1,6,6,L3.6 Chondrite,Ordinary Chondrites,1,DOM14003,True,L3.6 Chondrite: 0.083
+DOM14021,1,6,6,EH3 Chondrite,Enstatite Chondrites,1,DOM14021,True,EH3 Chondrite: 0.035
+DOM14082,1,3,3,L3.6 Chondrite,Ordinary Chondrites,1,DOM14082,True,L3.6 Chondrite: 0.042
+DOM14118,1,2,0,Iron-IAB,Irons,1,DOM14118,False,
+DOM14124,1,3,3,L3.5 Chondrite,Ordinary Chondrites,1,DOM14124,True,L3.5 Chondrite: 0.019
+DOM14125,1,4,4,L Chondrite (Impact Melt),Ordinary Chondrites,1,DOM14125,True,L Chondrite (Impact Melt): 0.071
+DOM14169,1,6,6,Howardite,Achondrites,1,DOM14169,True,Howardite: 0.022
+DOM14183,2,5,0,LL3.7 Chondrite,Ordinary Chondrites,1,DOM14183 DOM14458,False,
+DOM14201,1,3,3,L3.6 Chondrite,Ordinary Chondrites,1,DOM14201,True,L3.6 Chondrite: 0.042
+DOM14219,1,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,DOM14219,True,CM2 Chondrite: 0.006
+DOM14225,1,3,3,L3.8 Chondrite,Ordinary Chondrites,1,DOM14225,True,L3.8 Chondrite: 0.058
+DOM14238,1,6,6,CK5 Chondrite,Carbonaceous Chondrites,1,DOM14238,True,CK5 Chondrite: 0.026
+DOM14239,1,6,6,CM1 Chondrite,Carbonaceous Chondrites,1,DOM14239,True,CM1 Chondrite: 0.071
+DOM14289,1,6,6,Achon. Ungrouped,Achondrites,1,DOM14289,True,Achon. Ungrouped: 0.105
+DOM14359,1,6,6,CO3.05 Chondrite,Carbonaceous Chondrites,1,DOM14359,True,CO3.05 Chondrite: 0.005
+DOM14429,1,7,0,H3.5 Chondrite,Ordinary Chondrites,1,DOM14429,False,
+DOM18054,1,3,3,L3.5 Chondrite,Ordinary Chondrites,1,DOM18054,True,L3.5 Chondrite: 0.019
+DOM18070,1,2,2,CO3.05 Chondrite,Carbonaceous Chondrites,1,DOM18070,True,CO3.05 Chondrite: 0.002
+DOM18071,1,2,2,CO3.05 Chondrite,Carbonaceous Chondrites,1,DOM18071,True,CO3.05 Chondrite: 0.002
+DOM18093,1,2,0,L3 Chondrite,Ordinary Chondrites,1,DOM18093,False,
+DOM18097,1,2,0,H3 Chondrite,Ordinary Chondrites,1,DOM18097,False,
+DOM18130,2,6,6,Ureilite,Achondrites,1,DOM18130 DOM18255,True,Ureilite: 0.036
+DOM18160,1,3,3,L5 Chondrite,Ordinary Chondrites,1,DOM18160,True,L5 Chondrite: 0.048
+DOM18165,2,5,5,Howardite,Achondrites,1,DOM18165 DOM18304,True,Howardite: 0.018
+DOM18166,1,2,2,L5 Chondrite,Ordinary Chondrites,1,DOM18166,True,L5 Chondrite: 0.032
+DOM18173,1,2,0,Iron-Ungrouped,Irons,1,DOM18173,False,
+DOM18183,1,4,4,L6 Chondrite,Ordinary Chondrites,1,DOM18183,True,L6 Chondrite: 0.026
+DOM18218,1,3,3,L3.8 Chondrite,Ordinary Chondrites,1,DOM18218,True,L3.8 Chondrite: 0.058
+DOM18242,8,17,0,Lunar-Basaltic Breccia,Achondrites,1,DOM18242 DOM18244 DOM18262 DOM18509 DOM18543 DOM18545 DOM18666 DOM18678,False,
+DOM18269,1,1,0,Iron-Ungrouped,Irons,1,DOM18269,False,
+DOM18286,1,2,0,CO3.2 Chondrite,Carbonaceous Chondrites,1,DOM18286,False,
+DOM18291,2,5,5,Eucrite (Brecciated),Achondrites,1,DOM18291 DOM18292,True,Eucrite (Brecciated): 0.021
+DOM18293,1,2,2,Eucrite (Brecciated),Achondrites,1,DOM18293,True,Eucrite (Brecciated): 0.008
+DOM18319,1,3,3,CO3 Chondrite,Carbonaceous Chondrites,1,DOM18319,True,CO3 Chondrite: 0.037
+DOM18348,1,1,0,CBb Chondrite,Carbonaceous Chondrites,1,DOM18348,False,
+DOM18396,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,DOM18396,True,CM2 Chondrite: 0.003
+DOM18420,1,3,3,L3.6 Chondrite,Ordinary Chondrites,1,DOM18420,True,L3.6 Chondrite: 0.042
+DOM18441,1,3,3,L3.6 Chondrite,Ordinary Chondrites,1,DOM18441,True,L3.6 Chondrite: 0.042
+DOM18447,1,3,3,L3.5 Chondrite,Ordinary Chondrites,1,DOM18447,True,L3.5 Chondrite: 0.019
+DOM18461,1,2,0,Acapulcoite/Lodranite,Achondrites,1,DOM18461,False,
+DOM18497,1,2,0,H3 Chondrite,Ordinary Chondrites,1,DOM18497,False,
+DOM18506,1,3,3,H5 Chondrite,Ordinary Chondrites,1,DOM18506,True,H5 Chondrite: 0.028
+DOM18530,1,3,3,L3.6 Chondrite,Ordinary Chondrites,1,DOM18530,True,L3.6 Chondrite: 0.042
+DOM18567,1,3,0,H3.5 Chondrite,Ordinary Chondrites,1,DOM18567,False,
+DOM18570,1,2,0,Winonaite,Achondrites,1,DOM18570,False,
+DOM18573,1,3,0,H6 Chondrite,Ordinary Chondrites,1,DOM18573,False,
+DOM18623,1,3,3,L Chondrite (Impact Melt),Ordinary Chondrites,1,DOM18623,True,L Chondrite (Impact Melt): 0.054
+DOM18629,1,2,2,Eucrite (Unbrecciated),Achondrites,1,DOM18629,True,Eucrite (Unbrecciated): 0.018
+DOM18764,1,3,0,H4 Chondrite,Ordinary Chondrites,1,DOM18764,False,
+DOM18782,1,3,3,CR2 Chondrite,Carbonaceous Chondrites,1,DOM18782,True,CR2 Chondrite: 0.020
+DOM18787,1,2,2,Howardite,Achondrites,1,DOM18787,True,Howardite: 0.007
+DOM18789,1,2,2,Eucrite (Brecciated),Achondrites,1,DOM18789,True,Eucrite (Brecciated): 0.008
+DOM18795,1,3,3,L5 Chondrite,Ordinary Chondrites,1,DOM18795,True,L5 Chondrite: 0.048
+DOM18803,1,3,3,L3.5 Chondrite,Ordinary Chondrites,1,DOM18803,True,L3.5 Chondrite: 0.019
+DOM18837,1,3,0,L3 Chondrite,Ordinary Chondrites,1,DOM18837,False,
+DOM18862,1,3,3,L3.6 Chondrite,Ordinary Chondrites,1,DOM18862,True,L3.6 Chondrite: 0.042
+DOM19011,1,3,3,CR2 Chondrite,Carbonaceous Chondrites,1,DOM19011,True,CR2 Chondrite: 0.020
+DOM19019,2,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,DOM19019 DOM19069,True,CM2 Chondrite: 0.006
+DOM19034,1,3,0,CO3.2 Chondrite,Carbonaceous Chondrites,1,DOM19034,False,
+DOM19035,1,3,3,CK6 Chondrite,Carbonaceous Chondrites,1,DOM19035,True,CK6 Chondrite: 0.049
+DOM19117,1,3,3,Ureilite,Achondrites,1,DOM19117,True,Ureilite: 0.018
+DOM19120,1,2,2,CR2 Chondrite,Carbonaceous Chondrites,1,DOM19120,True,CR2 Chondrite: 0.013
+DOM19183,1,2,0,H3.5 Chondrite,Ordinary Chondrites,1,DOM19183,False,
+DOM19188,1,3,3,L3.5 Chondrite,Ordinary Chondrites,1,DOM19188,True,L3.5 Chondrite: 0.019
+DOM19301,1,2,0,Acapulcoite,Achondrites,1,DOM19301,False,
+DOM19340,1,3,0,L Melt Breccia,Ordinary Chondrites,1,DOM19340,False,
+DOM19346,1,3,3,Eucrite (Brecciated),Achondrites,1,DOM19346,True,Eucrite (Brecciated): 0.012
+DOM23103,1,2,2,Eucrite (Brecciated),Achondrites,1,DOM23103,True,Eucrite (Brecciated): 0.008
+DOM23136,1,4,0,CV3 Chondrite,Carbonaceous Chondrites,1,DOM23136,False,
+DOM23137,1,5,0,CV3 Chondrite,Carbonaceous Chondrites,1,DOM23137,False,
+EET16006,38,130,130,CK5 Chondrite,Carbonaceous Chondrites,1,EET16006 EET16029 EET16048 EET16049 EET16170 EET16172 EET16201 EET16203 EET87507 EET87508 EET87514 EET87519 EET87525 EET87526 EET87527 EET87529 EET90001 EET90002 EET90003 EET90004 EET90007 EET90015 EET90018 EET90022 EET90025 EET90026 EET90040 EET90041 EET90042 EET90044 EET90045 EET90046 EET90048 EET90049 EET90050 EET90234 EET90428 EET92002,True,CK5 Chondrite: 0.570
+EET16039,1,6,6,Howardite,Achondrites,1,EET16039,True,Howardite: 0.022
+EET16044,1,6,6,Diogenite,Achondrites,1,EET16044,True,Diogenite: 0.024
+EET16045,1,4,0,Iron-IIIAB,Irons,1,EET16045,False,
+EET16046,2,2,0,Iron-IAB,Irons,1,EET16046 EET16047,False,
+EET16050,6,36,36,CM2 Chondrite,Carbonaceous Chondrites,1,EET16050 EET16079 EET16097 EET16127 EET16128 EET16171,True,CM2 Chondrite: 0.036
+EET16100,1,3,3,CM1 Chondrite,Carbonaceous Chondrites,1,EET16100,True,CM1 Chondrite: 0.036
+EET16129,1,3,3,CM1/2 Chondrite,Carbonaceous Chondrites,1,EET16129,True,CM1/2 Chondrite: 0.022
+EET16154,1,3,3,L3.5 Chondrite,Ordinary Chondrites,1,EET16154,True,L3.5 Chondrite: 0.019
+EET16168,1,3,0,Acapulcoite,Achondrites,1,EET16168,False,
+EET16178,1,3,3,CK5 Chondrite,Carbonaceous Chondrites,1,EET16178,True,CK5 Chondrite: 0.013
+EET16199,1,6,0,Winonaite,Achondrites,1,EET16199,False,
+EET16212,1,6,0,Acapulcoite,Achondrites,1,EET16212,False,
+EET79001,1,8,0,Shergottite,Achondrites,1,EET79001,False,
+EET79002,1,2,2,Diogenite,Achondrites,1,EET79002,True,Diogenite: 0.008
+EET79004,9,18,18,Eucrite (Polymict),Achondrites,1,EET79004 EET79011 EET83228 EET83229 EET83231 EET83232 EET83234 EET83251 EET83283,True,Eucrite (Polymict): 0.164
+EET79005,3,6,6,Eucrite (Polymict),Achondrites,1,EET79005 EET83227 EET83235,True,Eucrite (Polymict): 0.055
+EET79006,2,4,4,Eucrite (Polymict),Achondrites,1,EET79006 EET82600,True,Eucrite (Polymict): 0.036
+EET82601,1,2,0,L3.5-3.7 Chondrite,Ordinary Chondrites,1,EET82601,False,
+EET83212,1,2,2,Eucrite (Polymict),Achondrites,1,EET83212,True,Eucrite (Polymict): 0.018
+EET83213,1,2,0,LL3.7 Chondrite,Ordinary Chondrites,1,EET83213,False,
+EET83224,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,EET83224,True,CM2 Chondrite: 0.003
+EET83225,1,2,2,Ureilite,Achondrites,1,EET83225,True,Ureilite: 0.012
+EET83236,1,2,2,Eucrite (Polymict),Achondrites,1,EET83236,True,Eucrite (Polymict): 0.018
+EET83246,1,2,2,Diogenite,Achondrites,1,EET83246,True,Diogenite: 0.008
+EET83247,1,2,2,Diogenite,Achondrites,1,EET83247,True,Diogenite: 0.008
+EET83248,1,2,0,H3.5 Chondrite,Ordinary Chondrites,1,EET83248,False,
+EET83250,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,EET83250,True,CM2 Chondrite: 0.003
+EET83254,3,6,6,EH3 Chondrite,Enstatite Chondrites,1,EET83254 EET83307 EET83322,True,EH3 Chondrite: 0.035
+EET83260,1,2,0,L3.3-3.7 Chondrite,Ordinary Chondrites,1,EET83260,False,
+EET83267,1,1,0,H3.6 Chondrite,Ordinary Chondrites,1,EET83267,False,
+EET83274,1,2,0,L3.2 Chondrite,Ordinary Chondrites,1,EET83274,False,
+EET83309,1,4,0,Ureilite (Polymict),Achondrites,1,EET83309,False,
+EET83311,1,3,3,CK5 Chondrite,Carbonaceous Chondrites,1,EET83311,True,CK5 Chondrite: 0.013
+EET83334,1,3,3,CM1 Chondrite,Carbonaceous Chondrites,1,EET83334,True,CM1 Chondrite: 0.036
+EET83376,9,21,21,Howardite,Achondrites,1,EET83376 EET87509 EET87510 EET87518 EET87531 EET87532 EET92022 EET99400 EET99408,True,Howardite: 0.077
+EET83389,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,EET83389,True,CM2 Chondrite: 0.003
+EET83395,1,2,0,L3.2-3.6 Chondrite,Ordinary Chondrites,1,EET83395,False,
+EET83399,1,2,0,L3.3-3.6 Chondrite,Ordinary Chondrites,1,EET83399,False,
+EET84300,1,3,0,Iron-IAB,Irons,1,EET84300,False,
+EET84302,1,2,0,Acapulcoite/Lodranite,Achondrites,1,EET84302,False,
+EET87500,3,9,9,Mesosiderite,Stony Irons,1,EET87500 EET87501 EET92001,True,Mesosiderite: 0.076
+EET87503,2,4,4,Howardite,Achondrites,1,EET87503 EET87513,True,Howardite: 0.015
+EET87504,2,4,0,Iron-IAB; Iron-IAB (Anomalous),Irons,2,EET87506 EET96009,False,
+EET87511,6,18,10,Ureilite; Ureilite (Aug-Bearing),Achondrites,2,EET87511 EET87523 EET87717 EET96262 EET96322 EET96328,True,Ureilite: 0.059
+EET87512,1,2,2,Howardite,Achondrites,1,EET87512,True,Howardite: 0.007
+EET87517,1,2,2,Ureilite,Achondrites,1,EET87517,True,Ureilite: 0.012
+EET87520,1,2,2,Eucrite (Unbrecciated),Achondrites,1,EET87520,True,Eucrite (Unbrecciated): 0.018
+EET87521,2,8,0,Lunar-Basaltic Breccia,Achondrites,1,EET87521 EET96008,False,
+EET87522,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,EET87522,True,CM2 Chondrite: 0.003
+EET87528,1,2,2,Howardite,Achondrites,1,EET87528,True,Howardite: 0.007
+EET87530,1,3,3,Diogenite,Achondrites,1,EET87530,True,Diogenite: 0.012
+EET87542,1,2,2,Eucrite (Brecciated),Achondrites,1,EET87542,True,Eucrite (Brecciated): 0.008
+EET87548,1,2,0,Eucrite (Cumulate),Achondrites,1,EET87548,False,
+EET87711,20,49,49,CR2 Chondrite,Carbonaceous Chondrites,1,EET87711 EET87747 EET87770 EET87812 EET87846 EET87847 EET87850 EET92011 EET92042 EET92048 EET92052 EET92062 EET92065 EET92070 EET92092 EET92094 EET92105 EET92107 EET92159 EET92161,True,CR2 Chondrite: 0.325
+EET87720,1,2,0,Ureilite (Polymict ?),Achondrites,1,EET87720,False,
+EET87726,3,6,0,H3.9 Chondrite,Ordinary Chondrites,1,EET87726 EET87778 EET87823,False,
+EET87735,4,8,0,L3.05 Chondrite,Ordinary Chondrites,1,EET87735 EET90080 EET90519 EET90916,False,
+EET87746,1,2,0,EH4 Chondrite,Enstatite Chondrites,1,EET87746,False,
+EET87805,1,2,0,H3.7 Chondrite,Ordinary Chondrites,1,EET87805,False,
+EET87860,1,3,0,CK5/6 Chondrite,Carbonaceous Chondrites,1,EET87860,False,
+EET90019,1,2,2,Ureilite,Achondrites,1,EET90019,True,Ureilite: 0.012
+EET90020,1,3,3,Eucrite (Unbrecciated),Achondrites,1,EET90020,True,Eucrite (Unbrecciated): 0.027
+EET90021,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,EET90021,True,CM2 Chondrite: 0.003
+EET90024,1,2,2,Eucrite (Brecciated),Achondrites,1,EET90024,True,Eucrite (Brecciated): 0.008
+EET90029,1,3,3,Eucrite (Unbrecciated),Achondrites,1,EET90029,True,Eucrite (Unbrecciated): 0.027
+EET90033,1,2,2,Aubrite,Achondrites,1,EET90033,True,Aubrite: 0.018
+EET90043,1,3,0,CO3 Chondrite (Anomalous),Carbonaceous Chondrites,1,EET90043,False,
+EET90047,1,3,3,CM1/2 Chondrite,Carbonaceous Chondrites,1,EET90047,True,CM1/2 Chondrite: 0.022
+EET90066,4,8,0,L3.00 Chondrite,Ordinary Chondrites,1,EET90066 EET90161 EET90261 EET90909,False,
+EET90083,1,2,2,L3.5 Chondrite,Ordinary Chondrites,1,EET90083,True,L3.5 Chondrite: 0.013
+EET90098,1,2,0,L3.7 Chondrite,Ordinary Chondrites,1,EET90098,False,
+EET90102,1,4,4,EL6 Chondrite,Enstatite Chondrites,1,EET90102,True,EL6 Chondrite: 0.044
+EET90248,1,2,2,CO3 Chondrite,Carbonaceous Chondrites,1,EET90248,True,CO3 Chondrite: 0.025
+EET90299,1,2,0,EL3 Chondrite,Enstatite Chondrites,1,EET90299,False,
+EET90542,1,2,2,L3.8 Chondrite,Ordinary Chondrites,1,EET90542,True,L3.8 Chondrite: 0.038
+EET90628,1,2,0,L3.10 Chondrite,Ordinary Chondrites,1,EET90628,False,
+EET90757,1,2,2,Aubrite,Achondrites,1,EET90757,True,Aubrite: 0.018
+EET92003,1,3,3,Eucrite (Brecciated),Achondrites,1,EET92003,True,Eucrite (Brecciated): 0.012
+EET92004,1,3,3,Eucrite (Unbrecciated),Achondrites,1,EET92004,True,Eucrite (Unbrecciated): 0.027
+EET92005,5,14,14,CM2 Chondrite,Carbonaceous Chondrites,1,EET92005 EET92007 EET92008 EET92009 EET92010,True,CM2 Chondrite: 0.014
+EET92006,1,5,5,CM2 Chondrite,Carbonaceous Chondrites,1,EET92006,True,CM2 Chondrite: 0.005
+EET92014,2,4,4,Howardite,Achondrites,1,EET92014 EET92015,True,Howardite: 0.015
+EET92023,1,3,3,Eucrite (Unbrecciated),Achondrites,1,EET92023,True,Eucrite (Unbrecciated): 0.027
+EET92025,2,4,4,Eucrite (Brecciated),Achondrites,1,EET92025 EET92026,True,Eucrite (Brecciated): 0.017
+EET92027,1,2,2,Eucrite (Brecciated),Achondrites,1,EET92027,True,Eucrite (Brecciated): 0.008
+EET92063,2,4,4,EL6 Chondrite,Enstatite Chondrites,1,EET92063 EET92093,True,EL6 Chondrite: 0.044
+EET92100,1,2,0,L3.00 Chondrite,Ordinary Chondrites,1,EET92100,False,
+EET92103,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,EET92103,True,CM2 Chondrite: 0.003
+EET92126,1,2,2,CO3 Chondrite,Carbonaceous Chondrites,1,EET92126,True,CO3 Chondrite: 0.025
+EET92128,1,2,0,CV 3.1 Chondrite Oxidized B,Carbonaceous Chondrites,1,EET92128,False,
+EET96001,1,2,2,Ureilite,Achondrites,1,EET96001,True,Ureilite: 0.012
+EET96002,1,2,2,Howardite,Achondrites,1,EET96002,True,Howardite: 0.007
+EET96003,2,4,4,Howardite,Achondrites,1,EET96003 EET96004,True,Howardite: 0.015
+EET96005,15,45,45,CM2 Chondrite,Carbonaceous Chondrites,1,EET96005 EET96006 EET96007 EET96011 EET96012 EET96013 EET96014 EET96016 EET96017 EET96019 EET96029 EET96096 EET96097 EET96098 EET96226,True,CM2 Chondrite: 0.045
+EET96010,1,4,4,CM2 Chondrite,Carbonaceous Chondrites,1,EET96010,True,CM2 Chondrite: 0.004
+EET96015,2,3,0,L3.15 Chondrite,Ordinary Chondrites,1,EET96015 EET96216,False,
+EET96018,1,4,4,CM2 Chondrite,Carbonaceous Chondrites,1,EET96018,True,CM2 Chondrite: 0.004
+EET96026,1,4,0,CV 3.5 Chondrite Oxidized A,Carbonaceous Chondrites,1,EET96026,False,
+EET96031,1,2,0,H4 Chondrite (Anomalous),Ordinary Chondrites,1,EET96031,False,
+EET96042,1,2,2,Ureilite,Achondrites,1,EET96042,True,Ureilite: 0.012
+EET96077,1,1,1,EH3 Chondrite,Enstatite Chondrites,1,EET96077,True,EH3 Chondrite: 0.006
+EET96103,1,1,0,EH4 Chondrite,Enstatite Chondrites,1,EET96103,False,
+EET96109,1,1,0,LL3.4 Chondrite,Ordinary Chondrites,1,EET96109,False,
+EET96135,7,9,0,EH4/5 Chondrite,Enstatite Chondrites,1,EET96135 EET96202 EET96217 EET96223 EET96299 EET96309 EET96341,False,
+EET96160,1,1,1,L3.6 Chondrite,Ordinary Chondrites,1,EET96160,True,L3.6 Chondrite: 0.014
+EET96188,1,1,0,L/LL3.2 Chondrite,Ordinary Chondrites,1,EET96188,False,
+EET96238,1,3,0,CH3 Chondrite,Carbonaceous Chondrites,1,EET96238,False,
+EET96259,1,4,4,CR2 Chondrite,Carbonaceous Chondrites,1,EET96259,True,CR2 Chondrite: 0.026
+EET96263,1,1,1,H5 Chondrite,Ordinary Chondrites,1,EET96263,True,H5 Chondrite: 0.009
+EET96286,1,4,4,CR2 Chondrite,Carbonaceous Chondrites,1,EET96286,True,CR2 Chondrite: 0.026
+EET96293,3,8,8,Ureilite,Achondrites,1,EET96293 EET96314 EET96331,True,Ureilite: 0.047
+EET99402,2,5,0,Brachinite,Achondrites,1,EET99402 EET99407,False,
+EET99430,1,3,3,CK4 Chondrite,Carbonaceous Chondrites,1,EET99430,True,CK4 Chondrite: 0.034
+EET99437,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,EET99437,True,CM2 Chondrite: 0.003
+EET99443,1,3,3,Howardite,Achondrites,1,EET99443,True,Howardite: 0.011
+GRA06100,1,2,2,CR2 Chondrite,Carbonaceous Chondrites,1,GRA06100,True,CR2 Chondrite: 0.013
+GRA06101,2,5,5,CV 3.7 Chondrite Oxidized A,Carbonaceous Chondrites,1,GRA06101 GRA06130,True,CV 3.7 Chondrite Oxidized A: 0.024
+GRA06128,1,2,2,Achon. Ungrouped,Achondrites,1,GRA06129,True,Achon. Ungrouped: 0.035
+GRA06131,1,1,1,CM2 Chondrite,Carbonaceous Chondrites,1,GRA06131,True,CM2 Chondrite: 0.001
+GRA06157,1,2,0,Lunar-Anorth. Breccia,Achondrites,1,GRA06157,False,
+GRA06158,1,2,2,CM2 Chondrite,Carbonaceous Chondrites,1,GRA06158,True,CM2 Chondrite: 0.002
+GRA06172,1,2,2,CM2 Chondrite,Carbonaceous Chondrites,1,GRA06172,True,CM2 Chondrite: 0.002
+GRA06173,1,2,2,CK4 Chondrite,Carbonaceous Chondrites,1,GRA06173,True,CK4 Chondrite: 0.023
+GRA06178,1,2,2,L3.5 Chondrite,Ordinary Chondrites,1,GRA06178,True,L3.5 Chondrite: 0.013
+GRA06179,1,4,0,LL4 Chondrite,Ordinary Chondrites,1,GRA06179,False,
+GRA06189,1,2,2,Eucrite (Unbrecciated),Achondrites,1,GRA06189,True,Eucrite (Unbrecciated): 0.018
+GRA12510,1,6,0,Winonaite,Achondrites,1,GRA12510,False,
+GRA12512,1,6,6,CO3 Chondrite,Carbonaceous Chondrites,1,GRA12512,True,CO3 Chondrite: 0.074
+GRA95205,1,2,2,Ureilite,Achondrites,1,GRA95205,True,Ureilite: 0.012
+GRA95208,1,2,0,H3.7 Chondrite,Ordinary Chondrites,1,GRA95208,False,
+GRA95209,1,10,0,Lodranite,Achondrites,1,GRA95209,False,
+GRA95229,1,4,4,CR2 Chondrite,Carbonaceous Chondrites,1,GRA95229,True,CR2 Chondrite: 0.026
+GRA98005,2,8,8,CM2 Chondrite,Carbonaceous Chondrites,1,GRA98005 GRA98074,True,CM2 Chondrite: 0.008
+GRA98006,8,8,8,Eucrite (Brecciated),Achondrites,1,GRA98006 GRA98026 GRA98044 GRA98054 GRA98067 GRA98088 GRA98103 GRA98131,True,Eucrite (Brecciated): 0.033
+GRA98019,13,15,15,Eucrite (Brecciated),Achondrites,1,GRA98019 GRA98037 GRA98039 GRA98042 GRA98043 GRA98052 GRA98055 GRA98097 GRA98113 GRA98114 GRA98157 GRA98158 GRA98159,True,Eucrite (Brecciated): 0.062
+GRA98023,4,4,0,H3.8 Chondrite,Ordinary Chondrites,1,GRA98023 GRA98024 GRA98050 GRA98087,False,
+GRA98028,1,1,0,Acapulcoite,Achondrites,1,GRA98028,False,
+GRA98030,1,1,1,Howardite,Achondrites,1,GRA98030,True,Howardite: 0.004
+GRA98032,1,3,3,Ureilite,Achondrites,1,GRA98032,True,Ureilite: 0.018
+GRA98033,1,1,1,Eucrite (Brecciated),Achondrites,1,GRA98033,True,Eucrite (Brecciated): 0.004
+GRA98046,2,2,2,L6 Chondrite,Ordinary Chondrites,1,GRA98046 GRA98049,True,L6 Chondrite: 0.013
+GRA98098,1,10,10,Eucrite (Unbrecciated),Achondrites,1,GRA98098,True,Eucrite (Unbrecciated): 0.090
+GRA98102,1,5,5,CK4 Chondrite,Carbonaceous Chondrites,1,GRA98102,True,CK4 Chondrite: 0.057
+GRA98108,1,1,0,Diogenite (Olivine),Achondrites,1,GRA98108,False,
+GRA98109,1,1,1,L5 Chondrite,Ordinary Chondrites,1,GRA98109,True,L5 Chondrite: 0.016
+GRA98168,1,1,1,Howardite,Achondrites,1,GRA98168,True,Howardite: 0.004
+GRA98171,1,1,1,L3.8 Chondrite,Ordinary Chondrites,1,GRA98171,True,L3.8 Chondrite: 0.019
+GRO03116,1,3,3,CR2 Chondrite,Carbonaceous Chondrites,1,GRO03116,True,CR2 Chondrite: 0.020
+GRO06050,1,10,0,Iron-IAB,Irons,1,GRO06050,False,
+GRO06054,1,2,0,L3.05 Chondrite,Ordinary Chondrites,1,GRO06054,False,
+GRO06059,1,2,2,Eucrite (Brecciated),Achondrites,1,GRO06059,True,Eucrite (Brecciated): 0.008
+GRO06068,1,2,0,H3.6 Chondrite,Ordinary Chondrites,1,GRO06068,False,
+GRO17004,1,4,4,CM2 Chondrite,Carbonaceous Chondrites,1,GRO17004,True,CM2 Chondrite: 0.004
+GRO17006,1,4,4,Eucrite (Polymict),Achondrites,1,GRO17006,True,Eucrite (Polymict): 0.036
+GRO17009,1,3,3,L3.8 Chondrite,Ordinary Chondrites,1,GRO17009,True,L3.8 Chondrite: 0.058
+GRO17022,1,3,3,L3.6 Chondrite,Ordinary Chondrites,1,GRO17022,True,L3.6 Chondrite: 0.042
+GRO17026,3,9,9,L3.4 Chondrite,Ordinary Chondrites,1,GRO17026 GRO17167 GRO17177,True,L3.4 Chondrite: 0.153
+GRO17039,2,5,5,Eucrite (Polymict),Achondrites,1,GRO17039 GRO17211,True,Eucrite (Polymict): 0.045
+GRO17048,4,9,9,Eucrite (Polymict),Achondrites,1,GRO17048 GRO17049 GRO17099 GRO17176,True,Eucrite (Polymict): 0.082
+GRO17051,1,1,0,Iron-IAB,Irons,1,GRO17051,False,
+GRO17059,1,3,3,CK5 Chondrite,Carbonaceous Chondrites,1,GRO17059,True,CK5 Chondrite: 0.013
+GRO17060,1,3,3,EH3 Chondrite,Enstatite Chondrites,1,GRO17060,True,EH3 Chondrite: 0.018
+GRO17063,2,9,9,CR2 Chondrite,Carbonaceous Chondrites,1,GRO17063 GRO17064,True,CR2 Chondrite: 0.060
+GRO17070,4,10,10,Eucrite (Unbrecciated),Achondrites,1,GRO17070 GRO17098 GRO17200 GRO17210,True,Eucrite (Unbrecciated): 0.090
+GRO17112,1,3,3,EH3 Chondrite,Enstatite Chondrites,1,GRO17112,True,EH3 Chondrite: 0.018
+GRO17119,1,3,3,Achon. Ungrouped,Achondrites,1,GRO17119,True,Achon. Ungrouped: 0.053
+GRO17138,1,3,0,H4 Chondrite (Anomalous),Ordinary Chondrites,1,GRO17138,False,
+GRO17139,1,3,3,CK6 Chondrite,Carbonaceous Chondrites,1,GRO17139,True,CK6 Chondrite: 0.049
+GRO17142,1,3,0,LL3.6 Chondrite,Ordinary Chondrites,1,GRO17142,False,
+GRO17154,1,3,3,L6 Chondrite,Ordinary Chondrites,1,GRO17154,True,L6 Chondrite: 0.020
+GRO17168,1,3,3,Eucrite (Polymict),Achondrites,1,GRO17168,True,Eucrite (Polymict): 0.027
+GRO17169,1,4,4,CK4 Chondrite,Carbonaceous Chondrites,1,GRO17169,True,CK4 Chondrite: 0.045
+GRO17175,1,3,3,Diogenite,Achondrites,1,GRO17175,True,Diogenite: 0.012
+GRO17188,1,3,3,EH3 Chondrite,Enstatite Chondrites,1,GRO17188,True,EH3 Chondrite: 0.018
+GRO17189,1,4,4,Eucrite (Polymict),Achondrites,1,GRO17189,True,Eucrite (Polymict): 0.036
+GRO17195,1,1,0,Iron-Ungrouped,Irons,1,GRO17195,False,
+GRO85202,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,GRO85202,True,CM2 Chondrite: 0.003
+GRO95502,7,14,0,L3.2 Chondrite,Ordinary Chondrites,1,GRO95502 GRO95504 GRO95505 GRO95512 GRO95544 GRO95545 GRO95546,False,
+GRO95517,1,2,2,EH3 Chondrite,Enstatite Chondrites,1,GRO95517,True,EH3 Chondrite: 0.012
+GRO95533,1,3,3,Eucrite (Unbrecciated),Achondrites,1,GRO95533,True,Eucrite (Unbrecciated): 0.027
+GRO95534,4,8,8,Howardite,Achondrites,1,GRO95534 GRO95535 GRO95574 GRO95581,True,Howardite: 0.029
+GRO95551,1,5,0,Chondrite Ungrouped,Other Chondrites,1,GRO95551,False,
+GRO95555,1,3,0,Diogenite (Unique),Achondrites,1,GRO95555,False,
+GRO95566,1,3,0,CM Chondrite (Anomalous),Carbonaceous Chondrites,1,GRO95566,False,
+GRO95575,1,4,4,Ureilite,Achondrites,1,GRO95575,True,Ureilite: 0.024
+GRO95577,1,3,0,CR1 Chondrite,Carbonaceous Chondrites,1,GRO95577,False,
+GRO95596,1,2,0,LL3.8 Chondrite,Ordinary Chondrites,1,GRO95596,False,
+GRO95602,1,2,2,Howardite,Achondrites,1,GRO95602,True,Howardite: 0.007
+GRO95608,1,4,4,Ureilite,Achondrites,1,GRO95608,True,Ureilite: 0.024
+GRO95626,1,4,4,EL6 Chondrite,Enstatite Chondrites,1,GRO95626,True,EL6 Chondrite: 0.044
+GRO95633,1,4,4,Howardite,Achondrites,1,GRO95633,True,Howardite: 0.015
+GRO95645,1,4,4,CM1 Chondrite,Carbonaceous Chondrites,1,GRO95645,True,CM1 Chondrite: 0.048
+GRO95652,1,1,1,CV 3.6 Chondrite Reduced,Carbonaceous Chondrites,1,GRO95652,True,CV 3.6 Chondrite Reduced: 0.005
+GRO95658,1,2,0,LL3.3 Chondrite,Ordinary Chondrites,1,GRO95658,False,
+HOW88401,1,2,2,Eucrite (Brecciated),Achondrites,1,HOW88401,True,Eucrite (Brecciated): 0.008
+HOW88403,1,1,0,Iron-Ungrouped,Irons,1,HOW88403,False,
+LAP02205,6,21,0,Lunar-Basalt,Achondrites,1,LAP02205 LAP02224 LAP02226 LAP02436 LAP03632 LAP04841,False,
+LAP02206,3,9,9,CV 3.7 Chondrite Oxidized A,Carbonaceous Chondrites,1,LAP02206 LAP02228 LAP04843,True,CV 3.7 Chondrite Oxidized A: 0.043
+LAP02216,8,25,25,Diogenite,Achondrites,1,LAP02216 LAP031000 LAP03781 LAP03796 LAP04836 LAP04837 LAP04839 LAP91900,True,Diogenite: 0.100
+LAP02239,2,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,LAP02239 LAP02333,True,CM2 Chondrite: 0.006
+LAP02240,1,1,0,H Chondrite (Impact Melt),Ordinary Chondrites,1,LAP04614,False,
+LAP02269,6,18,18,CM2 Chondrite,Carbonaceous Chondrites,1,LAP02269 LAP02302 LAP02308 LAP02348 LAP03718 LAP03785,True,CM2 Chondrite: 0.018
+LAP02277,1,3,3,CM1 Chondrite,Carbonaceous Chondrites,1,LAP02277,True,CM1 Chondrite: 0.036
+LAP02336,2,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,LAP02336 LAP02349,True,CM2 Chondrite: 0.006
+LAP02342,1,3,3,CR2 Chondrite,Carbonaceous Chondrites,1,LAP02342,True,CR2 Chondrite: 0.020
+LAP02382,1,3,3,Ureilite,Achondrites,1,LAP02382,True,Ureilite: 0.018
+LAP02422,1,3,3,CM1 Chondrite,Carbonaceous Chondrites,1,LAP02422,True,CM1 Chondrite: 0.036
+LAP031009,1,3,3,LL6 Chondrite,Ordinary Chondrites,1,LAP031009,True,LL6 Chondrite: 0.029
+LAP031022,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,LAP031022,True,CM2 Chondrite: 0.003
+LAP031043,5,15,15,CM2 Chondrite,Carbonaceous Chondrites,1,LAP031043 LAP031165 LAP031195 LAP031268 LAP031299,True,CM2 Chondrite: 0.015
+LAP031062,1,3,3,Eucrite (Brecciated),Achondrites,1,LAP031062,True,Eucrite (Brecciated): 0.012
+LAP031079,1,3,3,CM1 Chondrite,Carbonaceous Chondrites,1,LAP031079,True,CM1 Chondrite: 0.036
+LAP031109,2,6,6,Ureilite,Achondrites,1,LAP031109 LAP03721,True,Ureilite: 0.036
+LAP031117,1,3,3,CO3 Chondrite,Carbonaceous Chondrites,1,LAP031117,True,CO3 Chondrite: 0.037
+LAP031135,1,3,0,R4 Chondrite,Other Chondrites,1,LAP031156,False,
+LAP031144,2,6,0,R4 Chondrite,Other Chondrites,1,LAP03639 LAP03731,False,
+LAP031158,1,3,3,CK5 Chondrite,Carbonaceous Chondrites,1,LAP031158,True,CK5 Chondrite: 0.013
+LAP031166,1,3,3,CM1 Chondrite,Carbonaceous Chondrites,1,LAP031166,True,CM1 Chondrite: 0.036
+LAP031214,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,LAP031214,True,CM2 Chondrite: 0.003
+LAP031275,1,3,0,R5 Chondrite,Other Chondrites,1,LAP031275,False,
+LAP031316,1,3,3,Eucrite (Brecciated),Achondrites,1,LAP031316,True,Eucrite (Brecciated): 0.012
+LAP031323,1,3,0,Acapulcoite,Achondrites,1,LAP031323,False,
+LAP031371,2,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,LAP031371 LAP03786,True,CM2 Chondrite: 0.006
+LAP031381,2,6,0,Diogenite (Olivine),Achondrites,1,LAP031381 LAP03979,False,
+LAP03569,1,3,3,Diogenite,Achondrites,1,LAP03569,True,Diogenite: 0.012
+LAP03587,1,3,3,Ureilite,Achondrites,1,LAP03587,True,Ureilite: 0.018
+LAP03630,1,3,3,Diogenite,Achondrites,1,LAP03630,True,Diogenite: 0.012
+LAP03719,1,2,0,Aubrite (Anomalous),Achondrites,1,LAP03719,False,
+LAP03782,1,3,3,Eucrite (Unbrecciated),Achondrites,1,LAP03782,True,Eucrite (Unbrecciated): 0.027
+LAP03784,1,3,3,CK5 Chondrite,Carbonaceous Chondrites,1,LAP03784,True,CK5 Chondrite: 0.013
+LAP03834,1,3,0,R3 Chondrite,Other Chondrites,1,LAP03834,False,
+LAP03840,3,19,3,LL6 Chondrite; R6 Chondrite,Ordinary Chondrites; Other Chondrites,2,LAP03840 LAP10031 LAP10033,True,LL6 Chondrite: 0.029
+LAP03865,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,LAP03865,True,CM2 Chondrite: 0.003
+LAP04462,1,3,0,H Chondrite (Impact Melt),Ordinary Chondrites,1,LAP04462,False,
+LAP04514,1,1,1,CM2 Chondrite,Carbonaceous Chondrites,1,LAP04514,True,CM2 Chondrite: 0.001
+LAP04521,1,3,3,H5 Chondrite,Ordinary Chondrites,1,LAP04521,True,H5 Chondrite: 0.028
+LAP04527,7,13,13,CM2 Chondrite,Carbonaceous Chondrites,1,LAP04527 LAP04588 LAP04675 LAP04680 LAP04760 LAP04796 LAP04807,True,CM2 Chondrite: 0.013
+LAP04552,1,1,1,CM2 Chondrite,Carbonaceous Chondrites,1,LAP04552,True,CM2 Chondrite: 0.001
+LAP04565,1,1,1,CM2 Chondrite,Carbonaceous Chondrites,1,LAP04565,True,CM2 Chondrite: 0.001
+LAP04572,1,5,5,CK5 Chondrite,Carbonaceous Chondrites,1,LAP04572,True,CK5 Chondrite: 0.022
+LAP04581,1,2,0,LL5 Chondrite,Ordinary Chondrites,1,LAP04581,False,
+LAP04592,1,2,2,CR2 Chondrite,Carbonaceous Chondrites,1,LAP04592,True,CR2 Chondrite: 0.013
+LAP04612,1,2,2,L3.8 Chondrite,Ordinary Chondrites,1,LAP04612,True,L3.8 Chondrite: 0.038
+LAP04672,2,2,2,H5 Chondrite,Ordinary Chondrites,1,LAP04672 LAP04689,True,H5 Chondrite: 0.019
+LAP04720,2,5,5,CR2 Chondrite,Carbonaceous Chondrites,1,LAP04720 LAP04721,True,CR2 Chondrite: 0.033
+LAP04741,1,1,1,H5 Chondrite,Ordinary Chondrites,1,LAP04741,True,H5 Chondrite: 0.009
+LAP04754,1,2,2,CM2 Chondrite,Carbonaceous Chondrites,1,LAP04754,True,CM2 Chondrite: 0.002
+LAP04757,2,6,0,H4 Chondrite (Anomalous),Ordinary Chondrites,1,LAP04757 LAP04773,False,
+LAP04771,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,LAP04771,True,CM2 Chondrite: 0.003
+LAP04809,1,1,1,CM2 Chondrite,Carbonaceous Chondrites,1,LAP04809,True,CM2 Chondrite: 0.001
+LAP04824,1,1,1,CM1 Chondrite,Carbonaceous Chondrites,1,LAP04824,True,CM1 Chondrite: 0.012
+LAP04838,1,3,3,Howardite,Achondrites,1,LAP04838,True,Howardite: 0.011
+LAP04844,1,3,3,Diogenite,Achondrites,1,LAP04844,True,Diogenite: 0.012
+LAP10001,1,6,0,H4 Chondrite,Ordinary Chondrites,1,LAP10001,False,
+LAP10009,1,6,6,LL6 Chondrite,Ordinary Chondrites,1,LAP10009,True,LL6 Chondrite: 0.057
+LAP10014,1,12,12,EL6 Chondrite,Enstatite Chondrites,1,LAP10014,True,EL6 Chondrite: 0.132
+LAP10018,1,6,6,Howardite,Achondrites,1,LAP10018,True,Howardite: 0.022
+LAP10030,1,12,12,CK5 Chondrite,Carbonaceous Chondrites,1,LAP10030,True,CK5 Chondrite: 0.053
+LAP10032,1,11,11,CO3 Chondrite,Carbonaceous Chondrites,1,LAP10032,True,CO3 Chondrite: 0.136
+LAP10038,1,6,0,H6 Chondrite,Ordinary Chondrites,1,LAP10038,False,
+LAP10045,1,6,6,H5 Chondrite,Ordinary Chondrites,1,LAP10045,True,H5 Chondrite: 0.056
+LAP10060,1,6,6,Howardite,Achondrites,1,LAP10060,True,Howardite: 0.022
+LAP10082,1,6,0,H6 Chondrite,Ordinary Chondrites,1,LAP10082,False,
+LAP10094,1,6,6,H5 Chondrite,Ordinary Chondrites,1,LAP10094,True,H5 Chondrite: 0.056
+LAP10095,1,6,6,H5 Chondrite,Ordinary Chondrites,1,LAP10095,True,H5 Chondrite: 0.056
+LAP10101,1,6,6,Howardite,Achondrites,1,LAP10101,True,Howardite: 0.022
+LAP10106,1,6,0,H4 Chondrite,Ordinary Chondrites,1,LAP10106,False,
+LAP10109,1,6,6,L3.5 Chondrite,Ordinary Chondrites,1,LAP10109,True,L3.5 Chondrite: 0.037
+LAP10115,1,6,6,L6 Chondrite,Ordinary Chondrites,1,LAP10115,True,L6 Chondrite: 0.040
+LAP10130,1,6,6,EL6 Chondrite,Enstatite Chondrites,1,LAP10130,True,EL6 Chondrite: 0.066
+LAP10170,1,6,6,H5 Chondrite,Ordinary Chondrites,1,LAP10170,True,H5 Chondrite: 0.056
+LAP10171,1,6,6,LL6 Chondrite,Ordinary Chondrites,1,LAP10171,True,LL6 Chondrite: 0.057
+LAR04315,1,2,0,Ureilite (Anomalous),Achondrites,1,LAR04315,False,
+LAR04317,2,7,7,CK4 Chondrite,Carbonaceous Chondrites,1,LAR04317 LAR04318,True,CK4 Chondrite: 0.080
+LAR04319,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,LAR04319,True,CM2 Chondrite: 0.003
+LAR04325,1,2,0,LL5 Chondrite,Ordinary Chondrites,1,LAR04325,False,
+LAR04364,2,8,8,CV 3.7 Chondrite Oxidized A,Carbonaceous Chondrites,1,LAR04364 LAR12100,True,CV 3.7 Chondrite Oxidized A: 0.039
+LAR04369,1,2,0,H Metal,Other Chondrites,1,LAR04369,False,
+LAR04380,1,2,0,L3.9 Chondrite,Ordinary Chondrites,1,LAR04380,False,
+LAR04382,1,2,0,H3.4 Chondrite,Ordinary Chondrites,1,LAR04382,False,
+LAR06252,1,5,5,EH3 Chondrite,Enstatite Chondrites,1,LAR06252,True,EH3 Chondrite: 0.029
+LAR06279,10,42,0,LL3.8 Chondrite,Ordinary Chondrites,1,LAR06279 LAR06283 LAR06301 LAR06320 LAR06674 LAR12034 LAR12075 LAR12078 LAR12180 LAR12203,False,
+LAR06295,1,4,0,H5-6 Chondrite,Ordinary Chondrites,1,LAR06295,False,
+LAR06298,2,8,0,LL Chondrite (Impt Melt),Ordinary Chondrites,1,LAR06298 LAR06299,False,
+LAR06317,5,19,0,CV 3.6 Chondrite Oxidized B,Carbonaceous Chondrites,1,LAR06317 LAR06628 LAR06867 LAR12002 LAR12049,False,
+LAR06318,1,1,1,CM2 Chondrite,Carbonaceous Chondrites,1,LAR06318,True,CM2 Chondrite: 0.001
+LAR06319,2,8,0,Shergottite,Achondrites,1,LAR06319 LAR12011,False,
+LAR06401,1,3,3,L5 Chondrite,Ordinary Chondrites,1,LAR06401,True,L5 Chondrite: 0.048
+LAR06423,1,3,3,L4 Chondrite,Ordinary Chondrites,1,LAR06423,True,L4 Chondrite: 0.055
+LAR06502,1,3,3,H5 Chondrite,Ordinary Chondrites,1,LAR06502,True,H5 Chondrite: 0.028
+LAR06507,1,3,3,CK6 Chondrite,Carbonaceous Chondrites,1,LAR06507,True,CK6 Chondrite: 0.049
+LAR06512,1,4,4,Mesosiderite,Stony Irons,1,LAR06512,True,Mesosiderite: 0.034
+LAR06605,1,4,0,Lodranite,Achondrites,1,LAR06605,False,
+LAR06618,1,2,2,Ureilite,Achondrites,1,LAR06618,True,Ureilite: 0.012
+LAR06621,1,2,2,Howardite,Achondrites,1,LAR06621,True,Howardite: 0.007
+LAR06626,2,8,0,EL4 Chondrite,Enstatite Chondrites,1,LAR06626 LAR06659,False,
+LAR06636,1,4,4,CK6 Chondrite,Carbonaceous Chondrites,1,LAR06636,True,CK6 Chondrite: 0.066
+LAR06638,1,2,0,Lunar-Anorth. Breccia,Achondrites,1,LAR06638,False,
+LAR06654,1,4,4,L5 Chondrite,Ordinary Chondrites,1,LAR06654,True,L5 Chondrite: 0.065
+LAR06673,1,4,0,LL5 Chondrite,Ordinary Chondrites,1,LAR06673,False,
+LAR06686,1,4,4,CM2 Chondrite,Carbonaceous Chondrites,1,LAR06686,True,CM2 Chondrite: 0.004
+LAR06691,1,4,4,Mesosiderite,Stony Irons,1,LAR06691,True,Mesosiderite: 0.034
+LAR06719,1,5,5,Ureilite,Achondrites,1,LAR06719,True,Ureilite: 0.030
+LAR06868,3,7,7,CK5 Chondrite,Carbonaceous Chondrites,1,LAR06868 LAR06871 LAR06874,True,CK5 Chondrite: 0.031
+LAR06869,3,12,12,CK6 Chondrite,Carbonaceous Chondrites,1,LAR06869 LAR06872 LAR06873,True,CK6 Chondrite: 0.197
+LAR06870,1,4,4,Eucrite (Brecciated),Achondrites,1,LAR06870,True,Eucrite (Brecciated): 0.017
+LAR06875,1,3,3,Eucrite (Brecciated),Achondrites,1,LAR06875,True,Eucrite (Brecciated): 0.012
+LAR06876,1,4,0,Iron-IAB,Irons,1,LAR06876,False,
+LAR12001,1,6,6,EH3 Chondrite,Enstatite Chondrites,1,LAR12001,True,EH3 Chondrite: 0.035
+LAR12010,1,6,6,Diogenite,Achondrites,1,LAR12010,True,Diogenite: 0.024
+LAR12040,1,6,0,H6 Chondrite,Ordinary Chondrites,1,LAR12040,False,
+LAR12059,1,2,0,Iron-IAB,Irons,1,LAR12059,False,
+LAR12060,1,6,0,Eucrite,Achondrites,1,LAR12060,False,
+LAR12095,2,12,0,Shergottite,Achondrites,1,LAR12095 LAR12240,False,
+LAR12099,1,6,6,CO3 Chondrite,Carbonaceous Chondrites,1,LAR12099,True,CO3 Chondrite: 0.074
+LAR12106,1,6,6,Ureilite,Achondrites,1,LAR12106,True,Ureilite: 0.036
+LAR12128,1,6,6,EH3 Chondrite,Enstatite Chondrites,1,LAR12128,True,EH3 Chondrite: 0.035
+LAR12138,1,2,0,Iron-IVB,Irons,1,LAR12138,False,
+LAR12139,1,6,6,Howardite,Achondrites,1,LAR12139,True,Howardite: 0.022
+LAR12142,1,6,6,L3.6 Chondrite,Ordinary Chondrites,1,LAR12142,True,L3.6 Chondrite: 0.083
+LAR12154,1,6,0,CV 3.7 Chondrite Reduced,Carbonaceous Chondrites,1,LAR12154,False,
+LAR12156,1,6,0,EL3 Chondrite,Enstatite Chondrites,1,LAR12156,False,
+LAR12204,1,2,0,Iron-IIAB,Irons,1,LAR12204,False,
+LAR12216,1,6,6,L3.5 Chondrite,Ordinary Chondrites,1,LAR12216,True,L3.5 Chondrite: 0.037
+LAR12234,1,6,6,L3.6 Chondrite,Ordinary Chondrites,1,LAR12234,True,L3.6 Chondrite: 0.083
+LAR12244,1,6,6,EH3 Chondrite,Enstatite Chondrites,1,LAR12244,True,EH3 Chondrite: 0.035
+LAR12246,1,6,6,CO3 Chondrite,Carbonaceous Chondrites,1,LAR12246,True,CO3 Chondrite: 0.074
+LAR12247,1,6,6,CR2 Chondrite,Carbonaceous Chondrites,1,LAR12247,True,CR2 Chondrite: 0.040
+LAR12248,2,12,12,Diogenite,Achondrites,1,LAR12248 LAR12320,True,Diogenite: 0.048
+LAR12249,1,6,6,Howardite,Achondrites,1,LAR12249,True,Howardite: 0.022
+LAR12252,1,6,6,EH3 Chondrite,Enstatite Chondrites,1,LAR12252,True,EH3 Chondrite: 0.035
+LAR12265,1,6,6,CK6 Chondrite,Carbonaceous Chondrites,1,LAR12265,True,CK6 Chondrite: 0.098
+LAR12267,1,6,6,L4 Chondrite,Ordinary Chondrites,1,LAR12267,True,L4 Chondrite: 0.109
+LAR12269,1,6,6,H5 Chondrite,Ordinary Chondrites,1,LAR12269,True,H5 Chondrite: 0.056
+LAR12279,1,6,6,EL6 Chondrite,Enstatite Chondrites,1,LAR12279,True,EL6 Chondrite: 0.066
+LAR12283,1,6,6,Ureilite,Achondrites,1,LAR12283,True,Ureilite: 0.036
+LAR12325,1,6,0,LL Chondrite (Impt Melt),Ordinary Chondrites,1,LAR12325,False,
+LAR12326,1,6,6,Howardite,Achondrites,1,LAR12326,True,Howardite: 0.022
+LEW85300,4,8,8,Eucrite (Polymict),Achondrites,1,LEW85300 LEW85302 LEW85303 LEW88005,True,Eucrite (Polymict): 0.073
+LEW85305,1,3,3,Eucrite (Unbrecciated),Achondrites,1,LEW85305,True,Eucrite (Unbrecciated): 0.027
+LEW85306,5,15,0,CM Chondrite (Anomalous),Carbonaceous Chondrites,1,LEW85306 LEW85307 LEW85309 LEW85311 LEW85312,False,
+LEW85313,2,4,4,Howardite,Achondrites,1,LEW85313 LEW85441,True,Howardite: 0.015
+LEW85320,1,2,2,H5 Chondrite,Ordinary Chondrites,1,LEW85320,True,H5 Chondrite: 0.019
+LEW85328,1,2,2,Ureilite,Achondrites,1,LEW85328,True,Ureilite: 0.012
+LEW85339,10,20,20,L3.4 Chondrite,Ordinary Chondrites,1,LEW85339 LEW86105 LEW86213 LEW86246 LEW86367 LEW86505 LEW88175 LEW88261 LEW88263 LEW88452,True,L3.4 Chondrite: 0.339
+LEW85353,1,3,3,Eucrite (Unbrecciated),Achondrites,1,LEW85353,True,Eucrite (Unbrecciated): 0.027
+LEW85383,1,2,0,H3.7 Chondrite,Ordinary Chondrites,1,LEW85383,False,
+LEW85396,5,10,10,L3.6 Chondrite,Ordinary Chondrites,1,LEW85396 LEW85452 LEW86347 LEW88146 LEW88632,True,L3.6 Chondrite: 0.139
+LEW85401,3,6,0,L3.3 Chondrite,Ordinary Chondrites,1,LEW85401 LEW86127 LEW88033,False,
+LEW85434,6,12,0,L3.15 Chondrite,Ordinary Chondrites,1,LEW85434 LEW85437 LEW87248 LEW87284 LEW88254 LEW88462,False,
+LEW85440,4,8,0,Ureilite (Aug-Bearing),Achondrites,1,LEW85440 LEW88012 LEW88201 LEW88281,False,
+LEW86001,1,2,2,Eucrite (Polymict),Achondrites,1,LEW86001,True,Eucrite (Polymict): 0.018
+LEW86002,1,2,2,Eucrite (Brecciated),Achondrites,1,LEW86002,True,Eucrite (Brecciated): 0.008
+LEW86003,1,2,2,Eucrite (Polymict),Achondrites,1,LEW86003,True,Eucrite (Polymict): 0.018
+LEW86004,5,18,18,CM2 Chondrite,Carbonaceous Chondrites,1,LEW86004 LEW86005 LEW86007 LEW86008 LEW86009,True,CM2 Chondrite: 0.018
+LEW86006,1,2,2,CV 3.7 Chondrite Oxidized A,Carbonaceous Chondrites,1,LEW86006,True,CV 3.7 Chondrite Oxidized A: 0.010
+LEW86010,1,3,0,Angrite,Achondrites,1,LEW86010,False,
+LEW86018,8,16,0,L3.2 Chondrite,Ordinary Chondrites,1,LEW86018 LEW86102 LEW86144 LEW86158 LEW86207 LEW86270 LEW88520 LEW88634,False,
+LEW86021,1,2,0,L3.5-3.9 Chondrite,Ordinary Chondrites,1,LEW86021,False,
+LEW86022,1,2,0,L3.2-3.5 Chondrite,Ordinary Chondrites,1,LEW86022,False,
+LEW86134,1,2,0,L3.05 Chondrite,Ordinary Chondrites,1,LEW86134,False,
+LEW86210,1,3,3,Mesosiderite,Stony Irons,1,LEW86210,True,Mesosiderite: 0.025
+LEW86216,1,2,2,Ureilite,Achondrites,1,LEW86216,True,Ureilite: 0.012
+LEW86220,1,2,0,Acapulcoite/Lodranite,Achondrites,1,LEW86220,False,
+LEW86258,1,6,6,CK4 Chondrite,Carbonaceous Chondrites,1,LEW86258,True,CK4 Chondrite: 0.068
+LEW86307,1,2,0,L3.3-3.5 Chondrite,Ordinary Chondrites,1,LEW86307,False,
+LEW86408,7,14,14,L3.5 Chondrite,Ordinary Chondrites,1,LEW86408 LEW86417 LEW86436 LEW86495 LEW88286 LEW88617 LEW88644,True,L3.5 Chondrite: 0.087
+LEW86526,1,2,0,H3.8 Chondrite,Ordinary Chondrites,1,LEW86526,False,
+LEW86549,1,2,0,L3.0-3.7 Chondrite,Ordinary Chondrites,1,LEW86549,False,
+LEW87001,4,12,12,CM2 Chondrite,Carbonaceous Chondrites,1,LEW87001 LEW87003 LEW87022 LEW87249,True,CM2 Chondrite: 0.012
+LEW87002,1,2,2,Howardite,Achondrites,1,LEW87002,True,Howardite: 0.007
+LEW87004,1,2,2,Eucrite (Polymict),Achondrites,1,LEW87004,True,Eucrite (Polymict): 0.018
+LEW87005,3,6,6,Howardite,Achondrites,1,LEW87005 LEW87015 LEW87053,True,Howardite: 0.022
+LEW87006,1,3,3,Mesosiderite,Stony Irons,1,LEW87006,True,Mesosiderite: 0.025
+LEW87007,3,15,15,Aubrite,Achondrites,1,LEW87007 LEW87020 LEW87294,True,Aubrite: 0.138
+LEW87009,1,6,6,CK6 Chondrite,Carbonaceous Chondrites,1,LEW87009,True,CK6 Chondrite: 0.098
+LEW87010,1,2,2,Eucrite (Unbrecciated),Achondrites,1,LEW87010,True,Eucrite (Unbrecciated): 0.018
+LEW87016,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,LEW87016,True,CM2 Chondrite: 0.003
+LEW87026,1,2,2,Eucrite (Polymict),Achondrites,1,LEW87026,True,Eucrite (Polymict): 0.018
+LEW87051,1,2,0,Angrite,Achondrites,1,LEW87051,False,
+LEW87057,4,12,0,E3 Chondrite (Anomalous),Enstatite Chondrites,1,LEW87223 LEW87234 LEW87237 LEW87285,False,
+LEW87064,1,2,0,H3.5 Chondrite,Ordinary Chondrites,1,LEW87064,False,
+LEW87093,2,4,4,L3.8 Chondrite,Ordinary Chondrites,1,LEW87093 LEW88467,True,L3.8 Chondrite: 0.077
+LEW87119,1,4,4,EL6 Chondrite,Enstatite Chondrites,1,LEW87119,True,EL6 Chondrite: 0.044
+LEW87148,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,LEW87148,True,CM2 Chondrite: 0.003
+LEW87165,1,2,2,Ureilite,Achondrites,1,LEW87165,True,Ureilite: 0.012
+LEW87208,1,2,0,L3.00 Chondrite,Ordinary Chondrites,1,LEW87208,False,
+LEW87214,2,7,7,CK4 Chondrite,Carbonaceous Chondrites,1,LEW87214 LEW87250,True,CK4 Chondrite: 0.080
+LEW87232,1,2,0,Chon. (Kakangari-Like),Other Chondrites,1,LEW87232,False,
+LEW87254,1,2,0,LL3.5 Chondrite,Ordinary Chondrites,1,LEW87254,False,
+LEW87271,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,LEW87271,True,CM2 Chondrite: 0.003
+LEW87295,1,2,2,Eucrite (Polymict),Achondrites,1,LEW87295,True,Eucrite (Polymict): 0.018
+LEW88001,3,9,9,CM2 Chondrite,Carbonaceous Chondrites,1,LEW88001 LEW88002 LEW88003,True,CM2 Chondrite: 0.009
+LEW88006,1,2,2,Ureilite,Achondrites,1,LEW88006,True,Ureilite: 0.012
+LEW88007,1,2,2,Eucrite (Polymict),Achondrites,1,LEW88007,True,Eucrite (Polymict): 0.018
+LEW88008,1,2,2,Diogenite,Achondrites,1,LEW88008,True,Diogenite: 0.008
+LEW88009,1,2,2,Eucrite (Unbrecciated),Achondrites,1,LEW88009,True,Eucrite (Unbrecciated): 0.018
+LEW88010,1,3,3,Eucrite (Unbrecciated),Achondrites,1,LEW88010,True,Eucrite (Unbrecciated): 0.027
+LEW88011,1,3,3,Diogenite,Achondrites,1,LEW88011,True,Diogenite: 0.012
+LEW88121,1,2,0,H3.4 Chondrite,Ordinary Chondrites,1,LEW88121,False,
+LEW88135,2,8,8,EL6 Chondrite,Enstatite Chondrites,1,LEW88135 LEW88714,True,EL6 Chondrite: 0.088
+LEW88176,1,2,0,LL3.6 Chondrite,Ordinary Chondrites,1,LEW88176,False,
+LEW88220,1,3,3,L6 Chondrite,Ordinary Chondrites,1,LEW88220,True,L6 Chondrite: 0.020
+LEW88280,1,2,0,Lodranite,Achondrites,1,LEW88280,False,
+LEW88315,1,2,0,H3.5 Chondrite,Ordinary Chondrites,1,LEW88315,False,
+LEW88328,5,10,0,L3.7 Chondrite,Ordinary Chondrites,1,LEW88328 LEW88594 LEW88621 LEW88696 LEW93891,False,
+LEW88336,1,2,0,LL3.5 Chondrite,Ordinary Chondrites,1,LEW88336,False,
+LEW88366,1,2,0,LL3.4 Chondrite,Ordinary Chondrites,1,LEW88366,False,
+LEW88367,1,2,0,H3.8 Chondrite,Ordinary Chondrites,1,LEW88367,False,
+LEW88393,1,2,0,H3.7 Chondrite,Ordinary Chondrites,1,LEW88393,False,
+LEW88415,1,2,0,H3.7 Chondrite,Ordinary Chondrites,1,LEW88415,False,
+LEW88477,1,2,0,LL3.4 Chondrite,Ordinary Chondrites,1,LEW88477,False,
+LEW88484,1,2,0,LL3.6 Chondrite,Ordinary Chondrites,1,LEW88484,False,
+LEW88500,1,2,0,H3.7 Chondrite,Ordinary Chondrites,1,LEW88500,False,
+LEW88503,1,2,0,H3.8 Chondrite,Ordinary Chondrites,1,LEW88503,False,
+LEW88516,1,3,0,Shergottite,Achondrites,1,LEW88516,False,
+LEW88519,1,2,0,H3.5 Chondrite,Ordinary Chondrites,1,LEW88519,False,
+LEW88536,1,2,0,LL3.5 Chondrite,Ordinary Chondrites,1,LEW88536,False,
+LEW88561,1,2,0,LL3.3 Chondrite,Ordinary Chondrites,1,LEW88561,False,
+LEW88596,1,2,0,LL3.4 Chondrite,Ordinary Chondrites,1,LEW88596,False,
+LEW88679,1,2,2,Diogenite,Achondrites,1,LEW88679,True,Diogenite: 0.008
+LEW88758,1,2,0,LL3.4 Chondrite,Ordinary Chondrites,1,LEW88758,False,
+LEW88763,1,3,3,Achon. Ungrouped,Achondrites,1,LEW88763,True,Achon. Ungrouped: 0.053
+LEW88772,1,2,2,Ureilite,Achondrites,1,LEW88772,True,Ureilite: 0.012
+LEW88774,1,2,0,Ureilite (Anomalous),Achondrites,1,LEW88774,False,
+LEW88783,1,2,0,LL3.6 Chondrite,Ordinary Chondrites,1,LEW88783,False,
+LEW90500,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,LEW90500,True,CM2 Chondrite: 0.003
+LEW97225,1,2,2,Ureilite,Achondrites,1,LEW97225,True,Ureilite: 0.012
+LON94100,1,2,2,EL6 Chondrite,Enstatite Chondrites,1,LON94100,True,EL6 Chondrite: 0.022
+LON94101,2,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,LON94101 LON94102,True,CM2 Chondrite: 0.006
+MAC02522,1,3,3,Eucrite (Unbrecciated),Achondrites,1,MAC02522,True,Eucrite (Unbrecciated): 0.027
+MAC02527,1,3,3,Eucrite (Brecciated),Achondrites,1,MAC02527,True,Eucrite (Brecciated): 0.012
+MAC02528,1,3,0,CV 3.1 Chondrite Oxidized B,Carbonaceous Chondrites,1,MAC02528,False,
+MAC02535,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,MAC02535,True,CM2 Chondrite: 0.003
+MAC02552,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,MAC02552,True,CM2 Chondrite: 0.003
+MAC02606,1,2,2,CM2 Chondrite,Carbonaceous Chondrites,1,MAC02606,True,CM2 Chondrite: 0.002
+MAC02635,1,3,0,EL3 Chondrite,Enstatite Chondrites,1,MAC02635,False,
+MAC02658,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,MAC02658,True,CM2 Chondrite: 0.003
+MAC02666,1,3,3,Howardite,Achondrites,1,MAC02666,True,Howardite: 0.011
+MAC02675,1,2,0,CBb Chondrite,Carbonaceous Chondrites,1,MAC02675,False,
+MAC02701,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,MAC02701,True,CM2 Chondrite: 0.003
+MAC02703,1,3,3,Howardite,Achondrites,1,MAC02703,True,Howardite: 0.011
+MAC02755,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,MAC02755,True,CM2 Chondrite: 0.003
+MAC02779,2,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,MAC02779 MAC02854,True,CM2 Chondrite: 0.006
+MAC02820,1,3,3,CM1/2 Chondrite,Carbonaceous Chondrites,1,MAC02820,True,CM1/2 Chondrite: 0.022
+MAC02837,2,6,0,EL3 Chondrite,Enstatite Chondrites,1,MAC02837 MAC02839,False,
+MAC02869,1,3,3,CM1 Chondrite,Carbonaceous Chondrites,1,MAC02869,True,CM1 Chondrite: 0.036
+MAC041169,1,3,3,Eucrite (Unbrecciated),Achondrites,1,MAC041169,True,Eucrite (Unbrecciated): 0.027
+MAC041219,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,MAC041219,True,CM2 Chondrite: 0.003
+MAC041269,1,3,3,Howardite,Achondrites,1,MAC041269,True,Howardite: 0.011
+MAC87302,1,2,2,L4 Chondrite,Ordinary Chondrites,1,MAC87302,True,L4 Chondrite: 0.036
+MAC87320,1,2,2,CR2 Chondrite,Carbonaceous Chondrites,1,MAC87320,True,CR2 Chondrite: 0.013
+MAC88100,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,MAC88100,True,CM2 Chondrite: 0.003
+MAC88101,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,MAC88101,True,CM2 Chondrite: 0.003
+MAC88102,1,3,3,Mesosiderite,Stony Irons,1,MAC88102,True,Mesosiderite: 0.025
+MAC88104,2,6,0,Lunar-Anorth. Breccia,Achondrites,1,MAC88104 MAC88105,False,
+MAC88136,1,3,0,EL3 Chondrite,Enstatite Chondrites,1,MAC88180,False,
+MAC88174,1,2,0,H3.5 Chondrite,Ordinary Chondrites,1,MAC88174,False,
+MAC88176,1,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,MAC88176,True,CM2 Chondrite: 0.006
+MAC88177,1,2,0,Lodranite,Achondrites,1,MAC88177,False,
+MAC88199,1,2,0,L3.3 Chondrite,Ordinary Chondrites,1,MAC88199,False,
+MCY05219,1,3,0,CV 3.6 Chondrite Oxidized B,Carbonaceous Chondrites,1,MCY05219,False,
+MCY05229,5,15,15,CM2 Chondrite,Carbonaceous Chondrites,1,MCY05229 MCY05230 MCY05242 MCY05245 MCY05251,True,CM2 Chondrite: 0.015
+MCY05231,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,MCY05231,True,CM2 Chondrite: 0.003
+MCY05232,1,3,3,CK4 Chondrite,Carbonaceous Chondrites,1,MCY05232,True,CK4 Chondrite: 0.034
+MCY05234,1,3,3,CM1/2 Chondrite,Carbonaceous Chondrites,1,MCY05234,True,CM1/2 Chondrite: 0.022
+MCY92500,2,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,MCY92500 MCY92502,True,CM2 Chondrite: 0.006
+MET001012,12,36,36,CM2 Chondrite,Carbonaceous Chondrites,1,MET001012 MET00431 MET00433 MET00434 MET00435 MET00630 MET00632 MET00633 MET00635 MET00639 MET00781 MET00810,True,CM2 Chondrite: 0.036
+MET001060,1,3,3,Diogenite,Achondrites,1,MET001060,True,Diogenite: 0.012
+MET00422,1,3,3,Diogenite,Achondrites,1,MET00422,True,Diogenite: 0.012
+MET00423,1,3,3,Howardite,Achondrites,1,MET00423,True,Howardite: 0.011
+MET00424,1,3,3,Diogenite,Achondrites,1,MET00424,True,Diogenite: 0.012
+MET00425,1,3,3,Diogenite,Achondrites,1,MET00425,True,Diogenite: 0.012
+MET00426,1,3,3,CR2 Chondrite,Carbonaceous Chondrites,1,MET00426,True,CR2 Chondrite: 0.020
+MET00427,1,3,3,Howardite,Achondrites,1,MET00427,True,Howardite: 0.011
+MET00429,6,17,0,CV 3.6 Chondrite Oxidized B,Carbonaceous Chondrites,1,MET00429 MET00430 MET00634 MET00742 MET00747 MET00761,False,
+MET00432,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,MET00432,True,CM2 Chondrite: 0.003
+MET00436,1,3,3,Diogenite,Achondrites,1,MET00436,True,Diogenite: 0.012
+MET00694,3,9,0,CO3.6 Chondrite,Carbonaceous Chondrites,1,MET00694 MET00711 MET00737,False,
+MET00739,1,3,3,CK4 Chondrite,Carbonaceous Chondrites,1,MET00739,True,CK4 Chondrite: 0.034
+MET00800,3,8,8,Howardite,Achondrites,1,MET01082 MET01087 MET96500,True,Howardite: 0.029
+MET00855,1,3,3,Diogenite,Achondrites,1,MET00855,True,Diogenite: 0.012
+MET01017,1,3,0,CV 3.7 Chondrite Reduced,Carbonaceous Chondrites,1,MET01017,False,
+MET01051,2,2,0,L3.10 Chondrite,Ordinary Chondrites,1,MET96503 MET96515,False,
+MET01070,3,9,9,CM1 Chondrite,Carbonaceous Chondrites,1,MET01070 MET01073 MET01079,True,CM1 Chondrite: 0.107
+MET01071,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,MET01075,True,CM2 Chondrite: 0.003
+MET01076,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,MET01077,True,CM2 Chondrite: 0.003
+MET01081,1,3,3,Eucrite (Unbrecciated),Achondrites,1,MET01081,True,Eucrite (Unbrecciated): 0.027
+MET01084,1,3,3,Diogenite,Achondrites,1,MET01084,True,Diogenite: 0.012
+MET01085,1,3,0,Ureilite (Anomalous),Achondrites,1,MET01085,False,
+MET01195,5,15,0,Acapulcoite,Achondrites,1,MET01195 MET01198 MET01212 MET01232 MET01244,False,
+MET01210,1,4,0,Lunar-Basaltic Breccia,Achondrites,1,MET01210,False,
+MET78008,1,2,0,Ureilite (Aug-Bearing),Achondrites,1,MET78008,False,
+MET96535,1,2,0,H6 Chondrite,Ordinary Chondrites,1,MET96535,False,
+MIL03346,4,14,0,Nakhlite,Achondrites,1,MIL03346 MIL090030 MIL090032 MIL090136,False,
+MIL03368,1,3,3,Diogenite,Achondrites,1,MIL03368,True,Diogenite: 0.012
+MIL03377,198,1010,1010,CO3.05 Chondrite,Carbonaceous Chondrites,1,MIL03377 MIL03442 MIL05013 MIL05024 MIL05104 MIL07099 MIL07182 MIL07193 MIL07265 MIL07292 MIL07293 MIL07295 MIL07298 MIL07300 MIL07302 MIL07303 MIL07304 MIL07306 MIL07311 MIL07313 MIL07315 MIL07322 MIL07336 MIL07338 MIL07341 MIL07342 MIL07343 MIL07346 MIL07350 MIL07356 MIL07357 MIL07358 MIL07361 MIL07368 MIL07383 MIL07384 MIL07389 MIL07400 MIL07401 MIL07407 MIL07408 MIL07417 MIL07418 MIL07421 MIL07425 MIL07439 MIL07444 MIL07445 MIL07459 MIL07473 MIL07485 MIL07505 MIL07506 MIL07531 MIL07546 MIL07552 MIL07555 MIL07560 MIL07616 MIL07621 MIL07626 MIL07628 MIL07629 MIL07631 MIL07673 MIL07688 MIL07695 MIL07709 MIL090010 MIL090019 MIL090025 MIL090038 MIL090117 MIL090118 MIL090122 MIL090128 MIL090132 MIL090133 MIL090134 MIL090138 MIL090139 MIL090152 MIL090216 MIL090219 MIL090227 MIL090230 MIL090231 MIL090233 MIL090235 MIL090236 MIL090264 MIL090293 MIL090301 MIL090308 MIL090327 MIL090342 MIL090343 MIL090346 MIL090351 MIL090392 MIL090427 MIL090428 MIL090437 MIL090439 MIL090446 MIL090451 MIL090453 MIL090454 MIL090457 MIL090459 MIL090461 MIL090462 MIL090463 MIL090464 MIL090465 MIL090466 MIL090468 MIL090469 MIL090470 MIL090473 MIL090474 MIL090478 MIL090480 MIL090482 MIL090483 MIL090485 MIL090486 MIL090488 MIL090514 MIL090535 MIL090539 MIL090543 MIL090554 MIL090558 MIL090588 MIL090591 MIL090593 MIL090594 MIL090596 MIL090597 MIL090598 MIL090641 MIL090683 MIL090686 MIL090692 MIL090696 MIL090699 MIL090705 MIL090708 MIL090710 MIL090712 MIL090714 MIL090716 MIL090717 MIL090722 MIL090723 MIL090727 MIL090730 MIL090821 MIL090840 MIL090890 MIL090891 MIL090897 MIL090907 MIL090915 MIL090919 MIL090955 MIL090967 MIL090983 MIL090988 MIL090989 MIL11019 MIL11050 MIL11051 MIL11055 MIL11057 MIL11061 MIL11063 MIL11101 MIL11109 MIL11110 MIL11116 MIL11118 MIL11119 MIL11120 MIL11121 MIL11124 MIL11130 MIL11132 MIL11139 MIL11140 MIL11147 MIL11150 MIL11152 MIL11193 MIL11203 MIL11213 MIL11293,True,CO3.05 Chondrite: 0.925
+MIL05035,1,5,0,Lunar-Basalt,Achondrites,1,MIL05035,False,
+MIL05041,1,3,3,Eucrite (Brecciated),Achondrites,1,MIL05041,True,Eucrite (Brecciated): 0.012
+MIL05050,1,2,2,L3.6 Chondrite,Ordinary Chondrites,1,MIL05050,True,L3.6 Chondrite: 0.028
+MIL05062,5,21,21,Eucrite (Brecciated),Achondrites,1,MIL05062 MIL05085 MIL05165 MIL090640 MIL15428,True,Eucrite (Brecciated): 0.087
+MIL05069,1,2,2,EH3 Chondrite,Enstatite Chondrites,1,MIL05069,True,EH3 Chondrite: 0.012
+MIL05082,7,30,0,CBa Chondrite,Carbonaceous Chondrites,1,MIL05082 MIL07404 MIL07411 MIL07558 MIL07588 MIL07598 MIL090985,False,
+MIL05086,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,MIL05086,True,CM2 Chondrite: 0.003
+MIL05112,2,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,MIL05112 MIL05124,True,CM2 Chondrite: 0.006
+MIL05119,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,MIL05119,True,CM2 Chondrite: 0.003
+MIL05137,1,3,3,CM1 Chondrite,Carbonaceous Chondrites,1,MIL05137,True,CM1 Chondrite: 0.036
+MIL05147,1,3,0,Iron-IIIAB,Irons,1,MIL05147,False,
+MIL05152,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,MIL05152,True,CM2 Chondrite: 0.003
+MIL07001,1,3,0,Diogenite (Olivine),Achondrites,1,MIL07001,False,
+MIL07002,33,134,134,CV 3.7 Chondrite Oxidized A,Carbonaceous Chondrites,1,MIL07002 MIL07385 MIL07403 MIL07590 MIL07669 MIL07671 MIL07678 MIL07681 MIL07683 MIL07684 MIL07685 MIL07686 MIL07690 MIL07691 MIL07694 MIL07696 MIL07698 MIL07699 MIL090072 MIL090170 MIL090171 MIL090172 MIL090173 MIL090174 MIL090175 MIL090176 MIL090177 MIL090178 MIL090179 MIL090184 MIL091010 MIL11206 MIL15306,True,CV 3.7 Chondrite Oxidized A: 0.647
+MIL07003,18,95,95,Diogenite,Achondrites,1,MIL07003 MIL07613 MIL090105 MIL090106 MIL090107 MIL090112 MIL090159 MIL090220 MIL090221 MIL090291 MIL11099 MIL11197 MIL11198 MIL11199 MIL11201 MIL11202 MIL11204 MIL11205,True,Diogenite: 0.378
+MIL07004,1,4,4,Eucrite (Brecciated),Achondrites,1,MIL07004,True,Eucrite (Brecciated): 0.017
+MIL07005,1,4,4,LL6 Chondrite,Ordinary Chondrites,1,MIL07005,True,LL6 Chondrite: 0.038
+MIL07006,1,4,0,Lunar Polymict Anorthositic Regolith Breccia,Achondrites,1,MIL07006,False,
+MIL07007,1,4,4,Howardite,Achondrites,1,MIL07007,True,Howardite: 0.015
+MIL07008,1,4,4,Aubrite,Achondrites,1,MIL07008,True,Aubrite: 0.037
+MIL07009,1,4,4,Eucrite (Brecciated),Achondrites,1,MIL07009,True,Eucrite (Brecciated): 0.017
+MIL07010,1,4,4,L Chondrite (Impact Melt),Ordinary Chondrites,1,MIL07010,True,L Chondrite (Impact Melt): 0.071
+MIL07016,1,2,2,Eucrite (Brecciated),Achondrites,1,MIL07016,True,Eucrite (Brecciated): 0.008
+MIL07028,7,23,23,EH3 Chondrite,Enstatite Chondrites,1,MIL07028 MIL07139 MIL07241 MIL07364 MIL07369 MIL07393 MIL07654,True,EH3 Chondrite: 0.135
+MIL07065,1,9,9,LL6 Chondrite,Ordinary Chondrites,1,MIL07065,True,LL6 Chondrite: 0.086
+MIL07119,1,1,0,Iron-IVA,Irons,1,MIL07119,False,
+MIL07218,1,3,3,L Chondrite (Impact Melt),Ordinary Chondrites,1,MIL07218,True,L Chondrite (Impact Melt): 0.054
+MIL07259,2,11,0,Acapulcoite/Lodranite,Achondrites,1,MIL07259 MIL07409,False,
+MIL07268,1,2,2,LL6 Chondrite,Ordinary Chondrites,1,MIL07268,True,LL6 Chondrite: 0.019
+MIL07273,1,2,0,H5 Chondrite (Anomalous),Ordinary Chondrites,1,MIL07273,False,
+MIL07277,23,128,128,CV 3.6 Chondrite Reduced,Carbonaceous Chondrites,1,MIL07277 MIL090646 MIL090677 MIL15123 MIL15148 MIL15192 MIL15227 MIL15229 MIL15240 MIL15247 MIL15254 MIL15255 MIL15257 MIL15264 MIL15265 MIL15268 MIL15472 MIL15480 MIL15511 MIL15516 MIL15524 MIL15555 MIL15565,True,CV 3.6 Chondrite Reduced: 0.677
+MIL07305,1,4,4,CK5 Chondrite,Carbonaceous Chondrites,1,MIL07305,True,CK5 Chondrite: 0.018
+MIL07310,1,2,2,CM1/2 Chondrite,Carbonaceous Chondrites,1,MIL07310,True,CM1/2 Chondrite: 0.014
+MIL07424,1,3,3,Mesosiderite,Stony Irons,1,MIL07424,True,Mesosiderite: 0.025
+MIL07440,1,3,0,R4 Chondrite,Other Chondrites,1,MIL07440,False,
+MIL07447,1,2,2,Ureilite,Achondrites,1,MIL07447,True,Ureilite: 0.012
+MIL07448,1,1,0,Iron IAB-IIICD,Irons,1,MIL07448,False,
+MIL07451,1,5,0,R3 Chondrite,Other Chondrites,1,MIL07451,False,
+MIL07460,1,3,3,CM1 Chondrite,Carbonaceous Chondrites,1,MIL07460,True,CM1 Chondrite: 0.036
+MIL07497,8,24,24,CM2 Chondrite,Carbonaceous Chondrites,1,MIL07497 MIL07674 MIL07675 MIL07680 MIL07682 MIL07692 MIL07701 MIL07703,True,CM2 Chondrite: 0.024
+MIL07513,1,4,4,CR2 Chondrite,Carbonaceous Chondrites,1,MIL07513,True,CR2 Chondrite: 0.026
+MIL07525,1,6,0,CR3 Chondrite,Carbonaceous Chondrites,1,MIL07525,False,
+MIL07570,1,2,2,LL6 Chondrite,Ordinary Chondrites,1,MIL07570,True,LL6 Chondrite: 0.019
+MIL07582,1,3,0,Acapulcoite,Achondrites,1,MIL07582,False,
+MIL07591,1,2,2,H5 Chondrite,Ordinary Chondrites,1,MIL07591,True,H5 Chondrite: 0.019
+MIL07597,4,16,16,CV 3.6 Chondrite Reduced,Carbonaceous Chondrites,1,MIL07597 MIL07697 MIL090354 MIL090444,True,CV 3.6 Chondrite Reduced: 0.085
+MIL07658,1,2,0,Eucrite,Achondrites,1,MIL07658,False,
+MIL07659,1,3,3,LL6 Chondrite,Ordinary Chondrites,1,MIL07659,True,LL6 Chondrite: 0.029
+MIL07660,1,3,3,Eucrite (Brecciated),Achondrites,1,MIL07660,True,Eucrite (Brecciated): 0.012
+MIL07661,1,3,3,Howardite,Achondrites,1,MIL07661,True,Howardite: 0.011
+MIL07662,1,4,4,Eucrite (Brecciated),Achondrites,1,MIL07662,True,Eucrite (Brecciated): 0.017
+MIL07663,1,2,2,Howardite,Achondrites,1,MIL07663,True,Howardite: 0.007
+MIL07664,1,5,5,Eucrite (Brecciated),Achondrites,1,MIL07664,True,Eucrite (Brecciated): 0.021
+MIL07665,1,4,4,Diogenite,Achondrites,1,MIL07665,True,Diogenite: 0.016
+MIL07666,1,1,0,Iron-IIAB,Irons,1,MIL07666,False,
+MIL07667,1,1,0,Iron-Ungrouped,Irons,1,MIL07667,False,
+MIL07668,1,2,2,CM2 Chondrite,Carbonaceous Chondrites,1,MIL07668,True,CM2 Chondrite: 0.002
+MIL07670,1,2,2,CM2 Chondrite,Carbonaceous Chondrites,1,MIL07670,True,CM2 Chondrite: 0.002
+MIL07672,2,7,7,CM2 Chondrite,Carbonaceous Chondrites,1,MIL07672 MIL07702,True,CM2 Chondrite: 0.007
+MIL07676,3,12,12,CM2 Chondrite,Carbonaceous Chondrites,1,MIL07676 MIL07679 MIL07708,True,CM2 Chondrite: 0.012
+MIL07677,1,2,2,CM1/2 Chondrite,Carbonaceous Chondrites,1,MIL07677,True,CM1/2 Chondrite: 0.014
+MIL07689,1,6,6,CM1 Chondrite,Carbonaceous Chondrites,1,MIL07689,True,CM1 Chondrite: 0.071
+MIL07700,1,4,4,CM2 Chondrite,Carbonaceous Chondrites,1,MIL07700,True,CM2 Chondrite: 0.004
+MIL07705,1,6,6,LL6 Chondrite,Ordinary Chondrites,1,MIL07705,True,LL6 Chondrite: 0.057
+MIL07710,1,2,2,L4 Chondrite,Ordinary Chondrites,1,MIL07710,True,L4 Chondrite: 0.036
+MIL090002,2,4,0,Pallasite,Stony Irons,1,MIL090002 MIL090029,False,
+MIL090031,1,6,6,Ureilite,Achondrites,1,MIL090031,True,Ureilite: 0.036
+MIL090034,3,6,0,Lunar Anorthositic Regolith Breccia,Achondrites,1,MIL090034 MIL090070 MIL090075,False,
+MIL090036,1,2,0,Lunar Anorthositic Regolith Breccia,Achondrites,1,MIL090036,False,
+MIL090073,1,2,2,CM2 Chondrite,Carbonaceous Chondrites,1,MIL090073,True,CM2 Chondrite: 0.002
+MIL090074,1,4,4,LL6 Chondrite,Ordinary Chondrites,1,MIL090074,True,LL6 Chondrite: 0.038
+MIL090076,1,2,2,Ureilite,Achondrites,1,MIL090076,True,Ureilite: 0.012
+MIL090103,1,4,0,CK5-6 Chondrite,Carbonaceous Chondrites,1,MIL090103,False,
+MIL090104,1,6,0,H6 Chondrite,Ordinary Chondrites,1,MIL090104,False,
+MIL090153,1,6,6,Eucrite (Brecciated),Achondrites,1,MIL090153,True,Eucrite (Brecciated): 0.025
+MIL090154,1,6,6,CK6 Chondrite,Carbonaceous Chondrites,1,MIL090154,True,CK6 Chondrite: 0.098
+MIL090169,1,6,6,L4 Chondrite,Ordinary Chondrites,1,MIL090169,True,L4 Chondrite: 0.109
+MIL090180,1,6,6,L Chondrite (Impact Melt),Ordinary Chondrites,1,MIL090180,True,L Chondrite (Impact Melt): 0.107
+MIL090206,6,35,35,Achon. Ungrouped,Achondrites,1,MIL090206 MIL090340 MIL090356 MIL090405 MIL090805 MIL090963,True,Achon. Ungrouped: 0.614
+MIL090281,4,24,24,CM2 Chondrite,Carbonaceous Chondrites,1,MIL090281 MIL090283 MIL090532 MIL11040,True,CM2 Chondrite: 0.024
+MIL090288,5,30,30,CM1/2 Chondrite,Carbonaceous Chondrites,1,MIL090288 MIL090986 MIL090992 MIL090993 MIL11111,True,CM1/2 Chondrite: 0.217
+MIL090294,1,6,6,CK5 Chondrite,Carbonaceous Chondrites,1,MIL090294,True,CK5 Chondrite: 0.026
+MIL090300,1,6,0,EH4 Chondrite,Enstatite Chondrites,1,MIL090300,False,
+MIL090320,1,6,6,EL6 Chondrite,Enstatite Chondrites,1,MIL090320,True,EL6 Chondrite: 0.066
+MIL090323,1,6,0,H6 Chondrite,Ordinary Chondrites,1,MIL090323,False,
+MIL090330,1,6,6,L Chondrite (Impact Melt),Ordinary Chondrites,1,MIL090330,True,L Chondrite (Impact Melt): 0.107
+MIL090335,1,6,0,LL5 Chondrite,Ordinary Chondrites,1,MIL090335,False,
+MIL090338,1,6,6,LL6 Chondrite,Ordinary Chondrites,1,MIL090338,True,LL6 Chondrite: 0.057
+MIL090369,1,6,6,CO3 Chondrite,Carbonaceous Chondrites,1,MIL090369,True,CO3 Chondrite: 0.074
+MIL090416,1,6,6,L4 Chondrite,Ordinary Chondrites,1,MIL090416,True,L4 Chondrite: 0.109
+MIL090431,1,6,6,H5 Chondrite,Ordinary Chondrites,1,MIL090431,True,H5 Chondrite: 0.056
+MIL090440,1,6,6,CM1/2 Chondrite,Carbonaceous Chondrites,1,MIL090440,True,CM1/2 Chondrite: 0.043
+MIL090441,1,6,6,EL6 Chondrite,Enstatite Chondrites,1,MIL090441,True,EL6 Chondrite: 0.066
+MIL090443,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,MIL090443,True,CM2 Chondrite: 0.003
+MIL090458,1,6,6,H5 Chondrite,Ordinary Chondrites,1,MIL090458,True,H5 Chondrite: 0.056
+MIL090487,1,6,6,CM1/2 Chondrite,Carbonaceous Chondrites,1,MIL090487,True,CM1/2 Chondrite: 0.043
+MIL090489,1,6,6,CM1/2 Chondrite,Carbonaceous Chondrites,1,MIL090489,True,CM1/2 Chondrite: 0.043
+MIL090495,1,3,3,L6 Chondrite,Ordinary Chondrites,1,MIL090495,True,L6 Chondrite: 0.020
+MIL090521,2,12,12,CK6 Chondrite,Carbonaceous Chondrites,1,MIL090521 MIL090982,True,CK6 Chondrite: 0.197
+MIL090564,1,4,0,Iron-IVA,Irons,1,MIL090564,False,
+MIL090586,1,6,0,CH Chondrite,Carbonaceous Chondrites,1,MIL090586,False,
+MIL090589,1,6,6,LL6 Chondrite,Ordinary Chondrites,1,MIL090589,True,LL6 Chondrite: 0.057
+MIL090644,1,6,6,LL6 Chondrite,Ordinary Chondrites,1,MIL090644,True,LL6 Chondrite: 0.057
+MIL090645,1,6,6,LL6 Chondrite,Ordinary Chondrites,1,MIL090645,True,LL6 Chondrite: 0.057
+MIL090648,1,6,0,H Chondrite (Impact Melt),Ordinary Chondrites,1,MIL090648,False,
+MIL090649,1,6,6,LL6 Chondrite,Ordinary Chondrites,1,MIL090649,True,LL6 Chondrite: 0.057
+MIL090650,1,6,6,L3.8 Chondrite,Ordinary Chondrites,1,MIL090650,True,L3.8 Chondrite: 0.115
+MIL090657,1,6,6,CR2 Chondrite,Carbonaceous Chondrites,1,MIL090657,True,CR2 Chondrite: 0.040
+MIL090660,1,6,6,LL6 Chondrite,Ordinary Chondrites,1,MIL090660,True,LL6 Chondrite: 0.057
+MIL090673,1,6,6,L6 Chondrite,Ordinary Chondrites,1,MIL090673,True,L6 Chondrite: 0.040
+MIL090687,1,6,0,Eucrite,Achondrites,1,MIL090687,False,
+MIL090691,1,6,6,L4 Chondrite,Ordinary Chondrites,1,MIL090691,True,L4 Chondrite: 0.109
+MIL090697,1,7,0,L Chondrite,Ordinary Chondrites,1,MIL090697,False,
+MIL090700,2,12,12,CM2 Chondrite,Carbonaceous Chondrites,1,MIL090700 MIL090994,True,CM2 Chondrite: 0.012
+MIL090780,1,6,6,EL6 Chondrite,Enstatite Chondrites,1,MIL090780,True,EL6 Chondrite: 0.066
+MIL090785,1,6,6,CO3 Chondrite,Carbonaceous Chondrites,1,MIL090785,True,CO3 Chondrite: 0.074
+MIL090799,1,6,0,LL Chondrite (Impt Melt),Ordinary Chondrites,1,MIL090799,False,
+MIL090807,2,12,0,E Chondrite (Impact Melt),Enstatite Chondrites,1,MIL090807 MIL090978,False,
+MIL090831,1,6,6,H5 Chondrite,Ordinary Chondrites,1,MIL090831,True,H5 Chondrite: 0.056
+MIL090846,1,3,0,EH6 Chondrite,Enstatite Chondrites,1,MIL090846,False,
+MIL090867,1,6,6,L6 Chondrite,Ordinary Chondrites,1,MIL090867,True,L6 Chondrite: 0.040
+MIL090871,1,6,6,L6 Chondrite,Ordinary Chondrites,1,MIL090871,True,L6 Chondrite: 0.040
+MIL090930,1,4,0,Iron-IVA,Irons,1,MIL090930,False,
+MIL090937,1,6,6,Mesosiderite,Stony Irons,1,MIL090937,True,Mesosiderite: 0.051
+MIL090948,1,6,6,LL6 Chondrite,Ordinary Chondrites,1,MIL090948,True,LL6 Chondrite: 0.057
+MIL090957,1,6,0,H6 Chondrite,Ordinary Chondrites,1,MIL090957,False,
+MIL090980,1,6,6,Ureilite,Achondrites,1,MIL090980,True,Ureilite: 0.036
+MIL090981,1,6,0,CV 3.1-3.6 Chondrite Reduced,Carbonaceous Chondrites,1,MIL090981,False,
+MIL090984,1,6,6,CM1 Chondrite,Carbonaceous Chondrites,1,MIL090984,True,CM1 Chondrite: 0.071
+MIL090995,1,4,4,Diogenite,Achondrites,1,MIL090995,True,Diogenite: 0.016
+MIL091004,1,6,6,Ureilite,Achondrites,1,MIL091004,True,Ureilite: 0.036
+MIL091007,1,6,6,CK5 Chondrite,Carbonaceous Chondrites,1,MIL091007,True,CK5 Chondrite: 0.026
+MIL11014,1,6,0,EL5 Chondrite,Enstatite Chondrites,1,MIL11014,False,
+MIL11025,1,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,MIL11025,True,CM2 Chondrite: 0.006
+MIL11033,1,6,0,LL3.2 Chondrite,Ordinary Chondrites,1,MIL11033,False,
+MIL11041,4,24,24,Eucrite (Brecciated),Achondrites,1,MIL11041 MIL11291 MIL13079 MIL15080,True,Eucrite (Brecciated): 0.100
+MIL11053,1,5,5,L6 Chondrite,Ordinary Chondrites,1,MIL11053,True,L6 Chondrite: 0.033
+MIL11069,8,48,0,CO3.15 Chondrite,Carbonaceous Chondrites,1,MIL11069 MIL11154 MIL11157 MIL11178 MIL11187 MIL11237 MIL11252 MIL11261,False,
+MIL11073,1,6,6,EH3 Chondrite,Enstatite Chondrites,1,MIL11073,True,EH3 Chondrite: 0.035
+MIL11078,1,6,6,L6 Chondrite,Ordinary Chondrites,1,MIL11078,True,L6 Chondrite: 0.040
+MIL11092,1,6,6,H5 Chondrite,Ordinary Chondrites,1,MIL11092,True,H5 Chondrite: 0.056
+MIL11097,1,7,0,CV 3.6 Chondrite Oxidized B,Carbonaceous Chondrites,1,MIL11097,False,
+MIL11100,1,6,6,Howardite,Achondrites,1,MIL11100,True,Howardite: 0.022
+MIL11135,1,6,6,H5 Chondrite,Ordinary Chondrites,1,MIL11135,True,H5 Chondrite: 0.056
+MIL11149,1,6,6,H5 Chondrite,Ordinary Chondrites,1,MIL11149,True,H5 Chondrite: 0.056
+MIL11156,1,6,6,H5 Chondrite,Ordinary Chondrites,1,MIL11156,True,H5 Chondrite: 0.056
+MIL11188,1,6,0,H4 Chondrite,Ordinary Chondrites,1,MIL11188,False,
+MIL11200,1,2,0,Iron-IIIAB,Irons,1,MIL11200,False,
+MIL11207,1,6,0,R6 Chondrite,Other Chondrites,1,MIL11207,False,
+MIL11231,1,6,6,CR2 Chondrite,Carbonaceous Chondrites,1,MIL11231,True,CR2 Chondrite: 0.040
+MIL11242,1,6,0,H4 Chondrite,Ordinary Chondrites,1,MIL11242,False,
+MIL11272,1,6,6,CM1/2 Chondrite,Carbonaceous Chondrites,1,MIL11272,True,CM1/2 Chondrite: 0.043
+MIL11275,1,6,6,LL6 Chondrite,Ordinary Chondrites,1,MIL11275,True,LL6 Chondrite: 0.057
+MIL11278,1,6,0,LL5 Chondrite,Ordinary Chondrites,1,MIL11278,False,
+MIL11283,1,6,6,Eucrite (Brecciated),Achondrites,1,MIL11283,True,Eucrite (Brecciated): 0.025
+MIL11285,1,6,0,CH3 Chondrite,Carbonaceous Chondrites,1,MIL11285,False,
+MIL11290,1,6,0,Eucrite,Achondrites,1,MIL11290,False,
+MIL11292,1,7,7,Eucrite (Brecciated),Achondrites,1,MIL11292,True,Eucrite (Brecciated): 0.029
+MIL11294,1,7,7,Eucrite (Brecciated),Achondrites,1,MIL11294,True,Eucrite (Brecciated): 0.029
+MIL11296,1,7,7,Howardite,Achondrites,1,MIL11296,True,Howardite: 0.026
+MIL13004,1,6,6,Aubrite,Achondrites,1,MIL13004,True,Aubrite: 0.055
+MIL13005,1,6,6,CM1/2 Chondrite,Carbonaceous Chondrites,1,MIL13005,True,CM1/2 Chondrite: 0.043
+MIL13019,1,4,4,Eucrite (Unbrecciated),Achondrites,1,MIL13019,True,Eucrite (Unbrecciated): 0.036
+MIL13032,6,30,30,CV 3.7 Chondrite Oxidized A,Carbonaceous Chondrites,1,MIL13032 MIL13067 MIL13118 MIL13241 MIL13328 MIL15230,True,CV 3.7 Chondrite Oxidized A: 0.145
+MIL13037,1,6,6,CM1 Chondrite,Carbonaceous Chondrites,1,MIL13037,True,CM1 Chondrite: 0.071
+MIL13043,1,2,2,CM2 Chondrite,Carbonaceous Chondrites,1,MIL13043,True,CM2 Chondrite: 0.002
+MIL13052,1,6,6,L3.6 Chondrite,Ordinary Chondrites,1,MIL13052,True,L3.6 Chondrite: 0.083
+MIL13056,1,6,6,EH3 Chondrite,Enstatite Chondrites,1,MIL13056,True,EH3 Chondrite: 0.035
+MIL13062,1,6,6,CK5 Chondrite,Carbonaceous Chondrites,1,MIL13062,True,CK5 Chondrite: 0.026
+MIL13063,1,3,3,CM1 Chondrite,Carbonaceous Chondrites,1,MIL13063,True,CM1 Chondrite: 0.036
+MIL13065,1,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,MIL13065,True,CM2 Chondrite: 0.006
+MIL13077,1,2,2,CK5 Chondrite,Carbonaceous Chondrites,1,MIL13077,True,CK5 Chondrite: 0.009
+MIL13078,1,2,2,CM2 Chondrite,Carbonaceous Chondrites,1,MIL13078,True,CM2 Chondrite: 0.002
+MIL13119,1,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,MIL13119,True,CM2 Chondrite: 0.006
+MIL13124,1,2,2,Eucrite (Brecciated),Achondrites,1,MIL13124,True,Eucrite (Brecciated): 0.008
+MIL13136,1,6,0,CK3-6 Chondrite,Carbonaceous Chondrites,1,MIL13136,False,
+MIL13137,1,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,MIL13137,True,CM2 Chondrite: 0.006
+MIL13139,1,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,MIL13139,True,CM2 Chondrite: 0.006
+MIL13152,1,6,6,EH3 Chondrite,Enstatite Chondrites,1,MIL13152,True,EH3 Chondrite: 0.035
+MIL13169,1,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,MIL13169,True,CM2 Chondrite: 0.006
+MIL13174,2,12,12,Mesosiderite,Stony Irons,1,MIL13174 MIL15058,True,Mesosiderite: 0.102
+MIL13180,1,6,6,Ureilite,Achondrites,1,MIL13180,True,Ureilite: 0.036
+MIL13211,1,6,6,EH3 Chondrite,Enstatite Chondrites,1,MIL13211,True,EH3 Chondrite: 0.035
+MIL13214,1,6,6,CO3 Chondrite,Carbonaceous Chondrites,1,MIL13214,True,CO3 Chondrite: 0.074
+MIL13226,1,6,6,EH3 Chondrite,Enstatite Chondrites,1,MIL13226,True,EH3 Chondrite: 0.035
+MIL13233,1,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,MIL13233,True,CM2 Chondrite: 0.006
+MIL13247,1,6,6,CK6 Chondrite,Carbonaceous Chondrites,1,MIL13247,True,CK6 Chondrite: 0.098
+MIL13248,1,6,0,LL3.5 Chondrite,Ordinary Chondrites,1,MIL13248,False,
+MIL13269,1,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,MIL13269,True,CM2 Chondrite: 0.006
+MIL13285,1,6,6,EH3 Chondrite,Enstatite Chondrites,1,MIL13285,True,EH3 Chondrite: 0.035
+MIL13315,1,6,0,Eucrite,Achondrites,1,MIL13315,False,
+MIL13316,1,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,MIL13316,True,CM2 Chondrite: 0.006
+MIL13317,1,5,0,Lunar Polymict Regolith Breccia,Achondrites,1,MIL13317,False,
+MIL13320,1,6,6,CK5 Chondrite,Carbonaceous Chondrites,1,MIL13320,True,CK5 Chondrite: 0.026
+MIL13321,1,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,MIL13321,True,CM2 Chondrite: 0.006
+MIL13322,1,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,MIL13322,True,CM2 Chondrite: 0.006
+MIL13323,1,6,6,CK5 Chondrite,Carbonaceous Chondrites,1,MIL13323,True,CK5 Chondrite: 0.026
+MIL13324,1,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,MIL13324,True,CM2 Chondrite: 0.006
+MIL13325,1,7,7,CM1 Chondrite,Carbonaceous Chondrites,1,MIL13325,True,CM1 Chondrite: 0.083
+MIL13326,1,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,MIL13326,True,CM2 Chondrite: 0.006
+MIL13329,1,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,MIL13329,True,CM2 Chondrite: 0.006
+MIL13330,1,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,MIL13330,True,CM2 Chondrite: 0.006
+MIL13331,1,6,6,CK5 Chondrite,Carbonaceous Chondrites,1,MIL13331,True,CK5 Chondrite: 0.026
+MIL15014,1,6,0,LL Chondrite (Impt Melt),Ordinary Chondrites,1,MIL15014,False,
+MIL15029,1,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,MIL15029,True,CM2 Chondrite: 0.006
+MIL15031,1,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,MIL15031,True,CM2 Chondrite: 0.006
+MIL15043,1,6,0,H5 Chondrite (Anomalous),Ordinary Chondrites,1,MIL15043,False,
+MIL15046,1,6,0,LL5 Chondrite,Ordinary Chondrites,1,MIL15046,False,
+MIL15053,1,6,6,L3.5 Chondrite,Ordinary Chondrites,1,MIL15053,True,L3.5 Chondrite: 0.037
+MIL15059,1,6,6,L3.5 Chondrite,Ordinary Chondrites,1,MIL15059,True,L3.5 Chondrite: 0.037
+MIL15081,1,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,MIL15081,True,CM2 Chondrite: 0.006
+MIL15094,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,MIL15094,True,CM2 Chondrite: 0.003
+MIL15099,1,6,6,Eucrite (Brecciated),Achondrites,1,MIL15099,True,Eucrite (Brecciated): 0.025
+MIL15181,1,6,6,Mesosiderite,Stony Irons,1,MIL15181,True,Mesosiderite: 0.051
+MIL15188,1,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,MIL15188,True,CM2 Chondrite: 0.006
+MIL15231,1,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,MIL15231,True,CM2 Chondrite: 0.006
+MIL15274,1,6,0,H Chondrite (Impact Melt),Ordinary Chondrites,1,MIL15274,False,
+MIL15285,1,12,0,LL4 Chondrite,Ordinary Chondrites,1,MIL15285,False,
+MIL15293,1,6,0,H5 Chondrite (Anomalous),Ordinary Chondrites,1,MIL15293,False,
+MIL15300,7,42,42,CM2 Chondrite,Carbonaceous Chondrites,1,MIL15300 MIL15301 MIL15302 MIL15305 MIL15450 MIL15479 MIL15489,True,CM2 Chondrite: 0.042
+MIL15303,8,41,41,CM2 Chondrite,Carbonaceous Chondrites,1,MIL15303 MIL15304 MIL15408 MIL15409 MIL15410 MIL15419 MIL15429 MIL15468,True,CM2 Chondrite: 0.041
+MIL15307,1,6,6,CK5 Chondrite,Carbonaceous Chondrites,1,MIL15307,True,CK5 Chondrite: 0.026
+MIL15308,1,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,MIL15308,True,CM2 Chondrite: 0.006
+MIL15309,1,6,6,Diogenite,Achondrites,1,MIL15309,True,Diogenite: 0.024
+MIL15322,1,6,6,EH3 Chondrite,Enstatite Chondrites,1,MIL15322,True,EH3 Chondrite: 0.035
+MIL15328,1,6,6,CR2 Chondrite,Carbonaceous Chondrites,1,MIL15328,True,CR2 Chondrite: 0.040
+MIL15347,1,6,6,CM1 Chondrite,Carbonaceous Chondrites,1,MIL15347,True,CM1 Chondrite: 0.071
+MIL15351,1,6,0,L3.2 Chondrite,Ordinary Chondrites,1,MIL15351,False,
+MIL15362,1,12,0,H4 Chondrite (Anomalous),Ordinary Chondrites,1,MIL15362,False,
+MIL15380,1,6,6,Eucrite (Brecciated),Achondrites,1,MIL15380,True,Eucrite (Brecciated): 0.025
+MIL15381,1,6,6,CV 3.6 Chondrite Reduced,Carbonaceous Chondrites,1,MIL15381,True,CV 3.6 Chondrite Reduced: 0.032
+MIL15464,1,6,6,CO3 Chondrite,Carbonaceous Chondrites,1,MIL15464,True,CO3 Chondrite: 0.074
+MIL15467,1,6,0,H3.7 Chondrite,Ordinary Chondrites,1,MIL15467,False,
+MIL15470,1,3,0,H Chondrite (Impact Melt),Ordinary Chondrites,1,MIL15470,False,
+MIL15515,1,6,6,L3.5 Chondrite,Ordinary Chondrites,1,MIL15515,True,L3.5 Chondrite: 0.037
+MIL15530,1,6,6,Ureilite,Achondrites,1,MIL15530,True,Ureilite: 0.036
+MIL15550,1,6,6,H5 Chondrite,Ordinary Chondrites,1,MIL15550,True,H5 Chondrite: 0.056
+MIL15552,1,3,0,R4 Chondrite,Other Chondrites,1,MIL15552,False,
+MIL15558,1,3,3,CO3 Chondrite,Carbonaceous Chondrites,1,MIL15558,True,CO3 Chondrite: 0.037
+MIL99301,1,2,2,LL6 Chondrite,Ordinary Chondrites,1,MIL99301,True,LL6 Chondrite: 0.019
+OTT80301,1,2,0,H3.8 Chondrite,Ordinary Chondrites,1,OTT80301,False,
+PAT10308,1,2,2,H5 Chondrite,Ordinary Chondrites,1,PAT10308,True,H5 Chondrite: 0.019
+PAT91501,1,2,0,L7 Chondrite,Ordinary Chondrites,1,PAT91501,False,
+PAT91546,1,6,0,CH Chondrite,Carbonaceous Chondrites,1,PAT91546,False,
+PCA02007,1,8,0,Lunar-Anorth. Breccia,Achondrites,1,PCA02007,False,
+PCA02008,2,6,6,Diogenite,Achondrites,1,PCA02008 PCA02017,True,Diogenite: 0.024
+PCA02009,8,24,24,Howardite,Achondrites,1,PCA02009 PCA02013 PCA02015 PCA02016 PCA02018 PCA02019 PCA02065 PCA02066,True,Howardite: 0.088
+PCA02010,4,12,12,CM2 Chondrite,Carbonaceous Chondrites,1,PCA02010 PCA02011 PCA02012 PCA02050,True,CM2 Chondrite: 0.012
+PCA82500,1,3,0,CK3 Chondrite,Carbonaceous Chondrites,1,PCA82500,False,
+PCA82501,1,3,3,Eucrite (Unbrecciated),Achondrites,1,PCA82501,True,Eucrite (Unbrecciated): 0.027
+PCA82502,3,7,7,Eucrite (Unbrecciated),Achondrites,1,PCA82502 PCA91081 PCA91083,True,Eucrite (Unbrecciated): 0.063
+PCA82506,1,3,3,Ureilite,Achondrites,1,PCA82506,True,Ureilite: 0.018
+PCA82518,14,28,28,EH3 Chondrite,Enstatite Chondrites,1,PCA91085 PCA91114 PCA91119 PCA91125 PCA91127 PCA91129 PCA91238 PCA91254 PCA91258 PCA91300 PCA91383 PCA91398 PCA91444 PCA91451,True,EH3 Chondrite: 0.165
+PCA82520,1,2,0,H3.6 Chondrite,Ordinary Chondrites,1,PCA82520,False,
+PCA91002,2,6,0,R3.8-6 Chondrite,Other Chondrites,1,PCA91002 PCA91241,False,
+PCA91004,2,7,0,Pallasite,Stony Irons,1,PCA91004 PCA91005,False,
+PCA91006,1,2,2,Eucrite (Brecciated),Achondrites,1,PCA91006,True,Eucrite (Brecciated): 0.008
+PCA91007,1,2,2,Eucrite (Brecciated),Achondrites,1,PCA91007,True,Eucrite (Brecciated): 0.008
+PCA91008,1,3,0,CM Chondrite (Anomalous),Carbonaceous Chondrites,1,PCA91008,False,
+PCA91020,1,3,0,EL3 Chondrite,Enstatite Chondrites,1,PCA91020,False,
+PCA91077,1,2,2,Diogenite,Achondrites,1,PCA91077,True,Diogenite: 0.008
+PCA91078,2,6,6,Eucrite (Unbrecciated),Achondrites,1,PCA91078 PCA91245,True,Eucrite (Unbrecciated): 0.054
+PCA91079,3,6,6,Eucrite (Brecciated),Achondrites,1,PCA91079 PCA91159 PCA91193,True,Eucrite (Brecciated): 0.025
+PCA91082,1,2,2,CR2 Chondrite,Carbonaceous Chondrites,1,PCA91082,True,CR2 Chondrite: 0.013
+PCA91084,3,9,9,CM2 Chondrite,Carbonaceous Chondrites,1,PCA91084 PCA91147 PCA91203,True,CM2 Chondrite: 0.009
+PCA91179,1,2,2,Eucrite (Brecciated),Achondrites,1,PCA91179,True,Eucrite (Brecciated): 0.008
+PCA91327,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,PCA91327,True,CM2 Chondrite: 0.003
+PCA91328,3,18,0,CH Chondrite,Carbonaceous Chondrites,1,PCA91328 PCA91452 PCA91467,False,
+PCA91355,1,2,0,LL3.5 Chondrite,Ordinary Chondrites,1,PCA91355,False,
+PCA91470,1,3,3,CK4 Chondrite,Carbonaceous Chondrites,1,PCA91470,True,CK4 Chondrite: 0.034
+PRA04401,2,4,4,Howardite,Achondrites,1,PRA04401 PRA04402,True,Howardite: 0.015
+PRE17271,7,20,4,L3.4 Chondrite; R3 Chondrite,Ordinary Chondrites; Other Chondrites,2,PRE17271 PRE17272 PRE95401 PRE95404 PRE95410 PRE95411 PRE95412,True,L3.4 Chondrite: 0.068
+PRE17275,1,3,0,H6 Chondrite (Anomalous),Ordinary Chondrites,1,PRE17275,False,
+QUE02158,2,6,6,Diogenite,Achondrites,1,QUE02158 QUE99050,True,Diogenite: 0.024
+QUE86900,11,33,33,Mesosiderite,Stony Irons,1,QUE86900 QUE93001 QUE93002 QUE93126 QUE93150 QUE93517 QUE93575 QUE93584 QUE93586 QUE94614 QUE94639,True,Mesosiderite: 0.280
+QUE90201,1,3,3,L5 Chondrite,Ordinary Chondrites,1,QUE90201,True,L5 Chondrite: 0.048
+QUE93004,5,17,17,CM2 Chondrite,Carbonaceous Chondrites,1,QUE93004 QUE93006 QUE93017 QUE97003 QUE97005,True,CM2 Chondrite: 0.017
+QUE93005,2,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,QUE93005 QUE93018,True,CM2 Chondrite: 0.006
+QUE93007,1,2,2,CK5 Chondrite,Carbonaceous Chondrites,1,QUE93007,True,CK5 Chondrite: 0.009
+QUE93008,1,2,2,Howardite,Achondrites,1,QUE93008,True,Howardite: 0.007
+QUE93009,1,3,3,Diogenite,Achondrites,1,QUE93009,True,Diogenite: 0.012
+QUE93030,1,2,0,H3.6 Chondrite,Ordinary Chondrites,1,QUE93030,False,
+QUE93069,1,3,0,Lunar-Anorth. Breccia,Achondrites,1,QUE93069,False,
+QUE93309,1,2,2,L3.5 Chondrite,Ordinary Chondrites,1,QUE93309,True,L3.5 Chondrite: 0.013
+QUE93336,3,7,7,Ureilite,Achondrites,1,QUE93336 QUE93341 QUE94613,True,Ureilite: 0.041
+QUE93351,2,4,0,EL3 Chondrite,Enstatite Chondrites,1,QUE94321 QUE94594,False,
+QUE93372,1,2,0,EH5 Chondrite,Enstatite Chondrites,1,QUE93372,False,
+QUE93429,5,12,12,CV 3.6 Chondrite Reduced,Carbonaceous Chondrites,1,QUE93429 QUE93744 QUE94366 QUE94546 QUE97186,True,CV 3.6 Chondrite Reduced: 0.063
+QUE93520,1,2,2,L3.5 Chondrite,Ordinary Chondrites,1,QUE93520,True,L3.5 Chondrite: 0.013
+QUE93544,1,3,0,Pallasite,Stony Irons,1,QUE93544,False,
+QUE93607,1,2,2,L3.5 Chondrite,Ordinary Chondrites,1,QUE93607,True,L3.5 Chondrite: 0.013
+QUE93639,2,4,4,CV 3.7 Chondrite Oxidized A,Carbonaceous Chondrites,1,QUE93639 QUE94688,True,CV 3.7 Chondrite Oxidized A: 0.019
+QUE93705,1,2,2,L3.4 Chondrite,Ordinary Chondrites,1,QUE93705,True,L3.4 Chondrite: 0.034
+QUE93723,1,3,3,Howardite,Achondrites,1,QUE93723,True,Howardite: 0.011
+QUE94200,4,12,12,Howardite,Achondrites,1,QUE94200 QUE97001 QUE99033 QUE99058,True,Howardite: 0.044
+QUE94201,1,2,0,Shergottite,Achondrites,1,QUE94201,False,
+QUE94204,8,30,0,Enstatite Meteorite Ungr,Enstatite Chondrites,1,QUE94204 QUE97289 QUE97348 QUE99059 QUE99122 QUE99157 QUE99158 QUE99387,False,
+QUE94220,2,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,QUE94220 QUE94222,True,CM2 Chondrite: 0.006
+QUE94281,1,3,0,Lunar-Basaltic Breccia,Achondrites,1,QUE94281,False,
+QUE94299,1,3,3,Mesosiderite,Stony Irons,1,QUE94299,True,Mesosiderite: 0.025
+QUE94368,1,2,0,EL4 Chondrite,Enstatite Chondrites,1,QUE94368,False,
+QUE94411,3,16,0,CBb Chondrite,Carbonaceous Chondrites,1,QUE94411 QUE94627 QUE99309,False,
+QUE94420,1,2,2,L3.4 Chondrite,Ordinary Chondrites,1,QUE94420,True,L3.4 Chondrite: 0.034
+QUE94484,1,2,2,Eucrite (Unbrecciated),Achondrites,1,QUE94484,True,Eucrite (Unbrecciated): 0.018
+QUE94535,1,2,0,Winonaite,Achondrites,1,QUE94535,False,
+QUE94537,1,2,2,L3.6 Chondrite,Ordinary Chondrites,1,QUE94537,True,L3.6 Chondrite: 0.028
+QUE94575,1,2,0,H3.6 Chondrite,Ordinary Chondrites,1,QUE94575,False,
+QUE94582,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,QUE94582,True,CM2 Chondrite: 0.003
+QUE94603,1,2,2,CR2 Chondrite,Carbonaceous Chondrites,1,QUE94603,True,CR2 Chondrite: 0.013
+QUE94616,1,2,2,Howardite,Achondrites,1,QUE94616,True,Howardite: 0.007
+QUE94734,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,QUE94734,True,CM2 Chondrite: 0.003
+QUE97002,1,1,1,Howardite,Achondrites,1,QUE97002,True,Howardite: 0.004
+QUE97004,1,1,1,Eucrite (Brecciated),Achondrites,1,QUE97004,True,Eucrite (Brecciated): 0.004
+QUE97008,1,1,0,L3.0 Chondrite,Ordinary Chondrites,1,QUE97008,False,
+QUE97014,1,6,6,Eucrite (Unbrecciated),Achondrites,1,QUE97014,True,Eucrite (Unbrecciated): 0.054
+QUE97026,1,1,0,LL5 Chondrite,Ordinary Chondrites,1,QUE97026,False,
+QUE97030,1,1,0,H3.4 Chondrite,Ordinary Chondrites,1,QUE97030,False,
+QUE97053,1,4,4,Eucrite (Unbrecciated),Achondrites,1,QUE97053,True,Eucrite (Unbrecciated): 0.036
+QUE97077,2,8,8,CM2 Chondrite,Carbonaceous Chondrites,1,QUE97077 QUE97621,True,CM2 Chondrite: 0.008
+QUE97080,1,1,1,LL6 Chondrite,Ordinary Chondrites,1,QUE97080,True,LL6 Chondrite: 0.010
+QUE97168,1,1,0,H3.6 Chondrite,Ordinary Chondrites,1,QUE97168,False,
+QUE97294,1,1,1,H5 Chondrite,Ordinary Chondrites,1,QUE97294,True,H5 Chondrite: 0.009
+QUE97416,1,4,4,CO3 Chondrite,Carbonaceous Chondrites,1,QUE97416,True,CO3 Chondrite: 0.049
+QUE97429,1,1,0,LL5 Chondrite,Ordinary Chondrites,1,QUE97429,False,
+QUE97430,1,1,1,Eucrite (Brecciated),Achondrites,1,QUE97430,True,Eucrite (Brecciated): 0.004
+QUE97462,1,1,1,EL6 Chondrite,Enstatite Chondrites,1,QUE97462,True,EL6 Chondrite: 0.011
+QUE97613,1,1,1,L5 Chondrite,Ordinary Chondrites,1,QUE97613,True,L5 Chondrite: 0.016
+QUE97632,1,1,1,Eucrite (Brecciated),Achondrites,1,QUE97632,True,Eucrite (Brecciated): 0.004
+QUE97657,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,QUE97657,True,CM2 Chondrite: 0.003
+QUE97676,1,5,5,CM2 Chondrite,Carbonaceous Chondrites,1,QUE97676,True,CM2 Chondrite: 0.005
+QUE97958,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,QUE97958,True,CM2 Chondrite: 0.003
+QUE97990,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,QUE97990,True,CM2 Chondrite: 0.003
+QUE97991,1,3,3,Diogenite,Achondrites,1,QUE97991,True,Diogenite: 0.012
+QUE99005,1,3,3,Eucrite (Brecciated),Achondrites,1,QUE99005,True,Eucrite (Brecciated): 0.012
+QUE99006,1,3,3,Eucrite (Brecciated),Achondrites,1,QUE99006,True,Eucrite (Brecciated): 0.012
+QUE99038,1,3,0,CM Chondrite (Anomalous),Carbonaceous Chondrites,1,QUE99038,False,
+QUE99113,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,QUE99113,True,CM2 Chondrite: 0.003
+QUE99177,1,3,3,CR2 Chondrite,Carbonaceous Chondrites,1,QUE99177,True,CR2 Chondrite: 0.020
+QUE99231,1,3,3,Diogenite,Achondrites,1,QUE99231,True,Diogenite: 0.012
+QUE99342,2,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,QUE99342 QUE99355,True,CM2 Chondrite: 0.006
+QUE99609,1,3,3,Eucrite (Brecciated),Achondrites,1,QUE99609,True,Eucrite (Brecciated): 0.012
+QUE99658,1,3,3,Eucrite (Unbrecciated),Achondrites,1,QUE99658,True,Eucrite (Unbrecciated): 0.027
+QUE99675,6,18,18,CK4 Chondrite,Carbonaceous Chondrites,1,QUE99675 QUE99676 QUE99677 QUE99678 QUE99679 QUE99680,True,CK4 Chondrite: 0.205
+QUE99752,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,QUE99752,True,CM2 Chondrite: 0.003
+QUE99886,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,QUE99886,True,CM2 Chondrite: 0.003
+RBT03522,1,3,3,CK5 Chondrite,Carbonaceous Chondrites,1,RBT03522,True,CK5 Chondrite: 0.013
+RBT03523,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,RBT03523,True,CM2 Chondrite: 0.003
+RBT04114,1,2,2,L3.6 Chondrite,Ordinary Chondrites,1,RBT04114,True,L3.6 Chondrite: 0.028
+RBT04133,3,8,8,CV 3.6 Chondrite Reduced,Carbonaceous Chondrites,1,RBT04133 RBT04143 RBT04302,True,CV 3.6 Chondrite Reduced: 0.042
+RBT04228,1,2,0,Acapulcoite,Achondrites,1,RBT04228,False,
+RBT04239,2,8,8,Achon. Ungrouped,Achondrites,1,RBT04239 RBT04255,True,Achon. Ungrouped: 0.140
+RBT04251,1,2,0,H3.4 Chondrite,Ordinary Chondrites,1,RBT04251,False,
+RBT04260,1,2,2,CM2 Chondrite,Carbonaceous Chondrites,1,RBT04260,True,CM2 Chondrite: 0.002
+RBT04261,2,4,0,Shergottite,Achondrites,1,RBT04261 RBT04262,False,
+RBT04309,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,RBT04309,True,CM2 Chondrite: 0.003
+RKP79008,1,2,0,L3.5-3.8 Chondrite,Ordinary Chondrites,1,RKP79008,False,
+RKP79015,4,12,12,Mesosiderite,Stony Irons,1,RKP80229 RKP80246 RKP80258 RKP80263,True,Mesosiderite: 0.102
+RKP80204,1,3,3,Eucrite (Brecciated),Achondrites,1,RKP80204,True,Eucrite (Brecciated): 0.012
+RKP80205,1,2,0,H3.8 Chondrite,Ordinary Chondrites,1,RKP80205,False,
+RKP80207,1,2,0,H3.2-3.7 Chondrite,Ordinary Chondrites,1,RKP80207,False,
+RKP80224,1,3,3,Eucrite (Unbrecciated),Achondrites,1,RKP80224,True,Eucrite (Unbrecciated): 0.027
+RKP80239,1,2,2,Ureilite,Achondrites,1,RKP80239,True,Ureilite: 0.012
+RKP80241,1,2,0,CV 3.05 Chondrite Reduced,Carbonaceous Chondrites,1,RKP80241,False,
+RKP80256,2,4,0,L3.0-3.9 Chondrite; L3.6-4 Chondrite,Ordinary Chondrites,2,RKP80256 RKP86700,False,
+RKP92400,3,9,9,CM2 Chondrite,Carbonaceous Chondrites,1,RKP92400 RKP92401 RKP92402,True,CM2 Chondrite: 0.009
+RKP92403,1,2,2,Eucrite (Brecciated),Achondrites,1,RKP92403,True,Eucrite (Brecciated): 0.008
+RKP92413,2,4,0,LL3.7 Chondrite,Ordinary Chondrites,1,RKP92413 RKP92416,False,
+RKP92435,1,6,0,CH Chondrite,Carbonaceous Chondrites,1,RKP92435,False,
+SAN03472,1,3,3,Howardite,Achondrites,1,SAN03472,True,Howardite: 0.011
+SAN03473,1,3,3,Diogenite,Achondrites,1,SAN03473,True,Diogenite: 0.012
+SAN03489,1,2,2,Eucrite (Brecciated),Achondrites,1,SAN03489,True,Eucrite (Brecciated): 0.008
+SCO06012,3,8,8,CM2 Chondrite,Carbonaceous Chondrites,1,SCO06013 SCO06014 SCO06042,True,CM2 Chondrite: 0.008
+SCO06030,1,6,0,Lodranite,Achondrites,1,SCO06030,False,
+SCO06040,1,2,2,Howardite,Achondrites,1,SCO06040,True,Howardite: 0.007
+SCO06041,1,4,4,Eucrite (Brecciated),Achondrites,1,SCO06041,True,Eucrite (Brecciated): 0.017
+SCO06043,1,3,3,CM1 Chondrite,Carbonaceous Chondrites,1,SCO06043,True,CM1 Chondrite: 0.036
+SZA12427,1,6,6,L5 Chondrite,Ordinary Chondrites,1,SZA12427,True,L5 Chondrite: 0.097
+SZA12430,1,6,6,CK4 Chondrite,Carbonaceous Chondrites,1,SZA12430,True,CK4 Chondrite: 0.068
+SZA12431,1,6,6,CM2 Chondrite,Carbonaceous Chondrites,1,SZA12431,True,CM2 Chondrite: 0.006
+SZA12432,1,6,6,CO3 Chondrite,Carbonaceous Chondrites,1,SZA12432,True,CO3 Chondrite: 0.074
+SZA12433,1,6,6,L5 Chondrite,Ordinary Chondrites,1,SZA12433,True,L5 Chondrite: 0.097
+SZA12437,1,6,6,L4 Chondrite,Ordinary Chondrites,1,SZA12437,True,L4 Chondrite: 0.109
+SZA12444,1,6,0,EH4 Chondrite,Enstatite Chondrites,1,SZA12444,False,
+TIL82403,1,2,2,Eucrite (Brecciated),Achondrites,1,TIL82403,True,Eucrite (Brecciated): 0.008
+TIL82408,1,2,0,LL3.1-3.5 Chondrite,Ordinary Chondrites,1,TIL82408,False,
+TIL82410,1,2,2,Diogenite,Achondrites,1,TIL82410,True,Diogenite: 0.008
+TIL91714,1,2,0,EL5 Chondrite,Enstatite Chondrites,1,TIL91714,False,
+TIL91722,1,3,3,CM2 Chondrite,Carbonaceous Chondrites,1,TIL91722,True,CM2 Chondrite: 0.003
+TIL91725,1,3,0,Iron-IAB,Irons,1,TIL91725,False,
+TYR05181,1,2,0,Iron-IIE,Irons,1,TYR05181,False,
+WIS91600,2,6,0,CM Chondrite (Anomalous),Carbonaceous Chondrites,1,WIS91600 WIS91608,False,
+WIS91627,1,2,0,H3.8 Chondrite,Ordinary Chondrites,1,WIS91627,False,
+WSG95300,1,2,0,H3.3 Chondrite,Ordinary Chondrites,1,WSG95300,False,
+WSG95307,1,4,4,L3.8 Chondrite,Ordinary Chondrites,1,WSG95307,True,L3.8 Chondrite: 0.077

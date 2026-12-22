@@ -1,0 +1,32 @@
+
+===== 2026-12-21T05:07:58Z /content/venv_mar/bin/python -u swin/run_swin.py --split-csv /content/v9/splits/cv5_fold2.csv --images-dir /content/variants/mask444 --out-dir /content/drive/MyDrive/meteorite_v9/runs/B4_cv5_fold2_swin --input resize --epochs 20 --batch-size 32 --lr 1e-4 --weight-decay 0.01 --alpha 0.3 --amp --cache-images --resume --seed 42 --num-workers 8
+split cv5_fold2.csv: train 3840, val 1027, test 1027; device cuda
+cached 5894 images (22.1 GB)
+  Resize dataset: 3840 images
+  Resize dataset: 1027 images
+2400 steps (120 per epoch), 240 warm-up steps
+epoch 1/20  val fine 0.089  val coarse 0.532  (18.4 s)
+epoch 2/20  val fine 0.216  val coarse 0.628  (16.0 s)
+epoch 3/20  val fine 0.277  val coarse 0.678  (15.6 s)
+epoch 4/20  val fine 0.320  val coarse 0.690  (16.6 s)
+epoch 5/20  val fine 0.352  val coarse 0.716  (16.3 s)
+epoch 6/20  val fine 0.354  val coarse 0.742  (16.4 s)
+epoch 7/20  val fine 0.366  val coarse 0.738  (16.5 s)
+epoch 8/20  val fine 0.387  val coarse 0.746  (16.3 s)
+epoch 9/20  val fine 0.388  val coarse 0.760  (15.4 s)
+epoch 10/20  val fine 0.405  val coarse 0.771  (16.2 s)
+epoch 11/20  val fine 0.396  val coarse 0.786  (16.0 s)
+epoch 12/20  val fine 0.404  val coarse 0.780  (15.8 s)
+epoch 13/20  val fine 0.412  val coarse 0.788  (15.0 s)
+epoch 14/20  val fine 0.418  val coarse 0.786  (16.0 s)
+epoch 15/20  val fine 0.420  val coarse 0.786  (16.2 s)
+epoch 16/20  val fine 0.420  val coarse 0.793  (15.8 s)
+epoch 17/20  val fine 0.417  val coarse 0.797  (15.9 s)
+epoch 18/20  val fine 0.419  val coarse 0.795  (16.0 s)
+epoch 19/20  val fine 0.419  val coarse 0.796  (15.5 s)
+epoch 20/20  val fine 0.419  val coarse 0.794  (15.2 s)
+evaluating checkpoint from epoch 15 (val fine acc 0.4196689386562804)
+  Resize dataset: 1027 images
+scoring split: test (1027 images)
+  Resize dataset: 1027 images
+notebook metrics: {'fine_mean_accuracy': 0.4742, 'fine_mean_macro_f1': 0.3028, 'fine_mean_macro_pre': 0.3477, 'fine_mean_macro_rec': 0.3181, 'fine_conf_accuracy': 0.4742, 'fine_conf_macro_f1': 0.3028, 'fine_conf_macro_pre': 0.3477, 'fine_conf_macro_rec': 0.3181, 'coarse_mean_accuracy': 0.7945, 'coarse_mean_macro_f1': 0.6917, 'coarse_mean_macro_pre': 0.7089, 'coarse_mean_macro_rec': 0.6925}

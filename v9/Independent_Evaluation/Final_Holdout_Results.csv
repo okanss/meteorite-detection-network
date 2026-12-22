@@ -1,0 +1,79 @@
+model,split_model,meteorite_id,recorded_fall,images,classification,broad_group,pred_group,group_correct,in_32_types,pred_type,type_correct,group_confidence,type_confidence
+swin,1,DOM19076,DOM19076,1,H3 Chondrite,Ordinary Chondrites,Ordinary Chondrites,True,False,Mesosiderite,,0.41886,0.25872
+swin,1,DOM19115,DOM19115,3,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,True,True,CM2 Chondrite,True,0.92097,0.60456
+swin,1,DOM19140,DOM19140,3,H3 Chondrite,Ordinary Chondrites,Ordinary Chondrites,True,False,L Chondrite (Impact Melt),,0.56888,0.11824
+swin,1,DOM19154,DOM19154,3,CO3 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,True,True,CO3.05 Chondrite,False,0.85306,0.37892
+swin,1,DOM19208,DOM19208+DOM23159,3,EL4 Chondrite,Enstatite Chondrites,Ordinary Chondrites,False,False,L3.6 Chondrite,,0.61866,0.35372
+swin,1,DOM19252,DOM19252,3,Winonaite,Achondrites,Achondrites,True,False,Achon. Ungrouped,,0.85122,0.44056
+swin,1,DOM19330,DOM19330,3,CK5 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,True,True,Eucrite (Brecciated),False,0.40254,0.3185
+swin,1,DOM19336,DOM19336,3,H3 Chondrite,Ordinary Chondrites,Carbonaceous Chondrites,False,False,CR2 Chondrite,,0.44058,0.35371
+swin,1,DOM23102,DOM23102,2,Diogenite (Olivine),Achondrites,Achondrites,True,False,Eucrite (Brecciated),,0.97252,0.29346
+swin,1,DOM23107,DOM23107,2,CO3 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,True,True,CO3.05 Chondrite,False,0.90236,0.67014
+swin,1,DOM23159,DOM19208+DOM23159,3,EL4 Chondrite,Enstatite Chondrites,Carbonaceous Chondrites,False,False,CV 3.6 Chondrite Reduced,,0.52013,0.24184
+swin,1,DOM23163,DOM23163,2,CV3 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,True,False,CV 3.6 Chondrite Reduced,,0.91906,0.70606
+swin,1,DOM23183,DOM23183,2,Winonaite,Achondrites,Achondrites,True,False,Ureilite,,0.91395,0.4896
+bal,1,DOM19076,DOM19076,1,H3 Chondrite,Ordinary Chondrites,Ordinary Chondrites,True,False,CR2 Chondrite,,0.62815,0.14083
+bal,1,DOM19115,DOM19115,3,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,True,True,CM2 Chondrite,True,0.94551,0.33781
+bal,1,DOM19140,DOM19140,3,H3 Chondrite,Ordinary Chondrites,Ordinary Chondrites,True,False,L3.4 Chondrite,,0.55637,0.22574
+bal,1,DOM19154,DOM19154,3,CO3 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,True,True,CO3 Chondrite,True,0.91944,0.29389
+bal,1,DOM19208,DOM19208+DOM23159,3,EL4 Chondrite,Enstatite Chondrites,Ordinary Chondrites,False,False,L3.6 Chondrite,,0.77499,0.178
+bal,1,DOM19252,DOM19252,3,Winonaite,Achondrites,Achondrites,True,False,Achon. Ungrouped,,0.88356,0.42338
+bal,1,DOM19330,DOM19330,3,CK5 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,True,True,CK5 Chondrite,True,0.41832,0.22741
+bal,1,DOM19336,DOM19336,3,H3 Chondrite,Ordinary Chondrites,Carbonaceous Chondrites,False,False,CR2 Chondrite,,0.45486,0.46744
+bal,1,DOM23102,DOM23102,2,Diogenite (Olivine),Achondrites,Achondrites,True,False,Eucrite (Brecciated),,0.98739,0.29805
+bal,1,DOM23107,DOM23107,2,CO3 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,True,True,CO3.05 Chondrite,False,0.82466,0.31078
+bal,1,DOM23159,DOM19208+DOM23159,3,EL4 Chondrite,Enstatite Chondrites,Carbonaceous Chondrites,False,False,CK5 Chondrite,,0.54146,0.23608
+bal,1,DOM23163,DOM23163,2,CV3 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,True,False,CV 3.6 Chondrite Reduced,,0.93202,0.83736
+bal,1,DOM23183,DOM23183,2,Winonaite,Achondrites,Achondrites,True,False,Ureilite,,0.91855,0.39154
+swin,2,DOM19076,DOM19076,1,H3 Chondrite,Ordinary Chondrites,Stony Irons,False,False,Mesosiderite,,0.49028,0.38672
+swin,2,DOM19115,DOM19115,3,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,True,True,CM2 Chondrite,True,0.82637,0.63578
+swin,2,DOM19140,DOM19140,3,H3 Chondrite,Ordinary Chondrites,Ordinary Chondrites,True,False,Ureilite,,0.41099,0.11434
+swin,2,DOM19154,DOM19154,3,CO3 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,True,True,CM2 Chondrite,False,0.83079,0.2206
+swin,2,DOM19208,DOM19208+DOM23159,3,EL4 Chondrite,Enstatite Chondrites,Ordinary Chondrites,False,False,L3.6 Chondrite,,0.49359,0.34353
+swin,2,DOM19252,DOM19252,3,Winonaite,Achondrites,Achondrites,True,False,Achon. Ungrouped,,0.8703,0.33245
+swin,2,DOM19330,DOM19330,3,CK5 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,True,True,CK5 Chondrite,True,0.44554,0.36251
+swin,2,DOM19336,DOM19336,3,H3 Chondrite,Ordinary Chondrites,Carbonaceous Chondrites,False,False,CR2 Chondrite,,0.38477,0.25735
+swin,2,DOM23102,DOM23102,2,Diogenite (Olivine),Achondrites,Achondrites,True,False,Diogenite,,0.9652,0.33797
+swin,2,DOM23107,DOM23107,2,CO3 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,True,True,CO3.05 Chondrite,False,0.92583,0.65703
+swin,2,DOM23159,DOM19208+DOM23159,3,EL4 Chondrite,Enstatite Chondrites,Carbonaceous Chondrites,False,False,CV 3.6 Chondrite Reduced,,0.56093,0.2419
+swin,2,DOM23163,DOM23163,2,CV3 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,True,False,CV 3.6 Chondrite Reduced,,0.96913,0.52361
+swin,2,DOM23183,DOM23183,2,Winonaite,Achondrites,Achondrites,True,False,Ureilite,,0.89547,0.52307
+bal,2,DOM19076,DOM19076,1,H3 Chondrite,Ordinary Chondrites,Stony Irons,False,False,Mesosiderite,,0.46903,0.51813
+bal,2,DOM19115,DOM19115,3,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,True,True,CM2 Chondrite,True,0.8135,0.56042
+bal,2,DOM19140,DOM19140,3,H3 Chondrite,Ordinary Chondrites,Ordinary Chondrites,True,False,L3.4 Chondrite,,0.50153,0.1745
+bal,2,DOM19154,DOM19154,3,CO3 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,True,True,CO3 Chondrite,True,0.85227,0.25977
+bal,2,DOM19208,DOM19208+DOM23159,3,EL4 Chondrite,Enstatite Chondrites,Ordinary Chondrites,False,False,L3.6 Chondrite,,0.5622,0.37412
+bal,2,DOM19252,DOM19252,3,Winonaite,Achondrites,Achondrites,True,False,Achon. Ungrouped,,0.84006,0.26831
+bal,2,DOM19330,DOM19330,3,CK5 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,True,True,CK5 Chondrite,True,0.40966,0.32042
+bal,2,DOM19336,DOM19336,3,H3 Chondrite,Ordinary Chondrites,Ordinary Chondrites,True,False,L3.6 Chondrite,,0.45068,0.19032
+bal,2,DOM23102,DOM23102,2,Diogenite (Olivine),Achondrites,Achondrites,True,False,Eucrite (Brecciated),,0.97487,0.40533
+bal,2,DOM23107,DOM23107,2,CO3 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,True,True,CO3.05 Chondrite,False,0.93212,0.36336
+bal,2,DOM23159,DOM19208+DOM23159,3,EL4 Chondrite,Enstatite Chondrites,Carbonaceous Chondrites,False,False,EH3 Chondrite,,0.54869,0.29608
+bal,2,DOM23163,DOM23163,2,CV3 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,True,False,CV 3.6 Chondrite Reduced,,0.96038,0.29966
+bal,2,DOM23183,DOM23183,2,Winonaite,Achondrites,Achondrites,True,False,Ureilite,,0.82069,0.35028
+swin,3,DOM19076,DOM19076,1,H3 Chondrite,Ordinary Chondrites,Ordinary Chondrites,True,False,Mesosiderite,,0.34563,0.24387
+swin,3,DOM19115,DOM19115,3,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,True,True,CM2 Chondrite,True,0.81603,0.55396
+swin,3,DOM19140,DOM19140,3,H3 Chondrite,Ordinary Chondrites,Ordinary Chondrites,True,False,L3.4 Chondrite,,0.54403,0.12367
+swin,3,DOM19154,DOM19154,3,CO3 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,True,True,CO3.05 Chondrite,False,0.76968,0.39957
+swin,3,DOM19208,DOM19208+DOM23159,3,EL4 Chondrite,Enstatite Chondrites,Ordinary Chondrites,False,False,L3.6 Chondrite,,0.59202,0.34809
+swin,3,DOM19252,DOM19252,3,Winonaite,Achondrites,Achondrites,True,False,Ureilite,,0.89559,0.29995
+swin,3,DOM19330,DOM19330,3,CK5 Chondrite,Carbonaceous Chondrites,Achondrites,False,True,Eucrite (Brecciated),False,0.48301,0.29836
+swin,3,DOM19336,DOM19336,3,H3 Chondrite,Ordinary Chondrites,Ordinary Chondrites,True,False,L3.6 Chondrite,,0.40422,0.17775
+swin,3,DOM23102,DOM23102,2,Diogenite (Olivine),Achondrites,Achondrites,True,False,Eucrite (Polymict),,0.96117,0.29591
+swin,3,DOM23107,DOM23107,2,CO3 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,True,True,CO3.05 Chondrite,False,0.89501,0.69851
+swin,3,DOM23159,DOM19208+DOM23159,3,EL4 Chondrite,Enstatite Chondrites,Carbonaceous Chondrites,False,False,CV 3.6 Chondrite Reduced,,0.5644,0.23185
+swin,3,DOM23163,DOM23163,2,CV3 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,True,False,CV 3.6 Chondrite Reduced,,0.8778,0.6368
+swin,3,DOM23183,DOM23183,2,Winonaite,Achondrites,Achondrites,True,False,Ureilite,,0.92886,0.5351
+bal,3,DOM19076,DOM19076,1,H3 Chondrite,Ordinary Chondrites,Achondrites,False,False,Howardite,,0.74029,0.19904
+bal,3,DOM19115,DOM19115,3,CM2 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,True,True,CM2 Chondrite,True,0.76883,0.2617
+bal,3,DOM19140,DOM19140,3,H3 Chondrite,Ordinary Chondrites,Ordinary Chondrites,True,False,L3.4 Chondrite,,0.51127,0.16259
+bal,3,DOM19154,DOM19154,3,CO3 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,True,True,CO3 Chondrite,True,0.73058,0.23754
+bal,3,DOM19208,DOM19208+DOM23159,3,EL4 Chondrite,Enstatite Chondrites,Ordinary Chondrites,False,False,L3.6 Chondrite,,0.63084,0.46422
+bal,3,DOM19252,DOM19252,3,Winonaite,Achondrites,Achondrites,True,False,Ureilite,,0.90812,0.34905
+bal,3,DOM19330,DOM19330,3,CK5 Chondrite,Carbonaceous Chondrites,Achondrites,False,True,Eucrite (Brecciated),False,0.60017,0.22274
+bal,3,DOM19336,DOM19336,3,H3 Chondrite,Ordinary Chondrites,Ordinary Chondrites,True,False,L3.6 Chondrite,,0.47421,0.30689
+bal,3,DOM23102,DOM23102,2,Diogenite (Olivine),Achondrites,Achondrites,True,False,Eucrite (Polymict),,0.97988,0.31024
+bal,3,DOM23107,DOM23107,2,CO3 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,True,True,L3.4 Chondrite,False,0.57597,0.16996
+bal,3,DOM23159,DOM19208+DOM23159,3,EL4 Chondrite,Enstatite Chondrites,Enstatite Chondrites,True,False,EH3 Chondrite,,0.36492,0.26028
+bal,3,DOM23163,DOM23163,2,CV3 Chondrite,Carbonaceous Chondrites,Carbonaceous Chondrites,True,False,CV 3.6 Chondrite Reduced,,0.79337,0.60328
+bal,3,DOM23183,DOM23183,2,Winonaite,Achondrites,Achondrites,True,False,Ureilite,,0.87143,0.50829

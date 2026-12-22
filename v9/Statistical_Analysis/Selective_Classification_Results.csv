@@ -1,0 +1,257 @@
+model,level,split,weighting,metric,value,low,high,threshold,target_on_validation,meteorites
+"Swin, patches",group,split 1,meteorite,coverage_at_operating_point,0.7982833,0.7422222,0.8510638,0.7052948,0.95,233
+"Swin, patches",group,split 1,meteorite,accuracy_at_operating_point,0.9301075,0.8882682,0.9668541,0.7052948,0.95,233
+"Swin, patches",group,split 1,meteorite,accuracy_at_80pct_coverage,0.9304813,0.8833333,0.9673913,0.7052948,0.95,233
+"Swin, patches",group,split 1,meteorite,aurc,0.0513126,0.0207984,0.0954388,0.7052948,0.95,233
+"Swin, patches",group,split 1,fall-balanced,coverage_at_operating_point,0.7805695,0.7236181,0.8358459,0.7052948,0.95,233
+"Swin, patches",group,split 1,fall-balanced,accuracy_at_operating_point,0.9227468,0.8789809,0.9617834,0.7052948,0.95,233
+"Swin, patches",group,split 1,fall-balanced,accuracy_at_80pct_coverage,0.9121339,0.8695652,0.9565217,0.7052948,0.95,233
+"Swin, patches",group,split 1,fall-balanced,aurc,0.0563595,0.0241191,0.1030919,0.7052948,0.95,233
+"Swin, patches",group,split 2,meteorite,coverage_at_operating_point,0.6177778,0.5511111,0.6818182,0.8382711,0.95,225
+"Swin, patches",group,split 2,meteorite,accuracy_at_operating_point,0.9640288,0.9225795,0.9931034,0.8382711,0.95,225
+"Swin, patches",group,split 2,meteorite,accuracy_at_80pct_coverage,0.95,0.9016393,0.9832402,0.8382711,0.95,225
+"Swin, patches",group,split 2,meteorite,aurc,0.0338941,0.0148841,0.064643,0.8382711,0.95,225
+"Swin, patches",group,split 2,fall-balanced,coverage_at_operating_point,0.6077441,0.540404,0.6734007,0.8382711,0.95,225
+"Swin, patches",group,split 2,fall-balanced,accuracy_at_operating_point,0.966759,0.9311334,0.992074,0.8382711,0.95,225
+"Swin, patches",group,split 2,fall-balanced,accuracy_at_80pct_coverage,0.9475891,0.8991597,0.9810924,0.8382711,0.95,225
+"Swin, patches",group,split 2,fall-balanced,aurc,0.0330697,0.016455,0.059326,0.8382711,0.95,225
+"Swin, patches",group,split 3,meteorite,coverage_at_operating_point,0.6181818,0.5515695,0.6824645,0.7914607,0.95,220
+"Swin, patches",group,split 3,meteorite,accuracy_at_operating_point,0.9852941,0.962406,1.0,0.7914607,0.95,220
+"Swin, patches",group,split 3,meteorite,accuracy_at_80pct_coverage,0.9431818,0.8941176,0.9767475,0.7914607,0.95,220
+"Swin, patches",group,split 3,meteorite,aurc,0.0269965,0.0149913,0.0461412,0.7914607,0.95,220
+"Swin, patches",group,split 3,fall-balanced,coverage_at_operating_point,0.6164966,0.5493197,0.6819728,0.7914607,0.95,220
+"Swin, patches",group,split 3,fall-balanced,accuracy_at_operating_point,0.9834483,0.9579817,1.0,0.7914607,0.95,220
+"Swin, patches",group,split 3,fall-balanced,accuracy_at_80pct_coverage,0.9238901,0.8797468,0.9683886,0.7914607,0.95,220
+"Swin, patches",group,split 3,fall-balanced,aurc,0.0306224,0.016799,0.051022,0.7914607,0.95,220
+"Swin, patches",group,mean of three splits,meteorite,coverage_at_operating_point,0.678081,0.6307625,0.7232506,,0.95,678
+"Swin, patches",group,mean of three splits,meteorite,accuracy_at_operating_point,0.9598101,0.9376496,0.978732,,0.95,678
+"Swin, patches",group,mean of three splits,meteorite,accuracy_at_80pct_coverage,0.941221,0.9073382,0.9643114,,0.95,678
+"Swin, patches",group,mean of three splits,meteorite,aurc,0.0374011,0.0231473,0.0581832,,0.95,678
+"Swin, patches",group,mean of three splits,fall-balanced,coverage_at_operating_point,0.6682701,0.6212475,0.714158,,0.95,678
+"Swin, patches",group,mean of three splits,fall-balanced,accuracy_at_operating_point,0.9576514,0.9356669,0.9768559,,0.95,678
+"Swin, patches",group,mean of three splits,fall-balanced,accuracy_at_80pct_coverage,0.927871,0.8989227,0.9584617,,0.95,678
+"Swin, patches",group,mean of three splits,fall-balanced,aurc,0.0400172,0.0251121,0.0611069,,0.95,678
+"Swin, patches",type,split 1,meteorite,coverage_at_operating_point,0.2746781,0.2121212,0.3428601,0.6385639,0.8,233
+"Swin, patches",type,split 1,meteorite,accuracy_at_operating_point,0.84375,0.7358491,0.9354839,0.6385639,0.8,233
+"Swin, patches",type,split 1,meteorite,accuracy_at_80pct_coverage,0.5935829,0.513089,0.6741573,0.6385639,0.8,233
+"Swin, patches",type,split 1,meteorite,aurc,0.2742517,0.1986982,0.3635138,0.6385639,0.8,233
+"Swin, patches",type,split 1,fall-balanced,coverage_at_operating_point,0.2688442,0.2085427,0.3316583,0.6385639,0.8,233
+"Swin, patches",type,split 1,fall-balanced,accuracy_at_operating_point,0.8317757,0.7241379,0.9272727,0.6385639,0.8,233
+"Swin, patches",type,split 1,fall-balanced,accuracy_at_80pct_coverage,0.5845511,0.50625,0.6617954,0.6385639,0.8,233
+"Swin, patches",type,split 1,fall-balanced,aurc,0.2808616,0.2121671,0.3627282,0.6385639,0.8,233
+"Swin, patches",type,split 2,meteorite,coverage_at_operating_point,0.3333333,0.2690499,0.4009009,0.5187496,0.8,225
+"Swin, patches",type,split 2,meteorite,accuracy_at_operating_point,0.7866667,0.6842105,0.8800109,0.5187496,0.8,225
+"Swin, patches",type,split 2,meteorite,accuracy_at_80pct_coverage,0.5777778,0.4887609,0.6557377,0.5187496,0.8,225
+"Swin, patches",type,split 2,meteorite,aurc,0.2821736,0.2112644,0.3671257,0.5187496,0.8,225
+"Swin, patches",type,split 2,fall-balanced,coverage_at_operating_point,0.3560606,0.290404,0.4217172,0.5187496,0.8,225
+"Swin, patches",type,split 2,fall-balanced,accuracy_at_operating_point,0.787234,0.6879433,0.8791946,0.5187496,0.8,225
+"Swin, patches",type,split 2,fall-balanced,accuracy_at_80pct_coverage,0.5783386,0.4917008,0.6510471,0.5187496,0.8,225
+"Swin, patches",type,split 2,fall-balanced,aurc,0.2717178,0.207391,0.3512267,0.5187496,0.8,225
+"Swin, patches",type,split 3,meteorite,coverage_at_operating_point,0.1818182,0.1302326,0.2361111,0.6594389,0.8,220
+"Swin, patches",type,split 3,meteorite,accuracy_at_operating_point,0.95,0.8709677,1.0,0.6594389,0.8,220
+"Swin, patches",type,split 3,meteorite,accuracy_at_80pct_coverage,0.5852273,0.505618,0.6723188,0.6594389,0.8,220
+"Swin, patches",type,split 3,meteorite,aurc,0.262146,0.1966312,0.3398996,0.6594389,0.8,220
+"Swin, patches",type,split 3,fall-balanced,coverage_at_operating_point,0.1913265,0.1377551,0.247449,0.6594389,0.8,220
+"Swin, patches",type,split 3,fall-balanced,accuracy_at_operating_point,0.9466667,0.862069,1.0,0.6594389,0.8,220
+"Swin, patches",type,split 3,fall-balanced,accuracy_at_80pct_coverage,0.5902335,0.5116279,0.6691176,0.6594389,0.8,220
+"Swin, patches",type,split 3,fall-balanced,aurc,0.2593291,0.1960906,0.336014,0.6594389,0.8,220
+"Swin, patches",type,mean of three splits,meteorite,coverage_at_operating_point,0.2632765,0.2188354,0.3105824,,0.8,678
+"Swin, patches",type,mean of three splits,meteorite,accuracy_at_operating_point,0.8601389,0.8001868,0.9133129,,0.8,678
+"Swin, patches",type,mean of three splits,meteorite,accuracy_at_80pct_coverage,0.5855293,0.5232807,0.6466236,,0.8,678
+"Swin, patches",type,mean of three splits,meteorite,aurc,0.2728571,0.2217456,0.332455,,0.8,678
+"Swin, patches",type,mean of three splits,fall-balanced,coverage_at_operating_point,0.2720771,0.2290202,0.3152231,,0.8,678
+"Swin, patches",type,mean of three splits,fall-balanced,accuracy_at_operating_point,0.8552255,0.7936186,0.9105993,,0.8,678
+"Swin, patches",type,mean of three splits,fall-balanced,accuracy_at_80pct_coverage,0.5843744,0.5252666,0.6398066,,0.8,678
+"Swin, patches",type,mean of three splits,fall-balanced,aurc,0.2706361,0.2239621,0.3274425,,0.8,678
+"Swin, whole image",group,split 1,meteorite,coverage_at_operating_point,0.8412017,0.790795,0.888,0.5607644,0.95,233
+"Swin, whole image",group,split 1,meteorite,accuracy_at_operating_point,0.9540816,0.9210526,0.9804878,0.5607644,0.95,233
+"Swin, whole image",group,split 1,meteorite,accuracy_at_80pct_coverage,0.9679144,0.9314233,0.9895833,0.5607644,0.95,233
+"Swin, whole image",group,split 1,meteorite,aurc,0.0211892,0.0101537,0.0391953,0.5607644,0.95,233
+"Swin, whole image",group,split 1,fall-balanced,coverage_at_operating_point,0.8266332,0.7730318,0.8777219,0.5607644,0.95,233
+"Swin, whole image",group,split 1,fall-balanced,accuracy_at_operating_point,0.9452888,0.9073851,0.9762141,0.5607644,0.95,233
+"Swin, whole image",group,split 1,fall-balanced,accuracy_at_80pct_coverage,0.9623824,0.9126819,0.9874739,0.5607644,0.95,233
+"Swin, whole image",group,split 1,fall-balanced,aurc,0.0265583,0.0129715,0.0478397,0.5607644,0.95,233
+"Swin, whole image",group,split 2,meteorite,coverage_at_operating_point,0.7822222,0.72,0.8392857,0.6302527,0.95,225
+"Swin, whole image",group,split 2,meteorite,accuracy_at_operating_point,0.9545455,0.921466,0.9830508,0.6302527,0.95,225
+"Swin, whole image",group,split 2,meteorite,accuracy_at_80pct_coverage,0.95,0.8933975,0.983871,0.6302527,0.95,225
+"Swin, whole image",group,split 2,meteorite,aurc,0.0274254,0.0151178,0.0468933,0.6302527,0.95,225
+"Swin, whole image",group,split 2,fall-balanced,coverage_at_operating_point,0.7676768,0.7070707,0.8257576,0.6302527,0.95,225
+"Swin, whole image",group,split 2,fall-balanced,accuracy_at_operating_point,0.9506579,0.9143709,0.9810755,0.6302527,0.95,225
+"Swin, whole image",group,split 2,fall-balanced,accuracy_at_80pct_coverage,0.9339623,0.8797071,0.978125,0.6302527,0.95,225
+"Swin, whole image",group,split 2,fall-balanced,aurc,0.0307957,0.0171707,0.0510809,0.6302527,0.95,225
+"Swin, whole image",group,split 3,meteorite,coverage_at_operating_point,0.7863636,0.7293482,0.8396236,0.5751688,0.95,220
+"Swin, whole image",group,split 3,meteorite,accuracy_at_operating_point,0.9595376,0.9272727,0.9876543,0.5751688,0.95,220
+"Swin, whole image",group,split 3,meteorite,accuracy_at_80pct_coverage,0.9545455,0.9127907,0.989071,0.5751688,0.95,220
+"Swin, whole image",group,split 3,meteorite,aurc,0.0219013,0.0122434,0.0383451,0.5751688,0.95,220
+"Swin, whole image",group,split 3,fall-balanced,coverage_at_operating_point,0.7746599,0.7159864,0.8307823,0.5751688,0.95,220
+"Swin, whole image",group,split 3,fall-balanced,accuracy_at_operating_point,0.9571899,0.9227324,0.9866071,0.5751688,0.95,220
+"Swin, whole image",group,split 3,fall-balanced,accuracy_at_80pct_coverage,0.9521785,0.8955641,0.9872476,0.5751688,0.95,220
+"Swin, whole image",group,split 3,fall-balanced,aurc,0.0241016,0.0137594,0.0417974,0.5751688,0.95,220
+"Swin, whole image",group,mean of three splits,meteorite,coverage_at_operating_point,0.8032625,0.7596,0.8445535,,0.95,678
+"Swin, whole image",group,mean of three splits,meteorite,accuracy_at_operating_point,0.9560549,0.9337692,0.974894,,0.95,678
+"Swin, whole image",group,mean of three splits,meteorite,accuracy_at_80pct_coverage,0.9574866,0.9255369,0.9799664,,0.95,678
+"Swin, whole image",group,mean of three splits,meteorite,aurc,0.0235053,0.0156947,0.0367895,,0.95,678
+"Swin, whole image",group,mean of three splits,fall-balanced,coverage_at_operating_point,0.7896566,0.7472257,0.8304967,,0.95,678
+"Swin, whole image",group,mean of three splits,fall-balanced,accuracy_at_operating_point,0.9510455,0.9272566,0.9720732,,0.95,678
+"Swin, whole image",group,mean of three splits,fall-balanced,accuracy_at_80pct_coverage,0.9495077,0.911971,0.9728605,,0.95,678
+"Swin, whole image",group,mean of three splits,fall-balanced,aurc,0.0271519,0.0182034,0.0412679,,0.95,678
+"Swin, whole image",type,split 1,meteorite,coverage_at_operating_point,0.4463519,0.3781513,0.5173951,0.4663515,0.8,233
+"Swin, whole image",type,split 1,meteorite,accuracy_at_operating_point,0.7403846,0.6422018,0.8295515,0.4663515,0.8,233
+"Swin, whole image",type,split 1,meteorite,accuracy_at_80pct_coverage,0.5935829,0.5081967,0.673687,0.4663515,0.8,233
+"Swin, whole image",type,split 1,meteorite,aurc,0.2555066,0.1911655,0.3366362,0.4663515,0.8,233
+"Swin, whole image",type,split 1,fall-balanced,coverage_at_operating_point,0.440536,0.3743719,0.5100503,0.4663515,0.8,233
+"Swin, whole image",type,split 1,fall-balanced,accuracy_at_operating_point,0.7281369,0.6307354,0.8178445,0.4663515,0.8,233
+"Swin, whole image",type,split 1,fall-balanced,accuracy_at_80pct_coverage,0.584728,0.5052189,0.6617954,0.4663515,0.8,233
+"Swin, whole image",type,split 1,fall-balanced,aurc,0.2718388,0.2069313,0.3510471,0.4663515,0.8,233
+"Swin, whole image",type,split 2,meteorite,coverage_at_operating_point,0.3511111,0.2886947,0.4166667,0.5045369,0.8,225
+"Swin, whole image",type,split 2,meteorite,accuracy_at_operating_point,0.8607595,0.7794118,0.9324324,0.5045369,0.8,225
+"Swin, whole image",type,split 2,meteorite,accuracy_at_80pct_coverage,0.5666667,0.4787177,0.6444536,0.5045369,0.8,225
+"Swin, whole image",type,split 2,meteorite,aurc,0.2523492,0.1905732,0.3269231,0.5045369,0.8,225
+"Swin, whole image",type,split 2,fall-balanced,coverage_at_operating_point,0.3686869,0.3030303,0.4351852,0.5045369,0.8,225
+"Swin, whole image",type,split 2,fall-balanced,accuracy_at_operating_point,0.8607306,0.7772253,0.934555,0.5045369,0.8,225
+"Swin, whole image",type,split 2,fall-balanced,accuracy_at_80pct_coverage,0.5718783,0.4895178,0.6491597,0.5045369,0.8,225
+"Swin, whole image",type,split 2,fall-balanced,aurc,0.2455584,0.1866519,0.3180225,0.5045369,0.8,225
+"Swin, whole image",type,split 3,meteorite,coverage_at_operating_point,0.3363636,0.2727171,0.4017857,0.510958,0.8,220
+"Swin, whole image",type,split 3,meteorite,accuracy_at_operating_point,0.8513514,0.7671233,0.9285714,0.510958,0.8,220
+"Swin, whole image",type,split 3,meteorite,accuracy_at_80pct_coverage,0.5965909,0.5132275,0.6686391,0.510958,0.8,220
+"Swin, whole image",type,split 3,meteorite,aurc,0.2568875,0.1923452,0.3317357,0.510958,0.8,220
+"Swin, whole image",type,split 3,fall-balanced,coverage_at_operating_point,0.3503401,0.2840136,0.4166667,0.510958,0.8,220
+"Swin, whole image",type,split 3,fall-balanced,accuracy_at_operating_point,0.8592233,0.7755045,0.9350649,0.510958,0.8,220
+"Swin, whole image",type,split 3,fall-balanced,accuracy_at_80pct_coverage,0.6142402,0.5317125,0.6843783,0.510958,0.8,220
+"Swin, whole image",type,split 3,fall-balanced,aurc,0.240854,0.1809315,0.3131801,0.510958,0.8,220
+"Swin, whole image",type,mean of three splits,meteorite,coverage_at_operating_point,0.3779422,0.3291893,0.4286222,,0.8,678
+"Swin, whole image",type,mean of three splits,meteorite,accuracy_at_operating_point,0.8174985,0.7517446,0.8758728,,0.8,678
+"Swin, whole image",type,mean of three splits,meteorite,accuracy_at_80pct_coverage,0.5856135,0.5203512,0.6434417,,0.8,678
+"Swin, whole image",type,mean of three splits,meteorite,aurc,0.2549144,0.2061874,0.3124548,,0.8,678
+"Swin, whole image",type,mean of three splits,fall-balanced,coverage_at_operating_point,0.386521,0.338859,0.4344853,,0.8,678
+"Swin, whole image",type,mean of three splits,fall-balanced,accuracy_at_operating_point,0.8160303,0.7529955,0.8734528,,0.8,678
+"Swin, whole image",type,mean of three splits,fall-balanced,accuracy_at_80pct_coverage,0.5902822,0.5299064,0.6442083,,0.8,678
+"Swin, whole image",type,mean of three splits,fall-balanced,aurc,0.2527504,0.2074706,0.306721,,0.8,678
+"Swin, balanced",group,split 1,meteorite,coverage_at_operating_point,0.8454936,0.7972973,0.8908297,0.5455579,0.95,233
+"Swin, balanced",group,split 1,meteorite,accuracy_at_operating_point,0.9593909,0.9289611,0.9846939,0.5455579,0.95,233
+"Swin, balanced",group,split 1,meteorite,accuracy_at_80pct_coverage,0.9679144,0.9322895,0.99,0.5455579,0.95,233
+"Swin, balanced",group,split 1,meteorite,aurc,0.0280446,0.0103674,0.0573193,0.5455579,0.95,233
+"Swin, balanced",group,split 1,fall-balanced,coverage_at_operating_point,0.8299832,0.7772194,0.8802345,0.5455579,0.95,233
+"Swin, balanced",group,split 1,fall-balanced,accuracy_at_operating_point,0.9515641,0.9167493,0.9817259,0.5455579,0.95,233
+"Swin, balanced",group,split 1,fall-balanced,accuracy_at_80pct_coverage,0.95625,0.9125911,0.987487,0.5455579,0.95,233
+"Swin, balanced",group,split 1,fall-balanced,aurc,0.0340177,0.0129601,0.0680805,0.5455579,0.95,233
+"Swin, balanced",group,split 2,meteorite,coverage_at_operating_point,0.8133333,0.7545455,0.8672566,0.6130296,0.95,225
+"Swin, balanced",group,split 2,meteorite,accuracy_at_operating_point,0.9562842,0.9242376,0.9834254,0.6130296,0.95,225
+"Swin, balanced",group,split 2,meteorite,accuracy_at_80pct_coverage,0.9555556,0.9244186,0.9846939,0.6130296,0.95,225
+"Swin, balanced",group,split 2,meteorite,aurc,0.0218776,0.0114975,0.0389988,0.6130296,0.95,225
+"Swin, balanced",group,split 2,fall-balanced,coverage_at_operating_point,0.8047138,0.7474747,0.8585859,0.6130296,0.95,225
+"Swin, balanced",group,split 2,fall-balanced,accuracy_at_operating_point,0.9529289,0.9183468,0.9815951,0.6130296,0.95,225
+"Swin, balanced",group,split 2,fall-balanced,accuracy_at_80pct_coverage,0.9529289,0.915625,0.9813674,0.6130296,0.95,225
+"Swin, balanced",group,split 2,fall-balanced,aurc,0.0243563,0.0124182,0.0421539,0.6130296,0.95,225
+"Swin, balanced",group,split 3,meteorite,coverage_at_operating_point,0.8363636,0.7840376,0.8838174,0.5553711,0.95,220
+"Swin, balanced",group,split 3,meteorite,accuracy_at_operating_point,0.9565217,0.9246231,0.9836066,0.5553711,0.95,220
+"Swin, balanced",group,split 3,meteorite,accuracy_at_80pct_coverage,0.9602273,0.9261364,0.984375,0.5553711,0.95,220
+"Swin, balanced",group,split 3,meteorite,aurc,0.0182449,0.0096629,0.0330447,0.5553711,0.95,220
+"Swin, balanced",group,split 3,fall-balanced,coverage_at_operating_point,0.8282313,0.7738095,0.877551,0.5553711,0.95,220
+"Swin, balanced",group,split 3,fall-balanced,accuracy_at_operating_point,0.9537988,0.9200426,0.9818731,0.5553711,0.95,220
+"Swin, balanced",group,split 3,fall-balanced,accuracy_at_80pct_coverage,0.9586426,0.9205508,0.9842275,0.5553711,0.95,220
+"Swin, balanced",group,split 3,fall-balanced,aurc,0.0203273,0.0105542,0.0362042,0.5553711,0.95,220
+"Swin, balanced",group,mean of three splits,meteorite,coverage_at_operating_point,0.8317302,0.7944219,0.8663658,,0.95,678
+"Swin, balanced",group,mean of three splits,meteorite,accuracy_at_operating_point,0.9573989,0.9364802,0.97508,,0.95,678
+"Swin, balanced",group,mean of three splits,meteorite,accuracy_at_80pct_coverage,0.9612324,0.9383789,0.9798705,,0.95,678
+"Swin, balanced",group,mean of three splits,meteorite,aurc,0.0227224,0.0142217,0.0368816,,0.95,678
+"Swin, balanced",group,mean of three splits,fall-balanced,coverage_at_operating_point,0.8209761,0.782581,0.8571837,,0.95,678
+"Swin, balanced",group,mean of three splits,fall-balanced,accuracy_at_operating_point,0.9527639,0.9301877,0.9725218,,0.95,678
+"Swin, balanced",group,mean of three splits,fall-balanced,accuracy_at_80pct_coverage,0.9559405,0.928741,0.9756357,,0.95,678
+"Swin, balanced",group,mean of three splits,fall-balanced,aurc,0.0262337,0.0163428,0.0418203,,0.95,678
+"Swin, balanced",type,split 1,meteorite,coverage_at_operating_point,0.1759657,0.1223629,0.2342361,0.5370016,0.8,233
+"Swin, balanced",type,split 1,meteorite,accuracy_at_operating_point,0.902439,0.7954545,0.9787234,0.5370016,0.8,233
+"Swin, balanced",type,split 1,meteorite,accuracy_at_80pct_coverage,0.6096257,0.5280899,0.6910134,0.5370016,0.8,233
+"Swin, balanced",type,split 1,meteorite,aurc,0.2593547,0.1913274,0.3391956,0.5370016,0.8,233
+"Swin, balanced",type,split 1,fall-balanced,coverage_at_operating_point,0.1683417,0.118928,0.221943,0.5370016,0.8,233
+"Swin, balanced",type,split 1,fall-balanced,accuracy_at_operating_point,0.880597,0.7586149,0.972976,0.5370016,0.8,233
+"Swin, balanced",type,split 1,fall-balanced,accuracy_at_80pct_coverage,0.6014644,0.5223725,0.6781297,0.5370016,0.8,233
+"Swin, balanced",type,split 1,fall-balanced,aurc,0.2687264,0.2041788,0.3453653,0.5370016,0.8,233
+"Swin, balanced",type,split 2,meteorite,coverage_at_operating_point,0.1333333,0.0896226,0.1801802,0.6066015,0.8,225
+"Swin, balanced",type,split 2,meteorite,accuracy_at_operating_point,0.9333333,0.8275862,1.0,0.6066015,0.8,225
+"Swin, balanced",type,split 2,meteorite,accuracy_at_80pct_coverage,0.55,0.4728261,0.6256983,0.6066015,0.8,225
+"Swin, balanced",type,split 2,meteorite,aurc,0.3197589,0.2506053,0.4012228,0.6066015,0.8,225
+"Swin, balanced",type,split 2,fall-balanced,coverage_at_operating_point,0.1372054,0.0909091,0.1860269,0.6066015,0.8,225
+"Swin, balanced",type,split 2,fall-balanced,accuracy_at_operating_point,0.9570552,0.8684211,1.0,0.6066015,0.8,225
+"Swin, balanced",type,split 2,fall-balanced,accuracy_at_80pct_coverage,0.570829,0.4901134,0.6449589,0.6066015,0.8,225
+"Swin, balanced",type,split 2,fall-balanced,aurc,0.2989467,0.2340578,0.3788259,0.6066015,0.8,225
+"Swin, balanced",type,split 3,meteorite,coverage_at_operating_point,0.0863636,0.0509259,0.1255814,0.6386812,0.8,220
+"Swin, balanced",type,split 3,meteorite,accuracy_at_operating_point,0.8421053,0.6666667,1.0,0.6386812,0.8,220
+"Swin, balanced",type,split 3,meteorite,accuracy_at_80pct_coverage,0.6022727,0.5172414,0.6759777,0.6386812,0.8,220
+"Swin, balanced",type,split 3,meteorite,aurc,0.2920864,0.2163056,0.3776947,0.6386812,0.8,220
+"Swin, balanced",type,split 3,fall-balanced,coverage_at_operating_point,0.0884354,0.0510204,0.1292517,0.6386812,0.8,220
+"Swin, balanced",type,split 3,fall-balanced,accuracy_at_operating_point,0.8653846,0.6923077,1.0,0.6386812,0.8,220
+"Swin, balanced",type,split 3,fall-balanced,accuracy_at_80pct_coverage,0.6141649,0.5302223,0.6853828,0.6386812,0.8,220
+"Swin, balanced",type,split 3,fall-balanced,aurc,0.2756706,0.2069597,0.3550527,0.6386812,0.8,220
+"Swin, balanced",type,mean of three splits,meteorite,coverage_at_operating_point,0.1318875,0.100925,0.1642502,,0.8,678
+"Swin, balanced",type,mean of three splits,meteorite,accuracy_at_operating_point,0.8926259,0.8140694,0.9577695,,0.8,678
+"Swin, balanced",type,mean of three splits,meteorite,accuracy_at_80pct_coverage,0.5872995,0.5260896,0.6443996,,0.8,678
+"Swin, balanced",type,mean of three splits,meteorite,aurc,0.2904,0.2368649,0.3529401,,0.8,678
+"Swin, balanced",type,mean of three splits,fall-balanced,coverage_at_operating_point,0.1313275,0.1000051,0.1638696,,0.8,678
+"Swin, balanced",type,mean of three splits,fall-balanced,accuracy_at_operating_point,0.9010123,0.8231172,0.9638107,,0.8,678
+"Swin, balanced",type,mean of three splits,fall-balanced,accuracy_at_80pct_coverage,0.5954861,0.5371232,0.6476592,,0.8,678
+"Swin, balanced",type,mean of three splits,fall-balanced,aurc,0.2811146,0.2342019,0.3374592,,0.8,678
+VLM features + Swin (v8),group,split 1,meteorite,coverage_at_operating_point,0.8497854,0.7991627,0.8958333,0.6046498,0.95,233
+VLM features + Swin (v8),group,split 1,meteorite,accuracy_at_operating_point,0.9646465,0.9358289,0.9893048,0.6046498,0.95,233
+VLM features + Swin (v8),group,split 1,meteorite,accuracy_at_80pct_coverage,0.9679144,0.9378238,0.9896373,0.6046498,0.95,233
+VLM features + Swin (v8),group,split 1,meteorite,aurc,0.0241398,0.0105435,0.0467308,0.6046498,0.95,233
+VLM features + Swin (v8),group,split 1,fall-balanced,coverage_at_operating_point,0.8333333,0.7805695,0.8836055,0.6046498,0.95,233
+VLM features + Swin (v8),group,split 1,fall-balanced,accuracy_at_operating_point,0.9577889,0.9245274,0.987395,0.6046498,0.95,233
+VLM features + Swin (v8),group,split 1,fall-balanced,accuracy_at_80pct_coverage,0.9623824,0.9237054,0.9875,0.6046498,0.95,233
+VLM features + Swin (v8),group,split 1,fall-balanced,aurc,0.0297148,0.0127318,0.0559636,0.6046498,0.95,233
+VLM features + Swin (v8),group,split 2,meteorite,coverage_at_operating_point,0.7644444,0.7018349,0.8214286,0.6317691,0.95,225
+VLM features + Swin (v8),group,split 2,meteorite,accuracy_at_operating_point,0.9825581,0.960452,1.0,0.6317691,0.95,225
+VLM features + Swin (v8),group,split 2,meteorite,accuracy_at_80pct_coverage,0.9722222,0.9351351,0.9946524,0.6317691,0.95,225
+VLM features + Swin (v8),group,split 2,meteorite,aurc,0.0173091,0.0091747,0.0320879,0.6317691,0.95,225
+VLM features + Swin (v8),group,split 2,fall-balanced,coverage_at_operating_point,0.7584175,0.6969697,0.8148148,0.6317691,0.95,225
+VLM features + Swin (v8),group,split 2,fall-balanced,accuracy_at_operating_point,0.9800222,0.9545934,1.0,0.6317691,0.95,225
+VLM features + Swin (v8),group,split 2,fall-balanced,accuracy_at_80pct_coverage,0.9695058,0.9305663,0.9937173,0.6317691,0.95,225
+VLM features + Swin (v8),group,split 2,fall-balanced,aurc,0.0187762,0.0099128,0.0349487,0.6317691,0.95,225
+VLM features + Swin (v8),group,split 3,meteorite,coverage_at_operating_point,0.8545455,0.8028169,0.90213,0.4287369,0.95,220
+VLM features + Swin (v8),group,split 3,meteorite,accuracy_at_operating_point,0.962766,0.9326425,0.9888889,0.4287369,0.95,220
+VLM features + Swin (v8),group,split 3,meteorite,accuracy_at_80pct_coverage,0.9715909,0.9364162,0.994382,0.4287369,0.95,220
+VLM features + Swin (v8),group,split 3,meteorite,aurc,0.0167221,0.0081267,0.0318244,0.4287369,0.95,220
+VLM features + Swin (v8),group,split 3,fall-balanced,coverage_at_operating_point,0.8452381,0.792517,0.8946003,0.4287369,0.95,220
+VLM features + Swin (v8),group,split 3,fall-balanced,accuracy_at_operating_point,0.9617706,0.9302777,0.9878788,0.4287369,0.95,220
+VLM features + Swin (v8),group,split 3,fall-balanced,accuracy_at_80pct_coverage,0.9661017,0.9331942,0.9936306,0.4287369,0.95,220
+VLM features + Swin (v8),group,split 3,fall-balanced,aurc,0.018065,0.0088686,0.0338922,0.4287369,0.95,220
+VLM features + Swin (v8),group,mean of three splits,meteorite,coverage_at_operating_point,0.8229251,0.7828553,0.8593365,,0.95,678
+VLM features + Swin (v8),group,mean of three splits,meteorite,accuracy_at_operating_point,0.9699902,0.9518387,0.9852221,,0.95,678
+VLM features + Swin (v8),group,mean of three splits,meteorite,accuracy_at_80pct_coverage,0.9705759,0.946803,0.9866034,,0.95,678
+VLM features + Swin (v8),group,mean of three splits,meteorite,aurc,0.0193903,0.0126929,0.0313918,,0.95,678
+VLM features + Swin (v8),group,mean of three splits,fall-balanced,coverage_at_operating_point,0.8123296,0.7742585,0.8484819,,0.95,678
+VLM features + Swin (v8),group,mean of three splits,fall-balanced,accuracy_at_operating_point,0.9665273,0.9462021,0.9836405,,0.95,678
+VLM features + Swin (v8),group,mean of three splits,fall-balanced,accuracy_at_80pct_coverage,0.9659966,0.9417107,0.9834182,,0.95,678
+VLM features + Swin (v8),group,mean of three splits,fall-balanced,aurc,0.0221854,0.0145071,0.0352905,,0.95,678
+VLM features + Swin (v8),type,split 1,meteorite,coverage_at_operating_point,0.4206009,0.3529412,0.4895419,0.5733049,0.8,233
+VLM features + Swin (v8),type,split 1,meteorite,accuracy_at_operating_point,0.8265306,0.7411765,0.902439,0.5733049,0.8,233
+VLM features + Swin (v8),type,split 1,meteorite,accuracy_at_80pct_coverage,0.631016,0.5555556,0.7094972,0.5733049,0.8,233
+VLM features + Swin (v8),type,split 1,meteorite,aurc,0.2151377,0.155425,0.2886426,0.5733049,0.8,233
+VLM features + Swin (v8),type,split 1,fall-balanced,coverage_at_operating_point,0.3978224,0.3324958,0.4656616,0.5733049,0.8,233
+VLM features + Swin (v8),type,split 1,fall-balanced,accuracy_at_operating_point,0.8252632,0.7391304,0.9041096,0.5733049,0.8,233
+VLM features + Swin (v8),type,split 1,fall-balanced,accuracy_at_80pct_coverage,0.6263048,0.5507246,0.7008368,0.5733049,0.8,233
+VLM features + Swin (v8),type,split 1,fall-balanced,aurc,0.2223644,0.1629929,0.2924559,0.5733049,0.8,233
+VLM features + Swin (v8),type,split 2,meteorite,coverage_at_operating_point,0.3466667,0.2801681,0.4151786,0.6949133,0.8,225
+VLM features + Swin (v8),type,split 2,meteorite,accuracy_at_operating_point,0.8846154,0.8072289,0.9508297,0.6949133,0.8,225
+VLM features + Swin (v8),type,split 2,meteorite,accuracy_at_80pct_coverage,0.6611111,0.5744654,0.7419355,0.6949133,0.8,225
+VLM features + Swin (v8),type,split 2,meteorite,aurc,0.1906383,0.1389074,0.2537227,0.6949133,0.8,225
+VLM features + Swin (v8),type,split 2,fall-balanced,coverage_at_operating_point,0.3585859,0.2929293,0.4242424,0.6949133,0.8,225
+VLM features + Swin (v8),type,split 2,fall-balanced,accuracy_at_operating_point,0.8802817,0.8012811,0.9496855,0.6949133,0.8,225
+VLM features + Swin (v8),type,split 2,fall-balanced,accuracy_at_80pct_coverage,0.6719243,0.5855194,0.7476343,0.6949133,0.8,225
+VLM features + Swin (v8),type,split 2,fall-balanced,aurc,0.182975,0.1337097,0.2430412,0.6949133,0.8,225
+VLM features + Swin (v8),type,split 3,meteorite,coverage_at_operating_point,0.3409091,0.276781,0.4065421,0.3708059,0.8,220
+VLM features + Swin (v8),type,split 3,meteorite,accuracy_at_operating_point,0.8,0.7049087,0.890411,0.3708059,0.8,220
+VLM features + Swin (v8),type,split 3,meteorite,accuracy_at_80pct_coverage,0.5965909,0.5141243,0.6763006,0.3708059,0.8,220
+VLM features + Swin (v8),type,split 3,meteorite,aurc,0.2679158,0.2010689,0.3456578,0.3708059,0.8,220
+VLM features + Swin (v8),type,split 3,fall-balanced,coverage_at_operating_point,0.3392857,0.2746386,0.4064626,0.3708059,0.8,220
+VLM features + Swin (v8),type,split 3,fall-balanced,accuracy_at_operating_point,0.8195489,0.7248804,0.905662,0.3708059,0.8,220
+VLM features + Swin (v8),type,split 3,fall-balanced,accuracy_at_80pct_coverage,0.6109937,0.5357876,0.6913339,0.3708059,0.8,220
+VLM features + Swin (v8),type,split 3,fall-balanced,aurc,0.2502102,0.1872154,0.3249112,0.3708059,0.8,220
+VLM features + Swin (v8),type,mean of three splits,meteorite,coverage_at_operating_point,0.3693922,0.3239233,0.4150875,,0.8,678
+VLM features + Swin (v8),type,mean of three splits,meteorite,accuracy_at_operating_point,0.8370487,0.7805821,0.8894407,,0.8,678
+VLM features + Swin (v8),type,mean of three splits,meteorite,accuracy_at_80pct_coverage,0.6295727,0.5680057,0.6905622,,0.8,678
+VLM features + Swin (v8),type,mean of three splits,meteorite,aurc,0.2245639,0.1797824,0.2774041,,0.8,678
+VLM features + Swin (v8),type,mean of three splits,fall-balanced,coverage_at_operating_point,0.3652313,0.3196781,0.4097619,,0.8,678
+VLM features + Swin (v8),type,mean of three splits,fall-balanced,accuracy_at_operating_point,0.8416979,0.7836258,0.8941589,,0.8,678
+VLM features + Swin (v8),type,mean of three splits,fall-balanced,accuracy_at_80pct_coverage,0.6364076,0.5786812,0.6929468,,0.8,678
+VLM features + Swin (v8),type,mean of three splits,fall-balanced,aurc,0.2185165,0.1767715,0.2681833,,0.8,678

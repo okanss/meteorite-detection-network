@@ -1,0 +1,9 @@
+image_id,patch_pred_coarse,patch_pred_fine,true_coarse,true_fine
+ALHA77256xn.jpg,2,2,0,0
+ALHA77256xn1.jpg,2,4,0,0
+ALHA77256ppl.jpg,2,1,0,0
+ALHA77256ppl1.jpg,0,6,0,0
+ALHA77256refl1.jpg,2,4,0,0
+alha77257xn.jpg,2,4,0,6
+alha77257ppl.jpg,2,1,0,6
+ALH78019xn.jpg,2,3,0,6

@@ -1,0 +1,30 @@
+category,item,value,definition,source,manuscript_v8,status
+source,metadata records,23175,sample records in the NASA Antarctic Meteorite Classification Database snapshot,"antarctic_full_dataset.json, generated 2026-03-10","23,175",matches
+listings,thin-section image listings,7560,image entries with image_category == 'ts' (one file can be listed more than once),metadata,"7,560",matches
+listings,duplicate listings,5,"file names listed twice (5 files, 10 listings)",audit/duplicate_listings.csv,5,matches
+listings,duplicate listings under two different meteorites,3,"LAP004840_37 PPL, REF and XN files, listed under LAP 03840 (LL6) and LAP 04840 (R6)",audit/duplicate_listings.csv,,
+listings,duplicate listings within one meteorite,2,BTN 00300 and SAN 03489: the same file listed twice for the same meteorite,audit/duplicate_listings.csv,,
+files,distinct image files,7555,distinct file names after de-duplicating listings; all present in the image archive,Split_Manifest.csv,"7,555",matches
+files,meteorites with an image file,2110,after de-duplication; LAP 04840 has no file of its own (its three files are kept under LAP 03840),Split_Manifest.csv,"2,110",matches
+files,records carrying a thin-section listing,2111,"records with at least one 'ts' listing, before de-duplication (LAP 04840 has only the three files also listed under LAP 03840)",metadata,"2,111",matches
+files,photographs of a slice (not a thin section),1,GRO 06050 slice photograph listed as 'ts' in the database,Split_Manifest.csv,1,matches
+files,thin-section images,7554,distinct files minus the slice photograph,Split_Manifest.csv,,
+illumination,XPL files,2868,"distinct files; description field, file name as fallback; v8 counted listings (7,560), these are distinct files (7,555)",Split_Manifest.csv,,
+illumination,PPL files,2760,"distinct files; description field, file name as fallback; v8 counted listings (7,560), these are distinct files (7,555)",Split_Manifest.csv,,
+illumination,RL files,1910,"distinct files; description field, file name as fallback; v8 counted listings (7,560), these are distinct files (7,555)",Split_Manifest.csv,,
+illumination,files without one illumination,17,"16 NASA photographs of ALH 81005 (S83-xxxxx) without illumination, and the GRO 06050 slice photograph",Split_Manifest.csv,17,matches
+duplicates,byte-identical file pairs,8,"different file names, identical bytes (SHA-256); all within one meteorite; kept, since a meteorite never crosses a partition",duplicates/image_hashes.csv,,
+duplicates,"near-duplicate pairs, same field of view, same meteorite",695,"perceptual-hash candidates confirmed by SIFT + RANSAC; kept, within one meteorite",duplicates/duplicate_pairs_verified.csv,,
+duplicates,"near-duplicate pairs, same field of view, different meteorites",3,PRE 95401 (L3.4) and PRE 95411 (R3): two images of each show the other meteorite's field (probably exchanged files),duplicates/duplicate_pairs_verified.csv,,
+exclusions,images excluded from the new splits,8,slice photograph (1) + LAP004840_37 files (3) + PRE 95401/95411 exchanged files (4),Split_Manifest.csv,8,matches
+exclusions,contradictory specimen assignments,7,3 LAP004840_37 files (listed under two meteorites of different types) + 4 PRE files (field of view of the other meteorite),Split_Manifest.csv,7,matches
+exclusions,excluded images among the 32 types,5,3 LAP004840_37 files (LL6) + 2 PRE 95401 files (L3.4),Split_Manifest.csv,5,matches
+taxonomy,fine types (all files),173,"classification string, surrounding spaces removed",Split_Manifest.csv,173,matches
+taxonomy,broad groups (all files),7,group field of the database,Split_Manifest.csv,7,matches
+benchmark,types with at least 50 images,32,rule of the original Swin split; counted before exclusions,Split_Manifest.csv,32,matches
+benchmark,benchmark images (32 types),5899,"files of the 32 types, before exclusions",Split_Manifest.csv,"5,899",matches
+benchmark,benchmark meteorites,1591,,Split_Manifest.csv,"1,591",matches
+benchmark,benchmark broad groups,5,,Split_Manifest.csv,5,matches
+benchmark,recorded falls of the benchmark,767,"catalog-defined pairing groups: connected components of PAIR/PAIRING links over all 23,175 records, or single unpaired stones",Split_Manifest.csv,767,matches
+benchmark,recorded falls with more than one meteorite,142,,Split_Manifest.csv,,
+benchmark,benchmark images in the new splits,5894,after the 5 exclusions,Split_Manifest.csv,"5,894",matches

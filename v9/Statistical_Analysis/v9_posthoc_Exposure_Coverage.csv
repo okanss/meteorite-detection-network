@@ -1,0 +1,4 @@
+condition,test_images,test_meteorites,test_falls,training_images,training_meteorites,training_falls,training_images_of_test_meteorites,training_images_of_other_meteorites_of_test_falls,test_meteorites_with_own_images_in_training,test_falls_with_other_meteorites_in_training
+C1,169,116,116,1757,604,330,221,822,115,69
+C2,169,116,116,1757,558,313,0,977,0,81
+C3,169,116,116,1757,447,439,0,0,0,0

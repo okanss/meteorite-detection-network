@@ -1,0 +1,19 @@
+split_type,test_images_of,splits_pooled,images_pooled,falls,share_of_test_images,type_accuracy,low,high
+image-level,all falls,1,885,383,1.0,0.702825,0.610719,0.780507
+image-level,without MIL03377,1,731,382,0.825989,0.651163,0.601125,0.698711
+image-level,MIL03377 only,1,154,1,0.174011,0.948052,,
+image-level,falls of 1-9 images,1,423,315,0.477966,0.560284,0.507009,0.615561
+image-level,falls of 10-30 images,1,143,49,0.161582,0.636364,0.510788,0.751881
+image-level,"falls of 31 or more images, without MIL03377",1,165,18,0.186441,0.89697,0.845159,0.947368
+meteorite-disjoint,all falls,3,2660,366,1.0,0.645865,0.560707,0.717978
+meteorite-disjoint,without MIL03377,3,2232,365,0.839098,0.599014,0.548415,0.644303
+meteorite-disjoint,MIL03377 only,3,428,1,0.160902,0.890187,,
+meteorite-disjoint,falls of 1-9 images,3,1260,312,0.473684,0.504762,0.451533,0.558103
+meteorite-disjoint,falls of 10-30 images,3,471,38,0.177068,0.692144,0.57767,0.793752
+meteorite-disjoint,"falls of 31 or more images, without MIL03377",3,501,15,0.188346,0.748503,0.652031,0.86014
+fall-disjoint,all falls,3,2334,397,1.0,0.456298,0.405735,0.510455
+fall-disjoint,without MIL03377,3,2334,397,1.0,0.456298,0.405735,0.510455
+fall-disjoint,MIL03377 only,3,0,0,0.0,,,
+fall-disjoint,falls of 1-9 images,3,2109,393,0.903599,0.483167,0.435453,0.532276
+fall-disjoint,falls of 10-30 images,3,225,4,0.096401,0.204444,0.097222,0.395062
+fall-disjoint,"falls of 31 or more images, without MIL03377",3,0,0,0.0,,,

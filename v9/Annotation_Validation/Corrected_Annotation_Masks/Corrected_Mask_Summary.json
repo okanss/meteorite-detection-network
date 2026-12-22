@@ -1,0 +1,27 @@
+{
+ "images": 7555,
+ "changed": 4376,
+ "by_reason": {
+  "scale_value_link": 1484,
+  "value_extend": 1264,
+  "scale_line": 1144,
+  "value_band": 935,
+  "id_extend": 672,
+  "id_batch_extend": 499,
+  "outlined_id": 461,
+  "blue_bar": 432,
+  "blue_value": 432,
+  "scan_repad": 418,
+  "value_batch_zone": 368,
+  "scan_label": 337,
+  "relaxed_template": 241,
+  "outlined_scale_value": 149
+ },
+ "relaxed_templates": 127,
+ "mean_mask_fraction_v7": 0.046425209794837864,
+ "mean_mask_fraction_v9": 0.056662733289212446,
+ "changed_by_acquisition": {
+  "microscope field": 3944,
+  "whole-section scan": 432
+ }
+}

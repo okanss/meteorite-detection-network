@@ -1,0 +1,33 @@
+label,precision,recall,f1,support
+CM2 Chondrite,0.7078,0.9012,0.7928,172
+Howardite,0.3833,0.5476,0.451,42
+Diogenite,0.5366,0.5641,0.55,39
+CK5 Chondrite,0.2727,0.0811,0.125,37
+Eucrite (Brecciated),0.3824,0.3514,0.3662,37
+CV 3.7 Chondrite Oxidized A,0.2222,0.2353,0.2286,34
+CV 3.6 Chondrite Reduced,0.1346,0.2188,0.1667,32
+EH3 Chondrite,0.4762,0.7143,0.5714,28
+Ureilite,0.7143,0.8,0.7547,25
+L3.5 Chondrite,0.6667,0.0833,0.1481,24
+CM1/2 Chondrite,0.0,0.0,0.0,23
+L6 Chondrite,0.5625,0.7826,0.6545,23
+CR2 Chondrite,0.2222,0.2609,0.24,23
+Mesosiderite,0.7333,0.6111,0.6667,18
+H5 Chondrite,0.4,0.3529,0.375,17
+Eucrite (Unbrecciated),0.4286,0.375,0.4,16
+Eucrite (Polymict),0.2174,0.3125,0.2564,16
+LL6 Chondrite,0.1818,0.125,0.1481,16
+CO3.05 Chondrite,0.1,0.3333,0.1538,15
+Aubrite,0.7273,0.5333,0.6154,15
+EL6 Chondrite,0.4545,0.3571,0.4,14
+CM1 Chondrite,0.2,0.0769,0.1111,13
+CK4 Chondrite,0.15,0.2308,0.1818,13
+CO3 Chondrite,0.0,0.0,0.0,12
+L3.6 Chondrite,0.3333,0.3636,0.3478,11
+L5 Chondrite,0.0,0.0,0.0,10
+Achon. Ungrouped,0.0,0.0,0.0,9
+CK6 Chondrite,1.0,0.1111,0.2,9
+L3.4 Chondrite,0.0,0.0,0.0,9
+L Chondrite (Impact Melt),0.0,0.0,0.0,9
+L4 Chondrite,1.0,0.125,0.2222,8
+L3.8 Chondrite,0.0,0.0,0.0,8

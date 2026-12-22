@@ -1,0 +1,1 @@
+B7 heads chosen on validation: {1: 'mlp|wd=0.0001', 2: 'mlp|wd=0.0001', 3: 'mlp|wd=0.0001'}

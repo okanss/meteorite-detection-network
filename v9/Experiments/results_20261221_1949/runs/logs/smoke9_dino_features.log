@@ -1,0 +1,3 @@
+
+===== 2026-12-20T19:10:31Z /content/venv_mar/bin/python -u dino/dino_probe.py extract --split-csv /content/v9/splits/pairing_min50_seed0.csv --images-dir /content/variants/mask444 --out /content/drive/MyDrive/meteorite_v9/runs/smoke9_dino_features --limit 400
+features of 400 images: (400, 1536)

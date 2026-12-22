@@ -1,0 +1,6 @@
+metric,a,b_per_log_fall,points,falls_min,falls_max,note
+type_accuracy_image,-0.1928457,0.1129286,23,43,360,descriptive fit within the observed range only
+type_accuracy_meteorite,-0.2006262,0.1254941,23,43,360,descriptive fit within the observed range only
+type_macro_f1_meteorite,-0.2666314,0.1018356,23,43,360,descriptive fit within the observed range only
+group_accuracy_meteorite,0.3898238,0.0783086,23,43,360,descriptive fit within the observed range only
+type_accuracy_fall-balanced_meteorite,-0.2538848,0.135097,23,43,360,descriptive fit within the observed range only

@@ -1,0 +1,6 @@
+{
+  "chosen": "logistic|C=10.0",
+  "test_type_accuracy_image": 0.45454545454545453,
+  "test_images": 11,
+  "model": "facebook/dinov2-base"
+}

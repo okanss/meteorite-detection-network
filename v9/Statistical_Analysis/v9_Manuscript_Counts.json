@@ -1,0 +1,43 @@
+{
+ "group_recall_swin": {
+  "Achondrites": 0.8836950473010573,
+  "Carbonaceous Chondrites": 0.9387873513199884,
+  "Enstatite Chondrites": 0.5013123359580053,
+  "Ordinary Chondrites": 0.5907590759075908,
+  "Stony Irons": 0.503030303030303
+ },
+ "group_recall_balanced": {
+  "Achondrites": 0.8720089037284363,
+  "Carbonaceous Chondrites": 0.917319408181027,
+  "Enstatite Chondrites": 0.5223097112860893,
+  "Ordinary Chondrites": 0.7070957095709571,
+  "Stony Irons": 0.509090909090909
+ },
+ "always_carbonaceous_image": 0.4922884599501843,
+ "always_carbonaceous_meteorite": 0.43361671074117425,
+ "cm2_share_of_test_images": 0.2210796915167095,
+ "type_accuracy_image_without_CM2_swin": 0.3397675891596948,
+ "type_accuracy_image_without_CM2_balanced": 0.34800603469063396,
+ "types_recall_below_half_swin": 26,
+ "types_recall_below_half_balanced": 25,
+ "types_never_recognized_swin": [
+  "Achon. Ungrouped",
+  "L3.4 Chondrite"
+ ],
+ "types_never_recognized_balanced": [
+  "Achon. Ungrouped",
+  "L3.4 Chondrite"
+ ],
+ "types_recall_below_5pct_swin": [
+  "Achon. Ungrouped",
+  "CM1/2 Chondrite",
+  "CO3 Chondrite",
+  "L5 Chondrite",
+  "L3.4 Chondrite",
+  "L Chondrite (Impact Melt)"
+ ],
+ "types_over_half_from_one_fall": 6,
+ "types_with_fewer_than_10_training_falls": 18,
+ "wrong_type_answers_in_right_group_swin": 0.6569226680839756,
+ "wrong_type_answers_swin": 3763
+}

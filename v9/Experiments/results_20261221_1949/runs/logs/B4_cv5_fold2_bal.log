@@ -1,0 +1,33 @@
+
+===== 2026-12-21T05:16:08Z /content/venv_mar/bin/python -u swin/run_swin.py --split-csv /content/v9/splits/cv5_fold2.csv --images-dir /content/variants/mask444 --out-dir /content/drive/MyDrive/meteorite_v9/runs/B4_cv5_fold2_bal --input resize --epochs 20 --batch-size 32 --lr 1e-4 --weight-decay 0.01 --alpha 0.3 --amp --cache-images --resume --seed 42 --num-workers 8 --balance-type 0 --balance-fall 0
+split cv5_fold2.csv: train 3840, val 1027, test 1027; device cuda
+cached 5894 images (22.1 GB)
+  Resize dataset: 3840 images
+  Resize dataset: 1027 images
+balanced sampling: type power 0.0, fall power 0.0; effective images 1094 of 3840; most-drawn image 24.0 x the mean
+2400 steps (120 per epoch), 240 warm-up steps
+epoch 1/20  val fine 0.056  val coarse 0.453  (19.6 s)
+epoch 2/20  val fine 0.206  val coarse 0.630  (17.1 s)
+epoch 3/20  val fine 0.249  val coarse 0.681  (16.5 s)
+epoch 4/20  val fine 0.288  val coarse 0.674  (16.9 s)
+epoch 5/20  val fine 0.307  val coarse 0.698  (16.5 s)
+epoch 6/20  val fine 0.316  val coarse 0.729  (17.1 s)
+epoch 7/20  val fine 0.348  val coarse 0.731  (16.6 s)
+epoch 8/20  val fine 0.348  val coarse 0.757  (16.4 s)
+epoch 9/20  val fine 0.346  val coarse 0.758  (16.8 s)
+epoch 10/20  val fine 0.353  val coarse 0.758  (16.8 s)
+epoch 11/20  val fine 0.375  val coarse 0.768  (16.5 s)
+epoch 12/20  val fine 0.366  val coarse 0.772  (16.6 s)
+epoch 13/20  val fine 0.379  val coarse 0.773  (17.0 s)
+epoch 14/20  val fine 0.376  val coarse 0.766  (17.0 s)
+epoch 15/20  val fine 0.376  val coarse 0.764  (16.8 s)
+epoch 16/20  val fine 0.377  val coarse 0.772  (16.7 s)
+epoch 17/20  val fine 0.383  val coarse 0.771  (16.6 s)
+epoch 18/20  val fine 0.386  val coarse 0.782  (17.1 s)
+epoch 19/20  val fine 0.384  val coarse 0.779  (16.7 s)
+epoch 20/20  val fine 0.384  val coarse 0.777  (16.7 s)
+evaluating checkpoint from epoch 18 (val fine acc 0.38558909444985395)
+  Resize dataset: 1027 images
+scoring split: test (1027 images)
+  Resize dataset: 1027 images
+notebook metrics: {'fine_mean_accuracy': 0.445, 'fine_mean_macro_f1': 0.3223, 'fine_mean_macro_pre': 0.337, 'fine_mean_macro_rec': 0.3407, 'fine_conf_accuracy': 0.445, 'fine_conf_macro_f1': 0.3223, 'fine_conf_macro_pre': 0.337, 'fine_conf_macro_rec': 0.3407, 'coarse_mean_accuracy': 0.7945, 'coarse_mean_macro_f1': 0.6839, 'coarse_mean_macro_pre': 0.6857, 'coarse_mean_macro_rec': 0.6969}

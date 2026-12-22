@@ -1,0 +1,9 @@
+image_id,true_fine_idx,true_fine_label,true_coarse_idx,true_coarse_label,pred_fine_mean_idx,pred_fine_mean_label,pred_fine_conf_idx,pred_fine_conf_label,pred_coarse_mean_idx,pred_coarse_mean_label,fine_mean_correct,fine_conf_correct,coarse_mean_correct
+ALHA77256xn.jpg,0,Diogenite,0,Achondrites,2,Eucrite (Polymict),2,Eucrite (Polymict),2,Ordinary Chondrites,False,False,False
+ALHA77256xn1.jpg,0,Diogenite,0,Achondrites,4,L3.4 Chondrite,4,L3.4 Chondrite,2,Ordinary Chondrites,False,False,False
+ALHA77256ppl.jpg,0,Diogenite,0,Achondrites,1,EH3 Chondrite,1,EH3 Chondrite,2,Ordinary Chondrites,False,False,False
+ALHA77256ppl1.jpg,0,Diogenite,0,Achondrites,6,Ureilite,6,Ureilite,0,Achondrites,False,False,True
+ALHA77256refl1.jpg,0,Diogenite,0,Achondrites,4,L3.4 Chondrite,4,L3.4 Chondrite,2,Ordinary Chondrites,False,False,False
+alha77257xn.jpg,6,Ureilite,0,Achondrites,4,L3.4 Chondrite,4,L3.4 Chondrite,2,Ordinary Chondrites,False,False,False
+alha77257ppl.jpg,6,Ureilite,0,Achondrites,1,EH3 Chondrite,1,EH3 Chondrite,2,Ordinary Chondrites,False,False,False
+ALH78019xn.jpg,6,Ureilite,0,Achondrites,3,Howardite,3,Howardite,2,Ordinary Chondrites,False,False,False

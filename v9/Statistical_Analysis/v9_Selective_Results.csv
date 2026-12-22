@@ -1,0 +1,33 @@
+model,level,weighting,metric,value,low,high,target_on_validation,runs,runs_with_operating_point
+Swin,group,meteorite,coverage_at_operating_point,0.765842,0.72234,0.80705,0.95,9,9
+Swin,group,meteorite,accuracy_at_operating_point,0.957629,0.938296,0.97406,0.95,9,9
+Swin,group,meteorite,accuracy_at_80pct_coverage,0.946522,0.905871,0.972174,0.95,9,9
+Swin,group,meteorite,aurc,0.026481,0.017736,0.041123,0.95,9,9
+Swin,group,fall-balanced,coverage_at_operating_point,0.74869,0.706403,0.790329,0.95,9,9
+Swin,group,fall-balanced,accuracy_at_operating_point,0.955464,0.936131,0.972465,0.95,9,9
+Swin,group,fall-balanced,accuracy_at_80pct_coverage,0.936353,0.898449,0.963232,0.95,9,9
+Swin,group,fall-balanced,aurc,0.030289,0.020819,0.045005,0.95,9,9
+Swin,type,meteorite,coverage_at_operating_point,0.363336,0.318028,0.410115,0.8,9,9
+Swin,type,meteorite,accuracy_at_operating_point,0.834326,0.780691,0.881609,0.8,9,9
+Swin,type,meteorite,accuracy_at_80pct_coverage,0.598331,0.538281,0.654798,0.8,9,9
+Swin,type,meteorite,aurc,0.243241,0.197258,0.297902,0.8,9,9
+Swin,type,fall-balanced,coverage_at_operating_point,0.366987,0.323543,0.410098,0.8,9,9
+Swin,type,fall-balanced,accuracy_at_operating_point,0.828326,0.771418,0.878864,0.8,9,9
+Swin,type,fall-balanced,accuracy_at_80pct_coverage,0.599407,0.544051,0.651221,0.8,9,9
+Swin,type,fall-balanced,aurc,0.244628,0.201104,0.297812,0.8,9,9
+balanced Swin,group,meteorite,coverage_at_operating_point,0.801954,0.765011,0.836582,0.95,9,9
+balanced Swin,group,meteorite,accuracy_at_operating_point,0.9599,0.942662,0.974145,0.95,9,9
+balanced Swin,group,meteorite,accuracy_at_80pct_coverage,0.959413,0.931277,0.976479,0.95,9,9
+balanced Swin,group,meteorite,aurc,0.02349,0.015748,0.03676,0.95,9,9
+balanced Swin,group,fall-balanced,coverage_at_operating_point,0.791362,0.754485,0.82674,0.95,9,9
+balanced Swin,group,fall-balanced,accuracy_at_operating_point,0.954759,0.935333,0.970983,0.95,9,9
+balanced Swin,group,fall-balanced,accuracy_at_80pct_coverage,0.94708,0.920167,0.971078,0.95,9,9
+balanced Swin,group,fall-balanced,aurc,0.02727,0.018133,0.042059,0.95,9,9
+balanced Swin,type,meteorite,coverage_at_operating_point,0.213637,0.178559,0.24863,0.8,9,8
+balanced Swin,type,meteorite,accuracy_at_operating_point,0.848842,0.78941,0.900525,0.8,9,8
+balanced Swin,type,meteorite,accuracy_at_80pct_coverage,0.589026,0.528313,0.64475,0.8,9,8
+balanced Swin,type,meteorite,aurc,0.276981,0.227891,0.335693,0.8,9,8
+balanced Swin,type,fall-balanced,coverage_at_operating_point,0.211513,0.177554,0.245424,0.8,9,8
+balanced Swin,type,fall-balanced,accuracy_at_operating_point,0.84742,0.784316,0.901945,0.8,9,8
+balanced Swin,type,fall-balanced,accuracy_at_80pct_coverage,0.595668,0.543645,0.646796,0.8,9,8
+balanced Swin,type,fall-balanced,aurc,0.273428,0.229144,0.327219,0.8,9,8

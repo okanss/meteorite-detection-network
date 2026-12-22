@@ -1,0 +1,13 @@
+images_of,also_in,share_of_images,share_of_falls
+split 1 test,split 2 test,0.4672,0.4121
+split 1 test,split 2 val,0.2458,0.2814
+split 1 test,split 3 test,0.4607,0.397
+split 1 test,split 3 val,0.2574,0.3166
+split 2 test,split 1 test,0.4666,0.4141
+split 2 test,split 1 val,0.2378,0.2929
+split 2 test,split 3 test,0.4653,0.3788
+split 2 test,split 3 val,0.2494,0.298
+split 3 test,split 1 test,0.4596,0.4031
+split 3 test,split 1 val,0.2863,0.3163
+split 3 test,split 2 test,0.4647,0.3827
+split 3 test,split 2 val,0.2362,0.2806

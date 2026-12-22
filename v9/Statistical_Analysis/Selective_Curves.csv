@@ -1,0 +1,321 @@
+model,level,weighting,coverage,accuracy,low,high
+"Swin, patches",group,meteorite,0.05,0.9722222,0.9166667,1.0
+"Swin, patches",group,meteorite,0.1,0.9861111,0.9565217,1.0
+"Swin, patches",group,meteorite,0.15,0.9904762,0.969697,1.0
+"Swin, patches",group,meteorite,0.2,0.9929078,0.9726426,1.0
+"Swin, patches",group,meteorite,0.25,0.9885023,0.9653155,1.0
+"Swin, patches",group,meteorite,0.3,0.9759104,0.9584776,1.0
+"Swin, patches",group,meteorite,0.35,0.9793661,0.9604617,0.995935
+"Swin, patches",group,meteorite,0.4,0.9819543,0.9631803,0.9964158
+"Swin, patches",group,meteorite,0.45,0.9839402,0.9567595,0.9965986
+"Swin, patches",group,meteorite,0.5,0.9737743,0.9481785,0.9939401
+"Swin, patches",group,meteorite,0.55,0.9682338,0.9446514,0.9892473
+"Swin, patches",group,meteorite,0.6,0.9659371,0.9430753,0.985747
+"Swin, patches",group,meteorite,0.65,0.9641253,0.938562,0.9832295
+"Swin, patches",group,meteorite,0.7,0.9604683,0.9319246,0.9788341
+"Swin, patches",group,meteorite,0.75,0.9530043,0.9215632,0.9732716
+"Swin, patches",group,meteorite,0.8,0.941221,0.9073382,0.9643114
+"Swin, patches",group,meteorite,0.85,0.925567,0.8949273,0.9529967
+"Swin, patches",group,meteorite,0.9,0.9132524,0.8797489,0.9418893
+"Swin, patches",group,meteorite,0.95,0.8974807,0.8568655,0.9258886
+"Swin, patches",group,meteorite,1.0,0.8655829,0.8302675,0.8979485
+"Swin, patches",group,fall-balanced,0.05,0.96875,0.9,1.0
+"Swin, patches",group,fall-balanced,0.1,0.9837398,0.9487179,1.0
+"Swin, patches",group,fall-balanced,0.15,0.9888889,0.9655172,1.0
+"Swin, patches",group,fall-balanced,0.2,0.9917355,0.9722111,1.0
+"Swin, patches",group,fall-balanced,0.25,0.9899666,0.9665552,1.0
+"Swin, patches",group,fall-balanced,0.3,0.9778313,0.9599199,0.9976841
+"Swin, patches",group,fall-balanced,0.35,0.980912,0.9623663,0.9955558
+"Swin, patches",group,fall-balanced,0.4,0.9832767,0.9660482,0.9960474
+"Swin, patches",group,fall-balanced,0.45,0.9851265,0.9618094,0.9963031
+"Swin, patches",group,fall-balanced,0.5,0.9732046,0.9519808,0.9933763
+"Swin, patches",group,fall-balanced,0.55,0.9695985,0.9461126,0.9882131
+"Swin, patches",group,fall-balanced,0.6,0.9664327,0.9432089,0.9854408
+"Swin, patches",group,fall-balanced,0.65,0.9614049,0.9356201,0.981797
+"Swin, patches",group,fall-balanced,0.7,0.9544808,0.9263722,0.9761874
+"Swin, patches",group,fall-balanced,0.75,0.9433283,0.9143787,0.9688614
+"Swin, patches",group,fall-balanced,0.8,0.927871,0.8989227,0.9584617
+"Swin, patches",group,fall-balanced,0.85,0.9181148,0.8854323,0.9470315
+"Swin, patches",group,fall-balanced,0.9,0.9022496,0.8687794,0.9345029
+"Swin, patches",group,fall-balanced,0.95,0.8848872,0.8447826,0.9178374
+"Swin, patches",group,fall-balanced,1.0,0.8543507,0.8176916,0.8886556
+"Swin, patches",type,meteorite,0.05,0.9141414,0.8055556,1.0
+"Swin, patches",type,meteorite,0.1,0.9419741,0.8710317,0.9866667
+"Swin, patches",type,meteorite,0.15,0.9417197,0.8678888,0.9809545
+"Swin, patches",type,meteorite,0.2,0.9118669,0.8092961,0.9598407
+"Swin, patches",type,meteorite,0.25,0.8480361,0.7593707,0.9219296
+"Swin, patches",type,meteorite,0.3,0.7990493,0.7271253,0.8768646
+"Swin, patches",type,meteorite,0.35,0.7816158,0.7045979,0.8472868
+"Swin, patches",type,meteorite,0.4,0.7647468,0.6857632,0.8272777
+"Swin, patches",type,meteorite,0.45,0.7482189,0.6639116,0.8085764
+"Swin, patches",type,meteorite,0.5,0.7087386,0.6411345,0.7852829
+"Swin, patches",type,meteorite,0.55,0.6979383,0.6184272,0.7601172
+"Swin, patches",type,meteorite,0.6,0.6707792,0.5948298,0.7362315
+"Swin, patches",type,meteorite,0.65,0.6356503,0.5757037,0.7071269
+"Swin, patches",type,meteorite,0.7,0.626035,0.5588982,0.685002
+"Swin, patches",type,meteorite,0.75,0.6050886,0.5395444,0.666859
+"Swin, patches",type,meteorite,0.8,0.5855293,0.5232807,0.6466236
+"Swin, patches",type,meteorite,0.85,0.5674349,0.5036211,0.6283375
+"Swin, patches",type,meteorite,0.9,0.5466388,0.4894266,0.6061676
+"Swin, patches",type,meteorite,0.95,0.5333007,0.4745206,0.5878467
+"Swin, patches",type,meteorite,1.0,0.5102425,0.4561967,0.5651397
+"Swin, patches",type,fall-balanced,0.05,0.9677083,0.8419138,1.0
+"Swin, patches",type,fall-balanced,0.1,0.9510163,0.8735317,0.9920635
+"Swin, patches",type,fall-balanced,0.15,0.9442561,0.8705497,0.9827586
+"Swin, patches",type,fall-balanced,0.2,0.9127006,0.816134,0.9608379
+"Swin, patches",type,fall-balanced,0.25,0.8437731,0.764011,0.9236864
+"Swin, patches",type,fall-balanced,0.3,0.7998834,0.7283296,0.8768414
+"Swin, patches",type,fall-balanced,0.35,0.7893698,0.7071721,0.8478444
+"Swin, patches",type,fall-balanced,0.4,0.7654695,0.6871016,0.8270009
+"Swin, patches",type,fall-balanced,0.45,0.7393051,0.6639364,0.8062572
+"Swin, patches",type,fall-balanced,0.5,0.708405,0.6430079,0.7801257
+"Swin, patches",type,fall-balanced,0.55,0.6974208,0.6226146,0.7552197
+"Swin, patches",type,fall-balanced,0.6,0.6695563,0.597422,0.7310283
+"Swin, patches",type,fall-balanced,0.65,0.6324506,0.5742737,0.701266
+"Swin, patches",type,fall-balanced,0.7,0.6227954,0.5590543,0.679583
+"Swin, patches",type,fall-balanced,0.75,0.602186,0.5405361,0.6596007
+"Swin, patches",type,fall-balanced,0.8,0.5843744,0.5252666,0.6398066
+"Swin, patches",type,fall-balanced,0.85,0.5656263,0.5077357,0.6217172
+"Swin, patches",type,fall-balanced,0.9,0.5450148,0.4906325,0.5993704
+"Swin, patches",type,fall-balanced,0.95,0.5285069,0.4739204,0.5801341
+"Swin, patches",type,fall-balanced,1.0,0.5067672,0.455409,0.5579584
+"Swin, whole image",group,meteorite,0.05,1.0,1.0,1.0
+"Swin, whole image",group,meteorite,0.1,1.0,1.0,1.0
+"Swin, whole image",group,meteorite,0.15,1.0,1.0,1.0
+"Swin, whole image",group,meteorite,0.2,1.0,1.0,1.0
+"Swin, whole image",group,meteorite,0.25,1.0,1.0,1.0
+"Swin, whole image",group,meteorite,0.3,1.0,0.9952381,1.0
+"Swin, whole image",group,meteorite,0.35,1.0,0.9879518,1.0
+"Swin, whole image",group,meteorite,0.4,0.9964539,0.9886364,1.0
+"Swin, whole image",group,meteorite,0.45,0.9968254,0.9875388,1.0
+"Swin, whole image",group,meteorite,0.5,0.997151,0.9799351,1.0
+"Swin, whole image",group,meteorite,0.55,0.9894557,0.9714457,1.0
+"Swin, whole image",group,meteorite,0.6,0.9804553,0.9639472,0.9954156
+"Swin, whole image",group,meteorite,0.65,0.9774958,0.9613584,0.9935185
+"Swin, whole image",group,meteorite,0.7,0.9791021,0.9600941,0.9919797
+"Swin, whole image",group,meteorite,0.75,0.9745537,0.9459731,0.9896897
+"Swin, whole image",group,meteorite,0.8,0.9574866,0.9255369,0.9799664
+"Swin, whole image",group,meteorite,0.85,0.9358175,0.9000424,0.9634336
+"Swin, whole image",group,meteorite,0.9,0.9145378,0.8800765,0.9420251
+"Swin, whole image",group,meteorite,0.95,0.8927516,0.856871,0.9220725
+"Swin, whole image",group,meteorite,1.0,0.8668609,0.8324234,0.8977696
+"Swin, whole image",group,fall-balanced,0.05,1.0,1.0,1.0
+"Swin, whole image",group,fall-balanced,0.1,1.0,1.0,1.0
+"Swin, whole image",group,fall-balanced,0.15,1.0,1.0,1.0
+"Swin, whole image",group,fall-balanced,0.2,1.0,1.0,1.0
+"Swin, whole image",group,fall-balanced,0.25,1.0,1.0,1.0
+"Swin, whole image",group,fall-balanced,0.3,1.0,0.9890703,1.0
+"Swin, whole image",group,fall-balanced,0.35,0.9952719,0.9855072,1.0
+"Swin, whole image",group,fall-balanced,0.4,0.9958333,0.9867834,1.0
+"Swin, whole image",group,fall-balanced,0.45,0.9962963,0.9839026,1.0
+"Swin, whole image",group,fall-balanced,0.5,0.9899609,0.9735197,1.0
+"Swin, whole image",group,fall-balanced,0.55,0.9847559,0.9658148,0.997151
+"Swin, whole image",group,fall-balanced,0.6,0.9804661,0.9615719,0.9945811
+"Swin, whole image",group,fall-balanced,0.65,0.9768181,0.959722,0.9924203
+"Swin, whole image",group,fall-balanced,0.7,0.9784728,0.9546688,0.99062
+"Swin, whole image",group,fall-balanced,0.75,0.9686505,0.9363147,0.9859557
+"Swin, whole image",group,fall-balanced,0.8,0.9495077,0.911971,0.9728605
+"Swin, whole image",group,fall-balanced,0.85,0.9221356,0.8869859,0.9538531
+"Swin, whole image",group,fall-balanced,0.9,0.903382,0.8676932,0.9326056
+"Swin, whole image",group,fall-balanced,0.95,0.8779677,0.8441279,0.9122836
+"Swin, whole image",group,fall-balanced,1.0,0.8560203,0.8203669,0.8889073
+"Swin, whole image",type,meteorite,0.05,1.0,0.9393939,1.0
+"Swin, whole image",type,meteorite,0.1,0.9709596,0.9003623,1.0
+"Swin, whole image",type,meteorite,0.15,0.9509464,0.8824801,0.9901961
+"Swin, whole image",type,meteorite,0.2,0.9339208,0.8392852,0.9738558
+"Swin, whole image",type,meteorite,0.25,0.8888024,0.8071421,0.9466997
+"Swin, whole image",type,meteorite,0.3,0.8577498,0.7839858,0.9182057
+"Swin, whole image",type,meteorite,0.35,0.8282038,0.7457683,0.8966417
+"Swin, whole image",type,meteorite,0.4,0.7946289,0.7069813,0.8680566
+"Swin, whole image",type,meteorite,0.45,0.7615822,0.6757639,0.8317068
+"Swin, whole image",type,meteorite,0.5,0.7265782,0.6443202,0.7978489
+"Swin, whole image",type,meteorite,0.55,0.6895987,0.6128889,0.7611252
+"Swin, whole image",type,meteorite,0.6,0.6606461,0.5901257,0.7295452
+"Swin, whole image",type,meteorite,0.65,0.6425053,0.5744686,0.7052317
+"Swin, whole image",type,meteorite,0.7,0.6279903,0.5591805,0.6868997
+"Swin, whole image",type,meteorite,0.75,0.6028853,0.5393897,0.6655422
+"Swin, whole image",type,meteorite,0.8,0.5856135,0.5203512,0.6434417
+"Swin, whole image",type,meteorite,0.85,0.55883,0.5025298,0.6219649
+"Swin, whole image",type,meteorite,0.9,0.5433133,0.4884575,0.6029657
+"Swin, whole image",type,meteorite,0.95,0.5286466,0.4735438,0.5832447
+"Swin, whole image",type,meteorite,1.0,0.5102762,0.4588909,0.5645935
+"Swin, whole image",type,fall-balanced,0.05,1.0,0.9166667,1.0
+"Swin, whole image",type,fall-balanced,0.1,0.9510753,0.8816239,1.0
+"Swin, whole image",type,fall-balanced,0.15,0.9338034,0.8714756,0.9888889
+"Swin, whole image",type,fall-balanced,0.2,0.9206022,0.8418898,0.9737838
+"Swin, whole image",type,fall-balanced,0.25,0.8769865,0.8080061,0.9468964
+"Swin, whole image",type,fall-balanced,0.3,0.8640524,0.7871005,0.9160523
+"Swin, whole image",type,fall-balanced,0.35,0.8372014,0.7577547,0.8952385
+"Swin, whole image",type,fall-balanced,0.4,0.8030364,0.7180298,0.8699155
+"Swin, whole image",type,fall-balanced,0.45,0.76273,0.6800858,0.832307
+"Swin, whole image",type,fall-balanced,0.5,0.7235563,0.6481385,0.7947994
+"Swin, whole image",type,fall-balanced,0.55,0.691827,0.6180177,0.759499
+"Swin, whole image",type,fall-balanced,0.6,0.6646578,0.5968542,0.7273029
+"Swin, whole image",type,fall-balanced,0.65,0.6415125,0.5820129,0.7044635
+"Swin, whole image",type,fall-balanced,0.7,0.6318036,0.5643314,0.6865583
+"Swin, whole image",type,fall-balanced,0.75,0.6095569,0.5464351,0.6656393
+"Swin, whole image",type,fall-balanced,0.8,0.5902822,0.5299064,0.6442083
+"Swin, whole image",type,fall-balanced,0.85,0.5686726,0.5137186,0.6246422
+"Swin, whole image",type,fall-balanced,0.9,0.5529326,0.4981218,0.6060217
+"Swin, whole image",type,fall-balanced,0.95,0.535134,0.4822468,0.587105
+"Swin, whole image",type,fall-balanced,1.0,0.5172033,0.4672505,0.5679704
+"Swin, balanced",group,meteorite,0.05,1.0,0.9722222,1.0
+"Swin, balanced",group,meteorite,0.1,0.9861111,0.9565217,1.0
+"Swin, balanced",group,meteorite,0.15,0.9904762,0.969697,1.0
+"Swin, balanced",group,meteorite,0.2,0.9929078,0.9772727,1.0
+"Swin, balanced",group,meteorite,0.25,0.9943503,0.9818182,1.0
+"Swin, balanced",group,meteorite,0.3,0.9952381,0.9848485,1.0
+"Swin, balanced",group,meteorite,0.35,0.995935,0.9868421,1.0
+"Swin, balanced",group,meteorite,0.4,0.9964539,0.9865286,1.0
+"Swin, balanced",group,meteorite,0.45,0.9968254,0.9839744,1.0
+"Swin, balanced",group,meteorite,0.5,0.9913521,0.9785744,1.0
+"Swin, balanced",group,meteorite,0.55,0.9921439,0.9742882,1.0
+"Swin, balanced",group,meteorite,0.6,0.9853936,0.9697103,0.997669
+"Swin, balanced",group,meteorite,0.65,0.9820198,0.9635316,0.9955226
+"Swin, balanced",group,meteorite,0.7,0.9769924,0.9557169,0.9902996
+"Swin, balanced",group,meteorite,0.75,0.9684254,0.9486501,0.9851948
+"Swin, balanced",group,meteorite,0.8,0.9612324,0.9383789,0.9798705
+"Swin, balanced",group,meteorite,0.85,0.9515818,0.9213747,0.9722799
+"Swin, balanced",group,meteorite,0.9,0.9312617,0.8990663,0.9562134
+"Swin, balanced",group,meteorite,0.95,0.9116107,0.8768562,0.9352214
+"Swin, balanced",group,meteorite,1.0,0.8833592,0.8509367,0.9122296
+"Swin, balanced",group,fall-balanced,0.05,1.0,0.96875,1.0
+"Swin, balanced",group,fall-balanced,0.1,0.9836066,0.9495798,1.0
+"Swin, balanced",group,fall-balanced,0.15,0.9889503,0.9651163,1.0
+"Swin, balanced",group,fall-balanced,0.2,0.9917695,0.9737991,1.0
+"Swin, balanced",group,fall-balanced,0.25,0.993311,0.9789474,1.0
+"Swin, balanced",group,fall-balanced,0.3,0.9944444,0.9824047,1.0
+"Swin, balanced",group,fall-balanced,0.35,0.9952719,0.9848857,1.0
+"Swin, balanced",group,fall-balanced,0.4,0.9958506,0.9831933,1.0
+"Swin, balanced",group,fall-balanced,0.45,0.9925788,0.9808061,1.0
+"Swin, balanced",group,fall-balanced,0.5,0.9933444,0.9747304,1.0
+"Swin, balanced",group,fall-balanced,0.55,0.9878373,0.969219,1.0
+"Swin, balanced",group,fall-balanced,0.6,0.9832748,0.9640779,0.9972222
+"Swin, balanced",group,fall-balanced,0.65,0.9793976,0.9569121,0.9943194
+"Swin, balanced",group,fall-balanced,0.7,0.9735917,0.9482958,0.988221
+"Swin, balanced",group,fall-balanced,0.75,0.9629759,0.9398429,0.9821045
+"Swin, balanced",group,fall-balanced,0.8,0.9559405,0.928741,0.9756357
+"Swin, balanced",group,fall-balanced,0.85,0.9419173,0.9101806,0.9659443
+"Swin, balanced",group,fall-balanced,0.9,0.9203354,0.8865104,0.9485173
+"Swin, balanced",group,fall-balanced,0.95,0.8998009,0.8647801,0.9268591
+"Swin, balanced",group,fall-balanced,1.0,0.8732332,0.8399145,0.9035755
+"Swin, balanced",type,meteorite,0.05,1.0,0.8787879,1.0
+"Swin, balanced",type,meteorite,0.1,0.9406566,0.8335191,0.9861111
+"Swin, balanced",type,meteorite,0.15,0.8814107,0.7763258,0.9506498
+"Swin, balanced",type,meteorite,0.2,0.8225983,0.7224078,0.9088215
+"Swin, balanced",type,meteorite,0.25,0.7717568,0.6981906,0.8649909
+"Swin, balanced",type,meteorite,0.3,0.7790043,0.6892875,0.8436281
+"Swin, balanced",type,meteorite,0.35,0.7513328,0.6577837,0.8242078
+"Swin, balanced",type,meteorite,0.4,0.7168189,0.6350478,0.7934682
+"Swin, balanced",type,meteorite,0.45,0.696019,0.6187969,0.7660437
+"Swin, balanced",type,meteorite,0.5,0.6818874,0.6062996,0.7458892
+"Swin, balanced",type,meteorite,0.55,0.6601997,0.5923373,0.7299371
+"Swin, balanced",type,meteorite,0.6,0.6436187,0.580097,0.7127652
+"Swin, balanced",type,meteorite,0.65,0.6334238,0.5686639,0.6982875
+"Swin, balanced",type,meteorite,0.7,0.6216064,0.5577216,0.6828044
+"Swin, balanced",type,meteorite,0.75,0.6009409,0.5392219,0.6634907
+"Swin, balanced",type,meteorite,0.8,0.5872995,0.5260896,0.6443996
+"Swin, balanced",type,meteorite,0.85,0.5672516,0.5088969,0.6241938
+"Swin, balanced",type,meteorite,0.9,0.5480204,0.492566,0.6026234
+"Swin, balanced",type,meteorite,0.95,0.5331695,0.4768737,0.5845002
+"Swin, balanced",type,meteorite,1.0,0.5116724,0.4607859,0.5640757
+"Swin, balanced",type,fall-balanced,0.05,1.0,0.8809524,1.0
+"Swin, balanced",type,fall-balanced,0.1,0.9453552,0.8383561,0.9942529
+"Swin, balanced",type,fall-balanced,0.15,0.8920623,0.7908264,0.9550859
+"Swin, balanced",type,fall-balanced,0.2,0.8365833,0.7524912,0.9134255
+"Swin, balanced",type,fall-balanced,0.25,0.8080208,0.73517,0.8770279
+"Swin, balanced",type,fall-balanced,0.3,0.8028717,0.7120166,0.8565544
+"Swin, balanced",type,fall-balanced,0.35,0.7534345,0.676619,0.8292726
+"Swin, balanced",type,fall-balanced,0.4,0.7317876,0.6546222,0.7965007
+"Swin, balanced",type,fall-balanced,0.45,0.7014497,0.6341216,0.7712452
+"Swin, balanced",type,fall-balanced,0.5,0.6876274,0.6177523,0.7481086
+"Swin, balanced",type,fall-balanced,0.55,0.6708058,0.602712,0.7305696
+"Swin, balanced",type,fall-balanced,0.6,0.6511107,0.5896123,0.7126287
+"Swin, balanced",type,fall-balanced,0.65,0.640094,0.5802062,0.6983305
+"Swin, balanced",type,fall-balanced,0.7,0.631158,0.5688165,0.6846979
+"Swin, balanced",type,fall-balanced,0.75,0.607334,0.5526562,0.666622
+"Swin, balanced",type,fall-balanced,0.8,0.5954861,0.5371232,0.6476592
+"Swin, balanced",type,fall-balanced,0.85,0.5730814,0.5189168,0.6279692
+"Swin, balanced",type,fall-balanced,0.9,0.5568164,0.5036118,0.6083973
+"Swin, balanced",type,fall-balanced,0.95,0.538355,0.4866171,0.5882369
+"Swin, balanced",type,fall-balanced,1.0,0.5186122,0.4703759,0.5676978
+VLM features + Swin (v8),group,meteorite,0.05,1.0,1.0,1.0
+VLM features + Swin (v8),group,meteorite,0.1,1.0,1.0,1.0
+VLM features + Swin (v8),group,meteorite,0.15,1.0,0.979798,1.0
+VLM features + Swin (v8),group,meteorite,0.2,0.9929078,0.9777778,1.0
+VLM features + Swin (v8),group,meteorite,0.25,0.9943503,0.9818182,1.0
+VLM features + Swin (v8),group,meteorite,0.3,0.9952381,0.9848485,1.0
+VLM features + Swin (v8),group,meteorite,0.35,0.995935,0.9868421,1.0
+VLM features + Swin (v8),group,meteorite,0.4,0.9964539,0.9885057,1.0
+VLM features + Swin (v8),group,meteorite,0.45,0.9968254,0.9897959,1.0
+VLM features + Swin (v8),group,meteorite,0.5,0.997151,0.988604,1.0
+VLM features + Swin (v8),group,meteorite,0.55,0.994832,0.9815233,1.0
+VLM features + Swin (v8),group,meteorite,0.6,0.9878628,0.9749231,1.0
+VLM features + Swin (v8),group,meteorite,0.65,0.9864915,0.9713741,0.9956989
+VLM features + Swin (v8),group,meteorite,0.7,0.9831895,0.9655421,0.9937746
+VLM features + Swin (v8),group,meteorite,0.75,0.9784984,0.9573256,0.990695
+VLM features + Swin (v8),group,meteorite,0.8,0.9705759,0.946803,0.9866034
+VLM features + Swin (v8),group,meteorite,0.85,0.9584969,0.9266157,0.9789282
+VLM features + Swin (v8),group,meteorite,0.9,0.9361746,0.9003846,0.9613886
+VLM features + Swin (v8),group,meteorite,0.95,0.9054552,0.8709165,0.9332029
+VLM features + Swin (v8),group,meteorite,1.0,0.8761889,0.8438973,0.905209
+VLM features + Swin (v8),group,fall-balanced,0.05,1.0,1.0,1.0
+VLM features + Swin (v8),group,fall-balanced,0.1,1.0,1.0,1.0
+VLM features + Swin (v8),group,fall-balanced,0.15,1.0,0.9684211,1.0
+VLM features + Swin (v8),group,fall-balanced,0.2,0.9916667,0.973913,1.0
+VLM features + Swin (v8),group,fall-balanced,0.25,0.9933993,0.9789474,1.0
+VLM features + Swin (v8),group,fall-balanced,0.3,0.9944904,0.9824561,1.0
+VLM features + Swin (v8),group,fall-balanced,0.35,0.9952267,0.9848866,1.0
+VLM features + Swin (v8),group,fall-balanced,0.4,0.9958159,0.9868132,1.0
+VLM features + Swin (v8),group,fall-balanced,0.45,0.9962825,0.9880952,1.0
+VLM features + Swin (v8),group,fall-balanced,0.5,0.9966667,0.9859637,1.0
+VLM features + Swin (v8),group,fall-balanced,0.55,0.9939394,0.9784555,1.0
+VLM features + Swin (v8),group,fall-balanced,0.6,0.9888463,0.971331,0.9974261
+VLM features + Swin (v8),group,fall-balanced,0.65,0.9844955,0.966484,0.9949865
+VLM features + Swin (v8),group,fall-balanced,0.7,0.9783904,0.9590873,0.9926443
+VLM features + Swin (v8),group,fall-balanced,0.75,0.973093,0.9518316,0.988763
+VLM features + Swin (v8),group,fall-balanced,0.8,0.9659966,0.9417107,0.9834182
+VLM features + Swin (v8),group,fall-balanced,0.85,0.9515026,0.9188003,0.9732364
+VLM features + Swin (v8),group,fall-balanced,0.9,0.9277104,0.890082,0.9532659
+VLM features + Swin (v8),group,fall-balanced,0.95,0.8946466,0.8606776,0.9248365
+VLM features + Swin (v8),group,fall-balanced,1.0,0.867402,0.8341033,0.8971965
+VLM features + Swin (v8),type,meteorite,0.05,1.0,0.9055556,1.0
+VLM features + Swin (v8),type,meteorite,0.1,0.9558081,0.8903303,1.0
+VLM features + Swin (v8),type,meteorite,0.15,0.9304473,0.880608,0.9809524
+VLM features + Swin (v8),type,meteorite,0.2,0.9332689,0.8461969,0.9694458
+VLM features + Swin (v8),type,meteorite,0.25,0.881282,0.8143669,0.9395493
+VLM features + Swin (v8),type,meteorite,0.3,0.8614973,0.8003465,0.9156886
+VLM features + Swin (v8),type,meteorite,0.35,0.8480458,0.7812903,0.9037616
+VLM features + Swin (v8),type,meteorite,0.4,0.8266907,0.7527624,0.8836026
+VLM features + Swin (v8),type,meteorite,0.45,0.7968763,0.7310429,0.856601
+VLM features + Swin (v8),type,meteorite,0.5,0.7758181,0.7088872,0.833877
+VLM features + Swin (v8),type,meteorite,0.55,0.7590284,0.6862887,0.8142097
+VLM features + Swin (v8),type,meteorite,0.6,0.7294452,0.6615284,0.7918819
+VLM features + Swin (v8),type,meteorite,0.65,0.7033979,0.6339027,0.7663093
+VLM features + Swin (v8),type,meteorite,0.7,0.6762596,0.6094982,0.7393705
+VLM features + Swin (v8),type,meteorite,0.75,0.6539727,0.5883652,0.7131106
+VLM features + Swin (v8),type,meteorite,0.8,0.6295727,0.5680057,0.6905622
+VLM features + Swin (v8),type,meteorite,0.85,0.6136845,0.5502725,0.6682463
+VLM features + Swin (v8),type,meteorite,0.9,0.5870462,0.530739,0.6467208
+VLM features + Swin (v8),type,meteorite,0.95,0.5715679,0.5142528,0.6270324
+VLM features + Swin (v8),type,meteorite,1.0,0.5512146,0.4967336,0.6065287
+VLM features + Swin (v8),type,fall-balanced,0.05,0.9677419,0.8881001,1.0
+VLM features + Swin (v8),type,fall-balanced,0.1,0.9506667,0.8868215,1.0
+VLM features + Swin (v8),type,fall-balanced,0.15,0.9358974,0.8850927,0.9874214
+VLM features + Swin (v8),type,fall-balanced,0.2,0.9386332,0.8566211,0.975
+VLM features + Swin (v8),type,fall-balanced,0.25,0.8896852,0.8234171,0.9503381
+VLM features + Swin (v8),type,fall-balanced,0.3,0.8680463,0.8077865,0.9215728
+VLM features + Swin (v8),type,fall-balanced,0.35,0.8535229,0.7894305,0.9075916
+VLM features + Swin (v8),type,fall-balanced,0.4,0.8301035,0.7589224,0.8865714
+VLM features + Swin (v8),type,fall-balanced,0.45,0.8004738,0.7332744,0.8592202
+VLM features + Swin (v8),type,fall-balanced,0.5,0.774794,0.7160143,0.8348057
+VLM features + Swin (v8),type,fall-balanced,0.55,0.764536,0.697644,0.8161669
+VLM features + Swin (v8),type,fall-balanced,0.6,0.7375338,0.6727785,0.7962664
+VLM features + Swin (v8),type,fall-balanced,0.65,0.7113273,0.6473838,0.7708484
+VLM features + Swin (v8),type,fall-balanced,0.7,0.6799496,0.622043,0.7429786
+VLM features + Swin (v8),type,fall-balanced,0.75,0.6621481,0.5998734,0.7169909
+VLM features + Swin (v8),type,fall-balanced,0.8,0.6364076,0.5786812,0.6929468
+VLM features + Swin (v8),type,fall-balanced,0.85,0.6184137,0.5612873,0.6707301
+VLM features + Swin (v8),type,fall-balanced,0.9,0.5979298,0.5438878,0.6501569
+VLM features + Swin (v8),type,fall-balanced,0.95,0.5814027,0.5281962,0.6317091
+VLM features + Swin (v8),type,fall-balanced,1.0,0.5611963,0.5101704,0.6113709

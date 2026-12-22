@@ -1,0 +1,4 @@
+model,gpu,timed_images,ms_mean,ms_median,ms_p95,images_per_second,parameters_total,peak_gpu_mem_gb,precision,images_per_second_batch32,parameters_total_vlm,note
+swin,NVIDIA A100-SXM4-40GB,200,28.8,25.8,30.5,34.671,27549343.0,0.18,bfloat16 autocast,103.52,,
+vlm_features_only,NVIDIA A100-SXM4-40GB,200,502.6,500.4,515.3,1.99,,,,,,
+vlm_features_plus_swin,NVIDIA A100-SXM4-40GB,200,537.2,532.5,551.3,1.862,,8.77,VLM 4-bit with bfloat16 compute; Swin bfloat16 autocast,,6033548835.0,probe = linear layer of the probe's size; Swin weight in the average as split 1 (0.2)

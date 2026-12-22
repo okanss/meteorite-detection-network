@@ -1,0 +1,37 @@
+model,level,set,light,n,accuracy,low,high
+Swin,group,all images,PPL,858,0.818182,0.780157,0.85362
+Swin,group,all images,XPL,889,0.845144,0.809157,0.878689
+Swin,group,all images,RL,587,0.825667,0.778336,0.867133
+Swin,group,same meteorites,PPL,413,0.843826,0.8,0.883501
+Swin,group,same meteorites,XPL,413,0.851493,0.801646,0.894403
+Swin,group,same meteorites,RL,413,0.835755,0.789652,0.878939
+Swin,group,"same meteorites, difference",XPL - PPL,413,0.007667,-0.031631,0.04465
+Swin,group,"same meteorites, difference",XPL - RL,413,0.015738,-0.021127,0.054442
+Swin,group,"same meteorites, difference",PPL - RL,413,0.008071,-0.03607,0.052229
+Swin,type,all images,PPL,858,0.485237,0.43254,0.541512
+Swin,type,all images,XPL,889,0.473191,0.419108,0.530376
+Swin,type,all images,RL,587,0.413401,0.351324,0.482245
+Swin,type,same meteorites,PPL,413,0.516008,0.450469,0.584944
+Swin,type,same meteorites,XPL,413,0.489508,0.421389,0.560231
+Swin,type,same meteorites,RL,413,0.441283,0.376001,0.507785
+Swin,type,"same meteorites, difference",XPL - PPL,413,-0.0265,-0.058824,0.005612
+Swin,type,"same meteorites, difference",XPL - RL,413,0.048224,0.001595,0.095474
+Swin,type,"same meteorites, difference",PPL - RL,413,0.074724,0.030453,0.119393
+balanced Swin,group,all images,PPL,858,0.836053,0.801297,0.867782
+balanced Swin,group,all images,XPL,889,0.851894,0.820008,0.881674
+balanced Swin,group,all images,RL,587,0.820557,0.770308,0.865552
+balanced Swin,group,same meteorites,PPL,413,0.87046,0.83416,0.903509
+balanced Swin,group,same meteorites,XPL,413,0.87315,0.835554,0.907273
+balanced Swin,group,same meteorites,RL,413,0.830105,0.77829,0.875842
+balanced Swin,group,"same meteorites, difference",XPL - PPL,413,0.00269,-0.026831,0.032317
+balanced Swin,group,"same meteorites, difference",XPL - RL,413,0.043045,-0.005391,0.095935
+balanced Swin,group,"same meteorites, difference",PPL - RL,413,0.040355,-0.009685,0.095296
+balanced Swin,type,all images,PPL,858,0.446387,0.395806,0.500583
+balanced Swin,type,all images,XPL,889,0.449944,0.398498,0.50464
+balanced Swin,type,all images,RL,587,0.327655,0.275188,0.386325
+balanced Swin,type,same meteorites,PPL,413,0.481033,0.41868,0.545139
+balanced Swin,type,same meteorites,XPL,413,0.472155,0.409616,0.536995
+balanced Swin,type,same meteorites,RL,413,0.373487,0.314598,0.43532
+balanced Swin,type,"same meteorites, difference",XPL - PPL,413,-0.008878,-0.045419,0.027842
+balanced Swin,type,"same meteorites, difference",XPL - RL,413,0.098668,0.037323,0.161871
+balanced Swin,type,"same meteorites, difference",PPL - RL,413,0.107546,0.05023,0.165184

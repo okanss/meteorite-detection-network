@@ -1,0 +1,13 @@
+subset,falls,images,level,comparison,first,second,difference,low,high
+test falls with a sibling meteorite in C2 training,81,119,type,C1 - C3,0.585434,0.417367,0.168067,0.097222,0.238462
+test falls with a sibling meteorite in C2 training,81,119,type,C2 - C3,0.540616,0.417367,0.123249,0.057057,0.192412
+test falls with a sibling meteorite in C2 training,81,119,type,C1 - C2,0.585434,0.540616,0.044818,0.009174,0.084058
+test falls with a sibling meteorite in C2 training,81,119,group,C1 - C3,0.815126,0.742297,0.072829,0.026882,0.124639
+test falls with a sibling meteorite in C2 training,81,119,group,C2 - C3,0.80112,0.742297,0.058824,0.014365,0.109034
+test falls with a sibling meteorite in C2 training,81,119,group,C1 - C2,0.815126,0.80112,0.014006,-0.008475,0.035813
+test falls without a sibling meteorite in C2 training,35,50,type,C1 - C3,0.453333,0.5,-0.046667,-0.124183,0.03252
+test falls without a sibling meteorite in C2 training,35,50,type,C2 - C3,0.393333,0.5,-0.106667,-0.189676,-0.035714
+test falls without a sibling meteorite in C2 training,35,50,type,C1 - C2,0.453333,0.393333,0.06,-0.019608,0.141997
+test falls without a sibling meteorite in C2 training,35,50,group,C1 - C3,0.833333,0.833333,0.0,-0.056604,0.049383
+test falls without a sibling meteorite in C2 training,35,50,group,C2 - C3,0.78,0.833333,-0.053333,-0.122449,0.007576
+test falls without a sibling meteorite in C2 training,35,50,group,C1 - C2,0.833333,0.78,0.053333,0.015504,0.093333
